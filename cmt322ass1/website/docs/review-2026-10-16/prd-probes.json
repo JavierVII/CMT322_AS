@@ -1,0 +1,89 @@
+{
+  "date": "2026-10-16",
+  "browser": "155.0.8059.41",
+  "origin": "http://localhost:3220/",
+  "probes": [
+    {
+      "name": "Actual mobile home computed typography and touch target",
+      "result": [
+        {
+          "selector": ".home-demo p",
+          "text": "Construction schedules, routes, businesses and feedback records shown here are samples for this course demonstration. This is not an official live information service.",
+          "fontSize": "13px",
+          "width": 270,
+          "height": 107.1875
+        },
+        {
+          "selector": ".section-heading a",
+          "text": "View all announcements →",
+          "fontSize": "16px",
+          "width": 222.078125,
+          "height": 32
+        },
+        {
+          "selector": ".hero-note",
+          "text": "LOCAL INFORMATION · COMMUNITY ACCESS · YOUR FEEDBACK",
+          "fontSize": "9px",
+          "width": 343,
+          "height": 16.1875
+        },
+        {
+          "selector": ".footer-brand",
+          "text": "MutiaLine Hub ↗",
+          "fontSize": "22px",
+          "width": 192.90625,
+          "height": 35.1875
+        }
+      ]
+    },
+    {
+      "name": "Malformed email with consecutive domain dots",
+      "before": {
+        "value": "person@invalid..example",
+        "typeMismatch": true,
+        "checkValidity": false
+      },
+      "after": {
+        "url": "http://localhost:3220/track.html?id=FB-20261016-35FDA4C7",
+        "recordTitle": "PRD format validation check",
+        "storageCount": 1
+      }
+    },
+    {
+      "name": "Actual form guidance font sizes",
+      "result": [
+        {
+          "selector": "#title-help",
+          "fontSize": "14.4px",
+          "height": 22.328125,
+          "text": "1–100 characters after trimming spaces."
+        },
+        {
+          "selector": "#description-help",
+          "fontSize": "14.4px",
+          "height": 66.984375,
+          "text": "Describe the issue and its impact. Use 20–2,000 characters; each Unicode character counts once."
+        },
+        {
+          "selector": "#email-help",
+          "fontSize": "14.4px",
+          "height": 44.65625,
+          "text": "Maximum 254 characters. No email notifications are sent in this demo."
+        },
+        {
+          "selector": ".feedback-crosslink a",
+          "fontSize": "15.2px",
+          "height": 36.3125,
+          "text": "Track your feedback →"
+        }
+      ]
+    },
+    {
+      "name": "Original description label on translated sample",
+      "result": {
+        "label": "原文描述",
+        "description": "临时护栏部分挡住南侧过街点的坡道，Community Copy House 的指示牌又指向封闭的转弯车道，请检查这两处问题。"
+      }
+    }
+  ]
+}

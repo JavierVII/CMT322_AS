@@ -1,0 +1,83 @@
+2026/2027 Academic Session
+Semester 1
+CMT322 WEB ENGINEERING & TECHNOLOGIES
+PART A-REPORT & SIMULATION
+REPORT DETAILS (Due Week 7)
+Prepare a project proposal for the given project specification. Use your own creativity to come up with the business proposal template. And include details of the project as follows:
+Introduction to the web application, and stakeholders of the applications
+Category of the web application
+Web applications modelling
+Prototype design of the web application (sample screenshots)
+Architecture design of the web application
+Maximum number of pages is 10-page only. Use of AI in the report preparations should be given proper credits accordingly.
+(Marking rubrics of the report is given below.)
+SIMULATION DETAILS (Due Week 7)
+Prepare a maximum 15 min recorded video to showcase a working web application, with minimum 4/5 main functionalities. During simulation demo, student is expected to showcase important working components of the web applications. Navigational links working perfectly fine is major important showcase. Video should contain students’ original voiceover and face. 
+No AI tools/avatar are allowed for this video preparations. Marks 0 will be awarded if found so.
+(Marking rubrics of the simulation is given below.)
+Part A: Report Rubric 
+The rubric table below details the needed requirement for the report:
+Criteria
+Excellent
+8‐10 marks
+Satisfactory
+5‐7 marks
+Weak
+0‐4 marks
+Project Details
+Good project formatting
+Project introduction well written, including the category of the web application
+Given stakeholders information
+Proposal includes at least 4/5 functionalities 
+References, especially AI tools/usage are given credit accordingly
+Acceptable project formatting
+Vague project description
+Limited stakeholders description
+Proposal includes at least 3 functionalities
+Limited references, especially AI tools/usage are given credit accordingly
+Weak project formatting
+No/Incomplete project description
+No/Incomplete stakeholder description
+Proposal includes less than 3 functionalities
+No references, especially AI tools/usage are given credit accordingly
+Content Modelling
+Correct usage of the user diagram, use case diagram and class diagram
+Atleast one sequence diagram accurately drawn
+Architecture diagram with accurate setup
+Provide complete explanation of the diagram
+Only include a limited number of correct user diagram use cases, and class diagrams
+Incomplete or wrongly drawn Sequence diagram
+Architecture diagram with some incomplete/wrong information
+Provide limited explanation of the diagram
+Missing diagrams, or wrong diagrams given
+Wrong Sequence diagram
+No/incomplete explanation of the diagram
+Part A: Simulation Rubric 
+Each group produces the front end of the web application that has been developed on a web development platform.
+The front-end should consist of all the web pages of the mentioned functionalities in the report and could at least have navigational between pages. Not necessary to have data manipulations.
+It is not necessary to be connected to a remote server or database for PART A. Only in PART B, connection to web server will be evaluated.
+Please take note web application developed directly using Content Management System, ie WORDPRESS, or AI prompts would be given 0 mark.
+Criteria
+Excellent
+8-10 m
+Satisfactory
+5-7 m
+Weak
+0-4 m
+Application Functional Features 
+Application with at least 4/5 main functionalities 
+Correct working orders of hyperlinks and buttons
+Application with at least 2 main functionalities
+Not more than 3 hyperlink or button errors
+Application with less than 2 main functionalities
+More than 3 hyperlink or button errors
+Design features
+Excellent template consistent in the whole app
+Good colour theme
+Good navigational links
+Acceptable template
+Acceptable colour theme
+Acceptable navigational links
+Template is out of domain of application
+Mixed up colour theme
+Poor navigational links

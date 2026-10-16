@@ -1,0 +1,89 @@
+{
+  "runAt": "2026-10-16T02:31:04.906Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "browser": "Chrome 155.0.8059.41",
+  "os": "win32",
+  "address": "http://localhost:3220",
+  "checks": [
+    {
+      "id": "LNG-01",
+      "name": "First visit defaults to English",
+      "result": "PASS",
+      "durationMs": 356
+    },
+    {
+      "id": "NAV-01 / ANN-01",
+      "name": "Home uses the newest three shared announcements and five working feature targets",
+      "result": "PASS",
+      "durationMs": 509
+    },
+    {
+      "id": "ANN-01 / LNG-03",
+      "name": "All announcement categories preserve their selection during four-language changes",
+      "result": "PASS",
+      "durationMs": 773
+    },
+    {
+      "id": "ANN-02 / UI-02 / LNG-04",
+      "name": "Every announcement detail has actual impact dates and access guidance; dialog language, keyboard trap and focus work",
+      "result": "PASS",
+      "durationMs": 1712
+    },
+    {
+      "id": "ANN-02 / NAV-02",
+      "name": "All six announcement deep links select the matching record and restore the matching card focus",
+      "result": "PASS",
+      "durationMs": 1386
+    },
+    {
+      "id": "ANN-01",
+      "name": "Announcement empty-result state is translated (controlled no-match category fixture)",
+      "result": "PASS",
+      "durationMs": 275
+    },
+    {
+      "id": "BUS-01 / LNG-03",
+      "name": "Eight business cards, three categories, operating status and preserved language/filter state",
+      "result": "PASS",
+      "durationMs": 983
+    },
+    {
+      "id": "BUS-02 / DATA-01 / UI-02",
+      "name": "All business dialogs preserve record through four languages, restore focus and link to existing map regions",
+      "result": "PASS",
+      "durationMs": 1718
+    },
+    {
+      "id": "BUS-01",
+      "name": "Business empty-result state is translated (controlled no-match category fixture)",
+      "result": "PASS",
+      "durationMs": 307
+    },
+    {
+      "id": "LNG-02",
+      "name": "Locale persists across page navigation and refresh",
+      "result": "PASS",
+      "durationMs": 3316
+    },
+    {
+      "id": "UI-01 / LNG-04",
+      "name": "Three information pages at 375/768/1280 px in four languages have no page overflow or leaked translation keys",
+      "result": "PASS",
+      "durationMs": 21452
+    },
+    {
+      "id": "RUN-01",
+      "name": "Information pages request only local assets while external requests are blocked",
+      "result": "PASS",
+      "durationMs": 0
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    "screenshots/information-index-en-1280.png",
+    "screenshots/information-announcements-ms-375.png",
+    "screenshots/information-directory-zh-Hant-768.png"
+  ],
+  "result": "PASS"
+}

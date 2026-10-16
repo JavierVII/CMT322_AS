@@ -1,0 +1,44 @@
+[
+  {
+    "name": "unit",
+    "startedAt": "2026-10-16T06:07:13.220Z",
+    "finishedAt": "2026-10-16T06:07:13.906Z",
+    "exitCode": 0
+  },
+  {
+    "name": "core-chrome",
+    "startedAt": "2026-10-16T06:07:13.909Z",
+    "finishedAt": "2026-10-16T06:08:35.125Z",
+    "exitCode": 0
+  },
+  {
+    "name": "core-edge",
+    "startedAt": "2026-10-16T06:08:35.127Z",
+    "finishedAt": "2026-10-16T06:10:01.237Z",
+    "exitCode": 0
+  },
+  {
+    "name": "information-chrome",
+    "startedAt": "2026-10-16T06:10:01.238Z",
+    "finishedAt": "2026-10-16T06:10:21.875Z",
+    "exitCode": 0
+  },
+  {
+    "name": "information-edge",
+    "startedAt": "2026-10-16T06:10:21.877Z",
+    "finishedAt": "2026-10-16T06:10:45.024Z",
+    "exitCode": 0
+  },
+  {
+    "name": "adversarial-chrome",
+    "startedAt": "2026-10-16T06:10:45.026Z",
+    "finishedAt": "2026-10-16T06:11:00.614Z",
+    "exitCode": 0
+  },
+  {
+    "name": "adversarial-edge",
+    "startedAt": "2026-10-16T06:11:00.615Z",
+    "finishedAt": "2026-10-16T06:11:18.160Z",
+    "exitCode": 0
+  }
+]

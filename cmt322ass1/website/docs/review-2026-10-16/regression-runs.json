@@ -1,0 +1,26 @@
+[
+  {
+    "name": "core-chrome",
+    "startedAt": "2026-10-16T02:21:29.764Z",
+    "finishedAt": "2026-10-16T02:22:57.414Z",
+    "exitCode": 0
+  },
+  {
+    "name": "core-edge",
+    "startedAt": "2026-10-16T02:22:57.416Z",
+    "finishedAt": "2026-10-16T02:24:29.595Z",
+    "exitCode": 0
+  },
+  {
+    "name": "information-chrome",
+    "startedAt": "2026-10-16T02:24:29.596Z",
+    "finishedAt": "2026-10-16T02:25:06.100Z",
+    "exitCode": 0
+  },
+  {
+    "name": "information-edge",
+    "startedAt": "2026-10-16T02:25:06.102Z",
+    "finishedAt": "2026-10-16T02:25:44.095Z",
+    "exitCode": 1
+  }
+]

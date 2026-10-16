@@ -1,0 +1,201 @@
+{
+  "createdAt": "2026-10-16T06:21:01.474Z",
+  "files": [
+    {
+      "file": "announcements.html",
+      "bytes": 1233,
+      "sha256": "52d7f626f9346c7efb8d7f175a870a507810e5d3c8f6db4162760f23cc6675dc",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "assets/css/feedback.css",
+      "bytes": 6304,
+      "sha256": "18b17062548aacbae34164d1a7a3c9bf9534872082c028ce8a22e3dfb6b3a483",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/css/info.css",
+      "bytes": 5016,
+      "sha256": "0e0c28d8e980e468f9d3b792d7cf1d8f1a19fd91c2ffe14726948cdb5a070927",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/css/map.css",
+      "bytes": 3634,
+      "sha256": "4fdfa74dc4f3aac5801a1e2c89c97e59a4f70712b2636d8b81443de8522556da",
+      "comparedWithBackup": false,
+      "changedFromBackup": null
+    },
+    {
+      "file": "assets/css/styles.css",
+      "bytes": 10352,
+      "sha256": "a4ad1de0476f443868422c3d512c263411420a0a92de9f9ea5b61d6eea153b24",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/favicon.svg",
+      "bytes": 284,
+      "sha256": "bd44d8308000b89abdbe62734213a58f8208f5ae2e6a0f40a2827c8613cff045",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "assets/images/README.md",
+      "bytes": 484,
+      "sha256": "e980a015411e88c82d36fb40c801353b9dc83036b8fac2be573d3f05977ed0a6",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "assets/js/announcements.js",
+      "bytes": 6968,
+      "sha256": "e6dcdecc23ea64bee5e6cf814d4304a3f7d848826eabf636b29286d86bfb8a3d",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/common-strings.js",
+      "bytes": 9396,
+      "sha256": "389b990cecc6536049d358c409dfeefefff7aceb672b833348039b4168e49838",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/common.js",
+      "bytes": 6407,
+      "sha256": "6a43b9670e6f874585aeea7a2c1c0ab4d4b649a27272270b1118ea87c96491fa",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/data.js",
+      "bytes": 49020,
+      "sha256": "929b545b2b9ac4ca91be17a55adf54150f9c99dd7fd776e567426f570d36c03b",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "assets/js/directory.js",
+      "bytes": 5382,
+      "sha256": "a6567247d762b967f1ce714f271845c981610f713b0e64c1e6c02c429ef5c2cf",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/feedback-store.js",
+      "bytes": 8862,
+      "sha256": "545a8a5de32a632acc87db9d15578af2aa0bedb129ad0a5800f860813db47a54",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/feedback-strings.js",
+      "bytes": 22671,
+      "sha256": "6fa14df2ca9a1b37be66a25b91cf4d94871a7d7ddf6bce4e693bb5d40d87d914",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/feedback.js",
+      "bytes": 7360,
+      "sha256": "a0e33646ef207ca29429463b9c1dc0dfeda22cd990a70466fb9b63b18a1cb0ad",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/home.js",
+      "bytes": 4626,
+      "sha256": "733d321302b930de693e5b838ad3450f5a1df453ceea6efda5e8156271a93839",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/i18n.js",
+      "bytes": 1855,
+      "sha256": "8c63d1aa3eaa1c41a14f1a2b64e8a0721d33cd7adb006f1979d27482d993adb4",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "assets/js/info-strings.js",
+      "bytes": 15122,
+      "sha256": "2e6a322039f33938bb2ccd4e771b2d1e5d9ef7e9be8be5327948ff458a98529b",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/map-strings.js",
+      "bytes": 5823,
+      "sha256": "184ad7bb6ce6844a4b69fadb68c0d793d91c66965058760bf1199db66c4b9116",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/map.js",
+      "bytes": 8504,
+      "sha256": "a05bca10ba10b9938e6f541dad86f62f9bbadc4406025482477686688205b735",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "assets/js/track.js",
+      "bytes": 6905,
+      "sha256": "3d7b052122206f77fb04004b880aa739f900ebcbef77e3bcd4fbb9eb333a5039",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "directory.html",
+      "bytes": 1225,
+      "sha256": "c8ebff58874b41864c890ed077f02e298d1e33ff87246ff947cce3795b7d9933",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "feedback.html",
+      "bytes": 1223,
+      "sha256": "47578c040945a5fb1b682d18894414f2c5c72b795e73434b1a31dd032d5ff19f",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "index.html",
+      "bytes": 1215,
+      "sha256": "b3ccfdf5cdeddc3488e3831f4c3fa28644ceeed6c6112607b7fa94e86c402fc9",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    },
+    {
+      "file": "map.html",
+      "bytes": 1233,
+      "sha256": "c791e7ba8826ede5e0ecc94234a37a530a036d21a7d72f77a411978f71b6a790",
+      "comparedWithBackup": true,
+      "changedFromBackup": true
+    },
+    {
+      "file": "package.json",
+      "bytes": 272,
+      "sha256": "464e9c8e774bfdad8daabe079910b776525490a105ffc886ebcac7c8e7006309",
+      "comparedWithBackup": false,
+      "changedFromBackup": null
+    },
+    {
+      "file": "server.mjs",
+      "bytes": 1492,
+      "sha256": "d2a03928221368a1b5cf24805933414fc6e8b9517796451ccf2e95a8a527c728",
+      "comparedWithBackup": false,
+      "changedFromBackup": null
+    },
+    {
+      "file": "track.html",
+      "bytes": 1217,
+      "sha256": "4b0cb97f84898648a15a8fd9128a569e15fe32b60709a07c5e8a027a383c575c",
+      "comparedWithBackup": true,
+      "changedFromBackup": false
+    }
+  ]
+}

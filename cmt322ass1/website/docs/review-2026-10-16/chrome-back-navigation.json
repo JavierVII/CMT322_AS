@@ -1,0 +1,34 @@
+{
+  "pageShows": [
+    {
+      "persisted": false,
+      "at": 1792082822786
+    }
+  ],
+  "buttonDisabled": false,
+  "buttonText": "Save & track feedback →",
+  "title": "Back navigation first feedback",
+  "navigation": [
+    {
+      "type": "back_forward",
+      "notRestoredReasons": {
+        "src": null,
+        "id": null,
+        "url": "http://localhost:3220/feedback.html",
+        "name": null,
+        "reasons": [
+          {
+            "reason": "masked"
+          },
+          {
+            "reason": "response-cache-control-no-store"
+          },
+          {
+            "reason": "response-cache-control-no-store-with-js-network-request"
+          }
+        ],
+        "children": []
+      }
+    }
+  ]
+}

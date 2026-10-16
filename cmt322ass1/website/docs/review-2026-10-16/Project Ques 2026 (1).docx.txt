@@ -1,0 +1,13 @@
+2026/2027 Academic Session, Semester 1
+CMT322 WEB ENGINEERING & TECHNOLOGIES
+Group Project 
+Penang LRT Mutiara Line
+The development of the Penang LRT Mutiara Line creates a need for clear communication between project teams, governmental bodies and surrounding communities. During construction, residents, commuters and local businesses may need information about temporary road closures, changes to pedestrian access, construction schedules and access to business premises.  These situations highlight the importance of timely, accessible and reliable information, alongside a structured channel for raising concerns and tracking responses.  Your team (group of 4 members) has been appointed to propose and develop a web-based community information and feedback platform that addresses these needs.
+Assignment question:
+Work in a group of 4 members.
+Think of all possible stakeholders that may use this web-based platform and consider the scenarios that they may face during the Penang LRT Mutiara Line constructions. 
+Apply web engineering principles to analyze, design and develop an interactive working simulation of the proposed platform.  
+You are supposed to produce deliverables as stated below for this course:
+Report- Part A (Dr Anusha-5%) & Part B (Dr Sukumar-5%)
+Simulation Demo - Part A (Dr Anusha-7%) & Part B (Dr Sukumar-8%)
+(*The details of deliverable and rubrics for Part A and Part B will be informed by the respective lecturers; Part A-Dr Anusha and Part B- Dr Sukumar during the classes.)

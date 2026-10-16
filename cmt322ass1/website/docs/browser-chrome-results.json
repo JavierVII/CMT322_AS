@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-10-16T06:08:34.587Z",
+  "browser": "Chrome",
+  "version": "155.0.8059.80",
+  "os": "win32",
+  "origin": "http://localhost:3220/",
+  "externalInternet": "All browser requests outside this localhost origin aborted by Playwright route; physical network adapter unchanged",
+  "reports": [
+    {
+      "ids": [
+        "LNG-01"
+      ],
+      "label": "Fresh browser uses English despite a Chinese browser locale",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "NAV-01"
+      ],
+      "label": "Six-page navigation, current-page state and local link targets",
+      "result": "PASS",
+      "detail": {
+        "localLinksChecked": 81
+      }
+    },
+    {
+      "ids": [
+        "LNG-02",
+        "LNG-04"
+      ],
+      "label": "All locale dictionaries complete; four languages survive navigation and refresh",
+      "result": "PASS",
+      "detail": {
+        "count": 216,
+        "missing": []
+      }
+    },
+    {
+      "ids": [
+        "NAV-03"
+      ],
+      "label": "375px mobile menu opens, keyboard Escape closes, links navigate",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "MAP-01",
+        "MAP-03",
+        "LNG-03"
+      ],
+      "label": "Five map markers and text choices select matching areas; keyboard and language preserve selection",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "MAP-02",
+        "LNG-03"
+      ],
+      "label": "Each map layer hides independently while markers remain; switches survive locale changes",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-01",
+        "LNG-03",
+        "LNG-04"
+      ],
+      "label": "Empty/19-code-point/consent/email errors are localised; first field focuses and inputs survive",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-02",
+        "FB-03"
+      ],
+      "label": "20 code points submit once, persist, redirect and auto-query the exact original record",
+      "result": "PASS",
+      "detail": {
+        "generatedId": "FB-20261016-17752E97"
+      }
+    },
+    {
+      "ids": [
+        "FB-04",
+        "FB-05",
+        "LNG-03"
+      ],
+      "label": "Refresh, cross-page return, normalised lookup and four-language result retention",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-04"
+      ],
+      "label": "A real persistent browser context is closed and relaunched at the same origin",
+      "result": "PASS",
+      "detail": {
+        "id": "FB-20261016-9687768C",
+        "session": "closed and relaunched"
+      }
+    },
+    {
+      "ids": [
+        "FB-06"
+      ],
+      "label": "Empty, invalid structure/date and unknown IDs give different results without sample fallback",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-07"
+      ],
+      "label": "Four sample IDs display exactly 1/2/3/4 completed history entries and no future timestamps",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-08"
+      ],
+      "label": "Denied localStorage write preserves form, shows error and never redirects or reports success",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-08"
+      ],
+      "label": "Corrupt JSON and corrupt schema are reported separately from missing records and preserved byte-for-byte",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "FB-08",
+        "LNG-04"
+      ],
+      "label": "Denied reads differ from missing IDs; denied locale persistence still changes current language",
+      "result": "PASS"
+    },
+    {
+      "ids": [
+        "UI-01",
+        "MAP-03",
+        "RUN-01"
+      ],
+      "label": "72 page/locale/width combinations have no horizontal overflow; all assets work with external internet denied",
+      "result": "PASS",
+      "detail": {
+        "combinations": 72,
+        "externalRequests": 0,
+        "httpErrors": 0,
+        "pageErrors": 0,
+        "maxDOMContentLoadedMs": 101
+      }
+    },
+    {
+      "ids": [
+        "UI-01"
+      ],
+      "label": "Save representative local visual QA captures",
+      "result": "PASS"
+    }
+  ],
+  "failures": 0,
+  "pageErrors": [],
+  "httpErrors": []
+}

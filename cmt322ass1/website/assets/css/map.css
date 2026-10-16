@@ -1,0 +1,47 @@
+.map-layout { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(300px,1fr); gap: 28px; align-items: start; }
+.map-panel { overflow: hidden; }
+.map-toolbar { display: flex; flex-wrap: wrap; gap: 0 20px; padding: 12px 20px; border-bottom: 1px solid var(--border); background: white; }
+.map-toolbar label { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
+.map-toolbar input { width: 20px; height: 20px; margin: 0; accent-color: var(--green); }
+.map-canvas { width: 100%; height: auto; background: #f0f2eb; }
+.map-label { fill: #3f5349; font-size: 16px; font-family: system-ui, sans-serif; }
+.road-label { fill: #42564d; font-size: 17px; paint-order: stroke; stroke: white; stroke-width: 4px; stroke-linejoin: round; }
+.map-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 16px 20px; border-top: 1px solid var(--border); font-size: 16px; }
+.map-legend span { display: flex; align-items: center; gap: 10px; }
+.legend-fence { width: 24px; height: 18px; border: 1px solid #9f6a22; background: repeating-linear-gradient(135deg,#f1d5a5 0 4px,#c58b37 4px 6px); }
+.legend-line { width: 24px; border-top: 3px dashed #34749b; }
+.legend-walk { border-top-style: dotted; border-color: var(--green); }
+.map-caption { padding: 0 20px 16px; color: var(--muted); font-size: 16px; }
+.map-status-list { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-block: 24px 16px; }
+.map-status-list span { display: inline-flex; align-items: center; gap: 8px; }
+.status-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #526681; }
+.status-dot.inProgress { background: #8b5b12; } .status-dot.completed { background: var(--green); }
+.zone-marker { cursor: pointer; }
+.zone-marker > circle:first-child { r: 34px; }
+.zone-marker .marker-bg { fill: #526681; stroke: white; stroke-width: 3px; }
+.zone-marker[data-status="inProgress"] .marker-bg { fill: #8b5b12; }
+.zone-marker[data-status="completed"] .marker-bg { fill: var(--green); }
+.zone-marker[aria-pressed="true"] .marker-bg { stroke: #172f29; stroke-width: 5px; }
+.zone-marker text { fill: white; font-size: 19px; font-weight: 700; font-family: system-ui, sans-serif; pointer-events: none; }
+.zone-marker:focus-visible { outline: none; }
+.zone-marker:focus-visible > circle:first-child { fill: #ffffffcc; stroke: #172f29; stroke-width: 3px; }
+.zone-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+.zone-choice { display: flex; flex-direction: column; align-items: start; text-align: left; gap: 4px; background: white; border: 1px solid #879e90; border-radius: 4px; padding: 12px 16px; min-height: 80px; }
+.zone-choice strong { font-weight: 600; color: var(--muted); }
+.zone-choice:hover { background: var(--surface); }
+.zone-choice[aria-pressed="true"] { background: var(--green-soft); border-color: var(--green); box-shadow: inset 3px 0 var(--green); }
+.map-detail { padding: 24px; }
+.zone-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }
+.zone-meta > span:first-child { font-size: 14px; color: var(--muted); }
+.map-detail h2 { font-size: 24px; }
+.map-detail .button { width: 100%; }
+.map-business-name { margin-bottom: 4px; }
+@media (max-width: 1100px) { .map-layout { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 767px) {
+  .map-toolbar { padding: 12px 16px; gap: 0 16px; }
+  .map-legend { padding: 16px; gap: 8px 16px; }
+  .map-caption { padding: 0 16px 16px; }
+  .zone-marker > circle:first-child { r: 64px; }
+  .zone-choice { padding: 12px; }
+  .map-detail { padding: 24px 20px; }
+}

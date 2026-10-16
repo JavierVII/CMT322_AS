@@ -1,0 +1,196 @@
+{
+  "checkedAt": "2026-10-15T16:47:18.265Z",
+  "browser": "chrome",
+  "browserVersion": "155.0.8059.41",
+  "origin": "http://localhost:3220",
+  "os": "win32",
+  "isolatedProfile": true,
+  "bfcacheDefaultDisablingArgumentRemoved": true,
+  "results": [
+    {
+      "id": "A01",
+      "prd": "LNG-01 / section 5",
+      "title": "Invalid persisted locale falls back to English without crashing",
+      "status": "PASS",
+      "durationMs": 901
+    },
+    {
+      "id": "A02",
+      "prd": "FB-02 / FB-03 / FB-04 / section 9.1",
+      "title": "Original Unicode/HTML-looking text round-trips safely; email is absent from query UI and URL",
+      "status": "PASS",
+      "durationMs": 1059,
+      "evidence": {
+        "id": "FB-20261016-1D36D228",
+        "persisted": true,
+        "originalText": "中文与繁體 😀 <script>window.__executed = true</script> 原文保留\n第二行 & \"quotes\""
+      }
+    },
+    {
+      "id": "A03",
+      "prd": "F4 usability / FB-02",
+      "title": "Browser Back after successful submit allows another feedback submission",
+      "status": "PASS",
+      "durationMs": 640,
+      "evidence": {
+        "pageShows": [
+          {
+            "persisted": false,
+            "at": 1792082822786
+          }
+        ],
+        "buttonDisabled": false,
+        "buttonText": "Save & track feedback →",
+        "title": "Back navigation first feedback",
+        "navigation": [
+          {
+            "type": "back_forward",
+            "notRestoredReasons": {
+              "src": null,
+              "id": null,
+              "url": "http://localhost:3220/feedback.html",
+              "name": null,
+              "reasons": [
+                {
+                  "reason": "masked"
+                },
+                {
+                  "reason": "response-cache-control-no-store"
+                },
+                {
+                  "reason": "response-cache-control-no-store-with-js-network-request"
+                }
+              ],
+              "children": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "A04",
+      "prd": "FB-06 / section 6.5",
+      "title": "Unknown, invalid and empty queries remove earlier results and remain consistent on refresh",
+      "status": "PASS",
+      "durationMs": 634,
+      "evidence": [
+        {
+          "id": "FB-20261016-00000000",
+          "url": "http://localhost:3220/track.html?id=FB-20261016-00000000",
+          "message": "No record was found for this ID. Only sample records and records saved in this browser at this website address are available.\n\nSubmit new feedback →",
+          "urlAfterReload": "http://localhost:3220/track.html?id=FB-20261016-00000000",
+          "resultAfterReload": "No record was found for this ID. Only sample records and records saved in this browser at this website address are available.\n\nSubmit new feedback →"
+        },
+        {
+          "id": "FB-20260230-00000000",
+          "url": "http://localhost:3220/track.html",
+          "message": "Use a valid ID such as FB-20261012-A1B2C3D4. The date must be a real calendar date.",
+          "urlAfterReload": "http://localhost:3220/track.html",
+          "resultAfterReload": ""
+        },
+        {
+          "id": "",
+          "url": "http://localhost:3220/track.html",
+          "message": "Enter a feedback ID to begin.",
+          "urlAfterReload": "http://localhost:3220/track.html",
+          "resultAfterReload": ""
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "prd": "FB-01 / FB-02 / section 6.4",
+      "title": "Boundary validation counts code points, preserves values and focuses the first error",
+      "status": "PASS",
+      "durationMs": 741
+    },
+    {
+      "id": "A06",
+      "prd": "FB-08 / LNG-02 / section 5",
+      "title": "A throwing localStorage property preserves form, differentiates reads, and switches current locale",
+      "status": "PASS",
+      "durationMs": 2720,
+      "evidence": {
+        "failure": "This browser could not read the saved feedback. Check site storage permissions, then try again. This is different from a record not being found.",
+        "sampleRecordStillAvailable": true
+      }
+    },
+    {
+      "id": "A07",
+      "prd": "FB-08 / section 9.1",
+      "title": "Quota-exceeded write preserves all form fields and leaves unrelated data untouched",
+      "status": "PASS",
+      "durationMs": 2551,
+      "evidence": {
+        "error": "Your feedback could not be saved in this browser. Check site storage permissions or available space, then try again. Your input has been kept."
+      }
+    },
+    {
+      "id": "A08",
+      "prd": "FB-08 / section 9.1",
+      "title": "Corrupt stored data is not silently overwritten or shown as a sample",
+      "status": "PASS",
+      "durationMs": 324
+    },
+    {
+      "id": "A09",
+      "prd": "NAV-03 / UI-02 / ANN-02 / BUS-02",
+      "title": "Keyboard dialog language, focus trap and trigger return survive re-render on mobile",
+      "status": "PASS",
+      "durationMs": 1286,
+      "evidence": [
+        {
+          "file": "announcements.html",
+          "returnedTo": "#announcement-open-ANN06",
+          "bounds": {
+            "x": 37,
+            "y": 323.0625,
+            "width": 301,
+            "height": 44
+          }
+        },
+        {
+          "file": "directory.html",
+          "returnedTo": "#business-open-B08",
+          "bounds": {
+            "x": 37,
+            "y": 321.234375,
+            "width": 301,
+            "height": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "prd": "MAP-01 / MAP-02 / MAP-03 / LNG-03",
+      "title": "Map keyboard markers, text choices, all layers and selected zone survive language changes",
+      "status": "PASS",
+      "durationMs": 501
+    },
+    {
+      "id": "A11",
+      "prd": "UI-01 / UI-02 / NAV-01",
+      "title": "Main keyboard controls are tabbable and have accessible text at all required widths",
+      "status": "PASS",
+      "durationMs": 2843,
+      "evidence": {
+        "pageWidthCombinations": 18
+      }
+    },
+    {
+      "id": "A12",
+      "prd": "RUN-01 / F1–F5",
+      "title": "All local features work with external browser requests blocked",
+      "status": "PASS",
+      "durationMs": 3615,
+      "evidence": {
+        "externalRequests": [],
+        "physicalNetworkDisconnected": false
+      }
+    }
+  ],
+  "browserErrors": [],
+  "passed": 12,
+  "failed": 0
+}

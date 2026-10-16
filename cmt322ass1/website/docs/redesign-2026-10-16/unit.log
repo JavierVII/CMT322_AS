@@ -1,0 +1,37 @@
+✔ shared dataset has five areas, six announcements, eight businesses and four specified records (3.0204ms)
+✔ every shared reference resolves to an existing area (0.4723ms)
+✔ all preset narrative and guidance fields have all four language values (0.7167ms)
+✔ category coverage and stable operating/construction enums are complete (0.4408ms)
+✔ impact dates are complete and ordered, map data is present, and B01 connects to its pedestrian path (0.8695ms)
+✔ primary text, actions, notices and muted text meet the 4.5:1 contrast target (2.5723ms)
+✔ Unicode code points and trimmed 19/20/2000/2001 boundaries (3.9138ms)
+✔ required fields, stable enums, consent and email length/format are validated independently (2.153ms)
+✔ email domain boundaries reject malformed input without storing a record (1.2536ms)
+✔ ID normalization and valid calendar dates include correct leap year behavior (0.6816ms)
+✔ successful save uses Kuala Lumpur day, four random bytes and one independent schema-v1 key (59.9906ms)
+✔ new saves do not mutate input or fabricate translations (0.8962ms)
+✔ invalid form cannot write storage or consume random numbers (0.4203ms)
+✔ all four official sample IDs resolve to exactly their respective history states (0.6085ms)
+✔ empty, malformed, invalid-date and unknown IDs stay distinct and never return unrelated samples (0.371ms)
+✔ persistence works across store instances and does not touch unrelated keys (1.7081ms)
+✔ storage read refusal is not reported as missing; samples still work (0.9345ms)
+✔ storage property getter refusal is caught rather than crashing (0.6272ms)
+✔ write rejection returns failure and preserves input and existing storage (0.6402ms)
+✔ malformed JSON and unsupported schema are corrupt and remain stored (0.9684ms)
+✔ strict schema checks IDs, Unicode limits, zones, ISO dates, consent, status order and notes (4.7287ms)
+✔ collision checks include reserved sample IDs and bad local data, then retry without overwriting (0.8815ms)
+✔ after exactly five occupied candidates, collision returns failure with no write (0.5441ms)
+✔ unavailable or throwing secure random generator fails without storage writes (1.6389ms)
+✔ invalid clock fails without creating a record (0.3463ms)
+✔ history status is derived from an ordered contiguous sequence with no duplicate or future stage gap (1.3149ms)
+✔ sample history and multilingual notes are ordered, contiguous and self-consistent (1.1532ms)
+✔ two successful saves have separate keys and preserve the first record (1.9919ms)
+✔ all feedback and tracking messages have nonempty strings in all four languages (0.8822ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 434.4407

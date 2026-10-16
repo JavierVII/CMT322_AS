@@ -1,0 +1,18 @@
+PASS LNG-01 Fresh browser uses English despite a Chinese browser locale
+PASS NAV-01 Six-page navigation, current-page state and local link targets
+PASS LNG-02,LNG-04 All locale dictionaries complete; four languages survive navigation and refresh
+PASS NAV-03 375px mobile menu opens, keyboard Escape closes, links navigate
+PASS MAP-01,MAP-03,LNG-03 Five map markers and text choices select matching areas; keyboard and language preserve selection
+PASS MAP-02,LNG-03 Each map layer hides independently while markers remain; switches survive locale changes
+PASS FB-01,LNG-03,LNG-04 Empty/19-code-point/consent/email errors are localised; first field focuses and inputs survive
+PASS FB-02,FB-03 20 code points submit once, persist, redirect and auto-query the exact original record
+PASS FB-04,FB-05,LNG-03 Refresh, cross-page return, normalised lookup and four-language result retention
+PASS FB-04 A real persistent browser context is closed and relaunched at the same origin
+PASS FB-06 Empty, invalid structure/date and unknown IDs give different results without sample fallback
+PASS FB-07 Four sample IDs display exactly 1/2/3/4 completed history entries and no future timestamps
+PASS FB-08 Denied localStorage write preserves form, shows error and never redirects or reports success
+PASS FB-08 Corrupt JSON and corrupt schema are reported separately from missing records and preserved byte-for-byte
+PASS FB-08,LNG-04 Denied reads differ from missing IDs; denied locale persistence still changes current language
+PASS UI-01,MAP-03,RUN-01 72 page/locale/width combinations have no horizontal overflow; all assets work with external internet denied
+PASS UI-01 Save representative local visual QA captures
+{"browser":"Edge","passed":17,"failed":0,"report":"docs/browser-edge-results.json"}

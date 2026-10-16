@@ -1,0 +1,113 @@
+[
+  {
+    "name": "myds",
+    "url": "https://design.digital.gov.my/en/docs/design",
+    "capturedAt": "2026-10-16T02:20:02.318Z",
+    "browser": "155.0.8059.41",
+    "status": 200,
+    "finalUrl": "https://design.digital.gov.my/en/docs/design",
+    "title": "Overview",
+    "headings": [
+      "MYDS",
+      "MYDS",
+      "Overview",
+      "Introduction",
+      "What is MYDS?",
+      "Why use MYDS?",
+      "Use cases for MYDS",
+      "Resources",
+      "Figma",
+      "On this page"
+    ],
+    "textSample": "MYDS\nBETA\n\nDesign\n\nDesign guidelines\n\nSearch\n⌘\nK\nOverview\n\nFoundation\n\n12-8-4 Grid System\nColour\nTypography\nIcon\nMotion\nRadius\nShadow\nSpacing\n\nComponents\n\nAccordion\nAlert dialog\nBacklink\nBreadcrumb\nButton\nCallout\nCharacter count\nCheckbox\nCookies banner\nDate field\nDate picker\nDetails\nFile upload\nInset text\nPagination\nPanel\nPassword input\nPhase banner\nPill\nRadio\nSearch bar\nSelect\nSkip link\nSummary list\nSwitch\nTable\nTabs\nTag\nTask list\nText input\nToast\nTooltip\nOverview\n\nIntroduction\n\nAs more people use digital government services, it’s important to keep them high-quality and accessible. The Malaysia Government Design System (MYDS) helps by providing a set of standard tools and templates, making it easier for agencies to create fast, user-friendly, and consistent digital services.\n\nMYDS is essential because it aims to improve how Malaysians access government services. By using MYDS guidelines, agencies can build websites that are simple to use and show values like transparency, inclusivity, and efficiency.\n\nWhat is MYDS?\nComponents: Pre-built elements like buttons, forms, and navigation bars that make building interfaces easier and more consistent across government websites.\nTheme Customizer: A tool to adjust colours and styles to match agency’s branding while maintaining a unified look and feel.\nPatterns: Ready-to-use layouts and design patterns that ensure best practices and usability in common interface scenarios, like login screens or data forms.\nDesign File: A comprehensive design file that includes all assets, components, and guidelines, allowing designers to prototype and build efficiently in alignment with MYDS standards.\nWhy use MYDS?\nConsistency: By using a unified design system, all government digital platforms will have a cohesive look and feel, which helps build trust and recognition among citizens.\nRapid development: Efficiently streamline design and development with pre-built visual and functional elements, reusable components, and clear guidelines for prototyping.\nFocus on user experience: Spend less time styling and more effort to designing better user experience.\nScalability: UI components can be customized to fit your specific needs.\nAccessibility for all: Prioritize inclusivity by following WCAG (Web Content Accessibility Guidelines) standards to ensure that all citizens, regardless of their abilities, can easily access and navigate government services.\nUse cases for MYDS\nGovernment Agency Websites: Sites that share important information about government policies, regulations, and resources, including ministry profile, activities, achievements, announcements, media, and more.\nDashboard and Portals: Create interactive dashboards for visualizing key metrics and user-friendly portals that allow citizens to easily access and manage various government services.\nResources\nFigma\n\nDesign canvas for interactive preview of components, templates, and guidelines.\n\nNext\n\n12-8-4 Grid System\n\nOn this page\nIntroduction\nWhat is MYDS?\nWhy use MYDS?\nUse cases for MYDS\nResources",
+    "fonts": [
+      "Inter, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+    ]
+  },
+  {
+    "name": "digital",
+    "url": "https://digital.gov.my/",
+    "capturedAt": "2026-10-16T02:20:05.850Z",
+    "browser": "155.0.8059.41",
+    "error": "Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://digital.gov.my/\nCall log:\n\u001b[2m  - navigating to \"https://digital.gov.my/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "name": "data",
+    "url": "https://data.gov.my/",
+    "capturedAt": "2026-10-16T02:20:06.317Z",
+    "browser": "155.0.8059.41",
+    "status": 200,
+    "finalUrl": "https://data.gov.my/",
+    "title": "data.gov.my",
+    "headings": [
+      "High frequency. High granularity. High impact."
+    ],
+    "textSample": "data.gov.my\nHome\nDashboards\nData Catalogue\nAPI Docs\nCommunity\nFAQ\nLegacy Site\nEnglish\n\nBrought to you by the\n\nVisit our portal\n\nGovernment of Malaysia\n\nMALAYSIA'S OFFICIAL OPEN DATA PORTAL\nHigh frequency. High granularity. High impact.\n\nYour one-stop centre to browse Malaysia's wealth of open data. Whether you're a regular citizen looking for information, a researcher looking for material, or an application developer looking for an API, we've got you covered. Our mission is to make Malaysia the #1 data-driven country in the world.\n\nDashboards\nData Catalogue\nAPI Docs\nExplore our hottest dashboards!\nData as of 15 Oct 2026, 23:59\n\nThese dashboards have been getting attention, but don't forget to check out our full collection of dashboards!\n\n24 hours\nAll-time\n\nJPJ\n\nCar Popularity\n\n462 views\n\nClick to explore\n\nJPJ\n\nVehicle Registrations\n\n339 views\n\nClick to explore\n\nJPN\n\nBirthday Popularity\n\n188 views\n\nClick to explore\n\nMet\n\nWeather & Climate\n\n182 views\n\nClick to explore\n\nBNM\n\nInterest Rates\n\n99 views\n\nClick to explore\n\nStudy our most popular datasets!\nData as of 15 Oct 2026, 23:59\n\nTo search for something specific, use our data catalogue - it allows you to download or programmatically access our datasets.\n\n24 hours\nAll-time\n\nMOF\n\nPrice of Petroleum & Diesel\n\n767 views\n\nClick to explore\n\nPDRM\n\nCrimes by District & Crime Type\n\n471 views\n\nClick to explore\n\nDOSM\n\nPopulation Table: Administrative Districts\n\n429 views\n\nClick to explore\n\nDOSM\n\nPopulation Table: States\n\n266 views\n\nClick to explore\n\nJPJ\n\nCar Registration Transactions\n\n263 views\n\nClick to explore\n\nUsage of data.gov.my\nData as of 15 Oct 2026, 23:59\nDaily Views\n\nDaily\n\n+18,977\n\nTotal\n\n31,677,009\n\nDaily OpenAPI Usage\n\nDaily\n\n+2,055,380\n\nTotal\n\n620,339,366\n\nDaily Downloads\n\nDaily\n\n+903\n\nTotal\n\n605,364\n\n2023\n\n15 Oct 2025\n15 Oct 2026\n\n2026\n\nGOVERNMENT OF MALAYSIA\n\n© 2026 Public Sector Open Data\n\nOpen Source\n\nFrontend Repo: NextJS\nBackend Repo: Django\nAI Helper: OpenAI\nUI + UX Design: Figma\n\nOpen Data\n\nGuiding Principles\nFAQ\nOpenDOSM\nKKMNOW",
+    "fonts": [
+      "__body_3969b8, __body_Fallback_3969b8, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "__header_a0d1d2, __header_Fallback_a0d1d2",
+      "\"Times New Roman\""
+    ]
+  },
+  {
+    "name": "mbpp",
+    "url": "https://www.mbpp.gov.my/ms/",
+    "capturedAt": "2026-10-16T02:20:09.644Z",
+    "browser": "155.0.8059.41",
+    "status": 200,
+    "finalUrl": "https://www.mbpp.gov.my/ms/",
+    "title": "Portal Rasmi Majlis Bandaraya Pulau Pinang - Utama",
+    "headings": [
+      "E-Perkhidmatan",
+      "Pautan Agensi",
+      "Hubungi Kami",
+      "Pautan Pantas",
+      "Pautan Staf",
+      "Media Sosial",
+      "Dasar Privasi",
+      "Majlis Bandaraya Pulau Pinang"
+    ],
+    "textSample": "Skip to main content\nJumaat, 16 Oktober 2026 10:20 am\n MS\n EN\nPORTAL RASMI\nMAJLIS BANDARAYA PULAU PINANG\n   \nUtama\nKorporat\nPerkhidmatan\nMedia\nHubungi Kami\nPEARLBayarMenang30\nTunggakanKompaunWEB\nsekatan\nebil2025\nkadarcajbarutahun2025\npengasingan-sisa\nabms\nwhistleblowing\nsaluran-aduan\nARPA_Website.jpg\nESG Hebahan Website_processed.png\nWEBSITE KAJIAN KEPUASAN PELANGGAN MBPP 2026_1.png\nE-PERKHIDMATAN\nBayar Kompaun\n\nPenang Smart Parking\n\nBayar Cukai Taksiran\nMohon Jawatan Kosong (ePerjawatan)\nMohon Lesen Perniagaan / Permit / Banting (uLesen)\nTempah Dewan / Padang / Badminton (Tempahan)\nIntegrated Local Council Solution (ILCS)\nMohon Pelan Pembangunan (OSC 3 Plus)\nBuat & Semak Aduan (eAduan)\nMuat Turun Borang\nSewaan Premis MBPP\nLihat Semua..\nBERITA TERKINI\nARTIKEL POPULAR\nMAKLUMAN IKLAN JAWATAN KOSONG PALSU YANG TULAR DI...\nInformation\n19 September 2026\n\nBerita Penuh\n\nPELANJUTAN TEMPOH PROGRAM PUBLISITI DAN PENYERTAAN...\nInformation\n8 September 2026\nPROGRAM PUBLISITI D...\n\nBerita Penuh\n\nCHATMBPP KINI DI HUJUNG JARI ANDA!\nInformation\n14 Ogos 2026\n  CHATMBPP KINI DI HUJ...\n\nBerita Penuh\n\nPROGRAM PUBLISITI DAN PENYERTAAN AWAM BAGI LAPORAN...\nInformation\n13 Ogos 2026\n   \n\nBerita Penuh\n\nLihat Semua...\nPAUTAN AGENSI\nHUBUNGI KAMI\n\nMajlis Bandaraya Pulau Pinang\nParas 17, KOMTAR, Jalan Penang\n10675 Pulau Pinang\n\nNo Tel: 04-259 2020\nHotline: 04-263 7637 / 04-263 7000 \nEmel: aduan[at]mbpp[dot]gov[dot]my\n\nPAUTAN PANTAS\n\nDirektori Pegawai\nMuat Turun Borang\nPenerbitan\nGaris Panduan\nData Terbuka\nPolisi Perlindungan Pemberi Maklumat (Whistleblowing)\n\nPAUTAN STAF\n\nWeb Mail\n\nIntranet\n\nMyHRMIS Mobile\n\nMEDIA SOSIAL\n   \n\n\n \nKemaskini Terakhir : Rabu, 14 Oktober 2026.\n\nImbas Kod QR\nePerkhidmatan\nDasar Privasi\nDasar Keselamatan\nPernyataan Dasar Anti Rasuah\nPerlindungan Data Peribadi\nPenafian\nPeta Laman\n\nHak Cipta Terpelihara 2023 Majlis Bandaraya Pulau Pinang\nPaparan terbaik menggunakan IE versi 7.0 & keatas, Mozilla Firefox versi 6.0 & keatas dan Google Chrome 13.0 & keatas dengan resolusi 1366 x 768 atau lebih.",
+    "fonts": [
+      "Poppins",
+      "Roboto, sans-serif",
+      "Roboto, Arial",
+      "Arial"
+    ]
+  },
+  {
+    "name": "mrt-traffic",
+    "url": "https://laluanmutiara.mymrt.com.my/traffic-annoucement/",
+    "capturedAt": "2026-10-16T02:20:14.894Z",
+    "browser": "155.0.8059.41",
+    "status": 403,
+    "finalUrl": "https://laluanmutiara.mymrt.com.my/traffic-annoucement/",
+    "title": "请稍候…",
+    "headings": [
+      "laluanmutiara.mymrt.com.my",
+      "正在进行安全验证",
+      "验证成功。正在等待 laluanmutiara.mymrt.com.my 响应"
+    ],
+    "textSample": "laluanmutiara.mymrt.com.my\n正在进行安全验证\n\n本网站使用安全服务防护恶意自动程序。在验证您不是自动程序期间，将显示此页面。\n\nRay ID: a4b395509bfc9a8c\n由 Cloudflare 提供的性能和安全服务\n隐私",
+    "fonts": [
+      "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+    ]
+  },
+  {
+    "name": "malaysia",
+    "url": "https://www.malaysia.gov.my/",
+    "capturedAt": "2026-10-16T02:20:18.339Z",
+    "browser": "155.0.8059.41",
+    "status": 403,
+    "finalUrl": "https://www.malaysia.gov.my/",
+    "title": "ERROR: The request could not be satisfied",
+    "headings": [
+      "403 ERROR",
+      "The request could not be satisfied."
+    ],
+    "textSample": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.\n\nGenerated by cloudfront (CloudFront)\nRequest ID: iICgaqyFJMd45TyzoY5KlwdLmdfDdilC_WaVazTQ1a2IoVYZ86HgYQ==\n",
+    "fonts": [
+      "\"Times New Roman\""
+    ]
+  }
+]

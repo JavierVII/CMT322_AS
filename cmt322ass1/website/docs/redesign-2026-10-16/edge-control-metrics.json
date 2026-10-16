@@ -1,0 +1,3394 @@
+[
+  {
+    "width": 375,
+    "file": "index.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat peta kesan",
+        "width": 161.15625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 201.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat semua pengumuman",
+        "width": 214.484375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman\n\nBaca jadual, penutupan jalan dan kenyataan projek di satu tempat.",
+        "width": 343,
+        "height": 128.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan\n\nLihat kawasan pembinaan, lencongan dan laluan pejalan kaki sementara.",
+        "width": 343,
+        "height": 128.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan\n\nTemui perniagaan setempat dan cari pintu masuk sementara mereka.",
+        "width": 343,
+        "height": 128.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas\n\nSuarakan kebimbangan, ajukan soalan atau cadangkan penambahbaikan.",
+        "width": 343,
+        "height": 128.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status\n\nGunakan nombor rujukan maklum balas untuk mengikuti perkembangannya.",
+        "width": 343,
+        "height": 153.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 213.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejaki rekod maklum balas",
+        "width": 212.828125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "file": "announcements.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Penutupan jalan",
+        "width": 161.28125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkembangan kerja",
+        "width": 193.8125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kenyataan projek",
+        "width": 170.765625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN01",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN02",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN03",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN04",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Pinggir Esplanade: lorong timur ditutup",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN05",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Lintasan Komuniti: tanjakan sementara siap",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN06",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: peringkat Kampung Baru yang dirancang",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "file": "map.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-hoarding",
+        "tabIndex": 0,
+        "text": "Pagar pembinaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-detour",
+        "tabIndex": 0,
+        "text": "Lencongan kenderaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-pedestrian",
+        "tabIndex": 0,
+        "text": "Laluan pejalan kaki sementara",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z01",
+        "tabIndex": 0,
+        "text": "Pilih Pinggir Esplanade",
+        "width": 48.49629592895508,
+        "height": 48.496337890625
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z02",
+        "tabIndex": 0,
+        "text": "Pilih Market Street",
+        "width": 48.49629211425781,
+        "height": 48.49627685546875
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z03",
+        "tabIndex": 0,
+        "text": "Pilih Sambungan Kampung Baru",
+        "width": 48.49629211425781,
+        "height": 48.49627685546875
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z04",
+        "tabIndex": 0,
+        "text": "Pilih Laluan Tepi Air",
+        "width": 48.49629211425781,
+        "height": 48.496337890625
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z05",
+        "tabIndex": 0,
+        "text": "Pilih Lintasan Komuniti",
+        "width": 48.496307373046875,
+        "height": 48.496337890625
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z01",
+        "tabIndex": 0,
+        "text": "1 · Sedang dibina\nPinggir Esplanade",
+        "width": 167.5,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z02",
+        "tabIndex": 0,
+        "text": "2 · Sedang dibina\nMarket Street",
+        "width": 167.5,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z03",
+        "tabIndex": 0,
+        "text": "3 · Dirancang\nSambungan Kampung Baru",
+        "width": 167.5,
+        "height": 106.78125
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z04",
+        "tabIndex": 0,
+        "text": "4 · Siap\nLaluan Tepi Air",
+        "width": 167.5,
+        "height": 106.78125
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z05",
+        "tabIndex": 0,
+        "text": "5 · Sedang dibina\nLintasan Komuniti",
+        "width": 167.5,
+        "height": 81.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Buka direktori perniagaan",
+        "width": 301,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "file": "directory.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Makanan & minuman",
+        "width": 204.65625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Runcit",
+        "width": 86.40625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkhidmatan",
+        "width": 143.890625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B01",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kopi Corner",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B02",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Paper & Pages",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B03",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Pasar Pantry",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B04",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Daily Goods",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B05",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kampung Repair Studio",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B06",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Bay Snacks",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B07",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Seaside Cycle Care",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B08",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Community Copy House",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "file": "feedback.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "SELECT",
+        "id": "category",
+        "tabIndex": 0,
+        "text": "Pilih kategori\nAduan\nPertanyaan\nCadangan",
+        "width": 301,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "title",
+        "tabIndex": 0,
+        "text": "Tajuk *",
+        "width": 301,
+        "height": 51.59375
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "description",
+        "tabIndex": 0,
+        "text": "Penerangan *",
+        "width": 301,
+        "height": 205.15625
+      },
+      {
+        "tag": "SELECT",
+        "id": "zoneId",
+        "tabIndex": 0,
+        "text": "Pilih kawasan terjejas\nZ01 · Pinggir Esplanade\nZ02 · Market Street\nZ03 · Sambungan Kampung Baru\nZ04 ",
+        "width": 301,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "email",
+        "tabIndex": 0,
+        "text": "E-mel (pilihan)",
+        "width": 301,
+        "height": 51.59375
+      },
+      {
+        "tag": "INPUT",
+        "id": "consent",
+        "tabIndex": 0,
+        "text": "Saya memahami demonstrasi dan aturan penyimpanan setempat ini. *",
+        "width": 22,
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Simpan & jejak maklum balas",
+        "width": 301,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejak maklum balas anda",
+        "width": 190.234375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "file": "track.html",
+    "scrollWidth": 375,
+    "viewport": 375,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 241.453125,
+        "height": 52.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menu-toggle",
+        "tabIndex": 0,
+        "text": "☰ Menu",
+        "width": 89.546875,
+        "height": 44
+      },
+      {
+        "tag": "INPUT",
+        "id": "feedback-id",
+        "tabIndex": 0,
+        "text": "ID maklum balas",
+        "width": 301,
+        "height": 51.59375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Cari maklum balas",
+        "width": 301,
+        "height": 48
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dihantar\nFB-20261012-A1B2C3D4",
+        "width": 301,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Semakan\nFB-20261012-B2C3D4E5",
+        "width": 301,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Tindakan\nFB-20261012-C3D4E5F6",
+        "width": 301,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Selesai\nFB-20261012-D4E5F6A7",
+        "width": 301,
+        "height": 80.984375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar maklum balas baharu",
+        "width": 275.0625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "index.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat peta kesan",
+        "width": 173.15625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 213.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z01\nPinggir Esplanade\nSedang dibina",
+        "width": 273.65625,
+        "height": 80.28125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z02\nMarket Street\nSedang dibina",
+        "width": 273.65625,
+        "height": 80.28125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z03\nSambungan Kampung Baru\nDirancang",
+        "width": 273.65625,
+        "height": 80.28125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z04\nLaluan Tepi Air\nSiap",
+        "width": 273.65625,
+        "height": 80.28125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z05\nLintasan Komuniti\nSedang dibina",
+        "width": 273.65625,
+        "height": 80.28125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat semua pengumuman",
+        "width": 214.484375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman\n\nBaca jadual, penutupan jalan dan kenyataan projek di satu tempat.",
+        "width": 213.328125,
+        "height": 212.96875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan\n\nLihat kawasan pembinaan, lencongan dan laluan pejalan kaki sementara.",
+        "width": 213.328125,
+        "height": 212.96875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan\n\nTemui perniagaan setempat dan cari pintu masuk sementara mereka.",
+        "width": 213.328125,
+        "height": 212.96875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas\n\nSuarakan kebimbangan, ajukan soalan atau cadangkan penambahbaikan.",
+        "width": 213.328125,
+        "height": 234.96875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status\n\nGunakan nombor rujukan maklum balas untuk mengikuti perkembangannya.",
+        "width": 213.328125,
+        "height": 234.96875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 213.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejaki rekod maklum balas",
+        "width": 212.828125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "announcements.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Penutupan jalan",
+        "width": 161.28125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkembangan kerja",
+        "width": 193.8125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kenyataan projek",
+        "width": 170.765625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN01",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN02",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN03",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN04",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Pinggir Esplanade: lorong timur ditutup",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN05",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Lintasan Komuniti: tanjakan sementara siap",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN06",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: peringkat Kampung Baru yang dirancang",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "map.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-hoarding",
+        "tabIndex": 0,
+        "text": "Pagar pembinaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-detour",
+        "tabIndex": 0,
+        "text": "Lencongan kenderaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-pedestrian",
+        "tabIndex": 0,
+        "text": "Laluan pejalan kaki sementara",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z01",
+        "tabIndex": 0,
+        "text": "Pilih Pinggir Esplanade",
+        "width": 53.038421630859375,
+        "height": 53.0384521484375
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z02",
+        "tabIndex": 0,
+        "text": "Pilih Market Street",
+        "width": 53.0384521484375,
+        "height": 53.03839111328125
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z03",
+        "tabIndex": 0,
+        "text": "Pilih Sambungan Kampung Baru",
+        "width": 53.038421630859375,
+        "height": 53.0384521484375
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z04",
+        "tabIndex": 0,
+        "text": "Pilih Laluan Tepi Air",
+        "width": 53.03839111328125,
+        "height": 53.03839111328125
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z05",
+        "tabIndex": 0,
+        "text": "Pilih Lintasan Komuniti",
+        "width": 53.03839111328125,
+        "height": 53.0384521484375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z01",
+        "tabIndex": 0,
+        "text": "1 · Sedang dibina\nPinggir Esplanade",
+        "width": 348,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z02",
+        "tabIndex": 0,
+        "text": "2 · Sedang dibina\nMarket Street",
+        "width": 348,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z03",
+        "tabIndex": 0,
+        "text": "3 · Dirancang\nSambungan Kampung Baru",
+        "width": 348,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z04",
+        "tabIndex": 0,
+        "text": "4 · Siap\nLaluan Tepi Air",
+        "width": 348,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z05",
+        "tabIndex": 0,
+        "text": "5 · Sedang dibina\nLintasan Komuniti",
+        "width": 348,
+        "height": 81.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Buka direktori perniagaan",
+        "width": 654,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "directory.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Makanan & minuman",
+        "width": 204.65625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Runcit",
+        "width": 86.40625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkhidmatan",
+        "width": 143.890625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B01",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kopi Corner",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B02",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Paper & Pages",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B03",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Pasar Pantry",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B04",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Daily Goods",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B05",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kampung Repair Studio",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B06",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Bay Snacks",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B07",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Seaside Cycle Care",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B08",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Community Copy House",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "feedback.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "SELECT",
+        "id": "category",
+        "tabIndex": 0,
+        "text": "Pilih kategori\nAduan\nPertanyaan\nCadangan",
+        "width": 638,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "title",
+        "tabIndex": 0,
+        "text": "Tajuk *",
+        "width": 638,
+        "height": 51.59375
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "description",
+        "tabIndex": 0,
+        "text": "Penerangan *",
+        "width": 638,
+        "height": 205.15625
+      },
+      {
+        "tag": "SELECT",
+        "id": "zoneId",
+        "tabIndex": 0,
+        "text": "Pilih kawasan terjejas\nZ01 · Pinggir Esplanade\nZ02 · Market Street\nZ03 · Sambungan Kampung Baru\nZ04 ",
+        "width": 638,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "email",
+        "tabIndex": 0,
+        "text": "E-mel (pilihan)",
+        "width": 638,
+        "height": 51.59375
+      },
+      {
+        "tag": "INPUT",
+        "id": "consent",
+        "tabIndex": 0,
+        "text": "Saya memahami demonstrasi dan aturan penyimpanan setempat ini. *",
+        "width": 22,
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Simpan & jejak maklum balas",
+        "width": 638,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejak maklum balas anda",
+        "width": 190.234375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "file": "track.html",
+    "scrollWidth": 768,
+    "viewport": 768,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 124.0625,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 116,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 115.984375,
+        "height": 99.78125
+      },
+      {
+        "tag": "INPUT",
+        "id": "feedback-id",
+        "tabIndex": 0,
+        "text": "ID maklum balas",
+        "width": 435.984375,
+        "height": 51.59375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Cari maklum balas",
+        "width": 190.015625,
+        "height": 51.59375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dihantar\nFB-20261012-A1B2C3D4",
+        "width": 286,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Semakan\nFB-20261012-B2C3D4E5",
+        "width": 286,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Tindakan\nFB-20261012-C3D4E5F6",
+        "width": 286,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Selesai\nFB-20261012-D4E5F6A7",
+        "width": 286,
+        "height": 80.984375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar maklum balas baharu",
+        "width": 275.0625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "index.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat peta kesan",
+        "width": 173.15625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 213.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z01\nPinggir Esplanade\nSedang dibina",
+        "width": 471.875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z02\nMarket Street\nSedang dibina",
+        "width": 471.875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z03\nSambungan Kampung Baru\nDirancang",
+        "width": 471.875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z04\nLaluan Tepi Air\nSiap",
+        "width": 471.875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Z05\nLintasan Komuniti\nSedang dibina",
+        "width": 471.875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Lihat semua pengumuman",
+        "width": 214.484375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman\n\nBaca jadual, penutupan jalan dan kenyataan projek di satu tempat.",
+        "width": 378.65625,
+        "height": 136.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan\n\nLihat kawasan pembinaan, lencongan dan laluan pejalan kaki sementara.",
+        "width": 378.671875,
+        "height": 136.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan\n\nTemui perniagaan setempat dan cari pintu masuk sementara mereka.",
+        "width": 378.65625,
+        "height": 136.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas\n\nSuarakan kebimbangan, ajukan soalan atau cadangkan penambahbaikan.",
+        "width": 378.65625,
+        "height": 136.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status\n\nGunakan nombor rujukan maklum balas untuk mengikuti perkembangannya.",
+        "width": 378.671875,
+        "height": 136.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kongsi maklum balas",
+        "width": 213.46875,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejaki rekod maklum balas",
+        "width": 212.828125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "announcements.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Penutupan jalan",
+        "width": 161.28125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkembangan kerja",
+        "width": 193.8125,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kenyataan projek",
+        "width": 170.765625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN01",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Market Street: guna laluan masuk selatan",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN02",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Laluan tepi air dibuka semula dalam peringkat contoh",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN03",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: penerangan maklumat akses",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN04",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Pinggir Esplanade: lorong timur ditutup",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN05",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Lintasan Komuniti: tanjakan sementara siap",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "announcement-open-ANN06",
+        "tabIndex": 0,
+        "text": "Baca pengumuman\n: Kenyataan projek demo: peringkat Kampung Baru yang dirancang",
+        "width": 155.1875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "map.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-hoarding",
+        "tabIndex": 0,
+        "text": "Pagar pembinaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-detour",
+        "tabIndex": 0,
+        "text": "Lencongan kenderaan",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "INPUT",
+        "id": "toggle-pedestrian",
+        "tabIndex": 0,
+        "text": "Laluan pejalan kaki sementara",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z01",
+        "tabIndex": 0,
+        "text": "Pilih Pinggir Esplanade",
+        "width": 56.772918701171875,
+        "height": 56.77294921875
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z02",
+        "tabIndex": 0,
+        "text": "Pilih Market Street",
+        "width": 56.772918701171875,
+        "height": 56.77294921875
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z03",
+        "tabIndex": 0,
+        "text": "Pilih Sambungan Kampung Baru",
+        "width": 56.772918701171875,
+        "height": 56.77288818359375
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z04",
+        "tabIndex": 0,
+        "text": "Pilih Laluan Tepi Air",
+        "width": 56.77294921875,
+        "height": 56.77288818359375
+      },
+      {
+        "tag": "g",
+        "id": "marker-Z05",
+        "tabIndex": 0,
+        "text": "Pilih Lintasan Komuniti",
+        "width": 56.77288818359375,
+        "height": 56.77294921875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z01",
+        "tabIndex": 0,
+        "text": "1 · Sedang dibina\nPinggir Esplanade",
+        "width": 372.703125,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z02",
+        "tabIndex": 0,
+        "text": "2 · Sedang dibina\nMarket Street",
+        "width": 372.71875,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z03",
+        "tabIndex": 0,
+        "text": "3 · Dirancang\nSambungan Kampung Baru",
+        "width": 372.703125,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z04",
+        "tabIndex": 0,
+        "text": "4 · Siap\nLaluan Tepi Air",
+        "width": 372.71875,
+        "height": 81.1875
+      },
+      {
+        "tag": "BUTTON",
+        "id": "zone-Z05",
+        "tabIndex": 0,
+        "text": "5 · Sedang dibina\nLintasan Komuniti",
+        "width": 372.703125,
+        "height": 81.1875
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Buka direktori perniagaan",
+        "width": 368.578125,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "directory.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semua",
+        "width": 90.015625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Makanan & minuman",
+        "width": 204.65625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Runcit",
+        "width": 86.40625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Perkhidmatan",
+        "width": 143.890625,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B01",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kopi Corner",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B02",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Paper & Pages",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B03",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Pasar Pantry",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B04",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Daily Goods",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B05",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Kampung Repair Studio",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B06",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Bay Snacks",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B07",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Seaside Cycle Care",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "BUTTON",
+        "id": "business-open-B08",
+        "tabIndex": 0,
+        "text": "Butiran akses\n: Community Copy House",
+        "width": 107.71875,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "feedback.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "SELECT",
+        "id": "category",
+        "tabIndex": 0,
+        "text": "Pilih kategori\nAduan\nPertanyaan\nCadangan",
+        "width": 694,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "title",
+        "tabIndex": 0,
+        "text": "Tajuk *",
+        "width": 694,
+        "height": 51.59375
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "description",
+        "tabIndex": 0,
+        "text": "Penerangan *",
+        "width": 694,
+        "height": 205.15625
+      },
+      {
+        "tag": "SELECT",
+        "id": "zoneId",
+        "tabIndex": 0,
+        "text": "Pilih kawasan terjejas\nZ01 · Pinggir Esplanade\nZ02 · Market Street\nZ03 · Sambungan Kampung Baru\nZ04 ",
+        "width": 694,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "id": "email",
+        "tabIndex": 0,
+        "text": "E-mel (pilihan)",
+        "width": 694,
+        "height": 51.59375
+      },
+      {
+        "tag": "INPUT",
+        "id": "consent",
+        "tabIndex": 0,
+        "text": "Saya memahami demonstrasi dan aturan penyimpanan setempat ini. *",
+        "width": 22,
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Simpan & jejak maklum balas",
+        "width": 694,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Jejak maklum balas anda",
+        "width": 190.234375,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "file": "track.html",
+    "scrollWidth": 1280,
+    "viewport": 1280,
+    "controls": [
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Langkau ke kandungan",
+        "width": 217.78125,
+        "height": 49.59375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub — Utama",
+        "width": 260.78125,
+        "height": 56.1875
+      },
+      {
+        "tag": "SELECT",
+        "id": "site-locale",
+        "tabIndex": 0,
+        "text": "Bahasa",
+        "width": 172,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Utama",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Pengumuman",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Peta Kesan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Direktori Perniagaan",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 190,
+        "height": 52
+      },
+      {
+        "tag": "INPUT",
+        "id": "feedback-id",
+        "tabIndex": 0,
+        "text": "ID maklum balas",
+        "width": 491.984375,
+        "height": 51.59375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Cari maklum balas",
+        "width": 190.015625,
+        "height": 51.59375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dihantar\nFB-20261012-A1B2C3D4",
+        "width": 350,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Semakan\nFB-20261012-B2C3D4E5",
+        "width": 350,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Dalam Tindakan\nFB-20261012-C3D4E5F6",
+        "width": 350,
+        "height": 80.984375
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Selesai\nFB-20261012-D4E5F6A7",
+        "width": 350,
+        "height": 80.984375
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar maklum balas baharu",
+        "width": 275.0625,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "MutiaLine Hub",
+        "width": 149.40625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Hantar Maklum Balas",
+        "width": 163.15625,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Semak Status",
+        "width": 102.3125,
+        "height": 44
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "tabIndex": 0,
+        "text": "Kembali ke atas",
+        "width": 119.328125,
+        "height": 44
+      }
+    ]
+  }
+]

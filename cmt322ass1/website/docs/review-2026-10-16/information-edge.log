@@ -1,0 +1,15 @@
+NAV-01 / ANN-01: Expected values to be strictly equal:
++ actual - expected
+
++ ''
+- 'announcement-open-ANN01'
+
+{
+  "result": "FAIL",
+  "browser": "Edge 155.0.4283.45",
+  "checks": 12,
+  "passed": 11,
+  "failed": 1,
+  "errors": [],
+  "externalRequests": []
+}

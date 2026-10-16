@@ -1,0 +1,413 @@
+{
+  "checkedAt": "2026-10-16T02:23:45.291Z",
+  "origin": "http://localhost:3220/",
+  "timingMethod": "Fresh isolated contexts, navigation start through completed task action; includes automation overhead. Local warm server, no CPU/network throttling.",
+  "timings": [
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "index.html",
+      "elapsedMs": 777
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "announcements.html",
+      "elapsedMs": 325
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "map.html",
+      "elapsedMs": 389
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "directory.html",
+      "elapsedMs": 315
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "feedback.html",
+      "elapsedMs": 274
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "en",
+      "file": "track.html",
+      "elapsedMs": 372
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "index.html",
+      "elapsedMs": 489
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "announcements.html",
+      "elapsedMs": 342
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "map.html",
+      "elapsedMs": 330
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "directory.html",
+      "elapsedMs": 308
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "feedback.html",
+      "elapsedMs": 259
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "ms",
+      "file": "track.html",
+      "elapsedMs": 330
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "index.html",
+      "elapsedMs": 565
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "announcements.html",
+      "elapsedMs": 367
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "map.html",
+      "elapsedMs": 361
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "directory.html",
+      "elapsedMs": 317
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "feedback.html",
+      "elapsedMs": 304
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hans",
+      "file": "track.html",
+      "elapsedMs": 413
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "index.html",
+      "elapsedMs": 549
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "announcements.html",
+      "elapsedMs": 337
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "map.html",
+      "elapsedMs": 355
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "directory.html",
+      "elapsedMs": 308
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "feedback.html",
+      "elapsedMs": 279
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "lang": "zh-Hant",
+      "file": "track.html",
+      "elapsedMs": 371
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "index.html",
+      "elapsedMs": 953
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "announcements.html",
+      "elapsedMs": 307
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "map.html",
+      "elapsedMs": 355
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "directory.html",
+      "elapsedMs": 289
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "feedback.html",
+      "elapsedMs": 270
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "en",
+      "file": "track.html",
+      "elapsedMs": 367
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "index.html",
+      "elapsedMs": 472
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "announcements.html",
+      "elapsedMs": 300
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "map.html",
+      "elapsedMs": 304
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "directory.html",
+      "elapsedMs": 280
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "feedback.html",
+      "elapsedMs": 262
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "ms",
+      "file": "track.html",
+      "elapsedMs": 348
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "index.html",
+      "elapsedMs": 502
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "announcements.html",
+      "elapsedMs": 311
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "map.html",
+      "elapsedMs": 308
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "directory.html",
+      "elapsedMs": 305
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "feedback.html",
+      "elapsedMs": 266
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hans",
+      "file": "track.html",
+      "elapsedMs": 319
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "index.html",
+      "elapsedMs": 550
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "announcements.html",
+      "elapsedMs": 364
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "map.html",
+      "elapsedMs": 347
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "directory.html",
+      "elapsedMs": 331
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "feedback.html",
+      "elapsedMs": 313
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "lang": "zh-Hant",
+      "file": "track.html",
+      "elapsedMs": 404
+    }
+  ],
+  "email": [
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.41",
+      "value": "person@invalid..example",
+      "nativeMismatch": true,
+      "incorrectlySaved": true,
+      "url": "http://localhost:3220/track.html?id=FB-20261016-942586AB"
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "value": "person@invalid..example",
+      "nativeMismatch": true,
+      "incorrectlySaved": true,
+      "url": "http://localhost:3220/track.html?id=FB-20261016-7CAF700E"
+    }
+  ],
+  "scroll": [
+    {
+      "browser": "Chrome",
+      "file": "announcements.html",
+      "before": 2855,
+      "after": {
+        "y": 2855,
+        "focus": "announcement-open-ANN06"
+      },
+      "trigger": "announcement-open-ANN06",
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "browser": "Chrome",
+      "file": "directory.html",
+      "before": 4464,
+      "after": {
+        "y": 4464,
+        "focus": "business-open-B08"
+      },
+      "trigger": "business-open-B08",
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "browser": "Edge",
+      "file": "announcements.html",
+      "before": 2855,
+      "after": {
+        "y": 2855,
+        "focus": "announcement-open-ANN06"
+      },
+      "trigger": "announcement-open-ANN06",
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "browser": "Edge",
+      "file": "directory.html",
+      "before": 4464,
+      "after": {
+        "y": 4464,
+        "focus": "business-open-B08"
+      },
+      "trigger": "business-open-B08",
+      "delta": 0,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "maxTaskReadyMs": 953
+}

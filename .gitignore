@@ -1,0 +1,12 @@
+# Local dependencies, editor/OS files, and environment secrets
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
+
+# Server runtime logs (test evidence logs under docs are intentionally tracked)
+**/server.log
+**/server-error.log

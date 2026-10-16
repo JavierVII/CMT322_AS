@@ -1,0 +1,10 @@
+{
+  "before": {
+    "value": "person@invalid..example",
+    "typeMismatch": true,
+    "valid": false
+  },
+  "url": "http://localhost:3220/feedback.html",
+  "savedRecordVisible": 0,
+  "emailErrorVisible": 1
+}

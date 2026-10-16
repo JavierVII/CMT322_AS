@@ -1,0 +1,473 @@
+{
+  "checkedAt": "2026-10-16T06:12:21.156Z",
+  "checks": [
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.80",
+      "id": "F01-four-language-email-regression",
+      "result": "PASS",
+      "evidence": [
+        {
+          "lang": "en",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "ms",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "zh-Hans",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "zh-Hant",
+          "rejected": 9,
+          "validSubmit": true
+        }
+      ]
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.80",
+      "id": "locale-warning-inside-dialog",
+      "result": "PASS",
+      "evidence": {
+        "languages": 4,
+        "warningVisibleInsideModal": true
+      }
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.80",
+      "id": "demo-disclosure-preserves-language-and-scope",
+      "result": "PASS",
+      "evidence": {
+        "languages": 4,
+        "nativeKeyboardToggle": true
+      }
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.80",
+      "id": "mobile-dialog-scroll-return",
+      "result": "PASS",
+      "evidence": {
+        "pages": 2,
+        "scrollAndFocusRestored": true
+      }
+    },
+    {
+      "browser": "Chrome",
+      "version": "155.0.8059.80",
+      "id": "task-ready-timings",
+      "result": "PASS",
+      "evidence": {
+        "contexts": 24,
+        "method": "Navigation to completed task action, warm local server, automation overhead included, no throttling."
+      }
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "id": "F01-four-language-email-regression",
+      "result": "PASS",
+      "evidence": [
+        {
+          "lang": "en",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "ms",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "zh-Hans",
+          "rejected": 9,
+          "validSubmit": true
+        },
+        {
+          "lang": "zh-Hant",
+          "rejected": 9,
+          "validSubmit": true
+        }
+      ]
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "id": "locale-warning-inside-dialog",
+      "result": "PASS",
+      "evidence": {
+        "languages": 4,
+        "warningVisibleInsideModal": true
+      }
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "id": "demo-disclosure-preserves-language-and-scope",
+      "result": "PASS",
+      "evidence": {
+        "languages": 4,
+        "nativeKeyboardToggle": true
+      }
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "id": "mobile-dialog-scroll-return",
+      "result": "PASS",
+      "evidence": {
+        "pages": 2,
+        "scrollAndFocusRestored": true
+      }
+    },
+    {
+      "browser": "Edge",
+      "version": "155.0.4283.45",
+      "id": "task-ready-timings",
+      "result": "PASS",
+      "evidence": {
+        "contexts": 24,
+        "method": "Navigation to completed task action, warm local server, automation overhead included, no throttling."
+      }
+    }
+  ],
+  "errors": [],
+  "timings": [
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "index.html",
+      "elapsedMs": 414
+    },
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "announcements.html",
+      "elapsedMs": 284
+    },
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "map.html",
+      "elapsedMs": 295
+    },
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "directory.html",
+      "elapsedMs": 275
+    },
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "feedback.html",
+      "elapsedMs": 241
+    },
+    {
+      "browser": "Chrome",
+      "lang": "en",
+      "file": "track.html",
+      "elapsedMs": 336
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "index.html",
+      "elapsedMs": 406
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "announcements.html",
+      "elapsedMs": 287
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "map.html",
+      "elapsedMs": 292
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "directory.html",
+      "elapsedMs": 260
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "feedback.html",
+      "elapsedMs": 238
+    },
+    {
+      "browser": "Chrome",
+      "lang": "ms",
+      "file": "track.html",
+      "elapsedMs": 325
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "index.html",
+      "elapsedMs": 452
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "announcements.html",
+      "elapsedMs": 319
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "map.html",
+      "elapsedMs": 345
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "directory.html",
+      "elapsedMs": 287
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "feedback.html",
+      "elapsedMs": 273
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hans",
+      "file": "track.html",
+      "elapsedMs": 337
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "index.html",
+      "elapsedMs": 479
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "announcements.html",
+      "elapsedMs": 344
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "map.html",
+      "elapsedMs": 360
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "directory.html",
+      "elapsedMs": 306
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "feedback.html",
+      "elapsedMs": 274
+    },
+    {
+      "browser": "Chrome",
+      "lang": "zh-Hant",
+      "file": "track.html",
+      "elapsedMs": 367
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "index.html",
+      "elapsedMs": 448
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "announcements.html",
+      "elapsedMs": 306
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "map.html",
+      "elapsedMs": 374
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "directory.html",
+      "elapsedMs": 292
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "feedback.html",
+      "elapsedMs": 312
+    },
+    {
+      "browser": "Edge",
+      "lang": "en",
+      "file": "track.html",
+      "elapsedMs": 357
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "index.html",
+      "elapsedMs": 442
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "announcements.html",
+      "elapsedMs": 298
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "map.html",
+      "elapsedMs": 304
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "directory.html",
+      "elapsedMs": 272
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "feedback.html",
+      "elapsedMs": 251
+    },
+    {
+      "browser": "Edge",
+      "lang": "ms",
+      "file": "track.html",
+      "elapsedMs": 336
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "index.html",
+      "elapsedMs": 469
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "announcements.html",
+      "elapsedMs": 316
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "map.html",
+      "elapsedMs": 329
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "directory.html",
+      "elapsedMs": 275
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "feedback.html",
+      "elapsedMs": 255
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hans",
+      "file": "track.html",
+      "elapsedMs": 350
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "index.html",
+      "elapsedMs": 516
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "announcements.html",
+      "elapsedMs": 348
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "map.html",
+      "elapsedMs": 350
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "directory.html",
+      "elapsedMs": 324
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "feedback.html",
+      "elapsedMs": 326
+    },
+    {
+      "browser": "Edge",
+      "lang": "zh-Hant",
+      "file": "track.html",
+      "elapsedMs": 400
+    }
+  ],
+  "scroll": [
+    {
+      "browser": "Chrome",
+      "file": "announcements.html",
+      "before": 2526,
+      "after": {
+        "y": 2526,
+        "focus": "announcement-open-ANN06"
+      }
+    },
+    {
+      "browser": "Chrome",
+      "file": "directory.html",
+      "before": 4160,
+      "after": {
+        "y": 4160,
+        "focus": "business-open-B08"
+      }
+    },
+    {
+      "browser": "Edge",
+      "file": "announcements.html",
+      "before": 2526,
+      "after": {
+        "y": 2526,
+        "focus": "announcement-open-ANN06"
+      }
+    },
+    {
+      "browser": "Edge",
+      "file": "directory.html",
+      "before": 4160,
+      "after": {
+        "y": 4160,
+        "focus": "business-open-B08"
+      }
+    }
+  ],
+  "maxTaskReadyMs": 516,
+  "passed": 10,
+  "failed": 0
+}
