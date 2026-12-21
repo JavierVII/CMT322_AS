@@ -1,0 +1,66 @@
+[
+  {
+    "brandRight": 255.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "en",
+    "linksLeft": 267.1875,
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "brandRight": 255.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "ms",
+    "linksLeft": 267.1875,
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "brandRight": 255.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "zh-Hans",
+    "linksLeft": 267.1875,
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "brandRight": 255.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "zh-Hant",
+    "linksLeft": 267.1875,
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "brandRight": 213.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "en",
+    "menuLeft": 280,
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "brandRight": 213.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "ms",
+    "menuLeft": 280,
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "brandRight": 213.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "zh-Hans",
+    "menuLeft": 280,
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "brandRight": 213.1875,
+    "font": "Manrope, \"PT Sans\", sans-serif",
+    "lang": "zh-Hant",
+    "menuLeft": 280,
+    "overflow": false,
+    "width": 375
+  }
+]

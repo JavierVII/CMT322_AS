@@ -1,0 +1,23 @@
+[
+  {
+    "nameHeight": 18.1875,
+    "nameWrap": "nowrap",
+    "overflow": false,
+    "recordPresent": true,
+    "width": 1280
+  },
+  {
+    "nameHeight": 18.1875,
+    "nameWrap": "nowrap",
+    "overflow": false,
+    "recordPresent": true,
+    "width": 768
+  },
+  {
+    "nameHeight": 18.1875,
+    "nameWrap": "nowrap",
+    "overflow": false,
+    "recordPresent": true,
+    "width": 375
+  }
+]

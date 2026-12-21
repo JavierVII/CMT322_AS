@@ -1,0 +1,277 @@
+{
+  "layout": [
+    {
+      "controlGap": 0,
+      "controlsInCopy": true,
+      "heroLinks": 0,
+      "imageReady": true,
+      "language": "en",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 570,
+          "width": 570
+        },
+        {
+          "contentWidth": 570,
+          "width": 570
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "controlGap": 0,
+      "controlsInCopy": true,
+      "heroLinks": 0,
+      "imageReady": true,
+      "language": "ms",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 570,
+          "width": 570
+        },
+        {
+          "contentWidth": 570,
+          "width": 570
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "controlGap": 0,
+      "controlsInCopy": true,
+      "heroLinks": 0,
+      "imageReady": true,
+      "language": "zh-Hant",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 570,
+          "width": 570
+        },
+        {
+          "contentWidth": 570,
+          "width": 570
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "controlGap": 0,
+      "controlsInCopy": true,
+      "heroLinks": 0,
+      "imageReady": true,
+      "language": "zh-Hans",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 570,
+          "width": 570
+        },
+        {
+          "contentWidth": 570,
+          "width": 570
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "buttonSizes": [
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        }
+      ],
+      "controlsBottom": 476,
+      "controlsInCopy": true,
+      "controlsTopPadding": "12px",
+      "heroBottom": 484,
+      "language": "en",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 292,
+          "width": 292
+        },
+        {
+          "contentWidth": 292,
+          "width": 292
+        }
+      ],
+      "width": 375
+    },
+    {
+      "buttonSizes": [
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        }
+      ],
+      "controlsBottom": 476,
+      "controlsInCopy": true,
+      "controlsTopPadding": "12px",
+      "heroBottom": 484,
+      "language": "ms",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 292,
+          "width": 292
+        },
+        {
+          "contentWidth": 292,
+          "width": 292
+        }
+      ],
+      "width": 375
+    },
+    {
+      "buttonSizes": [
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        }
+      ],
+      "controlsBottom": 476,
+      "controlsInCopy": true,
+      "controlsTopPadding": "12px",
+      "heroBottom": 484,
+      "language": "zh-Hant",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 292,
+          "width": 292
+        },
+        {
+          "contentWidth": 292,
+          "width": 292
+        }
+      ],
+      "width": 375
+    },
+    {
+      "buttonSizes": [
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        },
+        {
+          "h": 44,
+          "w": 44
+        }
+      ],
+      "controlsBottom": 476,
+      "controlsInCopy": true,
+      "controlsTopPadding": "12px",
+      "heroBottom": 484,
+      "language": "zh-Hans",
+      "overflow": false,
+      "titleLines": [
+        {
+          "contentWidth": 292,
+          "width": 292
+        },
+        {
+          "contentWidth": 292,
+          "width": 292
+        }
+      ],
+      "width": 375
+    },
+    {
+      "activeSlide": 1,
+      "controlPadding": "16px",
+      "controlPosition": "static",
+      "controlsBottom": 442,
+      "copyBottom": 450,
+      "language": "ms",
+      "overflow": false,
+      "selectedDot": "1",
+      "width": 768
+    },
+    {
+      "activeSlide": 1,
+      "controlPadding": "16px",
+      "controlPosition": "static",
+      "controlsBottom": 522,
+      "copyBottom": 530,
+      "language": "ms",
+      "overflow": false,
+      "selectedDot": "1",
+      "width": 1024
+    }
+  ],
+  "pages": [
+    {
+      "heading": "公告板",
+      "page": "announcements",
+      "rendered": true
+    },
+    {
+      "heading": "施工影响地图",
+      "page": "map",
+      "rendered": true
+    },
+    {
+      "heading": "商家目录",
+      "page": "directory",
+      "rendered": true
+    },
+    {
+      "heading": "提交反馈",
+      "page": "feedback",
+      "rendered": true
+    },
+    {
+      "heading": "查询反馈进度",
+      "page": "track",
+      "rendered": true
+    }
+  ]
+}

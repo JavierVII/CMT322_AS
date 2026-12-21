@@ -1,0 +1,307 @@
+{
+  "scenarios": [
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S07",
+        "directory.html?source=demo&station=S07"
+      ],
+      "locale": "en",
+      "noticeCount": 2,
+      "overflow": false,
+      "station": "S07"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S07",
+        "directory.html?source=demo&station=S07"
+      ],
+      "locale": "ms",
+      "noticeCount": 2,
+      "overflow": false,
+      "station": "S07"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S07",
+        "directory.html?source=demo&station=S07"
+      ],
+      "locale": "zh-Hans",
+      "noticeCount": 2,
+      "overflow": false,
+      "station": "S07"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S07",
+        "directory.html?source=demo&station=S07"
+      ],
+      "locale": "zh-Hant",
+      "noticeCount": 2,
+      "overflow": false,
+      "station": "S07"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S08",
+        "directory.html?source=demo&station=S08"
+      ],
+      "locale": "en",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S08"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S08",
+        "directory.html?source=demo&station=S08"
+      ],
+      "locale": "ms",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S08"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S08",
+        "directory.html?source=demo&station=S08"
+      ],
+      "locale": "zh-Hans",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S08"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S08",
+        "directory.html?source=demo&station=S08"
+      ],
+      "locale": "zh-Hant",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S08"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S09",
+        "directory.html?source=demo&station=S09"
+      ],
+      "locale": "en",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S09"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S09",
+        "directory.html?source=demo&station=S09"
+      ],
+      "locale": "ms",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S09"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S09",
+        "directory.html?source=demo&station=S09"
+      ],
+      "locale": "zh-Hans",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S09"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S09",
+        "directory.html?source=demo&station=S09"
+      ],
+      "locale": "zh-Hant",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S09"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S19",
+        "directory.html?source=demo&station=S19"
+      ],
+      "locale": "en",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S19"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S19",
+        "directory.html?source=demo&station=S19"
+      ],
+      "locale": "ms",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S19"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S19",
+        "directory.html?source=demo&station=S19"
+      ],
+      "locale": "zh-Hans",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S19"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 1,
+      "feedback": [
+        "feedback.html?source=demo&station=S19",
+        "directory.html?source=demo&station=S19"
+      ],
+      "locale": "zh-Hant",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S19"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ],
+      "locale": "en",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S20"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ],
+      "locale": "ms",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S20"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ],
+      "locale": "zh-Hans",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S20"
+    },
+    {
+      "accessSections": 3,
+      "businessCount": 2,
+      "feedback": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ],
+      "locale": "zh-Hant",
+      "noticeCount": 1,
+      "overflow": false,
+      "station": "S20"
+    }
+  ],
+  "edgeCases": [
+    {
+      "case": "impact-off",
+      "constructionHidden": true,
+      "links": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ]
+    },
+    {
+      "case": "S17",
+      "heading": "S17Sungai Pinang規劃車站S17 位置仍待核實。官網說明其鄰近 Fisherman’s Wharf 和 Hean Chooi Temple，但這些地標不能確定站址。未推測坐標，仍可在路線示意圖中查看 S17。",
+      "links": [
+        "feedback.html?source=demo&station=S17",
+        "directory.html?source=demo&station=S17"
+      ],
+      "overflow": false
+    },
+    {
+      "case": "official",
+      "coursePanels": 0,
+      "links": [
+        "feedback.html?source=official&station=S19",
+        "directory.html?source=official&station=S19",
+        "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+      ],
+      "locale": "en",
+      "overflow": false
+    },
+    {
+      "case": "official",
+      "coursePanels": 0,
+      "links": [
+        "feedback.html?source=official&station=S19",
+        "directory.html?source=official&station=S19",
+        "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+      ],
+      "locale": "ms",
+      "overflow": false
+    },
+    {
+      "case": "official",
+      "coursePanels": 0,
+      "links": [
+        "feedback.html?source=official&station=S19",
+        "directory.html?source=official&station=S19",
+        "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+      ],
+      "locale": "zh-Hans",
+      "overflow": false
+    },
+    {
+      "case": "official",
+      "coursePanels": 0,
+      "links": [
+        "feedback.html?source=official&station=S19",
+        "directory.html?source=official&station=S19",
+        "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+      ],
+      "locale": "zh-Hant",
+      "overflow": false
+    }
+  ]
+}

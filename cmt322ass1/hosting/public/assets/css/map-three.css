@@ -1,0 +1,60 @@
+@import './map-neighbourhood.css';
+
+.map-view-switch { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 36px; }
+.map-view-switch button { min-height: 48px; padding: 10px 26px; border: 1px solid #8fadb9; border-radius: 24px; background: transparent; color: #005b82; font-size: 17px; }
+.map-view-switch button[aria-pressed="true"] { background: #0071a1; color: #fff; border-color: #0071a1; }
+.map-view-switch button:hover { background: #deebf0; }
+.map-view-switch button[aria-pressed="true"]:hover { background: #005d86; }
+.map-overview [hidden] { display: none !important; }
+.map-three-intro { max-width: 75ch; margin: 24px auto 0; color: #52585b; font-size: 17px; text-align: center; }
+.map-three-stage { position: relative; height: clamp(420px,43vw,650px); width: 100%; perspective: 1100px; perspective-origin: 50% 50%; touch-action: pan-y; cursor: grab; isolation: isolate; }
+.map-three-stage.is-dragging { cursor: grabbing; }
+.map-three-stage:focus-visible { outline: 2px dashed #0071a1; outline-offset: 4px; }
+.map-three-world { position: absolute; left: 50%; top: 50%; width: 820px; height: 480px; transform-style: preserve-3d; pointer-events: none; }
+.map-three-markers { position: absolute; inset: 0; pointer-events: none; }
+.map-three-marker { position: absolute; width: 48px; height: 48px; padding: 0; transform: translate(-50%,-50%); background: #fff; color: #4e575b; border: 4px solid #9a9fa2; border-radius: 50%; font-size: 16px; font-weight: 700; line-height: 1; cursor: pointer; pointer-events: auto; }
+.map-three-marker[aria-pressed="true"] { color: #005e86; border-color: #ffea63; box-shadow: 0 5px 10px #173d4c21; }
+.map-three-marker:hover { color: #005e86; border-color: #0071a1; }
+.map-three-marker[aria-pressed="true"]:hover { border-color: #ffea63; }
+.three-marker-name { display: none; }
+.map-three-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-bottom: 28px; }
+.map-three-tools > p { max-width: 60ch; font-size: 16px; color: #52585b; margin: 0; }
+.map-three-camera { display: flex; gap: 8px; flex-wrap: wrap; }
+.map-three-camera button { display: inline-flex; justify-content: center; align-items: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 9px; background: #fff; color: #005e86; border: 1px solid #a4bac5; border-radius: 50%; }
+.map-three-camera button:hover { background: #dfedf3; }
+.map-three-camera button:disabled { color: #667981; background: #e9edef; border-color: #c8d3d8; cursor: default; }
+.map-three-camera svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.map-three-camera .three-reset { border-radius: 24px; padding-inline: 16px; font-size: 16px; }
+.three-businesses { margin-bottom: 32px; border-top: 1px solid #c7d4da; }
+.three-businesses-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding-block: 22px 8px; }
+.three-businesses-heading h3 { margin: 0; color: #005e86; font-size: 22px; }
+.three-businesses-heading p { margin: 0; color: #52585b; font-size: 16px; }
+.three-business-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 32px; }
+.three-business-entry { display: flex; align-items: center; gap: 16px; text-align: left; width: 100%; background: transparent; color: #344c58; padding: 20px 0; border: 0; border-bottom: 1px solid #c7d4da; border-radius: 0; }
+.three-business-entry:hover .three-business-copy strong { text-decoration: underline; text-underline-offset: 4px; }
+.three-business-code { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border: 1px solid #a4bac5; border-radius: 50%; color: #005e86; font-size: 16px; font-weight: 700; }
+.three-business-copy { display: grid; gap: 5px; flex: 1; min-width: 0; }
+.three-business-copy strong { color: #005e86; font-size: 20px; }
+.three-business-copy > span { font-size: 16px; line-height: 1.5; }
+.three-business-closed { color: #a33a28; font-weight: 700; }
+.three-business-action { display: flex; gap: 8px; align-items: center; color: #005e86; font-size: 16px; max-width: 10em; }
+.three-business-action svg { width: 24px; height: 24px; flex: 0 0 24px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.zone-access [id^="access-"]:focus { outline: 2px solid #0071a1; outline-offset: 8px; }
+@media (max-width: 1100px) {
+ .three-marker-name { display: none; }
+ .three-business-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+ .map-view-switch { justify-content: flex-start; margin-bottom: 28px; }
+ .map-view-switch button { padding-inline: 20px; font-size: 16px; }
+ .map-three-intro { text-align: left; font-size: 16px; margin-top: 16px; }
+ .map-three-stage { height: 360px; }
+ .three-marker-name { display: none; }
+ .map-three-marker { width: 44px; height: 44px; font-size: 16px; }
+ .map-three-tools { gap: 18px; }
+ .map-three-camera { gap: 7px; }
+ .map-three-camera .three-reset { padding-inline: 11px; }
+ .three-business-entry { flex-wrap: wrap; gap: 12px; }
+ .three-business-action { margin-left: 56px; max-width: none; }
+ .three-business-copy { flex-basis: calc(100% - 56px); }
+}

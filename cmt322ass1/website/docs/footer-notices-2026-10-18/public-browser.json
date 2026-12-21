@@ -1,0 +1,50 @@
+[
+  {
+    "footerCount": 1,
+    "heading": "MutiaLine Hub",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/?source=demo"
+  },
+  {
+    "footerCount": 1,
+    "heading": "公告板",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=demo"
+  },
+  {
+    "footerCount": 1,
+    "heading": "施工影响地图",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&view=streets&station=S19&impacts=1&scenario=DEMO-S19&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "footerCount": 1,
+    "heading": "商家目录",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=demo"
+  },
+  {
+    "footerCount": 1,
+    "heading": "提交反馈",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=demo"
+  },
+  {
+    "footerCount": 1,
+    "heading": "查询反馈进度",
+    "lang": "zh-Hans",
+    "paragraphs": 3,
+    "repeatedLabels": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo"
+  }
+]

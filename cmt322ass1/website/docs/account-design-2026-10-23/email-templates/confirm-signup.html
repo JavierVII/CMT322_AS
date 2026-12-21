@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MutiaLine Hub</title>
+</head>
+<body style="margin:0;padding:0;background:#f2f3f4;color:#323232;font-family:Arial,'Microsoft YaHei','PingFang SC',sans-serif;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;background:#f2f3f4;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="560" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:560px;background:#ffffff;border:1px solid #dce4e8;border-radius:16px;">
+          <tr>
+            <td style="padding:28px 28px 20px;border-bottom:1px solid #e5ebee;">
+              <p style="margin:0;color:#214e61;font-size:22px;font-weight:700;letter-spacing:-0.4px;">MutiaLine <span style="color:#0071a1;">Hub</span></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:28px 28px 12px;">
+              {{ if eq .Data.preferred_locale "ms" }}
+              <div lang="ms">
+                <h1 style="margin:0 0 16px;color:#0071a1;font-size:26px;line-height:1.25;">Sahkan alamat e-mel anda</h1>
+                <p style="margin:0;font-size:16px;line-height:1.65;">Gunakan kod ini untuk mengesahkan alamat e-mel anda dan meneruskan pendaftaran MutiaLine Hub.</p>
+              </div>
+              {{ else if eq .Data.preferred_locale "zh-Hans" }}
+              <div lang="zh-Hans">
+                <h1 style="margin:0 0 16px;color:#0071a1;font-size:26px;line-height:1.25;">验证您的邮箱</h1>
+                <p style="margin:0;font-size:16px;line-height:1.65;">请使用以下验证码验证邮箱，继续注册 MutiaLine Hub 账户。</p>
+              </div>
+              {{ else if eq .Data.preferred_locale "zh-Hant" }}
+              <div lang="zh-Hant">
+                <h1 style="margin:0 0 16px;color:#0071a1;font-size:26px;line-height:1.25;">驗證您的電子郵件地址</h1>
+                <p style="margin:0;font-size:16px;line-height:1.65;">請使用以下驗證碼驗證電子郵件地址，繼續註冊 MutiaLine Hub 帳戶。</p>
+              </div>
+              {{ else }}
+              <div lang="en">
+                <h1 style="margin:0 0 16px;color:#0071a1;font-size:26px;line-height:1.25;">Verify your email</h1>
+                <p style="margin:0;font-size:16px;line-height:1.65;">Use this code to verify your email address and continue creating your MutiaLine Hub account.</p>
+              </div>
+              {{ end }}
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:12px 28px 20px;">
+              <p dir="ltr" style="margin:0;padding:22px 12px;background:#e7f2f7;border-radius:12px;color:#00597e;text-align:center;font-family:Consolas,'Courier New',monospace;font-size:30px;line-height:1.3;font-weight:700;letter-spacing:3px;word-break:break-all;">{{ .Token }}</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 28px;">
+              {{ if eq .Data.preferred_locale "ms" }}
+              <div lang="ms">
+                <p style="margin:0 0 16px;font-size:16px;line-height:1.65;">Kembali ke halaman pengesahan yang masih dibuka di laman MutiaLine Hub dan masukkan kod ini. Jika kod tidak lagi sah, minta kod baharu di halaman tersebut.</p>
+                <p style="margin:0 0 12px;font-size:14px;line-height:1.65;color:#555555;">Jangan kongsi kod ini dengan sesiapa. Masukkannya hanya pada laman MutiaLine Hub yang anda gunakan untuk mendaftar.</p>
+                <p style="margin:0;font-size:14px;line-height:1.65;color:#555555;">Jika anda tidak memulakan pendaftaran ini, abaikan e-mel ini.</p>
+              </div>
+              {{ else if eq .Data.preferred_locale "zh-Hans" }}
+              <div lang="zh-Hans">
+                <p style="margin:0 0 16px;font-size:16px;line-height:1.65;">返回您刚才打开的 MutiaLine Hub 邮箱验证页面，输入此验证码。如果验证码已失效，请在原页面重新获取。</p>
+                <p style="margin:0 0 12px;font-size:14px;line-height:1.65;color:#555555;">请勿向任何人分享验证码，仅在您发起注册的 MutiaLine Hub 网站中输入。</p>
+                <p style="margin:0;font-size:14px;line-height:1.65;color:#555555;">如果您没有发起此次注册，可以忽略这封邮件。</p>
+              </div>
+              {{ else if eq .Data.preferred_locale "zh-Hant" }}
+              <div lang="zh-Hant">
+                <p style="margin:0 0 16px;font-size:16px;line-height:1.65;">返回您剛才開啟的 MutiaLine Hub 電子郵件驗證頁面，輸入此驗證碼。如果驗證碼已失效，請在原頁面重新取得。</p>
+                <p style="margin:0 0 12px;font-size:14px;line-height:1.65;color:#555555;">請勿向任何人分享驗證碼，僅在您發起註冊的 MutiaLine Hub 網站中輸入。</p>
+                <p style="margin:0;font-size:14px;line-height:1.65;color:#555555;">如果您沒有發起此次註冊，可以忽略這封郵件。</p>
+              </div>
+              {{ else }}
+              <div lang="en">
+                <p style="margin:0 0 16px;font-size:16px;line-height:1.65;">Return to the verification page you already opened on MutiaLine Hub and enter this code. If the code is no longer valid, request a new one on that page.</p>
+                <p style="margin:0 0 12px;font-size:14px;line-height:1.65;color:#555555;">Do not share this code with anyone. Enter it only on the MutiaLine Hub website where you started registration.</p>
+                <p style="margin:0;font-size:14px;line-height:1.65;color:#555555;">If you did not start this registration, you can ignore this email.</p>
+              </div>
+              {{ end }}
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

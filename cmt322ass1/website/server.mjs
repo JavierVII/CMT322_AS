@@ -4,11 +4,13 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
+const pages=new Set(['index','project','announcements','map','directory','feedback','track','login','account','admin']);
 const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.json':'application/json; charset=utf-8','.ico':'image/x-icon'};
 const server=createServer(async(req,res)=>{
   try {
     const pathname=decodeURIComponent(new URL(req.url,'http://localhost:3220').pathname);
-    const file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname));
+    const route=pathname==='/'?'/index.html':pages.has(pathname.slice(1))?pathname+'.html':pathname;
+    const file=path.resolve(root,'.'+route);
     if (!file.startsWith(root) || path.relative(root,file).startsWith('..')) {res.writeHead(403);return res.end('Forbidden');}
     if(!(await stat(file)).isFile()) throw new Error('Not a file');
     const body=await readFile(file);

@@ -1,0 +1,370 @@
+TAP version 13
+# Subtest: admin login round trip preserves the selected workspace and record without private query fields
+ok 1 - admin login round trip preserves the selected workspace and record without private query fields
+  ---
+  duration_ms: 1.0364
+  type: 'test'
+  ...
+# Subtest: workspace context cannot create an external return target or an arbitrary admin section
+ok 2 - workspace context cannot create an external return target or an arbitrary admin section
+  ---
+  duration_ms: 0.1393
+  type: 'test'
+  ...
+# Subtest: announcement editor keeps all content languages and independent editing language
+ok 3 - announcement editor keeps all content languages and independent editing language
+  ---
+  duration_ms: 8.0417
+  type: 'test'
+  ...
+# Subtest: unchanged announcements do not create a request
+ok 4 - unchanged announcements do not create a request
+  ---
+  duration_ms: 1.4645
+  type: 'test'
+  ...
+# Subtest: ambiguous save freezes the exact request through a later rate limit and retry
+ok 5 - ambiguous save freezes the exact request through a later rate limit and retry
+  ---
+  duration_ms: 1.8508
+  type: 'test'
+  ...
+# Subtest: version conflict preserves draft and loading latest binds the next save to that version
+ok 6 - version conflict preserves draft and loading latest binds the next save to that version
+  ---
+  duration_ms: 1.9581
+  type: 'test'
+  ...
+# Subtest: server field errors point at the relevant content-language field
+ok 7 - server field errors point at the relevant content-language field
+  ---
+  duration_ms: 1.482
+  type: 'test'
+  ...
+# Subtest: cleared or changed sessions cannot restore an in-flight announcement draft
+ok 8 - cleared or changed sessions cannot restore an in-flight announcement draft
+  ---
+  duration_ms: 1.3206
+  type: 'test'
+  ...
+# Subtest: all announcement labels have four nonempty translations
+ok 9 - all announcement labels have four nonempty translations
+  ---
+  duration_ms: 1.2833
+  type: 'test'
+  ...
+# Subtest: feedback retries freeze payload including administrator identity
+ok 10 - feedback retries freeze payload including administrator identity
+  ---
+  duration_ms: 7.0848
+  type: 'test'
+  ...
+# Subtest: feedback sessionChanged purges old private data instead of preserving a conflict draft
+ok 11 - feedback sessionChanged purges old private data instead of preserving a conflict draft
+  ---
+  duration_ms: 3.3249
+  type: 'test'
+  ...
+# Subtest: same admin visibility check preserves drafts, changed identity clears them
+ok 12 - same admin visibility check preserves drafts, changed identity clears them
+  ---
+  duration_ms: 3.1499
+  type: 'test'
+  ...
+# Subtest: editing a saved announcement clears both the success state and the visible message
+ok 13 - editing a saved announcement clears both the success state and the visible message
+  ---
+  duration_ms: 1.509
+  type: 'test'
+  ...
+# Subtest: editing a saved feedback action removes its stale visible success message
+ok 14 - editing a saved feedback action removes its stale visible success message
+  ---
+  duration_ms: 2.874
+  type: 'test'
+  ...
+# Subtest: new announcement starts with blank multilingual text and protects every language draft on cancel
+ok 15 - new announcement starts with blank multilingual text and protects every language draft on cancel
+  ---
+  duration_ms: 1.7242
+  type: 'test'
+  ...
+# Subtest: uncertain create keeps operation, path, UUID and payload through retries, then selects its server ID
+ok 16 - uncertain create keeps operation, path, UUID and payload through retries, then selects its server ID
+  ---
+  duration_ms: 2.2038
+  type: 'test'
+  ...
+# Subtest: delete uses an inline confirmation and switches the saved selection to read-only Deleted
+ok 17 - delete uses an inline confirmation and switches the saved selection to read-only Deleted
+  ---
+  duration_ms: 1.745
+  type: 'test'
+  ...
+# Subtest: restore preserves the exact frozen request and uses the returned visibility rather than the requested action
+ok 18 - restore preserves the exact frozen request and uses the returned visibility rather than the requested action
+  ---
+  duration_ms: 1.2683
+  type: 'test'
+  ...
+# Subtest: successful restore returns to Published and keeps a conflict draft for explicit later saving
+ok 19 - successful restore returns to Published and keeps a conflict draft for explicit later saving
+  ---
+  duration_ms: 1.2361
+  type: 'test'
+  ...
+# Subtest: empty visibility filters and AN UUID deep links have valid selection behaviour
+ok 20 - empty visibility filters and AN UUID deep links have valid selection behaviour
+  ---
+  duration_ms: 1.6718
+  type: 'test'
+  ...
+# Subtest: lost access clears an uncertain lifecycle request and never leaves it retryable as another user
+ok 21 - lost access clears an uncertain lifecycle request and never leaves it retryable as another user
+  ---
+  duration_ms: 1.082
+  type: 'test'
+  ...
+# Subtest: a create action conflict loads its deterministic server ID for comparison without republishing
+ok 22 - a create action conflict loads its deterministic server ID for comparison without republishing
+  ---
+  duration_ms: 1.4657
+  type: 'test'
+  ...
+# Subtest: business creation has blank four-language fields and keeps all drafts across both language controls
+ok 23 - business creation has blank four-language fields and keeps all drafts across both language controls
+  ---
+  duration_ms: 2.9345
+  type: 'test'
+  ...
+# Subtest: business request contains only editable fields and saved entrance, with all four languages
+ok 24 - business request contains only editable fields and saved entrance, with all four languages
+  ---
+  duration_ms: 3.4875
+  type: 'test'
+  ...
+# Subtest: ambiguous business creation freezes operation, path, payload and identity through retries
+ok 25 - ambiguous business creation freezes operation, path, payload and identity through retries
+  ---
+  duration_ms: 1.9277
+  type: 'test'
+  ...
+# Subtest: business deletion is confirmed inline, then restore returns to the current server state
+ok 26 - business deletion is confirmed inline, then restore returns to the current server state
+  ---
+  duration_ms: 2.1646
+  type: 'test'
+  ...
+# Subtest: business lifecycle retry uses the latest returned visibility and keeps the original identity
+ok 27 - business lifecycle retry uses the latest returned visibility and keeps the original identity
+  ---
+  duration_ms: 2.2337
+  type: 'test'
+  ...
+# Subtest: business version conflict keeps all draft fields and reload uses the latest version
+ok 28 - business version conflict keeps all draft fields and reload uses the latest version
+  ---
+  duration_ms: 1.6466
+  type: 'test'
+  ...
+# Subtest: business validation directs focus to the appropriate translation and accepts only fixed entrances
+ok 29 - business validation directs focus to the appropriate translation and accepts only fixed entrances
+  ---
+  duration_ms: 1.6296
+  type: 'test'
+  ...
+# Subtest: business session change purges pending lifecycle and old private drafts
+ok 30 - business session change purges pending lifecycle and old private drafts
+  ---
+  duration_ms: 1.4734
+  type: 'test'
+  ...
+# Subtest: business labels and fixed entrance labels have complete four-language coverage
+ok 31 - business labels and fixed entrance labels have complete four-language coverage
+  ---
+  duration_ms: 2.0051
+  type: 'test'
+  ...
+# Subtest: admin business module keeps login context, protects new drafts and clears them on identity change
+ok 32 - admin business module keeps login context, protects new drafts and clears them on identity change
+  ---
+  duration_ms: 3.6163
+  type: 'test'
+  ...
+# Subtest: switching away invalidates in-flight detail GETs for both content modules
+ok 33 - switching away invalidates in-flight detail GETs for both content modules
+  ---
+  duration_ms: 7.2832
+  type: 'test'
+  ...
+# Subtest: older lists cannot overwrite confirmed mutations or newly typed drafts in either content module
+ok 34 - older lists cannot overwrite confirmed mutations or newly typed drafts in either content module
+  ---
+  duration_ms: 3.4038
+  type: 'test'
+  ...
+# Subtest: unknown content operations cannot hide their retry by returning to the mobile list
+ok 35 - unknown content operations cannot hide their retry by returning to the mobile list
+  ---
+  duration_ms: 3.2739
+  type: 'test'
+  ...
+# Subtest: scenario editor exposes only five fixed records and editable schedule/access fields
+ok 36 - scenario editor exposes only five fixed records and editable schedule/access fields
+  ---
+  duration_ms: 2.8118
+  type: 'test'
+  ...
+# Subtest: scenario editing preserves every translation independently of interface language
+ok 37 - scenario editing preserves every translation independently of interface language
+  ---
+  duration_ms: 2.3062
+  type: 'test'
+  ...
+# Subtest: scenario validation rejects invalid calendar dates and reversed times without guessing state
+ok 38 - scenario validation rejects invalid calendar dates and reversed times without guessing state
+  ---
+  duration_ms: 12.2472
+  type: 'test'
+  ...
+# Subtest: scenario unknown results freeze the exact save through later validation/rate errors
+ok 39 - scenario unknown results freeze the exact save through later validation/rate errors
+  ---
+  duration_ms: 1.7831
+  type: 'test'
+  ...
+# Subtest: scenario version conflict retains dates and translations for explicit comparison
+ok 40 - scenario version conflict retains dates and translations for explicit comparison
+  ---
+  duration_ms: 1.6817
+  type: 'test'
+  ...
+# Subtest: scenario identity changes clear frozen requests and prevent late responses restoring private state
+ok 41 - scenario identity changes clear frozen requests and prevent late responses restoring private state
+  ---
+  duration_ms: 3.3144
+  type: 'test'
+  ...
+# Subtest: scenario server errors select their language and all labels are translated
+ok 42 - scenario server errors select their language and all labels are translated
+  ---
+  duration_ms: 2.0223
+  type: 'test'
+  ...
+# Subtest: scenario collections reject missing or duplicate fixed records
+ok 43 - scenario collections reject missing or duplicate fixed records
+  ---
+  duration_ms: 4.3068
+  type: 'test'
+  ...
+# Subtest: scenario module preserves login context, protects drafts, and invalidates late detail loads
+ok 44 - scenario module preserves login context, protects drafts, and invalidates late detail loads
+  ---
+  duration_ms: 3.4076
+  type: 'test'
+  ...
+# Subtest: older scenario list refreshes cannot overwrite a confirmed save or newer unsaved draft
+ok 45 - older scenario list refreshes cannot overwrite a confirmed save or newer unsaved draft
+  ---
+  duration_ms: 2.4593
+  type: 'test'
+  ...
+# Subtest: leaving feedback invalidates its pending detail and resumes the selected record only on return
+ok 46 - leaving feedback invalidates its pending detail and resumes the selected record only on return
+  ---
+  duration_ms: 3.1281
+  type: 'test'
+  ...
+# Subtest: a feedback refresh begun before switching modules cannot run its delayed detail reload
+ok 47 - a feedback refresh begun before switching modules cannot run its delayed detail reload
+  ---
+  duration_ms: 3.4194
+  type: 'test'
+  ...
+# Subtest: a feedback refresh does not overwrite text entered while its list request was running
+ok 48 - a feedback refresh does not overwrite text entered while its list request was running
+  ---
+  duration_ms: 2.4723
+  type: 'test'
+  ...
+# Subtest: an unknown feedback save keeps its mobile retry visible instead of returning to a filtered queue
+ok 49 - an unknown feedback save keeps its mobile retry visible instead of returning to a filtered queue
+  ---
+  duration_ms: 3.3706
+  type: 'test'
+  ...
+# Subtest: clearing administrator identity also removes private feedback search text
+ok 50 - clearing administrator identity also removes private feedback search text
+  ---
+  duration_ms: 2.5094
+  type: 'test'
+  ...
+# Subtest: announcement editor rejects year zero before sending any mutation
+ok 51 - announcement editor rejects year zero before sending any mutation
+  ---
+  duration_ms: 3.3716
+  type: 'test'
+  ...
+# Subtest: both language controls preserve content-list reading position and open history/compare sections
+ok 52 - both language controls preserve content-list reading position and open history/compare sections
+  ---
+  duration_ms: 10.9292
+  type: 'test'
+  ...
+# Subtest: feedback length validation focuses the field that actually exceeds the limit
+ok 53 - feedback length validation focuses the field that actually exceeds the limit
+  ---
+  duration_ms: 5.6442
+  type: 'test'
+  ...
+# Subtest: four workspace saves focus the visible success result after their disabled submit loses focus
+ok 54 - four workspace saves focus the visible success result after their disabled submit loses focus
+  ---
+  duration_ms: 14.4494
+  type: 'test'
+  ...
+# Subtest: ambiguous saves focus a keyboard-usable retry and keep the exact request through retry
+ok 55 - ambiguous saves focus a keyboard-usable retry and keep the exact request through retry
+  ---
+  duration_ms: 14.101
+  type: 'test'
+  ...
+# Subtest: confirmed conflicts and request failures focus their visible error without changing drafts
+ok 56 - confirmed conflicts and request failures focus their visible error without changing drafts
+  ---
+  duration_ms: 30.3782
+  type: 'test'
+  ...
+# Subtest: server field errors focus the relevant language field only when the user has no current control
+ok 57 - server field errors focus the relevant language field only when the user has no current control
+  ---
+  duration_ms: 22.3335
+  type: 'test'
+  ...
+# Subtest: language and search controls retain focus across asynchronous save outcomes
+ok 58 - language and search controls retain focus across asynchronous save outcomes
+  ---
+  duration_ms: 73.5657
+  type: 'test'
+  ...
+# Subtest: earlier list refreshes cannot turn an anonymous focused control into permission to steal focus
+ok 59 - earlier list refreshes cannot turn an anonymous focused control into permission to steal focus
+  ---
+  duration_ms: 14.0513
+  type: 'test'
+  ...
+# Subtest: late mutation results never focus an exited, unauthorized, changed-identity or hidden workspace
+ok 60 - late mutation results never focus an exited, unauthorized, changed-identity or hidden workspace
+  ---
+  duration_ms: 59.1895
+  type: 'test'
+  ...
+1..60
+# tests 60
+# suites 0
+# pass 60
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 442.1843

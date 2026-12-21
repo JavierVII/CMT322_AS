@@ -41,13 +41,14 @@ async function check(id, name, run) {
 
 async function go(file) {
   await page.goto(`${base}/${file}`);
-  await page.locator('#site-locale').waitFor();
+  await page.locator('button[data-locale-code][aria-pressed="true"]').waitFor();
 }
 
 async function language(code, inDialog = false) {
-  await page.selectOption(inDialog ? '#dialog-locale' : '#site-locale', code);
+  if (inDialog) await page.selectOption('#dialog-locale', code);
+  else await page.locator(`button[data-locale-code="${code}"]`).click();
   assert.equal(await page.locator('html').getAttribute('lang'), code);
-  assert.equal(await page.locator('#site-locale').inputValue(), code);
+  assert.equal(await page.locator('button[data-locale-code][aria-pressed="true"]').getAttribute('data-locale-code'), code);
   assert.equal(await page.evaluate(() => localStorage.getItem('mutialine.locale.v1')), code);
 }
 
@@ -204,8 +205,8 @@ try {
       for (const file of ['announcements.html','directory.html','index.html']) {
         await go(file);
         await page.reload();
-        await page.locator('#site-locale').waitFor();
-        assert.equal(await page.locator('#site-locale').inputValue(), code);
+        await page.locator('button[data-locale-code][aria-pressed="true"]').waitFor();
+        assert.equal(await page.locator('button[data-locale-code][aria-pressed="true"]').getAttribute('data-locale-code'), code);
         assert.equal(await page.locator('html').getAttribute('lang'), code);
       }
     }

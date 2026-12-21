@@ -1,0 +1,68 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/",
+    "page": "home"
+  },
+  {
+    "route": "/announcements.html",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements",
+    "page": "announcements"
+  },
+  {
+    "route": "/map.html",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map",
+    "page": "map"
+  },
+  {
+    "route": "/directory.html",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory",
+    "page": "directory"
+  },
+  {
+    "route": "/feedback.html",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback",
+    "page": "feedback"
+  },
+  {
+    "route": "/track.html",
+    "status": 200,
+    "type": "text/html",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track",
+    "page": "track"
+  },
+  {
+    "route": "/assets/js/home.js",
+    "status": 200,
+    "type": "text/javascript",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/assets/js/home.js"
+  },
+  {
+    "route": "/assets/css/home-reference.css",
+    "status": 200,
+    "type": "text/css",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/assets/css/home-reference.css"
+  },
+  {
+    "route": "/assets/images/community-1.png",
+    "status": 200,
+    "type": "image/png",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/assets/images/community-1.png"
+  },
+  {
+    "route": "/assets/fonts/pt-sans-regular.ttf",
+    "status": 200,
+    "type": "application/octet-stream",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/assets/fonts/pt-sans-regular.ttf"
+  }
+]

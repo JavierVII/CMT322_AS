@@ -1,0 +1,134 @@
+[
+  {
+    "lang": "en",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 375
+  },
+  {
+    "lang": "ms",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 375
+  },
+  {
+    "lang": "zh-Hans",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 375
+  },
+  {
+    "lang": "zh-Hant",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 375
+  },
+  {
+    "lang": "en",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 768
+  },
+  {
+    "lang": "ms",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 768
+  },
+  {
+    "lang": "zh-Hans",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 768
+  },
+  {
+    "lang": "zh-Hant",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 768
+  },
+  {
+    "lang": "en",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 1280
+  },
+  {
+    "lang": "ms",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 1280
+  },
+  {
+    "lang": "zh-Hans",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 1280
+  },
+  {
+    "lang": "zh-Hant",
+    "open": [
+      "S13"
+    ],
+    "overflow": false,
+    "sourcesOpen": false,
+    "station": "S13",
+    "stationOptions": 22,
+    "width": 1280
+  }
+]

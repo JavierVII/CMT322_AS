@@ -1,0 +1,195 @@
+[
+  {
+    "case": "reference stage",
+    "events": 1,
+    "focus": "track-result",
+    "id": "FB-20261012-A1B2C3D4",
+    "location": "歷史區域\nZ01 · 濱海廣場邊區",
+    "pending": 3,
+    "pendingDates": 0,
+    "stationLinks": 0,
+    "status": "已提交"
+  },
+  {
+    "case": "reference stage",
+    "events": 2,
+    "focus": "track-result",
+    "id": "FB-20261012-B2C3D4E5",
+    "location": "歷史區域\nZ02 · Market Street 市集區",
+    "pending": 2,
+    "pendingDates": 0,
+    "stationLinks": 0,
+    "status": "審核中"
+  },
+  {
+    "case": "reference stage",
+    "events": 3,
+    "focus": "track-result",
+    "id": "FB-20261012-C3D4E5F6",
+    "location": "歷史區域\nZ03 · Kampung Baru 連接區",
+    "pending": 1,
+    "pendingDates": 0,
+    "stationLinks": 0,
+    "status": "處理中"
+  },
+  {
+    "case": "reference stage",
+    "events": 4,
+    "focus": "track-result",
+    "id": "FB-20261012-D4E5F6A7",
+    "location": "歷史區域\nZ05 · 社區過街區",
+    "pending": 0,
+    "pendingDates": 0,
+    "stationLinks": 0,
+    "status": "已辦結"
+  },
+  {
+    "case": "normalization",
+    "focus": "track-result",
+    "input": "FB-20261012-A1B2C3D4",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261012-A1B2C3D4"
+  },
+  {
+    "case": "query error",
+    "error": "請輸入回饋編號。",
+    "focus": "feedback-id",
+    "input": "",
+    "invalid": "true",
+    "overflow": false
+  },
+  {
+    "case": "query error",
+    "error": "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。",
+    "focus": "feedback-id",
+    "input": "FB-20260230-A1B2C3D4",
+    "invalid": "true",
+    "overflow": false
+  },
+  {
+    "case": "query error",
+    "error": "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。\n\n提交新回饋",
+    "focus": "track-result",
+    "input": "FB-20261019-00000000",
+    "invalid": null,
+    "newLink": "feedback.html?source=demo",
+    "overflow": false
+  },
+  {
+    "case": "notFound locale",
+    "error": "No record was found for this ID. Only reference records and records saved in this browser at this website address are available.\n\nSubmit new feedback",
+    "input": "FB-20261019-00000000",
+    "lang": "en",
+    "overflow": false
+  },
+  {
+    "case": "notFound locale",
+    "error": "Tiada rekod ditemui untuk ID ini. Hanya rekod rujukan dan rekod yang disimpan dalam pelayar ini pada alamat laman ini tersedia.\n\nHantar maklum balas baharu",
+    "input": "FB-20261019-00000000",
+    "lang": "ms",
+    "overflow": false
+  },
+  {
+    "case": "notFound locale",
+    "error": "未找到此编号的记录。仅支持参考记录，以及本浏览器在相同网站地址保存的记录。\n\n提交新反馈",
+    "input": "FB-20261019-00000000",
+    "lang": "zh-Hans",
+    "overflow": false
+  },
+  {
+    "case": "notFound locale",
+    "error": "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。\n\n提交新回饋",
+    "input": "FB-20261019-00000000",
+    "lang": "zh-Hant",
+    "overflow": false
+  },
+  {
+    "case": "new submission",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "id": "FB-20261019-B59D81B7",
+    "mapLink": "map.html?source=demo&station=S07&view=impact",
+    "newLink": "feedback.html?source=demo",
+    "pending": 3,
+    "pendingDates": 0,
+    "pendingRoles": 0,
+    "status": "已提交",
+    "title": "QA · 跟踪页联动 demo",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261019-B59D81B7"
+  },
+  {
+    "case": "new record reload",
+    "events": 1,
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261019-B59D81B7"
+  },
+  {
+    "case": "new submission",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "id": "FB-20261019-059E61A1",
+    "mapLink": "map.html?source=official&station=S07&view=impact",
+    "newLink": "feedback.html?source=official",
+    "pending": 3,
+    "pendingDates": 0,
+    "pendingRoles": 0,
+    "status": "已提交",
+    "title": "QA · 跟踪页联动 official",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "new record reload",
+    "events": 1,
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "new record locale",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "lang": "en",
+    "pending": 3,
+    "status": "Submitted",
+    "title": "QA · 跟踪页联动 official",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "new record locale",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "lang": "ms",
+    "pending": 3,
+    "status": "Dihantar",
+    "title": "QA · 跟踪页联动 official",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "new record locale",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "lang": "zh-Hans",
+    "pending": 3,
+    "status": "已提交",
+    "title": "QA · 跟踪页联动 official",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "new record locale",
+    "description": "本条用于本地界面验收：保留原始描述与车站，检查四语和资料模式。\n第二行核对保存后只显示已提交，不生成受理记录或答复期限。",
+    "events": 1,
+    "lang": "zh-Hant",
+    "pending": 3,
+    "status": "已提交",
+    "title": "QA · 跟踪页联动 official",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-059E61A1"
+  },
+  {
+    "case": "record map destination",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=official&station=S07&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "case": "new feedback destination",
+    "formPresent": true,
+    "url": "http://localhost:3220/feedback.html?source=official"
+  }
+]

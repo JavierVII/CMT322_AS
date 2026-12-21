@@ -1,0 +1,74 @@
+[
+  {
+    "badFields": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badFields": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badFields": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badFields": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badFields": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badFields": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badFields": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 1280
+  }
+]

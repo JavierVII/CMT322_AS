@@ -1,0 +1,350 @@
+[
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "en",
+    "nav": [
+      {
+        "h": 58,
+        "label": "Feedback",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Announcements",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Businesses",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Works scenarios",
+        "w": 160
+      }
+    ],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "ms",
+    "nav": [
+      {
+        "h": 58,
+        "label": "Maklum balas",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Pengumuman",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Perniagaan",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "Senario kerja",
+        "w": 160
+      }
+    ],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hans",
+    "nav": [
+      {
+        "h": 58,
+        "label": "反馈处理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "公告管理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "商家管理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "施工情境",
+        "w": 160
+      }
+    ],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hant",
+    "nav": [
+      {
+        "h": 58,
+        "label": "回饋處理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "公告管理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "商家管理",
+        "w": 160
+      },
+      {
+        "h": 58,
+        "label": "施工情境",
+        "w": 160
+      }
+    ],
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "en",
+    "nav": [
+      {
+        "h": 76,
+        "label": "Feedback",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Announcements",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Businesses",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Works scenarios",
+        "w": 174.25
+      }
+    ],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "ms",
+    "nav": [
+      {
+        "h": 76,
+        "label": "Maklum balas",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Pengumuman",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Perniagaan",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "Senario kerja",
+        "w": 174.25
+      }
+    ],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hans",
+    "nav": [
+      {
+        "h": 76,
+        "label": "反馈处理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "公告管理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "商家管理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "施工情境",
+        "w": 174.25
+      }
+    ],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hant",
+    "nav": [
+      {
+        "h": 76,
+        "label": "回饋處理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "公告管理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "商家管理",
+        "w": 174.25
+      },
+      {
+        "h": 76,
+        "label": "施工情境",
+        "w": 174.25
+      }
+    ],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "en",
+    "nav": [
+      {
+        "h": 66,
+        "label": "Feedback",
+        "w": 99.234375
+      },
+      {
+        "h": 66,
+        "label": "Announcements",
+        "w": 144.890625
+      },
+      {
+        "h": 66,
+        "label": "Businesses",
+        "w": 109.359375
+      },
+      {
+        "h": 66,
+        "label": "Works scenarios",
+        "w": 144.265625
+      }
+    ],
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "ms",
+    "nav": [
+      {
+        "h": 66,
+        "label": "Maklum balas",
+        "w": 129.75
+      },
+      {
+        "h": 66,
+        "label": "Pengumuman",
+        "w": 128.640625
+      },
+      {
+        "h": 66,
+        "label": "Perniagaan",
+        "w": 111.453125
+      },
+      {
+        "h": 66,
+        "label": "Senario kerja",
+        "w": 124.46875
+      }
+    ],
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hans",
+    "nav": [
+      {
+        "h": 66,
+        "label": "反馈处理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "公告管理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "商家管理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "施工情境",
+        "w": 99
+      }
+    ],
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "date": "2026-12-01",
+    "hasForm": true,
+    "lang": "zh-Hant",
+    "nav": [
+      {
+        "h": 66,
+        "label": "回饋處理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "公告管理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "商家管理",
+        "w": 99
+      },
+      {
+        "h": 66,
+        "label": "施工情境",
+        "w": 99
+      }
+    ],
+    "scrollWidth": 1265,
+    "width": 1280
+  }
+]

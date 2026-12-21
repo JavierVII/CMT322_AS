@@ -1,0 +1,230 @@
+[
+  {
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S19",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S19&scenario=DEMO-S19&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "views": [
+      [
+        "view-schematic",
+        "false"
+      ],
+      [
+        "view-streets",
+        "true"
+      ],
+      [
+        "view-satellite",
+        "false"
+      ]
+    ]
+  },
+  {
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S19",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S19&scenario=DEMO-S19&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "views": [
+      [
+        "view-schematic",
+        "false"
+      ],
+      [
+        "view-streets",
+        "true"
+      ],
+      [
+        "view-satellite",
+        "false"
+      ]
+    ]
+  },
+  {
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S19",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S19&scenario=DEMO-S19&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "views": [
+      [
+        "view-schematic",
+        "false"
+      ],
+      [
+        "view-streets",
+        "true"
+      ],
+      [
+        "view-satellite",
+        "false"
+      ]
+    ]
+  },
+  {
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S19",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S19&scenario=DEMO-S19&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "views": [
+      [
+        "view-schematic",
+        "false"
+      ],
+      [
+        "view-streets",
+        "true"
+      ],
+      [
+        "view-satellite",
+        "false"
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "sourceButtons": 0,
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  }
+]

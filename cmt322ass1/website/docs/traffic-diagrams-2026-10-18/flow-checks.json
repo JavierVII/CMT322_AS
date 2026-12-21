@@ -1,0 +1,101 @@
+[
+  {
+    "entrances": 2,
+    "paths": 4,
+    "selected": "S07",
+    "test": "scenario",
+    "title": "Jalan Tengah · 共用通行走廊"
+  },
+  {
+    "entrances": 2,
+    "paths": 4,
+    "selected": "S08",
+    "test": "scenario",
+    "title": "SPICE · 臨時門前通道準備"
+  },
+  {
+    "entrances": 1,
+    "paths": 4,
+    "selected": "S09",
+    "test": "scenario",
+    "title": "Bukit Jambul · 清晰的步行連接"
+  },
+  {
+    "entrances": 1,
+    "paths": 4,
+    "selected": "S19",
+    "test": "scenario",
+    "title": "Macallum · 回看已完成的情境"
+  },
+  {
+    "entrances": 2,
+    "paths": 4,
+    "selected": "S20",
+    "test": "scenario",
+    "title": "KOMTAR · 協調兩處示例入口"
+  },
+  {
+    "checked": false,
+    "entrances": 0,
+    "lang": "ms",
+    "station": "S20",
+    "test": "layer-locale"
+  },
+  {
+    "focus": "source-official",
+    "records": 7,
+    "scenarios": 0,
+    "test": "official-mode"
+  },
+  {
+    "empty": "Tiada senario kursus di stesen ini. Pilih satu daripada lima contoh di atas.",
+    "sketch": false,
+    "station": "S17",
+    "test": "unassigned-station"
+  },
+  {
+    "test": "announcement-category",
+    "category": "roadClosure",
+    "count": 2
+  },
+  {
+    "test": "announcement-category",
+    "category": "progressUpdate",
+    "count": 2
+  },
+  {
+    "test": "announcement-category",
+    "category": "officialStatement",
+    "count": 2
+  },
+  {
+    "body": true,
+    "category": "officialStatement",
+    "mapLink": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+    "open": true,
+    "test": "announcement-modal-locale"
+  },
+  {
+    "mapLink": "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+    "test": "closed-shop",
+    "text": "零售课程示例示例中暂时停业真实槟城底图 · 课程设计情境。本模式的施工、路线、日期和商家均为示例，不代表实际交通安排。示例营业时间示例：情境时段内暂时停业。临时入口与通行仅作示例：此店铺设定为停业。保留入口标记以说明规划步道的连接，并不表示可以进入。位置S08 课程情境中的虚构店铺；标记位置为作者设计。关联车站背景S08 · SPICE作者设计的地理示意草图，非道路测绘或导航路线。商家入口 · 在地图查看"
+  },
+  {
+    "station": "S08",
+    "test": "business-map-link",
+    "url": "http://localhost:3220/map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "canvas": true,
+    "source": "demo",
+    "status": "ready",
+    "test": "street-map"
+  },
+  {
+    "canvas": true,
+    "selected": "S08",
+    "status": "ready",
+    "test": "satellite-map",
+    "view": "satellite"
+  }
+]

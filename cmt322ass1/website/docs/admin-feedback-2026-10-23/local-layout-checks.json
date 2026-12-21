@@ -1,0 +1,426 @@
+{
+  "adminSizes": [
+    {
+      "heading": "Feedback workspace",
+      "lang": "en",
+      "overflow": false,
+      "result": true,
+      "width": 375
+    },
+    {
+      "heading": "Ruang kerja maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "result": true,
+      "width": 375
+    },
+    {
+      "heading": "反馈工作台",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "result": true,
+      "width": 375
+    },
+    {
+      "heading": "回饋工作台",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "result": true,
+      "width": 375
+    },
+    {
+      "heading": "Feedback workspace",
+      "lang": "en",
+      "overflow": false,
+      "result": true,
+      "width": 768
+    },
+    {
+      "heading": "Ruang kerja maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "result": true,
+      "width": 768
+    },
+    {
+      "heading": "反馈工作台",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "result": true,
+      "width": 768
+    },
+    {
+      "heading": "回饋工作台",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "result": true,
+      "width": 768
+    },
+    {
+      "heading": "Feedback workspace",
+      "lang": "en",
+      "overflow": false,
+      "result": true,
+      "width": 1280
+    },
+    {
+      "heading": "Ruang kerja maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "result": true,
+      "width": 1280
+    },
+    {
+      "heading": "反馈工作台",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "result": true,
+      "width": 1280
+    },
+    {
+      "heading": "回饋工作台",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "result": true,
+      "width": 1280
+    }
+  ],
+  "publicMobile": [
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "MutiaLine Hub",
+      "url": "/"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "MutiaLine Hub",
+      "url": "/"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "MutiaLine Hub",
+      "url": "/"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "MutiaLine Hub",
+      "url": "/"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Penang’s Mutiara Line",
+      "url": "/project"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Laluan Mutiara Pulau Pinang",
+      "url": "/project"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "槟城珍珠线轻轨",
+      "url": "/project"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "檳城珍珠線輕軌",
+      "url": "/project"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Announcements",
+      "url": "/announcements"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Pengumuman",
+      "url": "/announcements"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "公告板",
+      "url": "/announcements"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "公告板",
+      "url": "/announcements"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Impact Map",
+      "url": "/map"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Peta Kesan",
+      "url": "/map"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "施工影响地图",
+      "url": "/map"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "施工影響地圖",
+      "url": "/map"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Business directory",
+      "url": "/directory"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Direktori perniagaan",
+      "url": "/directory"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "商家目录",
+      "url": "/directory"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "商家目錄",
+      "url": "/directory"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Submit feedback",
+      "url": "/feedback"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Hantar maklum balas",
+      "url": "/feedback"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "提交反馈",
+      "url": "/feedback"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "提交回饋",
+      "url": "/feedback"
+    },
+    {
+      "lang": "en",
+      "nav": 8,
+      "overflow": false,
+      "title": "Track feedback",
+      "url": "/track"
+    },
+    {
+      "lang": "ms",
+      "nav": 8,
+      "overflow": false,
+      "title": "Semak maklum balas",
+      "url": "/track"
+    },
+    {
+      "lang": "zh-Hans",
+      "nav": 8,
+      "overflow": false,
+      "title": "查询反馈进度",
+      "url": "/track"
+    },
+    {
+      "lang": "zh-Hant",
+      "nav": 8,
+      "overflow": false,
+      "title": "查詢回饋進度",
+      "url": "/track"
+    }
+  ],
+  "loginMobile": [
+    {
+      "lang": "en",
+      "login": true,
+      "overflow": false,
+      "privateRecord": false,
+      "width": 375
+    },
+    {
+      "lang": "ms",
+      "login": true,
+      "overflow": false,
+      "privateRecord": false,
+      "width": 375
+    },
+    {
+      "lang": "zh-Hans",
+      "login": true,
+      "overflow": false,
+      "privateRecord": false,
+      "width": 375
+    },
+    {
+      "lang": "zh-Hant",
+      "login": true,
+      "overflow": false,
+      "privateRecord": false,
+      "width": 375
+    }
+  ],
+  "trackSizes": [
+    {
+      "width": 375,
+      "locale": "en",
+      "heading": "Track feedback",
+      "lang": "en",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 375,
+      "locale": "ms",
+      "heading": "Semak maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 375,
+      "locale": "zh-Hans",
+      "heading": "查询反馈进度",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 375,
+      "locale": "zh-Hant",
+      "heading": "查詢回饋進度",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "heading": "Track feedback",
+      "lang": "en",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 768,
+      "locale": "ms",
+      "heading": "Semak maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 768,
+      "locale": "zh-Hans",
+      "heading": "查询反馈进度",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 768,
+      "locale": "zh-Hant",
+      "heading": "查詢回饋進度",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 1280,
+      "locale": "en",
+      "heading": "Track feedback",
+      "lang": "en",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 1280,
+      "locale": "ms",
+      "heading": "Semak maklum balas",
+      "lang": "ms",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 1280,
+      "locale": "zh-Hans",
+      "heading": "查询反馈进度",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    },
+    {
+      "width": 1280,
+      "locale": "zh-Hant",
+      "heading": "查詢回饋進度",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "privateLeak": false,
+      "result": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "draftRetained": true,
+    "locale": "en",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 375
+  },
+  {
+    "draftRetained": true,
+    "locale": "ms",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 375
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hans",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 375
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hant",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 375
+  },
+  {
+    "draftRetained": true,
+    "locale": "en",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 768
+  },
+  {
+    "draftRetained": true,
+    "locale": "ms",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 768
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hans",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 768
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hant",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 768
+  },
+  {
+    "draftRetained": true,
+    "locale": "en",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "draftRetained": true,
+    "locale": "ms",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hans",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "draftRetained": true,
+    "locale": "zh-Hant",
+    "overflow": false,
+    "profileVisible": true,
+    "source": "official",
+    "width": 1280
+  }
+]

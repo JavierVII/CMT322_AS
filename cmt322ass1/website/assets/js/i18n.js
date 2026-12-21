@@ -2,7 +2,7 @@ import {strings as common} from './common-strings.js';
 import {strings as information} from './info-strings.js';
 import {strings as feedback} from './feedback-strings.js';
 import {strings as map} from './map-strings.js';
-import {historyStrings} from './data.js';
+import {historyStrings} from './legacy-data.js';
 
 export const locales=['en','ms','zh-Hans','zh-Hant'];
 export const languageNames={en:'English',ms:'Bahasa Melayu','zh-Hans':'简体中文','zh-Hant':'繁體中文'};

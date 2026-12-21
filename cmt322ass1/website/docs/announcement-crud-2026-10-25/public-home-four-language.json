@@ -1,0 +1,78 @@
+[
+  {
+    "active": "hero-announcement-AN-ccd1847e-ff29-499e-b08a-d0dffc5a9905",
+    "lang": "en",
+    "posters": [
+      {
+        "alt": "Map and access information · Jalan Tengah · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. Read announcement",
+        "loaded": true
+      },
+      {
+        "alt": "Lintang Mayang Pasir 5 closure · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. Read announcement",
+        "loaded": true
+      },
+      {
+        "alt": "Planned diversion at Persiaran Mahsuri · SPICE · 2026-11-09 – 2026-11-30 · 08:00–18:00. Read announcement",
+        "loaded": true
+      }
+    ],
+    "slides": 6
+  },
+  {
+    "active": "hero-announcement-AN-ccd1847e-ff29-499e-b08a-d0dffc5a9905",
+    "lang": "ms",
+    "posters": [
+      {
+        "alt": "Maklumat peta dan akses · Jalan Tengah · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. Baca pengumuman",
+        "loaded": true
+      },
+      {
+        "alt": "Penutupan Lintang Mayang Pasir 5 · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. Baca pengumuman",
+        "loaded": true
+      },
+      {
+        "alt": "Lencongan dirancang di Persiaran Mahsuri · SPICE · 2026-11-09 – 2026-11-30 · 08:00–18:00. Baca pengumuman",
+        "loaded": true
+      }
+    ],
+    "slides": 6
+  },
+  {
+    "active": "hero-announcement-AN-ccd1847e-ff29-499e-b08a-d0dffc5a9905",
+    "lang": "zh-Hans",
+    "posters": [
+      {
+        "alt": "Jalan Tengah 地图与出入信息 · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. 阅读公告",
+        "loaded": true
+      },
+      {
+        "alt": "Lintang Mayang Pasir 5 道路封闭 · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. 阅读公告",
+        "loaded": true
+      },
+      {
+        "alt": "Persiaran Mahsuri 绕行计划 · SPICE · 2026-11-09 – 2026-11-30 · 08:00–18:00. 阅读公告",
+        "loaded": true
+      }
+    ],
+    "slides": 6
+  },
+  {
+    "active": "hero-announcement-AN-ccd1847e-ff29-499e-b08a-d0dffc5a9905",
+    "lang": "zh-Hant",
+    "posters": [
+      {
+        "alt": "Jalan Tengah 地圖與出入資訊 · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. 閱讀公告",
+        "loaded": true
+      },
+      {
+        "alt": "Lintang Mayang Pasir 5 道路封閉 · Jalan Tengah · 2026-10-19 – 2026-11-08 · 08:00–18:00. 閱讀公告",
+        "loaded": true
+      },
+      {
+        "alt": "Persiaran Mahsuri 繞行計劃 · SPICE · 2026-11-09 – 2026-11-30 · 08:00–18:00. 閱讀公告",
+        "loaded": true
+      }
+    ],
+    "slides": 6
+  }
+]

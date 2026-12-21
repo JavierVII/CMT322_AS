@@ -1,0 +1,122 @@
+[
+  {
+    "error": "Google sign-in was cancelled. You can try again or use your email.",
+    "googleEnabled": true,
+    "heading": "Welcome back.",
+    "lang": "en",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 375
+  },
+  {
+    "error": "Log masuk Google dibatalkan. Cuba lagi atau gunakan e-mel.",
+    "googleEnabled": true,
+    "heading": "Selamat kembali.",
+    "lang": "ms",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 375
+  },
+  {
+    "error": "Google 登录已取消，你可以重试或使用邮箱。",
+    "googleEnabled": true,
+    "heading": "欢迎回来。",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 375
+  },
+  {
+    "error": "Google 登入已取消，你可以重試或使用郵箱。",
+    "googleEnabled": true,
+    "heading": "歡迎回來。",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 375
+  },
+  {
+    "error": "Google sign-in was cancelled. You can try again or use your email.",
+    "googleEnabled": true,
+    "heading": "Welcome back.",
+    "lang": "en",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 768
+  },
+  {
+    "error": "Log masuk Google dibatalkan. Cuba lagi atau gunakan e-mel.",
+    "googleEnabled": true,
+    "heading": "Selamat kembali.",
+    "lang": "ms",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 768
+  },
+  {
+    "error": "Google 登录已取消，你可以重试或使用邮箱。",
+    "googleEnabled": true,
+    "heading": "欢迎回来。",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 768
+  },
+  {
+    "error": "Google 登入已取消，你可以重試或使用郵箱。",
+    "googleEnabled": true,
+    "heading": "歡迎回來。",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 768
+  },
+  {
+    "error": "Google sign-in was cancelled. You can try again or use your email.",
+    "googleEnabled": true,
+    "heading": "Welcome back.",
+    "lang": "en",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "error": "Log masuk Google dibatalkan. Cuba lagi atau gunakan e-mel.",
+    "googleEnabled": true,
+    "heading": "Selamat kembali.",
+    "lang": "ms",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "error": "Google 登录已取消，你可以重试或使用邮箱。",
+    "googleEnabled": true,
+    "heading": "欢迎回来。",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 1280
+  },
+  {
+    "error": "Google 登入已取消，你可以重試或使用郵箱。",
+    "googleEnabled": true,
+    "heading": "歡迎回來。",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "returnTo": "/map?source=official&station=S08&view=streets",
+    "source": "official",
+    "width": 1280
+  }
+]

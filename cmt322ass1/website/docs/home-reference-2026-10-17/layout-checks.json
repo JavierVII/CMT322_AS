@@ -1,0 +1,458 @@
+[
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1440,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1440,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1440,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1440,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1280,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1280,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1280,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 1280,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 877,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 877,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 877,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 877,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 768,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 768,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 768,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 768,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 375,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 375,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 375,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 375,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "en",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 320,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "ms",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 320,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hans",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 320,
+    "zoneLinks": 5
+  },
+  {
+    "controlsSeparate": true,
+    "copyInsideHorizontal": true,
+    "entryPaths": [
+      "/announcements.html",
+      "/directory.html",
+      "/feedback.html",
+      "/map.html",
+      "/track.html"
+    ],
+    "followAfterPhoto": true,
+    "lang": "zh-Hant",
+    "latest": 3,
+    "outside": [],
+    "overflow": false,
+    "topics": 2,
+    "width": 320,
+    "zoneLinks": 5
+  }
+]

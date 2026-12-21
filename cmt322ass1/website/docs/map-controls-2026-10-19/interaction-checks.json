@@ -1,0 +1,356 @@
+{
+  "scenarioChecks": [
+    {
+      "actions": [
+        "feedback.html?source=demo&station=S07",
+        "directory.html?source=demo&station=S07"
+      ],
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA06"
+      ],
+      "businesses": [
+        "directory.html?source=demo&business=DB01",
+        "directory.html?source=demo&business=DB02"
+      ],
+      "station": "S07",
+      "title": "Jalan Tengah · Mayang Pasir 通行安排"
+    },
+    {
+      "actions": [
+        "feedback.html?source=demo&station=S08",
+        "directory.html?source=demo&station=S08"
+      ],
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA02"
+      ],
+      "businesses": [
+        "directory.html?source=demo&business=DB03",
+        "directory.html?source=demo&business=DB04"
+      ],
+      "station": "S08",
+      "title": "SPICE · Persiaran Mahsuri 通行安排"
+    },
+    {
+      "actions": [
+        "feedback.html?source=demo&station=S09",
+        "directory.html?source=demo&station=S09"
+      ],
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "businesses": [
+        "directory.html?source=demo&business=DB05"
+      ],
+      "station": "S09",
+      "title": "Bukit Jambul · Relau 路網連接"
+    },
+    {
+      "actions": [
+        "feedback.html?source=demo&station=S19",
+        "directory.html?source=demo&station=S19"
+      ],
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA04"
+      ],
+      "businesses": [
+        "directory.html?source=demo&business=DB06"
+      ],
+      "station": "S19",
+      "title": "Macallum · 過往通行安排"
+    },
+    {
+      "actions": [
+        "feedback.html?source=demo&station=S20",
+        "directory.html?source=demo&station=S20"
+      ],
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA05"
+      ],
+      "businesses": [
+        "directory.html?source=demo&business=DB07",
+        "directory.html?source=demo&business=DB08"
+      ],
+      "station": "S20",
+      "title": "KOMTAR · Cheong Fatt Tze 通行安排"
+    }
+  ],
+  "viewChecks": [
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "en",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "schematic"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "ms",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "schematic"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hans",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "schematic"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hant",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "schematic"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "en",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "satellite"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "ms",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "satellite"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hans",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "satellite"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hant",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "satellite"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "en",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "streets"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "ms",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "streets"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hans",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "streets"
+    },
+    {
+      "ABhidden": true,
+      "entranceHidden": true,
+      "guide": true,
+      "lang": "zh-Hant",
+      "layers": [
+        [
+          "hoarding",
+          true
+        ],
+        [
+          "detour",
+          false
+        ],
+        [
+          "pedestrian",
+          false
+        ]
+      ],
+      "overflow": false,
+      "station": "S20",
+      "view": "streets"
+    }
+  ]
+}

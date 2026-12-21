@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792739736758,
+      "tag": "0000_volatile_wallflower",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792744837618,
+      "tag": "0001_good_bug",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792856595353,
+      "tag": "0002_slow_barracuda",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1792893977995,
+      "tag": "0003_small_eternals",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1792895775835,
+      "tag": "0004_whole_talon",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1792899949051,
+      "tag": "0005_sharp_silver_samurai",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796389635410,
+      "tag": "0006_next_black_tarantula",
+      "breakpoints": true
+    }
+  ]
+}

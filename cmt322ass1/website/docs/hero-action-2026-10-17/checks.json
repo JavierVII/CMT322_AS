@@ -1,0 +1,69 @@
+[
+  {
+    "feedbackInNav": true,
+    "heroLinks": [
+      {
+        "decoration": "none",
+        "height": 48,
+        "text": "View impact map",
+        "url": "map.html"
+      }
+    ],
+    "lang": "en",
+    "overflow": false
+  },
+  {
+    "feedbackInNav": true,
+    "heroLinks": [
+      {
+        "decoration": "none",
+        "height": 48,
+        "text": "Lihat peta kesan",
+        "url": "map.html"
+      }
+    ],
+    "lang": "ms",
+    "overflow": false
+  },
+  {
+    "feedbackInNav": true,
+    "heroLinks": [
+      {
+        "decoration": "none",
+        "height": 48,
+        "text": "查看施工地圖",
+        "url": "map.html"
+      }
+    ],
+    "lang": "zh-Hant",
+    "overflow": false
+  },
+  {
+    "feedbackInNav": true,
+    "heroLinks": [
+      {
+        "decoration": "none",
+        "height": 48,
+        "text": "查看施工地图",
+        "url": "map.html"
+      }
+    ],
+    "lang": "zh-Hans",
+    "overflow": false
+  },
+  {
+    "arrow": {
+      "bottom": 501.5,
+      "height": 44,
+      "left": 136,
+      "right": 180,
+      "top": 457.5,
+      "width": 44,
+      "x": 136,
+      "y": 457.5
+    },
+    "links": 1,
+    "overflow": false,
+    "width": 375
+  }
+]

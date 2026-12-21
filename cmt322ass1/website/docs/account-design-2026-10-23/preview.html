@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>账户界面预览 · MutiaLine Hub</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body class="account-preview">
+  <div class="preview-notice"><span class="notice-dot" aria-hidden="true"></span><span data-i18n="previewNotice">界面预览 · 尚未连接认证服务 · 请勿输入真实密码</span></div>
+  <header class="account-header">
+    <a class="account-brand" href="../../index.html" aria-label="MutiaLine Hub"><img src="../../assets/brand-logo.svg" width="200" height="64" alt="MutiaLine Hub"></a>
+    <div class="header-right">
+      <div class="account-languages" role="group" aria-label="Language">
+        <button type="button" data-locale="en" lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-locale="ms" lang="ms" aria-pressed="false">BM</button>
+        <button type="button" data-locale="zh-Hans" lang="zh-Hans" aria-pressed="true">简</button>
+        <button type="button" data-locale="zh-Hant" lang="zh-Hant" aria-pressed="false">繁</button>
+      </div>
+      <a class="return-site" href="../../index.html"><span data-i18n="returnSite">返回网站</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    </div>
+  </header>
+  <main class="account-layout">
+    <section class="account-story" aria-labelledby="story-title">
+      <div class="story-photo"><img src="../../assets/images/ref-penang-panorama.jpg" width="1920" height="1280" alt="" fetchpriority="high"><div class="photo-caption"><span>George Town, Penang</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-6.1 6-12a6 6 0 0 0-12 0c0 5.9 6 12 6 12Z"/><circle cx="12" cy="9" r="2"/></svg></div></div>
+      <div class="story-copy"><h2 id="story-title"><span data-i18n="storyOne">连接城市，</span><span data-i18n="storyTwo">也连接每一个你。</span></h2><p data-i18n="storyText">把关心的地点、提交的反馈与后续回应，放在同一个地方。</p></div>
+      <div class="story-foot"><span data-i18n="storyFoot">沿着珍珠线，让社区的声音被听见。</span><span class="story-route" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    </section>
+    <div class="account-form-side">
+      <nav class="preview-steps" aria-label="Preview screens"><span data-i18n="previewScreens">预览界面</span><div><button type="button" data-go="login" aria-current="step" data-i18n="login">登录</button><button type="button" data-go="register" data-i18n="register">注册</button><button type="button" data-go="verify" data-i18n="verification">邮箱验证</button><button type="button" data-go="profile" data-i18n="profile">个人资料</button></div></nav>
+      <section class="auth-screen" id="screen-login" aria-labelledby="login-title">
+        <h1 id="login-title" tabindex="-1" data-i18n="welcome">欢迎回来。</h1>
+        <p class="screen-intro" data-i18n="loginIntro">登录后，在你的账户中查看反馈与最新回应。</p>
+        <button type="button" class="google-button" data-action="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.39-.18-2.05H12v3.88h5.38a4.6 4.6 0 0 1-2 3.02v2.51h3.23c1.89-1.74 2.99-4.3 2.99-7.36Z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.61-2.41l-3.23-2.51c-.9.6-2.04.96-3.38.96-2.6 0-4.81-1.76-5.6-4.12H3.06v2.59A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.92A6 6 0 0 1 6.09 12c0-.67.11-1.32.31-1.92V7.49H3.06A10 10 0 0 0 2 12c0 1.61.38 3.14 1.06 4.51l3.34-2.59Z"/><path fill="#EA4335" d="M12 5.96c1.47 0 2.79.5 3.82 1.49l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.94 5.49l3.34 2.59C7.19 7.72 9.4 5.96 12 5.96Z"/></svg><span data-i18n="google">使用 Google 继续</span></button>
+        <div class="auth-divider"><span data-i18n="emailAlternative">或使用邮箱</span></div>
+        <form id="login-form" novalidate autocomplete="off">
+          <label class="auth-field"><span data-i18n="email">邮箱地址</span><input type="email" name="email" inputmode="email" autocomplete="off" placeholder="you@example.com"></label>
+          <div class="field-heading"><label for="login-password" data-i18n="password">密码</label><button type="button" class="text-button" data-action="reset" data-i18n="forgot">忘记密码？</button></div>
+          <div class="password-field"><input id="login-password" type="password" name="password" autocomplete="new-password" data-placeholder="previewPassword" placeholder="预览无需填写真实密码"><button type="button" data-toggle="login-password" aria-label="显示密码"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+          <button type="submit" class="auth-primary"><span data-i18n="login">登录</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+        </form>
+        <p class="account-switch"><span data-i18n="noAccount">还没有账户？</span> <button type="button" class="text-button" data-go="register" data-i18n="createAccount">创建账户</button></p>
+      </section>
+      <section class="auth-screen" id="screen-register" aria-labelledby="register-title" hidden>
+        <h1 id="register-title" tabindex="-1" data-i18n="createTitle">从这里，加入。</h1><p class="screen-intro" data-i18n="registerIntro">创建一个账户，让反馈与后续回应始终相连。</p>
+        <button type="button" class="google-button" data-action="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.39-.18-2.05H12v3.88h5.38a4.6 4.6 0 0 1-2 3.02v2.51h3.23c1.89-1.74 2.99-4.3 2.99-7.36Z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.61-2.41l-3.23-2.51c-.9.6-2.04.96-3.38.96-2.6 0-4.81-1.76-5.6-4.12H3.06v2.59A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.92A6 6 0 0 1 6.09 12c0-.67.11-1.32.31-1.92V7.49H3.06A10 10 0 0 0 2 12c0 1.61.38 3.14 1.06 4.51l3.34-2.59Z"/><path fill="#EA4335" d="M12 5.96c1.47 0 2.79.5 3.82 1.49l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.94 5.49l3.34 2.59C7.19 7.72 9.4 5.96 12 5.96Z"/></svg><span data-i18n="google">使用 Google 继续</span></button>
+        <div class="auth-divider"><span data-i18n="emailAlternative">或使用邮箱</span></div>
+        <form id="register-form" novalidate autocomplete="off">
+          <label class="auth-field"><span data-i18n="email">邮箱地址</span><input type="email" name="email" inputmode="email" autocomplete="off" placeholder="you@example.com"></label>
+          <label class="auth-field" for="register-password"><span data-i18n="setPassword">设置密码</span></label><div class="password-field"><input id="register-password" type="password" name="password" autocomplete="new-password" data-placeholder="previewPassword" placeholder="预览无需填写真实密码"><button type="button" data-toggle="register-password" aria-label="显示密码"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+          <p class="field-help" data-i18n="passwordHelp">使用较长、独立的密码。正式密码规则由接入的认证服务统一执行。</p>
+          <label class="consent"><input type="checkbox" name="consent"><span><span data-i18n="consentText">我已阅读并同意账户使用与隐私说明。</span> <button type="button" class="text-button" data-action="privacy" data-i18n="readNotes">查看说明</button></span></label>
+          <button type="submit" class="auth-primary"><span data-i18n="createAccount">创建账户</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+        </form><p class="account-switch"><span data-i18n="haveAccount">已有账户？</span> <button type="button" class="text-button" data-go="login" data-i18n="login">登录</button></p>
+      </section>
+      <section class="auth-screen" id="screen-verify" aria-labelledby="verify-title" hidden>
+        <button type="button" class="back-step text-button" data-go="register"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m5-5-5 5 5 5"/></svg><span data-i18n="editEmail">修改邮箱</span></button>
+        <h1 id="verify-title" tabindex="-1" data-i18n="verifyTitle">确认这是你的邮箱。</h1><p class="screen-intro" data-i18n="verifyIntro">正式接入后，你将在邮箱中收到一次性验证码。</p>
+        <div class="email-recipient"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>you@example.com</span><span class="preview-value" data-i18n="sampleAddress">预览地址</span></div>
+        <form id="verify-form" novalidate autocomplete="off"><label class="auth-field code-field"><span data-i18n="code">一次性验证码</span><input type="text" name="code" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="000000" aria-describedby="code-help"></label><p class="field-help" id="code-help" data-i18n="codeHelp">支持直接粘贴完整验证码。此预览未发送邮件，也不会验证输入。</p><button type="submit" class="auth-primary"><span data-i18n="verifyContinue">验证并继续</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button></form>
+        <p class="account-switch"><span data-i18n="noCode">没有收到验证码？</span> <button type="button" class="text-button" data-action="resend" data-i18n="resend">重新发送</button></p>
+        <p class="quiet-note" data-i18n="codeNote">验证码只用于验证邮箱，不会让反馈自动进入处理状态。</p>
+      </section>
+      <section class="auth-screen" id="screen-profile" aria-labelledby="profile-title" hidden>
+        <h1 id="profile-title" tabindex="-1" data-i18n="profileTitle">让我们认识你。</h1><p class="screen-intro" data-i18n="profileIntro">选择与你有关的身份。你仍使用同一个公众界面，之后也可以修改。</p>
+        <form id="profile-form" novalidate autocomplete="off"><label class="auth-field"><span data-i18n="displayName">如何称呼你</span><input name="displayName" autocomplete="off" data-placeholder="namePlaceholder" placeholder="显示名称"></label>
+          <fieldset class="stakeholder-options"><legend><span data-i18n="relationship">你与这个项目的关系</span><small data-i18n="multiple">可多选</small></legend>
+            <label><input type="checkbox" name="stakeholder" value="resident"><span data-i18n="resident">附近居民</span></label><label><input type="checkbox" name="stakeholder" value="commuter"><span data-i18n="commuter">通勤者／访客</span></label><label><input type="checkbox" name="stakeholder" value="business"><span data-i18n="business">沿线商家／顾客</span></label><label><input type="checkbox" name="stakeholder" value="project"><span data-i18n="project">政府／项目相关人员</span></label><label><input type="checkbox" name="stakeholder" value="contractor"><span data-i18n="contractor">承包商／施工人员</span></label><label><input type="checkbox" name="stakeholder" value="other"><span data-i18n="other">其他</span></label>
+          </fieldset><p class="field-help" data-i18n="selfReported">身份由你自行选择，不代表机构认证，也不会授予管理员权限。</p><button type="submit" class="auth-primary"><span data-i18n="saveProfile">保存个人资料</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button></form>
+        <p class="quiet-note" data-i18n="profileNote">不收集身份证号码或家庭住址。此预览不会保存任何资料。</p>
+      </section>
+      <p class="preview-message" id="preview-message" role="status" aria-live="polite" hidden></p>
+      <div class="browse-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8m-8 4h5"/></svg><p data-i18n="browseNote">公告、地图和商家信息无需登录。你也可以继续匿名提交反馈。</p></div>
+    </div>
+  </main>
+  <footer class="account-footer"><span>MutiaLine Hub</span><span data-i18n="footerText">账户界面设计预览 · 图片来源见本站资料说明</span><a href="../../assets/images/SOURCES.md" data-i18n="imageSources">图片来源</a></footer>
+</body>
+</html>

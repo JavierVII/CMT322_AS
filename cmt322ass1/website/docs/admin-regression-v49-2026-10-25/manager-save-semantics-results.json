@@ -1,0 +1,3849 @@
+{
+  "startedAt": "2026-10-25T10:17:40.422Z",
+  "origin": "http://localhost:3222",
+  "environment": "Actual manager render functions and dictionaries, minimal document shim, explicit view states, local fixture GET data. No writes; no browser, CSS measurement or real authentication.",
+  "cases": [
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "announcements",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "new",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "delete-confirm",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-saved",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "deleted-uncertain",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "businesses",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "restore-confirm",
+      "statusArea": "above read-only form",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "en",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "ms",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hans",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "en",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "ms",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hans",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "clean",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "dirty",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saved",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "conflict",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "uncertain",
+      "statusArea": "inside save panel",
+      "passed": true
+    },
+    {
+      "module": "scenarios",
+      "interfaceLanguage": "zh-Hant",
+      "contentLanguage": "zh-Hant",
+      "view": "saving",
+      "statusArea": "inside save panel",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "finishedAt": "2026-10-25T10:17:40.795Z"
+}

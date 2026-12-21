@@ -1,0 +1,107 @@
+{
+  "home": [
+    {
+      "dots": 6,
+      "label": "Show slide 4: Temporary site verification 1025 · S20",
+      "lang": "en",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "id": "hero-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+        }
+      ],
+      "selected": "hero-dot-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+    },
+    {
+      "dots": 6,
+      "label": "Tunjukkan slaid 4: Pengesahan laman sementara 1025 · S20",
+      "lang": "ms",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "id": "hero-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+        }
+      ],
+      "selected": "hero-dot-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+    },
+    {
+      "dots": 6,
+      "label": "显示第4张: 临时网站验收 1025 · S20",
+      "lang": "zh-Hans",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "id": "hero-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+        }
+      ],
+      "selected": "hero-dot-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+    },
+    {
+      "dots": 6,
+      "label": "顯示第4張: 臨時網站驗收 1025 · S20",
+      "lang": "zh-Hant",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "id": "hero-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+        }
+      ],
+      "selected": "hero-dot-announcement-AN-ee4244f5-106b-4579-a9b0-f3319c38ee26"
+    }
+  ],
+  "details": [
+    {
+      "lang": "en",
+      "links": [
+        "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S20"
+      ],
+      "title": "Temporary site verification 1025 · S20"
+    },
+    {
+      "lang": "ms",
+      "links": [
+        "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S20"
+      ],
+      "title": "Pengesahan laman sementara 1025 · S20"
+    },
+    {
+      "lang": "zh-Hans",
+      "links": [
+        "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S20"
+      ],
+      "title": "临时网站验收 1025 · S20"
+    },
+    {
+      "lang": "zh-Hant",
+      "links": [
+        "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S20"
+      ],
+      "title": "臨時網站驗收 1025 · S20"
+    }
+  ],
+  "map": {
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "linkedNotice": true,
+    "notice": "AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+    "station": "S20",
+    "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  }
+}

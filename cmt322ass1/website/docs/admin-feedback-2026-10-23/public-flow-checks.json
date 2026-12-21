@@ -1,0 +1,130 @@
+{
+  "publicFeedbackLanguages": [
+    {
+      "consent": true,
+      "lang": "en",
+      "overflow": false,
+      "station": "S08",
+      "title": "QA 2026-10-23 公网反馈闭环验证",
+      "width": 375
+    },
+    {
+      "consent": true,
+      "lang": "ms",
+      "overflow": false,
+      "station": "S08",
+      "title": "QA 2026-10-23 公网反馈闭环验证",
+      "width": 375
+    },
+    {
+      "consent": true,
+      "lang": "zh-Hans",
+      "overflow": false,
+      "station": "S08",
+      "title": "QA 2026-10-23 公网反馈闭环验证",
+      "width": 375
+    },
+    {
+      "consent": true,
+      "lang": "zh-Hant",
+      "overflow": false,
+      "station": "S08",
+      "title": "QA 2026-10-23 公网反馈闭环验证",
+      "width": 375
+    }
+  ],
+  "publicAdminLanguages": [
+    {
+      "assignment": "contractor",
+      "lang": "en",
+      "overflow": false,
+      "replyPreserved": true,
+      "status": "In Progress",
+      "width": 375
+    },
+    {
+      "assignment": "contractor",
+      "lang": "ms",
+      "overflow": false,
+      "replyPreserved": true,
+      "status": "In Progress",
+      "width": 375
+    },
+    {
+      "assignment": "contractor",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "replyPreserved": true,
+      "status": "In Progress",
+      "width": 375
+    },
+    {
+      "assignment": "contractor",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "replyPreserved": true,
+      "status": "In Progress",
+      "width": 375
+    }
+  ],
+  "publicTrackLanguages": [
+    {
+      "id": "FB-20261023-A42F49BD",
+      "lang": "en",
+      "overflow": false,
+      "privateLeak": false,
+      "source": "official",
+      "status": "Resolved",
+      "width": 375
+    },
+    {
+      "id": "FB-20261023-A42F49BD",
+      "lang": "ms",
+      "overflow": false,
+      "privateLeak": false,
+      "source": "official",
+      "status": "Selesai",
+      "width": 375
+    },
+    {
+      "id": "FB-20261023-A42F49BD",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "privateLeak": false,
+      "source": "official",
+      "status": "已办结",
+      "width": 375
+    },
+    {
+      "id": "FB-20261023-A42F49BD",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "privateLeak": false,
+      "source": "official",
+      "status": "已辦結",
+      "width": 375
+    }
+  ],
+  "publicLogoutVerified": {
+    "login": true,
+    "privateRecord": false
+  },
+  "publicFinalState": {
+    "complete": 4,
+    "emailLeak": false,
+    "privateLeak": false,
+    "replyCount": 3,
+    "status": "已办结",
+    "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261023-A42F49BD",
+    "width": 375
+  },
+  "wrongKeyState": {
+    "error": "未找到与该编号和密钥匹配的可访问记录，请检查两项资料后重试。提交新反馈",
+    "record": false
+  },
+  "missingKeyState": {
+    "error": "请输入提交时保存的私密查询密钥，仅凭编号无法查看服务器记录。",
+    "record": false
+  },
+  "manualKeySuccess": true
+}

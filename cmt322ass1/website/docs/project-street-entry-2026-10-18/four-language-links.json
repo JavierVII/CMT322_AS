@@ -1,0 +1,42 @@
+[
+  {
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S03&view=streets",
+      "map.html?source=official&station=S05&view=streets",
+      "map.html?source=official&station=S13&view=streets",
+      "map.html?source=official&station=S20&view=streets",
+      "map.html?source=official&station=S31&view=streets"
+    ]
+  },
+  {
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S03&view=streets",
+      "map.html?source=official&station=S05&view=streets",
+      "map.html?source=official&station=S13&view=streets",
+      "map.html?source=official&station=S20&view=streets",
+      "map.html?source=official&station=S31&view=streets"
+    ]
+  },
+  {
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S03&view=streets",
+      "map.html?source=official&station=S05&view=streets",
+      "map.html?source=official&station=S13&view=streets",
+      "map.html?source=official&station=S20&view=streets",
+      "map.html?source=official&station=S31&view=streets"
+    ]
+  },
+  {
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S03&view=streets",
+      "map.html?source=official&station=S05&view=streets",
+      "map.html?source=official&station=S13&view=streets",
+      "map.html?source=official&station=S20&view=streets",
+      "map.html?source=official&station=S31&view=streets"
+    ]
+  }
+]

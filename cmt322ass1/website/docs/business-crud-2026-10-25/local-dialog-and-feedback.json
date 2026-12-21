@@ -1,0 +1,58 @@
+{
+  "dialog": [
+    {
+      "lang": "en",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-f3f6aefc-638a-410d-9d9e-6b49b347ca27",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "Directory connection check"
+    },
+    {
+      "lang": "ms",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-f3f6aefc-638a-410d-9d9e-6b49b347ca27",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "Semakan sambungan direktori"
+    },
+    {
+      "lang": "zh-Hans",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-f3f6aefc-638a-410d-9d9e-6b49b347ca27",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "商家目录联动检查"
+    },
+    {
+      "lang": "zh-Hant",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-f3f6aefc-638a-410d-9d9e-6b49b347ca27",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "商家目錄聯動檢查"
+    }
+  ],
+  "feedback": [
+    {
+      "lang": "en",
+      "location": "S19",
+      "url": "http://localhost:3222/feedback.html?source=demo&station=S19"
+    },
+    {
+      "lang": "ms",
+      "location": "S19",
+      "url": "http://localhost:3222/feedback.html?source=demo&station=S19"
+    },
+    {
+      "lang": "zh-Hans",
+      "location": "S19",
+      "url": "http://localhost:3222/feedback.html?source=demo&station=S19"
+    },
+    {
+      "lang": "zh-Hant",
+      "location": "S19",
+      "url": "http://localhost:3222/feedback.html?source=demo&station=S19"
+    }
+  ]
+}

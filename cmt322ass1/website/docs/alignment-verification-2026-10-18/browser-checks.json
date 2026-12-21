@@ -1,0 +1,134 @@
+{
+  "localFourLanguage": [
+    {
+      "language": "en",
+      "legend": "Official EIA reference alignment (not the final engineering line)\nIndicative links between earlier station positions\nReference station position\nSelected station",
+      "overflow": false,
+      "pending": true,
+      "selected": "S17",
+      "view": "true"
+    },
+    {
+      "language": "ms",
+      "legend": "Jajaran rujukan EIA rasmi (bukan jajaran kejuruteraan akhir)\nSambungan indikatif antara kedudukan stesen terdahulu\nKedudukan stesen rujukan\nStesen dipilih",
+      "overflow": false,
+      "pending": true,
+      "selected": "S17",
+      "view": "true"
+    },
+    {
+      "language": "zh-Hans",
+      "legend": "官方 EIA 图件参考走向（非最终工程线）\n早期站位示意连线\n参考站位\n所选车站",
+      "overflow": false,
+      "pending": true,
+      "selected": "S17",
+      "view": "true"
+    },
+    {
+      "language": "zh-Hant",
+      "legend": "官方 EIA 圖件參考走向（非最終工程線）\n早期站位示意連線\n參考站位\n所選車站",
+      "overflow": false,
+      "pending": true,
+      "selected": "S17",
+      "view": "true"
+    }
+  ],
+  "publicResponsive": [
+    {
+      "language": "en",
+      "legend": "Official EIA reference alignment (not the final engineering line)\nIndicative links between earlier station positions\nReference station position\nSelected station",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 375
+    },
+    {
+      "language": "ms",
+      "legend": "Jajaran rujukan EIA rasmi (bukan jajaran kejuruteraan akhir)\nSambungan indikatif antara kedudukan stesen terdahulu\nKedudukan stesen rujukan\nStesen dipilih",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 375
+    },
+    {
+      "language": "zh-Hans",
+      "legend": "官方 EIA 图件参考走向（非最终工程线）\n早期站位示意连线\n参考站位\n所选车站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 375
+    },
+    {
+      "language": "zh-Hant",
+      "legend": "官方 EIA 圖件參考走向（非最終工程線）\n早期站位示意連線\n參考站位\n所選車站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 375
+    },
+    {
+      "language": "en",
+      "legend": "Official EIA reference alignment (not the final engineering line)\nIndicative links between earlier station positions\nReference station position\nSelected station",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 768
+    },
+    {
+      "language": "ms",
+      "legend": "Jajaran rujukan EIA rasmi (bukan jajaran kejuruteraan akhir)\nSambungan indikatif antara kedudukan stesen terdahulu\nKedudukan stesen rujukan\nStesen dipilih",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 768
+    },
+    {
+      "language": "zh-Hans",
+      "legend": "官方 EIA 图件参考走向（非最终工程线）\n早期站位示意连线\n参考站位\n所选车站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 768
+    },
+    {
+      "language": "zh-Hant",
+      "legend": "官方 EIA 圖件參考走向（非最終工程線）\n早期站位示意連線\n參考站位\n所選車站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 768
+    },
+    {
+      "language": "en",
+      "legend": "Official EIA reference alignment (not the final engineering line)\nIndicative links between earlier station positions\nReference station position\nSelected station",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 1280
+    },
+    {
+      "language": "ms",
+      "legend": "Jajaran rujukan EIA rasmi (bukan jajaran kejuruteraan akhir)\nSambungan indikatif antara kedudukan stesen terdahulu\nKedudukan stesen rujukan\nStesen dipilih",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 1280
+    },
+    {
+      "language": "zh-Hans",
+      "legend": "官方 EIA 图件参考走向（非最终工程线）\n早期站位示意连线\n参考站位\n所选车站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 1280
+    },
+    {
+      "language": "zh-Hant",
+      "legend": "官方 EIA 圖件參考走向（非最終工程線）\n早期站位示意連線\n參考站位\n所選車站",
+      "overflow": false,
+      "sourceDate": true,
+      "station": "S19",
+      "width": 1280
+    }
+  ]
+}

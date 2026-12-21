@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "file": "auth.js",
+      "status": 200,
+      "sha256Matches": true
+    },
+    {
+      "file": "account.js",
+      "status": 200,
+      "sha256Matches": true
+    }
+  ],
+  "prdCopiesMatch": true
+}

@@ -1,0 +1,14 @@
+{
+  "records": 261,
+  "layoutStates": 56,
+  "detailChecks": 116,
+  "detailFailures": [],
+  "sourceLinkFailures": [],
+  "newFeedbackReloads": 8,
+  "newFeedbackFailures": [],
+  "overflowFailures": [],
+  "layoutFailures": [],
+  "demoRecord": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006",
+  "officialRecord": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-CF1B7D75",
+  "sourceLinkScope": "Same-origin application navigation only; external evidence links are excluded."
+}

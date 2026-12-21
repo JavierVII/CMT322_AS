@@ -1,0 +1,331 @@
+{
+  "defaultView2d": "true",
+  "layouts": [
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "en",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 1280
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "ms",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 1280
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hans",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 1280
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hant",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 1280
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "en",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 768
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "ms",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 768
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hans",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 768
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hant",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 768
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "en",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 375
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "ms",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 375
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hans",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 375
+    },
+    {
+      "buildings": 20,
+      "geometryInside": true,
+      "locale": "zh-Hant",
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "roofSigns": 8,
+      "shops": 8,
+      "targets": true,
+      "width": 375
+    }
+  ],
+  "cameraLimits": [
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(28deg) rotateZ(-20deg) scale(0.31925)",
+      "width": 375
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(40deg) rotateZ(-20deg) scale(0.319644)",
+      "width": 375
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(28deg) rotateZ(20deg) scale(0.31925)",
+      "width": 375
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(40deg) rotateZ(20deg) scale(0.319644)",
+      "width": 375
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(28deg) rotateZ(-38deg) scale(0.610289)",
+      "width": 1280
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(64deg) rotateZ(-38deg) scale(0.970975)",
+      "width": 1280
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(28deg) rotateZ(38deg) scale(0.610289)",
+      "width": 1280
+    },
+    {
+      "geometryInside": true,
+      "markersInside": true,
+      "overflow": false,
+      "overlaps": false,
+      "transform": "translate(-50%, -50%) rotateX(64deg) rotateZ(38deg) scale(0.970975)",
+      "width": 1280
+    }
+  ],
+  "flows": [
+    {
+      "shopText": "B01Kopi Corner餐飲 · 施工期間繼續經營查看通行說明B02Paper & Pages零售 · 施工期間繼續經營查看通行說明",
+      "shops": [
+        "B01",
+        "B02"
+      ],
+      "status": "施工中",
+      "zone": "Z01"
+    },
+    {
+      "accessFocus": "access-B01",
+      "view3d": "true"
+    },
+    {
+      "accessFocus": "access-B02",
+      "view3d": "true"
+    },
+    {
+      "shopText": "B03Pasar Pantry餐飲 · 施工期間繼續經營查看通行說明B04Daily Goods零售 · 施工期間繼續經營查看通行說明",
+      "shops": [
+        "B03",
+        "B04"
+      ],
+      "status": "施工中",
+      "zone": "Z02"
+    },
+    {
+      "accessFocus": "access-B03",
+      "view3d": "true"
+    },
+    {
+      "accessFocus": "access-B04",
+      "view3d": "true"
+    },
+    {
+      "shopText": "B05Kampung Repair Studio服務 · 暫時停業查看通行說明",
+      "shops": [
+        "B05"
+      ],
+      "status": "計劃中",
+      "zone": "Z03"
+    },
+    {
+      "accessFocus": "access-B05",
+      "view3d": "true"
+    },
+    {
+      "shopText": "B06Bay Snacks餐飲 · 施工期間繼續經營查看通行說明B07Seaside Cycle Care服務 · 施工期間繼續經營查看通行說明",
+      "shops": [
+        "B06",
+        "B07"
+      ],
+      "status": "已完成",
+      "zone": "Z04"
+    },
+    {
+      "accessFocus": "access-B06",
+      "view3d": "true"
+    },
+    {
+      "accessFocus": "access-B07",
+      "view3d": "true"
+    },
+    {
+      "shopText": "B08Community Copy House服務 · 施工期間繼續經營查看通行說明",
+      "shops": [
+        "B08"
+      ],
+      "status": "施工中",
+      "zone": "Z05"
+    },
+    {
+      "accessFocus": "access-B08",
+      "view3d": "true"
+    },
+    {
+      "keyboardZone": "marker-three-Z01",
+      "selected": "Z01"
+    },
+    {
+      "layerHidden": true,
+      "selected": "Z01 · 濱海廣場邊區",
+      "view2d": "true",
+      "walk": false
+    },
+    {
+      "locale": "en",
+      "camera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.983734);",
+      "selected": "Z01",
+      "view3d": "true",
+      "walk": false
+    },
+    {
+      "locale": "ms",
+      "camera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.983734);",
+      "selected": "Z01",
+      "view3d": "true",
+      "walk": false
+    },
+    {
+      "locale": "zh-Hans",
+      "camera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.983734);",
+      "selected": "Z01",
+      "view3d": "true",
+      "walk": false
+    },
+    {
+      "locale": "zh-Hant",
+      "camera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.983734);",
+      "selected": "Z01",
+      "view3d": "true",
+      "walk": false
+    }
+  ],
+  "retainedCamera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.983734);"
+}

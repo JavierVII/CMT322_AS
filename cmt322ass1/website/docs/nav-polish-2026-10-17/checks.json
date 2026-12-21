@@ -1,0 +1,206 @@
+{
+  "desktop": [
+    {
+      "lang": "en",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1440,
+      "within": true
+    },
+    {
+      "lang": "ms",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1440,
+      "within": true
+    },
+    {
+      "lang": "zh-Hans",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1440,
+      "within": true
+    },
+    {
+      "lang": "zh-Hant",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1440,
+      "within": true
+    },
+    {
+      "lang": "en",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1280,
+      "within": true
+    },
+    {
+      "lang": "ms",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1280,
+      "within": true
+    },
+    {
+      "lang": "zh-Hans",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1280,
+      "within": true
+    },
+    {
+      "lang": "zh-Hant",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1280,
+      "within": true
+    },
+    {
+      "lang": "en",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1201,
+      "within": true
+    },
+    {
+      "lang": "ms",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1201,
+      "within": true
+    },
+    {
+      "lang": "zh-Hans",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1201,
+      "within": true
+    },
+    {
+      "lang": "zh-Hant",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1201,
+      "within": true
+    },
+    {
+      "lang": "en",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1025,
+      "within": true
+    },
+    {
+      "lang": "ms",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1025,
+      "within": true
+    },
+    {
+      "lang": "zh-Hans",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1025,
+      "within": true
+    },
+    {
+      "lang": "zh-Hant",
+      "navHeight": 76,
+      "overflow": false,
+      "selectHeight": 44,
+      "spaced": true,
+      "width": 1025,
+      "within": true
+    }
+  ],
+  "mobile": [
+    {
+      "brandColor": "rgb(0, 113, 161)",
+      "lang": "ms",
+      "links": 6,
+      "menuBackground": "rgb(255, 255, 255)",
+      "open": true,
+      "options": 4,
+      "overflow": false,
+      "width": 1024,
+      "closed": {
+        "button": 44,
+        "focus": "menu-toggle",
+        "height": 68,
+        "open": false
+      }
+    },
+    {
+      "brandColor": "rgb(0, 113, 161)",
+      "lang": "ms",
+      "links": 6,
+      "menuBackground": "rgb(255, 255, 255)",
+      "open": true,
+      "options": 4,
+      "overflow": false,
+      "width": 375,
+      "closed": {
+        "button": 44,
+        "focus": "menu-toggle",
+        "height": 68,
+        "open": false
+      }
+    },
+    {
+      "brandColor": "rgb(0, 113, 161)",
+      "lang": "ms",
+      "links": 6,
+      "menuBackground": "rgb(255, 255, 255)",
+      "open": true,
+      "options": 4,
+      "overflow": false,
+      "width": 320,
+      "closed": {
+        "button": 44,
+        "focus": "menu-toggle",
+        "height": 68,
+        "open": false
+      }
+    }
+  ],
+  "sticky": {
+    "before": 140,
+    "height": 76,
+    "lang": "ms",
+    "mainTop": 140,
+    "position": "fixed",
+    "top": 20
+  }
+}

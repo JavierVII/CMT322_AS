@@ -1,0 +1,14 @@
+{
+  "motionFirst": {
+    "paused": "true",
+    "phase": "1px",
+    "state": "paused"
+  },
+  "motionSecond": {
+    "detour": false,
+    "paused": "true",
+    "phase": "1px",
+    "selected": "Z04 · Laluan Tepi Air",
+    "state": "paused"
+  }
+}

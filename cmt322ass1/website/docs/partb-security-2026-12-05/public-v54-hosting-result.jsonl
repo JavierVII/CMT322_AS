@@ -1,0 +1,18 @@
+{"checkedAt":"2026-12-05T07:36:11.644Z","phase":"network-retry","path":"/","attempt":1}
+{"checkedAt":"2026-12-05T07:36:13.775Z","phase":"page","path":"/","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:13.821Z","phase":"page","path":"/announcements","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:13.859Z","phase":"page","path":"/map","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:13.895Z","phase":"page","path":"/directory","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:13.945Z","phase":"page","path":"/feedback","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:13.981Z","phase":"page","path":"/track","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:14.012Z","phase":"page","path":"/login","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:14.044Z","phase":"page","path":"/account","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:14.081Z","phase":"page","path":"/admin","status":200,"html":true,"nosniff":"nosniff","referrerPolicy":"no-referrer","cacheControl":"no-store","hsts":null}
+{"checkedAt":"2026-12-05T07:36:14.109Z","phase":"http-to-https","status":302,"https":true}
+{"checkedAt":"2026-12-05T07:36:14.141Z","phase":"asset","file":"account-nav.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.192Z","phase":"asset","file":"account.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.226Z","phase":"asset","file":"admin.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.259Z","phase":"asset","file":"auth-api.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.290Z","phase":"asset","file":"session-activity.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.322Z","phase":"asset","file":"session-monitor.js","sourceMatches":true}
+{"checkedAt":"2026-12-05T07:36:14.323Z","phase":"passed","checks":16,"limitations":["HTTP/content checks only; no browser layout or user interaction tested.","TLS validated by normal fetch; no long-term uptime guarantee."]}

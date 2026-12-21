@@ -1,0 +1,329 @@
+{
+  "forwardFocus": "dialog-locale",
+  "backFocus": true,
+  "closeFocus": "announcement-open-DA01",
+  "sticky": {
+    "dialogTop": 12,
+    "scrollTop": 1151,
+    "toolbarTop": 12
+  },
+  "filters": {
+    "category": "roadClosure",
+    "focus": "announcement-open-DA01",
+    "ids": [
+      "DA01"
+    ],
+    "station": "S07"
+  },
+  "demoMap": {
+    "locale": "ms",
+    "scenario": "Jalan Tengah · akses Mayang Pasir",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  "demoFeedback": {
+    "description": "",
+    "locale": "ms",
+    "station": "S07",
+    "title": "",
+    "url": "http://localhost:3220/feedback.html?source=demo&station=S07"
+  },
+  "planning": [
+    {
+      "dates": [
+        "Not specified in the source",
+        "Not specified in the source",
+        "Not specified in the source"
+      ],
+      "evidence": "Planning assessment. This is not a notice of an active closure.",
+      "groups": [
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "View associated station: S19 · Macallum"
+            },
+            {
+              "href": "feedback.html?source=official&station=S19",
+              "label": "Share your feedback · S19 · Macallum"
+            }
+          ],
+          "station": "S19 · Macallum"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "View associated station: S30 · Jalan Bagan Luar"
+            },
+            {
+              "href": "feedback.html?source=official&station=S30",
+              "label": "Share your feedback · S30 · Jalan Bagan Luar"
+            }
+          ],
+          "station": "S30 · Jalan Bagan Luar"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "View associated station: S31 · Penang Sentral"
+            },
+            {
+              "href": "feedback.html?source=official&station=S31",
+              "label": "Share your feedback · S31 · Penang Sentral"
+            }
+          ],
+          "station": "S31 · Penang Sentral"
+        }
+      ],
+      "locale": "en",
+      "overflow": false,
+      "sourcesOpen": true,
+      "title": "Segment 2: potential construction access impacts"
+    },
+    {
+      "dates": [
+        "Tidak dinyatakan dalam sumber",
+        "Tidak dinyatakan dalam sumber",
+        "Tidak dinyatakan dalam sumber"
+      ],
+      "evidence": "Penilaian perancangan. Ini bukan notis penutupan yang sedang berlaku.",
+      "groups": [
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "Lihat stesen berkaitan: S19 · Macallum"
+            },
+            {
+              "href": "feedback.html?source=official&station=S19",
+              "label": "Kongsi maklum balas · S19 · Macallum"
+            }
+          ],
+          "station": "S19 · Macallum"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "Lihat stesen berkaitan: S30 · Jalan Bagan Luar"
+            },
+            {
+              "href": "feedback.html?source=official&station=S30",
+              "label": "Kongsi maklum balas · S30 · Jalan Bagan Luar"
+            }
+          ],
+          "station": "S30 · Jalan Bagan Luar"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "Lihat stesen berkaitan: S31 · Penang Sentral"
+            },
+            {
+              "href": "feedback.html?source=official&station=S31",
+              "label": "Kongsi maklum balas · S31 · Penang Sentral"
+            }
+          ],
+          "station": "S31 · Penang Sentral"
+        }
+      ],
+      "locale": "ms",
+      "overflow": false,
+      "sourcesOpen": true,
+      "title": "Segmen 2: potensi kesan akses semasa pembinaan"
+    },
+    {
+      "dates": [
+        "原文未注明",
+        "原文未注明",
+        "原文未注明"
+      ],
+      "evidence": "规划评估，不是正在实施的封道通知。",
+      "groups": [
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看关联车站: S19 · Macallum"
+            },
+            {
+              "href": "feedback.html?source=official&station=S19",
+              "label": "提交您的反馈 · S19 · Macallum"
+            }
+          ],
+          "station": "S19 · Macallum"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看关联车站: S30 · Jalan Bagan Luar"
+            },
+            {
+              "href": "feedback.html?source=official&station=S30",
+              "label": "提交您的反馈 · S30 · Jalan Bagan Luar"
+            }
+          ],
+          "station": "S30 · Jalan Bagan Luar"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看关联车站: S31 · Penang Sentral"
+            },
+            {
+              "href": "feedback.html?source=official&station=S31",
+              "label": "提交您的反馈 · S31 · Penang Sentral"
+            }
+          ],
+          "station": "S31 · Penang Sentral"
+        }
+      ],
+      "locale": "zh-Hans",
+      "overflow": false,
+      "sourcesOpen": true,
+      "title": "第二段：施工期潜在通行影响"
+    },
+    {
+      "dates": [
+        "原文未註明",
+        "原文未註明",
+        "原文未註明"
+      ],
+      "evidence": "規劃評估，不是正在實施的封道通知。",
+      "groups": [
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看關聯車站: S19 · Macallum"
+            },
+            {
+              "href": "feedback.html?source=official&station=S19",
+              "label": "提交您的回饋 · S19 · Macallum"
+            }
+          ],
+          "station": "S19 · Macallum"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看關聯車站: S30 · Jalan Bagan Luar"
+            },
+            {
+              "href": "feedback.html?source=official&station=S30",
+              "label": "提交您的回饋 · S30 · Jalan Bagan Luar"
+            }
+          ],
+          "station": "S30 · Jalan Bagan Luar"
+        },
+        {
+          "links": [
+            {
+              "href": "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+              "label": "查看關聯車站: S31 · Penang Sentral"
+            },
+            {
+              "href": "feedback.html?source=official&station=S31",
+              "label": "提交您的回饋 · S31 · Penang Sentral"
+            }
+          ],
+          "station": "S31 · Penang Sentral"
+        }
+      ],
+      "locale": "zh-Hant",
+      "overflow": false,
+      "sourcesOpen": true,
+      "title": "第二段：施工期潛在通行影響"
+    }
+  ],
+  "planningMap": {
+    "locale": "zh-Hant",
+    "station": "S30",
+    "url": "http://localhost:3220/map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS&view=streets&hoarding=1&detour=1&pedestrian=1#construction-content"
+  },
+  "planningFeedback": [
+    {
+      "description": "",
+      "station": "S19",
+      "title": "",
+      "url": "http://localhost:3220/feedback.html?source=official&station=S19"
+    },
+    {
+      "description": "",
+      "station": "S30",
+      "title": "",
+      "url": "http://localhost:3220/feedback.html?source=official&station=S30"
+    },
+    {
+      "description": "",
+      "station": "S31",
+      "title": "",
+      "url": "http://localhost:3220/feedback.html?source=official&station=S31"
+    }
+  ],
+  "unassignedLinks": [
+    {
+      "href": "map.html?source=official&impacts=1&notice=TA01571#construction-content",
+      "text": "查看施工資訊"
+    },
+    {
+      "href": "feedback.html?source=official",
+      "text": "提交您的回饋"
+    }
+  ],
+  "unassignedMap": {
+    "constructionText": "\n      沿線施工與通行資訊在同一張地圖中查閱已發布的施工和通行資料。關聯車站不代表該站已封閉或正在施工。7 來源記錄\n      全部類型道路通告工程與規劃行人通行\n      篩選資料全線地點所選車站 · S19\n      時段按來源原文保留，不據此推定目前仍在施工或道路已經恢復開放。\n      這些記錄尚無經核實的圍擋、繞行或行人通道坐標，因此以文字展示，不繪製推測路線。\n      \n        已發布通告 · 目前安排未核實 · 道路通告JPJ Batu Uban 至 Sunny Point：車道改道Jalan Sultan Azlan Shah · JPJ Batu Uban – Sunny Point2026-04-25 – 2026-11-30 · 全天\n        原通告安排雙向改道，以進行樁基及永久結構工程。來源所列時段2026-04-25 – 2026-11-30 · 全天\n        車輛通行原方案涉及 JPJ Batu Uban 與 Sunny Point 間雙向路段。請查閱原交通圖；今日安排尚未核實。行人通行已核查來源未確認。商家出入已核查來源未確認。\n        已知道路或地點 · 未定位到車站\n        MRT Corp · TA01571 · PDF\n        查看公告詳情\n      \n        歷史通告 · 原定時窗已過 · 道路通告Jalan Tun Dr Awang：夜間管線工程Jalan Tun Dr Awang · Persiaran Bukit Jambul2026-01-28 – 2026-03-11 · 22:00–05:00\n        歷史通告記錄為管線探查及遷移而安排的間歇性封道。來源所列時段2026-01-28 – 2026-03-11 · 22:00–05:00\n        車輛通行原文涉及 SJK(C) Min Sin 旁通往 Persiaran Bukit Jambul 的車道；其他車道在原時窗內計劃保持通行。行人通行已核查來源未確認。商家出入已核查來源未確認。\n        已知道路或地點 · 未定位到車站\n        MRT Corp · TA01469 · PDF\n        查看公告詳情\n      \n        歷史通告 · 原定時窗已過 · 道路通告Sunny Point 至 USM：夜間樹木工程Jalan Sultan Azlan Shah · Sunny Point – USM2025-12-03 – 2026-01-31 · 22:00–05:00\n        歷史通告安排局部夜間封道，以進行樹木移除。來源所列時段2025-12-03 – 2026-01-31 · 22:00–05:00\n        車輛通行原方案涉及 Sunny Point、USM 及 Batu Uban 軍營旁最左車道，中間及右側車道計劃保持開放。行人通行已核查來源未確認。商家出入已核查來源未確認。\n        已知道路或地點 · 未定位到車站\n        MRT Corp · TA01403 · PDF\n        查看公告詳情\n      \n        歷史通告 · 原定時窗已過 · 道路通告Gelugor：短期夜間車道封閉Jalan Sultan Azlan Shah · Gelugor2025-12-02 – 2025-12-05 · 22:00–05:00\n        歷史樹木工程通告涉及 Jalan Ismail Nagore 與 Kuarters Lot 3390 之間的道路。來源所列時段2025-12-02 – 2025-12-05 · 22:00–05:00\n        車輛通",
+    "url": "http://localhost:3220/map.html?source=official&impacts=1&notice=TA01571&view=streets&station=S19&hoarding=1&detour=1&pedestrian=1#construction-content"
+  },
+  "unassignedFeedback": {
+    "description": "",
+    "station": "",
+    "title": "",
+    "url": "http://localhost:3220/feedback.html?source=official"
+  },
+  "statusFixtures": [
+    {
+      "access": "車輛通行路線參考：封閉路段為Persiaran Mahsuri；橙色繞行路線經Persiaran Mahsuri → 未命名服務道路 → Jalan Mahsuri → 未命名道路連接段。行人通行青色路線沿未命名服務道路 → 已映射人行路徑 → Jalan Mahsuri → 未命名道路連接段。路線結合已映射步道與道路走廊，未確認各段均有獨立人行道。商家出入商家接入點連接青色步行路線。選擇商家標記可查看營業時間與出入安排。",
+      "dates": [
+        "2026年11月9日",
+        "2026年11月30日",
+        "08:00–18:00"
+      ],
+      "overflow": false,
+      "status": "狀態: 計劃中",
+      "title": "Persiaran Mahsuri 繞行計劃",
+      "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA02"
+    },
+    {
+      "access": "車輛通行過往路線：封閉路段為未命名服務道路；橙色繞行路線經Lintang Macallum 1 → 未命名服務道路。行人通行青色路線沿Lintang Macallum 1 → 未命名服務道路。全程沿道路走廊，不表示有獨立人行道。商家出入商家接入點連接青色步行路線。選擇商家標記可查看營業時間與出入安排。",
+      "dates": [
+        "2026年10月1日",
+        "2026年10月18日",
+        "08:00–18:00"
+      ],
+      "overflow": false,
+      "status": "狀態: 已完成",
+      "title": "Lintang Macallum 1 過往通行安排",
+      "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA04"
+    },
+    {
+      "access": "車輛通行原文涉及 SJK(C) Min Sin 旁通往 Persiaran Bukit Jambul 的車道；其他車道在原時窗內計劃保持通行。行人通行此紀錄暫無經核實的通行安排。「未知」不代表不受影響，請查閱原文或聯絡 MRT Careline。商家出入此紀錄暫無經核實的通行安排。「未知」不代表不受影響，請查閱原文或聯絡 MRT Careline。",
+      "dates": [
+        "2026年1月28日",
+        "2026年3月11日",
+        "22:00–05:00"
+      ],
+      "overflow": false,
+      "status": "原通告時窗已過，不代表已確認道路恢復開放。",
+      "title": "Jalan Tun Dr Awang：夜間管線工程",
+      "url": "http://localhost:3220/announcements.html?source=official&announcement=TA01469"
+    }
+  ],
+  "errors": []
+}

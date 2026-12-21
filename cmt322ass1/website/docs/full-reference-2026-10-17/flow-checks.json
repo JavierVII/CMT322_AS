@@ -1,0 +1,142 @@
+[
+  {
+    "check": "feedback-language-state",
+    "category": "suggestion",
+    "consent": true,
+    "description": "This is a local course demo test of the redesigned feedback flow. 请保留这段原文，不进行自动翻译。",
+    "localOpen": true,
+    "title": "UI verification · 保留原文",
+    "zone": "Z03"
+  },
+  {
+    "check": "local-submit",
+    "result": {
+      "completed": 1,
+      "id": "FB-20261017-AAB7456A",
+      "status": "已提交",
+      "title": "UI verification · 保留原文"
+    }
+  },
+  {
+    "check": "reload-local-record",
+    "result": {
+      "completed": 1,
+      "title": "UI verification · 保留原文"
+    }
+  },
+  {
+    "check": "sample-0",
+    "result": {
+      "completed": 1,
+      "id": "FB-20261012-A1B2C3D4",
+      "status": "已提交"
+    }
+  },
+  {
+    "check": "sample-1",
+    "result": {
+      "completed": 2,
+      "id": "FB-20261012-B2C3D4E5",
+      "status": "審核中"
+    }
+  },
+  {
+    "check": "sample-2",
+    "result": {
+      "completed": 3,
+      "id": "FB-20261012-C3D4E5F6",
+      "status": "處理中"
+    }
+  },
+  {
+    "check": "sample-3",
+    "result": {
+      "completed": 4,
+      "id": "FB-20261012-D4E5F6A7",
+      "status": "已辦結"
+    }
+  },
+  {
+    "check": "track-language-state",
+    "result": {
+      "completed": 4,
+      "id": "FB-20261012-D4E5F6A7",
+      "status": "Selesai"
+    }
+  },
+  {
+    "check": "3d-language-state",
+    "result": {
+      "camera": "translate(-50%, -50%) rotateX(48deg) rotateZ(-22deg) scale(0.924074)",
+      "hoarding": false,
+      "paused": true,
+      "view": "true",
+      "zone": "Z03 · Kampung Baru 连接区"
+    }
+  },
+  {
+    "check": "3d-back-to-2d",
+    "result": {
+      "hoarding": false,
+      "layerHidden": true,
+      "view": "true",
+      "zone": "Z03 · Kampung Baru 连接区"
+    }
+  },
+  {
+    "check": "3d-keyboard",
+    "camera": "transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-6deg) scale(0.796296);"
+  },
+  {
+    "check": "3d-pointer-drag",
+    "camera": "transform: translate(-50%, -50%) rotateX(45deg) rotateZ(6deg) scale(0.796296);"
+  },
+  {
+    "check": "notice-filter-and-dialog-language",
+    "result": {
+      "category": "roadClosure",
+      "count": 2,
+      "dialogOpen": true,
+      "lang": "zh-Hans",
+      "title": "Market Street：请由南侧驶入"
+    }
+  },
+  {
+    "check": "notice-focus-restored",
+    "focus": "announcement-open-ANN01"
+  },
+  {
+    "check": "directory-filter-expanded-language",
+    "result": {
+      "category": "retail",
+      "count": 2,
+      "open": true
+    }
+  },
+  {
+    "check": "business-map-link",
+    "href": "map.html?zone=Z01"
+  },
+  {
+    "check": "business-focus-restored",
+    "focus": "business-open-B02"
+  },
+  {
+    "check": "directory-expansion-after-filter",
+    "open": ""
+  },
+  {
+    "check": "carousel-manual-selection",
+    "result": {
+      "pause": "true",
+      "slide": "0"
+    }
+  },
+  {
+    "check": "carousel-language-state",
+    "result": {
+      "pause": "true",
+      "slide": "0"
+    }
+  }
+]

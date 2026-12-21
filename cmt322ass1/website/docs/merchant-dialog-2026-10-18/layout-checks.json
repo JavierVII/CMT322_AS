@@ -1,0 +1,302 @@
+[
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Shop access point · View on map"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Report an access issue here"
+      }
+    ],
+    "facts": [
+      "Daily 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "392px 392px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Titik akses kedai · Lihat pada peta"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Laporkan masalah akses di sini"
+      }
+    ],
+    "facts": [
+      "Setiap hari 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "387px 387px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入点 · 在地图查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反馈此处出入问题"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "392px 392px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入點 · 在地圖查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反映此處出入問題"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "392px 392px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Shop access point · View on map"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Report an access issue here"
+      }
+    ],
+    "facts": [
+      "Daily 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "304.5px 304.5px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Titik akses kedai · Lihat pada peta"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Laporkan masalah akses di sini"
+      }
+    ],
+    "facts": [
+      "Setiap hari 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "304.5px 304.5px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入点 · 在地图查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反馈此处出入问题"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "309.5px 309.5px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入點 · 在地圖查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反映此處出入問題"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "309.5px 309.5px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 74,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Shop access point · View on map"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Report an access issue here"
+      }
+    ],
+    "facts": [
+      "Daily 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "272px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 74,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "Titik akses kedai · Lihat pada peta"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "Laporkan masalah akses di sini"
+      }
+    ],
+    "facts": [
+      "Setiap hari 09:00–18:00.",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "272px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入点 · 在地图查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反馈此处出入问题"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "272px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "label": "商家接入點 · 在地圖查看"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "label": "反映此處出入問題"
+      }
+    ],
+    "facts": [
+      "每日 09:00–18:00。",
+      "S07 · Jalan Tengah"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "routeColumns": "272px",
+    "title": "Canopy Coffee",
+    "toolbarSticky": "sticky",
+    "width": 375
+  }
+]

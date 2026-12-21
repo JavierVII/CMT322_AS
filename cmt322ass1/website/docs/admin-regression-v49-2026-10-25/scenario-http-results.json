@@ -1,0 +1,130 @@
+{
+  "startedAt": "2026-10-25T10:14:53.310Z",
+  "origin": "http://localhost:3222",
+  "environment": "Real HTTP and handler; in-memory SQLite; fixture injects a simulated administrator. No public writes.",
+  "scenarios": [
+    {
+      "id": "DEMO-S07",
+      "startVersion": 4,
+      "passed": true,
+      "restored": true,
+      "rejected": [
+        {
+          "case": "invalid calendar date",
+          "status": 400,
+          "error": "validation",
+          "field": "impactEndAt"
+        },
+        {
+          "case": "client geometry injection",
+          "status": 400,
+          "error": "validation",
+          "field": "fields"
+        }
+      ],
+      "changedFieldCount": 22,
+      "geometrySha256": "41628660a9a296e54adf193c1fc5e29c7a07765bf05ea666788c8f31139a1b6d",
+      "roadNetworkSha256": "e0f09e53116a905d263dd006b8b21f5e41c4701a47c320fc3782c6a8af26772c",
+      "finalVersion": 6
+    },
+    {
+      "id": "DEMO-S08",
+      "startVersion": 0,
+      "passed": true,
+      "restored": true,
+      "rejected": [
+        {
+          "case": "invalid calendar date",
+          "status": 400,
+          "error": "validation",
+          "field": "impactEndAt"
+        },
+        {
+          "case": "client geometry injection",
+          "status": 400,
+          "error": "validation",
+          "field": "fields"
+        }
+      ],
+      "changedFieldCount": 22,
+      "geometrySha256": "48493ffa9ffa8badf101a3da68747cc66376fbc1dd454a9e57901d52c730fbb2",
+      "roadNetworkSha256": "d12d75be60a9663e6578c68da6a20a55f922b9e34750fe99dfcf88ca0af6f421",
+      "finalVersion": 2
+    },
+    {
+      "id": "DEMO-S09",
+      "startVersion": 0,
+      "passed": true,
+      "restored": true,
+      "rejected": [
+        {
+          "case": "invalid calendar date",
+          "status": 400,
+          "error": "validation",
+          "field": "impactEndAt"
+        },
+        {
+          "case": "client geometry injection",
+          "status": 400,
+          "error": "validation",
+          "field": "fields"
+        }
+      ],
+      "changedFieldCount": 22,
+      "geometrySha256": "2eeaff007f89236c3603a67f89b78f928f1ffd48d138136c9d08a41b544c73ea",
+      "roadNetworkSha256": "22cc04a985e555ce4ab4cd9c29951bde2afe94923acf112a3fb00e5a6ed5201e",
+      "finalVersion": 2
+    },
+    {
+      "id": "DEMO-S19",
+      "startVersion": 0,
+      "passed": true,
+      "restored": true,
+      "rejected": [
+        {
+          "case": "invalid calendar date",
+          "status": 400,
+          "error": "validation",
+          "field": "impactEndAt"
+        },
+        {
+          "case": "client geometry injection",
+          "status": 400,
+          "error": "validation",
+          "field": "fields"
+        }
+      ],
+      "changedFieldCount": 22,
+      "geometrySha256": "da3031e3d9d0e8a8a7cdd55fada1e0538f0a36db35ad80af100c4f582de77910",
+      "roadNetworkSha256": "0d9562dd7d780d95b030c8c4c03880cb3697f92a04c506e4120b838ac0b1c25e",
+      "finalVersion": 2
+    },
+    {
+      "id": "DEMO-S20",
+      "startVersion": 0,
+      "passed": true,
+      "restored": true,
+      "rejected": [
+        {
+          "case": "invalid calendar date",
+          "status": 400,
+          "error": "validation",
+          "field": "impactEndAt"
+        },
+        {
+          "case": "client geometry injection",
+          "status": 400,
+          "error": "validation",
+          "field": "fields"
+        }
+      ],
+      "changedFieldCount": 22,
+      "geometrySha256": "cab6701421aaa4bd5b8236e582b52a619466fbd6b73d0a6c4ca3ac5d02a5ceee",
+      "roadNetworkSha256": "ec87c4ae0ee053d37c3776d5afbc5b433dde7a99dc7e0d19ef9c6d10d57657d4",
+      "finalVersion": 2
+    }
+  ],
+  "passed": true,
+  "independentAnnouncementAndBusinessContentUnchanged": true,
+  "finishedAt": "2026-10-25T10:14:54.321Z"
+}

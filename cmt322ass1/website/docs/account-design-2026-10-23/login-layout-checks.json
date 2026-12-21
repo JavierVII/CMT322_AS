@@ -1,0 +1,102 @@
+[
+  {
+    "buttonsOutside": [
+      "简",
+      "繁",
+      "Back to the website"
+    ],
+    "lang": "en",
+    "overflow": true,
+    "title": "Sign in · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "buttonsOutside": [
+      "简",
+      "繁",
+      "Kembali ke laman web"
+    ],
+    "lang": "ms",
+    "overflow": true,
+    "title": "Log masuk · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "buttonsOutside": [
+      "繁",
+      "返回网站",
+      "图片来源"
+    ],
+    "lang": "zh-Hans",
+    "overflow": true,
+    "title": "登录 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "buttonsOutside": [
+      "",
+      "返回網站",
+      "圖片來源"
+    ],
+    "lang": "zh-Hant",
+    "overflow": true,
+    "title": "登入 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "en",
+    "overflow": false,
+    "title": "Sign in · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "ms",
+    "overflow": false,
+    "title": "Log masuk · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "title": "登录 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "title": "登入 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "en",
+    "overflow": false,
+    "title": "Sign in · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "ms",
+    "overflow": false,
+    "title": "Log masuk · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "title": "登录 · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "buttonsOutside": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "title": "登入 · MutiaLine Hub",
+    "width": 1280
+  }
+]

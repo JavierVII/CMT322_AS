@@ -1,0 +1,12 @@
+{"file":"account-nav.js","sourceMatches":true}
+{"file":"account.js","sourceMatches":true}
+{"file":"admin.js","sourceMatches":true}
+{"file":"auth-api.js","sourceMatches":true}
+{"file":"session-activity.js","sourceMatches":true}
+{"file":"session-monitor.js","sourceMatches":true}
+{"path":"/api/auth/session","status":200,"authenticated":false}
+{"path":"/api/admin/feedback","status":401}
+{"path":"/api/admin/announcements","status":401}
+{"path":"/api/admin/businesses","status":401}
+{"path":"/api/admin/scenarios","status":401}
+{"checkedAt":"2026-12-05T06:42:24.280Z","passed":11,"scope":"published-assets-and-anonymous-guards"}

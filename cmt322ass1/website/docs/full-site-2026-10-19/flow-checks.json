@@ -1,0 +1,249 @@
+[
+  {
+    "category": "roadClosure",
+    "ids": [
+      "DA01"
+    ],
+    "lang": "en",
+    "station": "S07",
+    "test": "notice filters"
+  },
+  {
+    "category": "roadClosure",
+    "ids": [
+      "DA01"
+    ],
+    "lang": "ms",
+    "station": "S07",
+    "test": "notice filters"
+  },
+  {
+    "category": "roadClosure",
+    "ids": [
+      "DA01"
+    ],
+    "lang": "zh-Hans",
+    "station": "S07",
+    "test": "notice filters"
+  },
+  {
+    "category": "roadClosure",
+    "ids": [
+      "DA01"
+    ],
+    "lang": "zh-Hant",
+    "station": "S07",
+    "test": "notice filters"
+  },
+  {
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "notice dialog",
+    "title": "Lintang Mayang Pasir 5 closure"
+  },
+  {
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "notice dialog",
+    "title": "Penutupan Lintang Mayang Pasir 5"
+  },
+  {
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "notice dialog",
+    "title": "Lintang Mayang Pasir 5 道路封闭"
+  },
+  {
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "notice dialog",
+    "title": "Lintang Mayang Pasir 5 道路封閉"
+  },
+  {
+    "focus": "announcement-open-DA01",
+    "open": false,
+    "test": "dialog escape"
+  },
+  {
+    "station": "S07",
+    "test": "notice to map",
+    "title": "Jalan Tengah · Mayang Pasir 通行安排",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "business dialog",
+    "title": "Canopy Coffee"
+  },
+  {
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "business dialog",
+    "title": "Canopy Coffee"
+  },
+  {
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "business dialog",
+    "title": "Canopy Coffee"
+  },
+  {
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "test": "business dialog",
+    "title": "Canopy Coffee"
+  },
+  {
+    "errors": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ],
+    "focus": "category",
+    "station": "S07",
+    "test": "feedback validation"
+  },
+  {
+    "category": "enquiry",
+    "consent": true,
+    "description": "这是本次全站检查创建的本地测试反馈，用于验证地点、四语和查询联动，不是实际通行问题。",
+    "lang": "en",
+    "station": "S07",
+    "test": "feedback locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "category": "enquiry",
+    "consent": true,
+    "description": "这是本次全站检查创建的本地测试反馈，用于验证地点、四语和查询联动，不是实际通行问题。",
+    "lang": "ms",
+    "station": "S07",
+    "test": "feedback locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "category": "enquiry",
+    "consent": true,
+    "description": "这是本次全站检查创建的本地测试反馈，用于验证地点、四语和查询联动，不是实际通行问题。",
+    "lang": "zh-Hans",
+    "station": "S07",
+    "test": "feedback locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "category": "enquiry",
+    "consent": true,
+    "description": "这是本次全站检查创建的本地测试反馈，用于验证地点、四语和查询联动，不是实际通行问题。",
+    "lang": "zh-Hant",
+    "station": "S07",
+    "test": "feedback locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "complete": 1,
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "pending": 3,
+    "test": "submitted to track",
+    "title": "QA 2026-10-19 · 全站联动检查",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261019-094F5B44"
+  },
+  {
+    "complete": 1,
+    "id": "FB-20261019-094F5B44",
+    "lang": "en",
+    "overflow": false,
+    "pending": 3,
+    "test": "saved track locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "complete": 1,
+    "id": "FB-20261019-094F5B44",
+    "lang": "ms",
+    "overflow": false,
+    "pending": 3,
+    "test": "saved track locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "complete": 1,
+    "id": "FB-20261019-094F5B44",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "pending": 3,
+    "test": "saved track locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "complete": 1,
+    "id": "FB-20261019-094F5B44",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "pending": 3,
+    "test": "saved track locale",
+    "title": "QA 2026-10-19 · 全站联动检查"
+  },
+  {
+    "station": "S07",
+    "test": "track back to map",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&view=streets&impacts=1&scenario=DEMO-S07&hoarding=1&detour=1&pedestrian=1",
+    "view": "streets"
+  },
+  {
+    "complete": 1,
+    "map": "map.html?source=official&station=S19&view=streets",
+    "nav": [
+      "index.html?source=official",
+      "announcements.html?source=official",
+      "map.html?source=official",
+      "directory.html?source=official",
+      "feedback.html?source=official",
+      "track.html?source=official"
+    ],
+    "pending": 3,
+    "test": "official submit",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261019-ABB7DCB3"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "fields": [
+      {
+        "describedBy": "category-error",
+        "id": "category",
+        "text": [
+          "Choose Complaint, Enquiry or Suggestion."
+        ]
+      },
+      {
+        "describedBy": "title-help title-error",
+        "id": "title",
+        "text": [
+          "Use 1–100 characters. Spaces at the start and end are not counted.",
+          "Enter a title of 1–100 characters."
+        ]
+      },
+      {
+        "describedBy": "description-help description-count description-error",
+        "id": "description",
+        "text": [
+          "Describe what happened and how it affects you, using 20–2,000 characters.",
+          "0 / 2,000 characters",
+          "Enter a description of 20–2,000 characters after trimming spaces."
+        ]
+      },
+      {
+        "describedBy": "demo-terms consent-error",
+        "id": "consent",
+        "text": [
+          "Your feedback stays in this browser and is not sent to a government agency or contractor. Avoid sensitive personal information.",
+          "Please confirm that you understand how your feedback is saved."
+        ]
+      }
+    ],
+    "lang": "en"
+  },
+  {
+    "fields": [
+      {
+        "describedBy": "category-error",
+        "id": "category",
+        "text": [
+          "Pilih Aduan, Pertanyaan atau Cadangan."
+        ]
+      },
+      {
+        "describedBy": "title-help title-error",
+        "id": "title",
+        "text": [
+          "Gunakan 1–100 aksara. Ruang di awal dan akhir tidak dikira.",
+          "Masukkan tajuk sepanjang 1–100 aksara."
+        ]
+      },
+      {
+        "describedBy": "description-help description-count description-error",
+        "id": "description",
+        "text": [
+          "Terangkan perkara yang berlaku dan kesannya kepada anda menggunakan 20–2,000 aksara.",
+          "0 / 2,000 aksara",
+          "Masukkan penerangan sepanjang 20–2,000 aksara selepas ruang di awal dan akhir dibuang."
+        ]
+      },
+      {
+        "describedBy": "demo-terms consent-error",
+        "id": "consent",
+        "text": [
+          "Maklum balas kekal dalam pelayar ini dan tidak dihantar kepada agensi kerajaan atau kontraktor. Elakkan maklumat peribadi sensitif.",
+          "Sila sahkan bahawa anda memahami cara maklum balas disimpan."
+        ]
+      }
+    ],
+    "lang": "ms"
+  },
+  {
+    "fields": [
+      {
+        "describedBy": "category-error",
+        "id": "category",
+        "text": [
+          "请选择投诉、咨询或建议。"
+        ]
+      },
+      {
+        "describedBy": "title-help title-error",
+        "id": "title",
+        "text": [
+          "请输入 1–100 个字符，首尾空格不计入。",
+          "请输入 1–100 个字符的标题。"
+        ]
+      },
+      {
+        "describedBy": "description-help description-count description-error",
+        "id": "description",
+        "text": [
+          "请描述具体情况及其影响，长度为 20–2,000 个字符。",
+          "0 / 2,000 字符",
+          "去除首尾空白后，描述须为 20–2,000 个字符。"
+        ]
+      },
+      {
+        "describedBy": "demo-terms consent-error",
+        "id": "consent",
+        "text": [
+          "反馈仅保存在当前浏览器，不会发送给政府机构或施工方。请勿填写敏感个人资料。",
+          "请确认已了解反馈的保存方式。"
+        ]
+      }
+    ],
+    "lang": "zh-Hans"
+  },
+  {
+    "fields": [
+      {
+        "describedBy": "category-error",
+        "id": "category",
+        "text": [
+          "請選擇投訴、諮詢或建議。"
+        ]
+      },
+      {
+        "describedBy": "title-help title-error",
+        "id": "title",
+        "text": [
+          "請輸入 1–100 個字元，首尾空格不計入。",
+          "請輸入 1–100 個字元的標題。"
+        ]
+      },
+      {
+        "describedBy": "description-help description-count description-error",
+        "id": "description",
+        "text": [
+          "請描述具體情況及其影響，長度為 20–2,000 個字元。",
+          "0 / 2,000 字元",
+          "去除首尾空白後，描述須為 20–2,000 個字元。"
+        ]
+      },
+      {
+        "describedBy": "demo-terms consent-error",
+        "id": "consent",
+        "text": [
+          "回饋僅儲存在目前瀏覽器，不會傳送給政府機構或施工方。請勿填寫敏感個人資料。",
+          "請確認已了解回饋的儲存方式。"
+        ]
+      }
+    ],
+    "lang": "zh-Hant"
+  }
+]

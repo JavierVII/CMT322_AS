@@ -1,0 +1,98 @@
+[
+  {
+    "gateVisible": true,
+    "lang": "en",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 375,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "ms",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 375,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hans",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 375,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hant",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 375,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "en",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 768,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "ms",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 768,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hans",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 768,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hant",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 768,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "en",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 1280,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "ms",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 1280,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hans",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 1280,
+    "workspaceHidden": true
+  },
+  {
+    "gateVisible": true,
+    "lang": "zh-Hant",
+    "loginLink": "/login?returnTo=%2Faccount%3Fsource%3Dofficial&source=official",
+    "overflow": false,
+    "width": 1280,
+    "workspaceHidden": true
+  }
+]

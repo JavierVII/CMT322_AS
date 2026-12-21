@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-10-19T03:08:46.789Z",
+  "credit": "路线几何： © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+  "language": "zh-Hans",
+  "overflow": false,
+  "scale": "30 m",
+  "station": "S20",
+  "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&view=streets&station=S20&impacts=1&scenario=DEMO-S20&hoarding=1&detour=1&pedestrian=1",
+  "width": 1019,
+  "cameraSequence": "street S07 → satellite S20 → street; Cheong Fatt Tze / Carnarvon / Kimberley and DB07/08 visible"
+}

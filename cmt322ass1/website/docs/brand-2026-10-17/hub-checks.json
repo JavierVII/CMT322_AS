@@ -1,0 +1,32 @@
+[
+  {
+    "loaded": 236,
+    "logo": {
+      "bottom": 142.8125,
+      "height": 57.625,
+      "left": 72,
+      "right": 272,
+      "top": 85.1875,
+      "width": 200,
+      "x": 72,
+      "y": 85.1875
+    },
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "loaded": 236,
+    "logo": {
+      "bottom": 127.859375,
+      "height": 51.859375,
+      "left": 36,
+      "right": 216,
+      "top": 76,
+      "width": 180,
+      "x": 36,
+      "y": 76
+    },
+    "overflow": false,
+    "width": 375
+  }
+]

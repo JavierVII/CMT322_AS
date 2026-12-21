@@ -1,0 +1,212 @@
+[
+  {
+    "stationId": "S07",
+    "stationName": "Jalan Tengah",
+    "anchor": [
+      100.2833909,
+      5.3203722
+    ],
+    "anchorAccuracy": "legacy-planning-approximate; not current station site or entrance",
+    "bbox": [
+      100.279331,
+      5.3163298,
+      100.2874508,
+      5.3244146
+    ],
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=100.279331,5.3163298,100.2874508,5.3244146",
+    "retrievedAt": "2026-10-17T22:34:57.521211+00:00",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "copyrightURL": "https://www.openstreetmap.org/copyright",
+    "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "downloadStatus": 200,
+    "responseHeaders": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Last-Modified": null,
+      "ETag": null,
+      "Date": "Sat, 17 Oct 2026 22:34:53 GMT"
+    },
+    "file": "sources\\S07.osm",
+    "bytes": 858481,
+    "sha256": "470854d273fe615c27e593871cde1f26761dc7a62be855195bfff789784281ab",
+    "generator": "openstreetmap-cgimap 2.1.0 (3163958 spike-07.openstreetmap.org)",
+    "osmMetadata": null,
+    "counts": {
+      "nodes": 2823,
+      "ways": 598,
+      "relations": 76,
+      "highwayWays": 408,
+      "buildingWays": 144,
+      "buildingOrRestrictionRelations": 67,
+      "missingWayNodes": 0
+    }
+  },
+  {
+    "stationId": "S08",
+    "stationName": "SPICE",
+    "anchor": [
+      100.2817033,
+      5.3279226
+    ],
+    "anchorAccuracy": "legacy-planning-approximate; not current station site or entrance",
+    "bbox": [
+      100.2776434,
+      5.3238802,
+      100.2857632,
+      5.331965
+    ],
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=100.2776434,5.3238802,100.2857632,5.331965",
+    "retrievedAt": "2026-10-17T22:34:59.419844+00:00",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "copyrightURL": "https://www.openstreetmap.org/copyright",
+    "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "downloadStatus": 200,
+    "responseHeaders": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Last-Modified": null,
+      "ETag": null,
+      "Date": "Sat, 17 Oct 2026 22:34:55 GMT"
+    },
+    "file": "sources\\S08.osm",
+    "bytes": 1733214,
+    "sha256": "1b61b4e6c6b9ded634725e20e20598d79060bb245a0a6d88caa932e7ab1a6eb6",
+    "generator": "openstreetmap-cgimap 2.1.0 (1332 spike-07.openstreetmap.org)",
+    "osmMetadata": null,
+    "counts": {
+      "nodes": 6531,
+      "ways": 864,
+      "relations": 115,
+      "highwayWays": 489,
+      "buildingWays": 210,
+      "buildingOrRestrictionRelations": 94,
+      "missingWayNodes": 0
+    }
+  },
+  {
+    "stationId": "S09",
+    "stationName": "Bukit Jambul",
+    "anchor": [
+      100.2908826,
+      5.3326251
+    ],
+    "anchorAccuracy": "legacy-planning-approximate; not current station site or entrance",
+    "bbox": [
+      100.2868226,
+      5.3285827,
+      100.2949426,
+      5.3366675
+    ],
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=100.2868226,5.3285827,100.2949426,5.3366675",
+    "retrievedAt": "2026-10-17T22:35:01.648880+00:00",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "copyrightURL": "https://www.openstreetmap.org/copyright",
+    "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "downloadStatus": 200,
+    "responseHeaders": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Last-Modified": null,
+      "ETag": null,
+      "Date": "Sat, 17 Oct 2026 22:34:57 GMT"
+    },
+    "file": "sources\\S09.osm",
+    "bytes": 1059067,
+    "sha256": "d4005c2a322655086b8fefd053bd63035627d7e2c1590fc28a8066a3dded5d8f",
+    "generator": "openstreetmap-cgimap 2.1.0 (1319 spike-07.openstreetmap.org)",
+    "osmMetadata": null,
+    "counts": {
+      "nodes": 3641,
+      "ways": 540,
+      "relations": 72,
+      "highwayWays": 313,
+      "buildingWays": 128,
+      "buildingOrRestrictionRelations": 45,
+      "missingWayNodes": 0
+    }
+  },
+  {
+    "stationId": "S19",
+    "stationName": "Macallum",
+    "anchor": [
+      100.3335301,
+      5.408674
+    ],
+    "anchorAccuracy": "legacy-planning-approximate; not current station site or entrance",
+    "bbox": [
+      100.3294696,
+      5.4046316,
+      100.3375906,
+      5.4127164
+    ],
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=100.3294696,5.4046316,100.3375906,5.4127164",
+    "retrievedAt": "2026-10-17T22:35:03.576714+00:00",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "copyrightURL": "https://www.openstreetmap.org/copyright",
+    "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "downloadStatus": 200,
+    "responseHeaders": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Last-Modified": null,
+      "ETag": null,
+      "Date": "Sat, 17 Oct 2026 22:34:59 GMT"
+    },
+    "file": "sources\\S19.osm",
+    "bytes": 1836113,
+    "sha256": "a5f767baaae75dc9fad11be718dc29d63b19699156e5938d9627d7c3a11eda2b",
+    "generator": "openstreetmap-cgimap 2.1.0 (1312 spike-07.openstreetmap.org)",
+    "osmMetadata": null,
+    "counts": {
+      "nodes": 6240,
+      "ways": 1284,
+      "relations": 81,
+      "highwayWays": 390,
+      "buildingWays": 772,
+      "buildingOrRestrictionRelations": 49,
+      "missingWayNodes": 0
+    }
+  },
+  {
+    "stationId": "S20",
+    "stationName": "KOMTAR",
+    "anchor": [
+      100.3335142,
+      5.4122281
+    ],
+    "anchorAccuracy": "legacy-planning-approximate; not current station site or entrance",
+    "bbox": [
+      100.3294537,
+      5.4081857,
+      100.3375747,
+      5.4162705
+    ],
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=100.3294537,5.4081857,100.3375747,5.4162705",
+    "retrievedAt": "2026-10-17T22:35:04.463063+00:00",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "copyrightURL": "https://www.openstreetmap.org/copyright",
+    "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "downloadStatus": 200,
+    "responseHeaders": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Last-Modified": null,
+      "ETag": null,
+      "Date": "Sat, 17 Oct 2026 22:35:00 GMT"
+    },
+    "file": "sources\\S20.osm",
+    "bytes": 2267762,
+    "sha256": "5139d57af1a04d34dfe99a7470f788b8412d78085867849982a1292de97ef804",
+    "generator": "openstreetmap-cgimap 2.1.0 (1325 spike-07.openstreetmap.org)",
+    "osmMetadata": null,
+    "counts": {
+      "nodes": 7270,
+      "ways": 1598,
+      "relations": 81,
+      "highwayWays": 499,
+      "buildingWays": 995,
+      "buildingOrRestrictionRelations": 40,
+      "missingWayNodes": 0
+    }
+  }
+]

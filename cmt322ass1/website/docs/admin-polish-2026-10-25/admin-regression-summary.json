@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-10-25T08:49:32.119Z",
+  "testLogWrittenAt": "2026-10-25T08:47:26.617Z",
+  "cwd": "E:/web/CMT322_AS/cmt322ass1/website",
+  "command": "node --test --test-reporter=tap tests/admin-ui-state.test.mjs tests/admin-return-context.test.mjs tests/admin-api.test.mjs tests/announcements-api.test.mjs tests/businesses-api.test.mjs tests/scenarios-api.test.mjs tests/admin-workflow-api.test.mjs",
+  "exitCode": 0,
+  "tests": 131,
+  "passed": 131,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "log": "admin-regression.tap",
+  "review": {
+    "disposition": "no-confirmed-P1-P2",
+    "scope": [
+      "admin.js presentation",
+      "admin-announcements.js markup",
+      "admin-businesses.js markup",
+      "admin-scenarios.js markup",
+      "admin.html",
+      "admin-workspace.css with shared CSS state rules"
+    ],
+    "preserved": [
+      "Existing form IDs and data action/field hooks",
+      "Public/internal feedback labels, textarea IDs and descriptions",
+      "Native details/summary and stable data-admin-disclosure keys",
+      "State-based disabled/readonly behavior, original retry and confirmation entry points",
+      "Loopback preview and production APIs are separate; tests use deterministic fixtures"
+    ],
+    "minorObservation": {
+      "file": "assets/css/admin-workspace.css",
+      "line": 103,
+      "description": "The data-business-action selectors do not match the business controller data-biz-action attributes. This affects amber conflict/retry styling only, not functionality.",
+      "reportedToParent": true
+    },
+    "browserChecksPending": [
+      "Sticky save areas with long validation/conflict messages and focus scrolling",
+      "Fixed desktop sidebar reachability in short windows",
+      "Real Tab/Enter/Space behavior, repeated IDs, responsive layout and visible focus"
+    ],
+    "limits": [
+      "No browser was operated by this reviewer.",
+      "Node DOM fixtures do not parse rendered HTML or implement layout/native keyboard behavior.",
+      "API tests use in-memory SQLite and simulated identities, not real provider authentication or production data.",
+      "The reviewed presentation files are untracked in this checkout; review used current source and prior inspected source rather than a clean Git diff."
+    ]
+  }
+}

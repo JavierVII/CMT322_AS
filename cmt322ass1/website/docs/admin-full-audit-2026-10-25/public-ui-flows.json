@@ -1,0 +1,287 @@
+{
+  "noticeId": "AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+  "businessId": "BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e",
+  "feedbackId": "FB-20261025-4F5353CF",
+  "noticeHome": [
+    {
+      "dots": 6,
+      "lang": "en",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "label": null,
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "selected": "Show slide 4: Temporary site verification 1025",
+      "width": 375
+    },
+    {
+      "dots": 6,
+      "lang": "ms",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "label": null,
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "selected": "Tunjukkan slaid 4: Pengesahan laman sementara 1025",
+      "width": 375
+    },
+    {
+      "dots": 6,
+      "lang": "zh-Hans",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "label": null,
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "selected": "显示第4张: 临时网站验收 1025",
+      "width": 375
+    },
+    {
+      "dots": 6,
+      "lang": "zh-Hant",
+      "links": [
+        {
+          "href": "announcements.html?source=demo&announcement=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+          "label": null,
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "selected": "顯示第4張: 臨時網站驗收 1025",
+      "width": 375
+    }
+  ],
+  "noticeDetails": [
+    {
+      "lang": "en",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "Temporary site verification 1025"
+    },
+    {
+      "lang": "ms",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "Pengesahan laman sementara 1025"
+    },
+    {
+      "lang": "zh-Hans",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "临时网站验收 1025"
+    },
+    {
+      "lang": "zh-Hant",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=AN-ee4244f5-106b-4579-a9b0-f3319c38ee26",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "臨時網站驗收 1025"
+    }
+  ],
+  "businessDetails": [
+    {
+      "lang": "en",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "Directory connection check 1025",
+      "width": 375
+    },
+    {
+      "lang": "ms",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "Semakan sambungan direktori 1025",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hans",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "商家目录联动检查 1025",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hant",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "title": "商家目錄聯動檢查 1025",
+      "width": 375
+    }
+  ],
+  "feedbackDraft": [
+    {
+      "category": "enquiry",
+      "consent": true,
+      "lang": "en",
+      "overflow": false,
+      "station": "S19",
+      "title": "Temporary admin workflow verification 1025",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19",
+      "width": 375
+    },
+    {
+      "category": "enquiry",
+      "consent": true,
+      "lang": "ms",
+      "overflow": false,
+      "station": "S19",
+      "title": "Temporary admin workflow verification 1025",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19",
+      "width": 375
+    },
+    {
+      "category": "enquiry",
+      "consent": true,
+      "lang": "zh-Hans",
+      "overflow": false,
+      "station": "S19",
+      "title": "Temporary admin workflow verification 1025",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19",
+      "width": 375
+    },
+    {
+      "category": "enquiry",
+      "consent": true,
+      "lang": "zh-Hant",
+      "overflow": false,
+      "station": "S19",
+      "title": "Temporary admin workflow verification 1025",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19",
+      "width": 375
+    }
+  ],
+  "track": [
+    {
+      "heading": "Temporary admin workflow verification 1025",
+      "lang": "en",
+      "overflow": false,
+      "phase": "submitted",
+      "status": "Received by this website",
+      "timeline": [
+        "2026-10-25T04:13:04.288Z"
+      ],
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "heading": "Temporary admin workflow verification 1025",
+      "lang": "ms",
+      "overflow": false,
+      "phase": "submitted",
+      "status": "Diterima oleh laman ini",
+      "timeline": [
+        "2026-10-25T04:13:04.288Z"
+      ],
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "heading": "Temporary admin workflow verification 1025",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "phase": "submitted",
+      "status": "本站已收到",
+      "timeline": [
+        "2026-10-25T04:13:04.288Z"
+      ],
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "heading": "Temporary admin workflow verification 1025",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "phase": "submitted",
+      "status": "本站已收到",
+      "timeline": [
+        "2026-10-25T04:13:04.288Z"
+      ],
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "lang": "en",
+      "mapLinks": [
+        "map.html?source=demo&station=S19&view=streets"
+      ],
+      "overflow": false,
+      "phase": "resolved",
+      "privateLeak": false,
+      "replyShown": true,
+      "timelineTimes": 4,
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "lang": "ms",
+      "mapLinks": [
+        "map.html?source=demo&station=S19&view=streets"
+      ],
+      "overflow": false,
+      "phase": "resolved",
+      "privateLeak": false,
+      "replyShown": true,
+      "timelineTimes": 4,
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hans",
+      "mapLinks": [
+        "map.html?source=demo&station=S19&view=streets"
+      ],
+      "overflow": false,
+      "phase": "resolved",
+      "privateLeak": false,
+      "replyShown": true,
+      "timelineTimes": 4,
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hant",
+      "mapLinks": [
+        "map.html?source=demo&station=S19&view=streets"
+      ],
+      "overflow": false,
+      "phase": "resolved",
+      "privateLeak": false,
+      "replyShown": true,
+      "timelineTimes": 4,
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-4F5353CF",
+      "width": 375
+    }
+  ]
+}

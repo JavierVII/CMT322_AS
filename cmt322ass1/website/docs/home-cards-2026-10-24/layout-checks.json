@@ -1,0 +1,218 @@
+{
+  "cards": [
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "en",
+      "overflow": false,
+      "projectWidth": 594,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 594,
+      "sideBySide": true,
+      "sourceLinks": true,
+      "width": 1280
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "ms",
+      "overflow": false,
+      "projectWidth": 594,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 594,
+      "sideBySide": true,
+      "sourceLinks": true,
+      "width": 1280
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "projectWidth": 594,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 594,
+      "sideBySide": true,
+      "sourceLinks": true,
+      "width": 1280
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "projectWidth": 594,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 594,
+      "sideBySide": true,
+      "sourceLinks": true,
+      "width": 1280
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "en",
+      "overflow": false,
+      "projectWidth": 704,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 704,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 768
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "ms",
+      "overflow": false,
+      "projectWidth": 704,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 704,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 768
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "projectWidth": 704,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 704,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 768
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "projectWidth": 704,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 704,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 768
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "en",
+      "overflow": false,
+      "projectWidth": 343,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 343,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 375
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "ms",
+      "overflow": false,
+      "projectWidth": 343,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 343,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 375
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "projectWidth": 343,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 343,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 375
+    },
+    {
+      "detailsFit": true,
+      "expanded": "true",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "projectWidth": 343,
+      "serviceLinks": 6,
+      "servicesFit": true,
+      "servicesWidth": 343,
+      "sideBySide": false,
+      "sourceLinks": true,
+      "width": 375
+    }
+  ],
+  "accountEntry": [
+    {
+      "entries": [
+        {
+          "text": "Sign in",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo"
+        },
+        {
+          "text": "Register",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo&mode=register"
+        }
+      ],
+      "locale": "en",
+      "overflow": false
+    },
+    {
+      "entries": [
+        {
+          "text": "Log masuk",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo"
+        },
+        {
+          "text": "Daftar",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo&mode=register"
+        }
+      ],
+      "locale": "ms",
+      "overflow": false
+    },
+    {
+      "entries": [
+        {
+          "text": "登录",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo"
+        },
+        {
+          "text": "注册",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo&mode=register"
+        }
+      ],
+      "locale": "zh-Hans",
+      "overflow": false
+    },
+    {
+      "entries": [
+        {
+          "text": "登入",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo"
+        },
+        {
+          "text": "註冊",
+          "url": "/login?returnTo=%2F%3Fsource%3Ddemo&source=demo&mode=register"
+        }
+      ],
+      "locale": "zh-Hant",
+      "overflow": false
+    }
+  ]
+}

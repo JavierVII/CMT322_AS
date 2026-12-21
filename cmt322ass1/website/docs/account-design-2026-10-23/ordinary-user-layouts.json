@@ -1,0 +1,110 @@
+[
+  {
+    "internalAbsent": true,
+    "locale": "en",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 375
+  },
+  {
+    "internalAbsent": true,
+    "locale": "ms",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 375
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hans",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 375
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hant",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 375
+  },
+  {
+    "internalAbsent": true,
+    "locale": "en",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 768
+  },
+  {
+    "internalAbsent": true,
+    "locale": "ms",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 768
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hans",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 768
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hant",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 768
+  },
+  {
+    "internalAbsent": true,
+    "locale": "en",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 1280
+  },
+  {
+    "internalAbsent": true,
+    "locale": "ms",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 1280
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hans",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 1280
+  },
+  {
+    "internalAbsent": true,
+    "locale": "zh-Hant",
+    "map": "map.html?source=demo&station=S07&view=streets",
+    "overflow": false,
+    "record": true,
+    "reply": true,
+    "width": 1280
+  }
+]

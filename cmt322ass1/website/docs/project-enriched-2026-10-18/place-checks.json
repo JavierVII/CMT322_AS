@@ -1,0 +1,47 @@
+[
+  {
+    "image": "assets/images/project-fiz.jpg",
+    "loaded": true,
+    "map": "map.html?source=demo&station=S05&view=schematic",
+    "open": [
+      "S05"
+    ],
+    "selected": "S05"
+  },
+  {
+    "image": "assets/images/project-usm-campus.png",
+    "loaded": true,
+    "map": "map.html?source=demo&station=S13&view=schematic",
+    "open": [
+      "S13"
+    ],
+    "selected": "S13"
+  },
+  {
+    "image": "assets/images/project-george-town.jpg",
+    "loaded": true,
+    "map": "map.html?source=demo&station=S20&view=schematic",
+    "open": [
+      "S20"
+    ],
+    "selected": "S20"
+  },
+  {
+    "image": "assets/images/project-penang-sentral.jpg",
+    "loaded": true,
+    "map": "map.html?source=demo&station=S31&view=schematic",
+    "open": [
+      "S31"
+    ],
+    "selected": "S31"
+  },
+  {
+    "image": "assets/images/project-airport.jpg",
+    "loaded": true,
+    "map": "map.html?source=demo&station=S03&view=schematic",
+    "open": [
+      "S03"
+    ],
+    "selected": "S03"
+  }
+]

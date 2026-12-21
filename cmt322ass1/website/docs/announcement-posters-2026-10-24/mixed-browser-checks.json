@@ -1,0 +1,326 @@
+[
+  {
+    "active": "hero-announcement-DA01",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "hasOldList": false,
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-en-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-en-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-en-mobile.svg"
+    ],
+    "inertCount": 5,
+    "lang": "en",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 375
+  },
+  {
+    "active": "hero-announcement-DA01",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "hasOldList": false,
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-ms-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-ms-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-ms-mobile.svg"
+    ],
+    "inertCount": 5,
+    "lang": "ms",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 375
+  },
+  {
+    "active": "hero-announcement-DA01",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "hasOldList": false,
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hans-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hans-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hans-mobile.svg"
+    ],
+    "inertCount": 5,
+    "lang": "zh-Hans",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 375
+  },
+  {
+    "active": "hero-announcement-DA01",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "hasOldList": false,
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hant-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hant-mobile.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hant-mobile.svg"
+    ],
+    "inertCount": 5,
+    "lang": "zh-Hant",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 375
+  },
+  {
+    "active": "hero-community-1",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-en.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-en.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-en.svg"
+    ],
+    "inertCount": 5,
+    "lang": "en",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 1280
+  },
+  {
+    "active": "hero-community-1",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-ms.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-ms.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-ms.svg"
+    ],
+    "inertCount": 5,
+    "lang": "ms",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 1280
+  },
+  {
+    "active": "hero-community-1",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hans.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hans.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hans.svg"
+    ],
+    "inertCount": 5,
+    "lang": "zh-Hans",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 1280
+  },
+  {
+    "active": "hero-community-1",
+    "dotSizes": [
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "images": [
+      "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hant.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hant.svg",
+      "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hant.svg"
+    ],
+    "inertCount": 5,
+    "lang": "zh-Hant",
+    "loaded": true,
+    "overflow": false,
+    "slideCount": 6,
+    "width": 1280
+  }
+]

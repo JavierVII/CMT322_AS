@@ -1,0 +1,132 @@
+{
+  "checkedAt": "2026-10-18",
+  "scope": "S17 Sungai Pinang station location verification. Research only; no application code modified.",
+  "stationId": "S17",
+  "stationName": "Sungai Pinang",
+  "coordinates": null,
+  "crs": null,
+  "decision": "retain-unverified-no-coordinate",
+  "reason": "The checked primary sources establish the station name and surrounding landmarks, but no current official coordinate table or georeferenced station footprint was found. The legacy SKY CAB footprint has not been officially established as the same location as current S17.",
+  "positiveEvidence": [
+    {
+      "url": "https://laluanmutiara.mymrt.com.my/lrt-mutiara-line/",
+      "publisher": "MRT Corp / LRT Mutiara Line official project site",
+      "datePublished": null,
+      "dateChecked": "2026-10-18",
+      "locator": "S17 Sungai Pinang Station section",
+      "establishes": [
+        "Current official station code and name: S17 Sungai Pinang",
+        "Nearby places: Fisherman's Wharf and Hean Chooi Temple"
+      ],
+      "doesNotEstablish": [
+        "Station centroid or entrances",
+        "Coordinates or CRS",
+        "Exact offset from the nearby landmarks",
+        "Identity with the legacy SKY CAB footprint"
+      ]
+    },
+    {
+      "url": "https://www.buletinmutiara.com/download/2016/BuletinMutiaraApril12016-MIX.pdf",
+      "publisher": "Buletin Mutiara (Penang State bulletin)",
+      "publicationPeriod": "2016-04-01/2016-04-15",
+      "physicalPage": 2,
+      "printedPage": 2,
+      "locator": "Proposed Bayan Lepas LRT line awaiting approval",
+      "establishes": [
+        "A historical plan used the name SKY CAB and showed a connection to a separate Sky Cab line"
+      ],
+      "doesNotEstablish": [
+        "Current S17 station location",
+        "A SKY CAB to S17 rename or unchanged footprint",
+        "Current alignment geometry"
+      ],
+      "localFile": "official-buletin-2016-04-part1.pdf",
+      "renderedEvidence": "buletin-2016-skycab-page-2.png"
+    }
+  ],
+  "scopeExclusions": [
+    {
+      "url": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/02/02-PML-Table-Document_Site-Context-Plan_watermark-1.pdf",
+      "title": "Station & Depot Site Context Plans",
+      "uploadedPathDate": "2026-02",
+      "drawingDate": "2025-12-19",
+      "physicalPages": 8,
+      "inspectedPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "locator": "Physical p.3 STATION SITE INDEX, drawing MTL-S-MINC-CRCS-OVPR-ARC-LRM-000002, Rev00",
+      "finding": "This current public-inspection station section lists S30 Jalan Bagan Luar (Provisional) and S31 Penang Sentral, followed by depot drawings. It does not provide a S17 site plan. Full PDF text search for S17 returned no pages. The title should not be read as a full island-station context catalogue.",
+      "localFile": "official-2026-02-station-context.pdf",
+      "renderedEvidence": "station-context-index-page-3.png"
+    },
+    {
+      "url": "https://www.buletinmutiara.com/sungai-pinang-sites-original-purpose-for-school-construction-reassessed-for-lrt-needs/",
+      "datePublished": "2025-01-07",
+      "finding": "Sungai Pinang is used for the broad groundbreaking venue/area; the article does not say S17, give a station coordinate or establish the precise station location."
+    },
+    {
+      "url": "https://www.buletinmutiara.com/penang-celebrates-historic-groundbreaking-of-mutiara-lrt-line-project/",
+      "datePublished": "2025-01-11",
+      "finding": "The official event article specifies Bandar Sri Pinang, Sungai Pinang as the venue. It is unsafe to infer that the event point equals S17 simply because Sungai Pinang appears in earlier reporting."
+    },
+    {
+      "url": "https://www.mymrt.com.my/wp-content/uploads/2026/01/TA01448-FINAL-new.pdf",
+      "datePublished": "2026-01-12",
+      "finding": "Traffic-work notices concern named road stretches in Sungai Pinang / Bandar Sri Pinang; they are not station centroid coordinates or an engineering centerline."
+    }
+  ],
+  "rejectedInferenceRules": [
+    "Do not copy the legacy SKY CAB point into S17 merely because it occurs between East Jelutong and Bandar Sri Pinang in an older sequence.",
+    "Do not substitute a named landmark coordinate, road-junction midpoint, ceremonial-event venue or interpolated position for a station coordinate.",
+    "Do not convert graphic schematic canvas x/y to longitude/latitude.",
+    "Do not assume a current PDF upload date means every base-map feature or grey station dot is a current approved station footprint.",
+    "Not finding a coordinate is a bounded research result, not proof that no such official document exists."
+  ],
+  "searchedPrimaryDomains": [
+    "laluanmutiara.mymrt.com.my",
+    "mymrt.com.my",
+    "buletinmutiara.com",
+    "penanginfra.com",
+    "penang.gov.my",
+    "apad.gov.my",
+    "mot.gov.my",
+    "doe.gov.my"
+  ],
+  "acceptableFutureEvidence": [
+    "Current S17 official coordinate table with a stated CRS/datum",
+    "Current official S17 station footprint in a geospatial GIS/CAD dataset with a verified CRS",
+    "A clearly identified current S17 site plan georeferenced using documented stable control points and quantified residuals; any derived point must be labeled as digitized rather than surveyed"
+  ],
+  "recommendedUserFacingText": {
+    "en": "S17 position remains unverified. The official project page places it near Fisherman’s Wharf and Hean Chooi Temple, but the sources checked do not establish an exact map point.",
+    "zh-Hans": "S17 位置仍待核实。官网说明其邻近 Fisherman’s Wharf 和 Hean Chooi Temple，但本次查到的资料不足以确定准确地图点位。",
+    "zh-Hant": "S17 位置仍待核實。官網說明其鄰近 Fisherman’s Wharf 和 Hean Chooi Temple，但本次查到的資料不足以確定準確地圖點位。",
+    "ms": "Kedudukan S17 masih belum disahkan. Laman rasmi menyatakan stesen ini berhampiran Fisherman’s Wharf dan Hean Chooi Temple, tetapi sumber yang disemak tidak menetapkan titik peta yang tepat."
+  },
+  "localArtifacts": [
+    {
+      "file": "official-2026-02-station-context.pdf",
+      "sha256": "680badd2fefa915159fbf2869e7348e5e15af77b254e1e4be93ebb8251ed2ac6",
+      "bytes": 10925852
+    },
+    {
+      "file": "station-context-index-page-3.png",
+      "sha256": "1bbc4f926a93d5460073e5295285890574b378f7e6822f5b32bda8c06083cbaf",
+      "bytes": 636122
+    },
+    {
+      "file": "official-buletin-2016-04-part1.pdf",
+      "sha256": "6f5193ebb28ca3699c6be8dcc27a75c15e6c9d7531bf5e0ff1c4be2b8e707786",
+      "bytes": 16200907
+    },
+    {
+      "file": "buletin-2016-skycab-page-2.png",
+      "sha256": "3544c299ac71bc747ae4c2cb8fd0717f3df4f3014d1e807d7830bce4659db75e",
+      "bytes": 678685
+    }
+  ]
+}

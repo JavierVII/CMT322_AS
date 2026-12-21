@@ -1,0 +1,44 @@
+{
+  "scope": "Independent numerical recalculation plus separate visual review; not a survey or latest-alignment certification.",
+  "checks": {
+    "sourceHashMatches": true,
+    "imageHashMatches": true,
+    "trainingHoldoutDisjoint": true,
+    "allExportedCoordinatesReproduce": true,
+    "longitudeLatitudeOrderAndPenangBounds": true,
+    "yellowSegment1EndpointsRemoved": true,
+    "referenceOnlyClaim": true,
+    "figureRevisionRetained": true
+  },
+  "maxParameterDifferenceIndependentRefit": 3.0882772989571095e-05,
+  "trainingResidualMetres": [
+    0.5960675258403825,
+    -0.9928879611834418,
+    0.3968240403303014,
+    -0.00016040967299346676,
+    0.0003471979390425872,
+    -0.0001808665851754654
+  ],
+  "holdoutResidualMetres": [
+    3.6004977950543804,
+    2.005118151468821,
+    4.999869022063308,
+    -3.792094151562395,
+    3.7925317559313143
+  ],
+  "maxAbsoluteHoldoutResidualMetres": 4.999869022063308,
+  "stationToPolylineDistancesMetres": {
+    "S30": 7.393362430554673,
+    "S31": 15.94199952668295
+  },
+  "vertexCount": 38,
+  "firstCoordinate": [
+    100.333946,
+    5.40897
+  ],
+  "lastCoordinate": [
+    100.370093,
+    5.391948
+  ],
+  "importantLimit": "Tick residuals are internal registration consistency, and station distances are cross-source plausibility checks. Neither is the true positional error of the alignment."
+}

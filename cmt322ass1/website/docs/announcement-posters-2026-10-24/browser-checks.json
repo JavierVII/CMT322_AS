@@ -1,0 +1,438 @@
+{
+  "layouts": [
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en-mobile.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en-mobile.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en-mobile.svg"
+        }
+      ],
+      "width": 375
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en-mobile.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en-mobile.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en-mobile.svg"
+        }
+      ],
+      "width": 505
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en-mobile.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en-mobile.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en-mobile.svg"
+        }
+      ],
+      "width": 763
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en.svg"
+        }
+      ],
+      "width": 1061
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en.svg"
+        }
+      ],
+      "width": 1103
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "ms",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-ms.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-ms.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-ms.svg"
+        }
+      ],
+      "width": 1103
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "zh-Hans",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hans.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hans.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hans.svg"
+        }
+      ],
+      "width": 1103
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "zh-Hant",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hant.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hant.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hant.svg"
+        }
+      ],
+      "width": 1103
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "en",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-en.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-en.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-en.svg"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "ms",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-ms.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-ms.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-ms.svg"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "zh-Hans",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hans.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hans.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hans.svg"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "active": "hero-announcement-DA02",
+      "lang": "zh-Hant",
+      "oldList": 0,
+      "overflow": false,
+      "paused": "true",
+      "slides": [
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "id": "hero-announcement-DA01",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA01-zh-Hant.svg"
+        },
+        {
+          "hidden": "false",
+          "href": "announcements.html?source=demo&announcement=DA02",
+          "id": "hero-announcement-DA02",
+          "inert": false,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA02-zh-Hant.svg"
+        },
+        {
+          "hidden": "true",
+          "href": "announcements.html?source=demo&announcement=DA03",
+          "id": "hero-announcement-DA03",
+          "inert": true,
+          "loaded": true,
+          "src": "http://localhost:3220/assets/images/announcement-posters/DA03-zh-Hant.svg"
+        }
+      ],
+      "width": 1280
+    }
+  ],
+  "detailLinks": [
+    {
+      "actions": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "Lintang Mayang Pasir 5 道路封閉",
+      "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA01"
+    },
+    {
+      "actions": [
+        "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+        "feedback.html?source=demo&station=S08"
+      ],
+      "title": "Persiaran Mahsuri 繞行計劃",
+      "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA02"
+    },
+    {
+      "actions": [
+        "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+        "feedback.html?source=demo&station=S09"
+      ],
+      "title": "Relau 步行連接進展",
+      "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA03"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "en",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "ms",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hans",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hant",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "en",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "ms",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hans",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hant",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "en",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "ms",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hans",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "hasFeedback": true,
+    "hasInternalNote": false,
+    "hasPublicReply": true,
+    "lang": "zh-Hant",
+    "mapLink": "map.html?source=demo&station=S08&view=streets",
+    "scrollWidth": 1265,
+    "width": 1280
+  }
+]

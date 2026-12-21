@@ -1,0 +1,479 @@
+{
+  "layouts": [
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sources & references",
+      "locale": "en",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Official notices & documents"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Line & map references"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Along-the-line place references"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Community announcements",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 1280
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sumber & rujukan",
+      "locale": "ms",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Notis & dokumen rasmi"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Rujukan laluan & peta"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Rujukan tempat sepanjang laluan"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Pengumuman komuniti",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 1280
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "资料来源",
+      "locale": "zh-Hans",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告与文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "线路与地图依据"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿线地点资料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社区公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 1280
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "資料來源",
+      "locale": "zh-Hant",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告與文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "路線與地圖依據"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿線地點資料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社區公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 1280
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sources & references",
+      "locale": "en",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Official notices & documents"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Line & map references"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Along-the-line place references"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Community announcements",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 768
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sumber & rujukan",
+      "locale": "ms",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Notis & dokumen rasmi"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Rujukan laluan & peta"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Rujukan tempat sepanjang laluan"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Pengumuman komuniti",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 768
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "资料来源",
+      "locale": "zh-Hans",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告与文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "线路与地图依据"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿线地点资料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社区公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 768
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "資料來源",
+      "locale": "zh-Hant",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告與文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "路線與地圖依據"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿線地點資料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社區公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 768
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sources & references",
+      "locale": "en",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Official notices & documents"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Line & map references"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Along-the-line place references"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Community announcements",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 375
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "Sumber & rujukan",
+      "locale": "ms",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "Notis & dokumen rasmi"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "Rujukan laluan & peta"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "Rujukan tempat sepanjang laluan"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "Pengumuman komuniti",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 375
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "资料来源",
+      "locale": "zh-Hans",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告与文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "线路与地图依据"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿线地点资料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社区公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 375
+    },
+    {
+      "announcements": [
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA02",
+        "announcements.html?source=demo&announcement=DA03"
+      ],
+      "footerOpen": true,
+      "footerTitle": "資料來源",
+      "locale": "zh-Hant",
+      "overflow": false,
+      "refs": [
+        {
+          "href": "announcements.html?source=official",
+          "label": "官方公告與文件"
+        },
+        {
+          "href": "map.html?source=official&view=schematic",
+          "label": "路線與地圖依據"
+        },
+        {
+          "href": "directory.html?source=official",
+          "label": "沿線地點資料"
+        }
+      ],
+      "services": [
+        "announcements.html?source=demo",
+        "feedback.html?source=demo",
+        "map.html?source=demo",
+        "announcements.html?source=demo",
+        "directory.html?source=demo",
+        "feedback.html?source=demo"
+      ],
+      "sourceButtons": 0,
+      "title": "社區公告",
+      "url": "http://localhost:3220/?source=demo#community-services",
+      "width": 375
+    }
+  ],
+  "officialRoutes": [
+    {
+      "official": "true",
+      "title": "公告板 · MutiaLine Hub",
+      "url": "http://localhost:3220/announcements.html?source=official"
+    },
+    {
+      "official": "true",
+      "selects": [
+        {
+          "id": "menu-locale",
+          "label": "语言"
+        },
+        {
+          "id": "station-select",
+          "label": null
+        },
+        {
+          "id": "impact-location-filter",
+          "label": null
+        }
+      ],
+      "title": "施工影响地图 · MutiaLine Hub",
+      "url": "http://localhost:3220/map.html?source=official&view=schematic&station=S19&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    },
+    {
+      "official": "true",
+      "title": "商家目录 · MutiaLine Hub",
+      "url": "http://localhost:3220/directory.html?source=official"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "BU-25e2f2c1-9a69-4c4a-8593-30833cf6d5f6",
+  "dialog": [
+    {
+      "language": "en",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-25e2f2c1-9a69-4c4a-8593-30833cf6d5f6",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "Directory connection check"
+    },
+    {
+      "language": "ms",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-25e2f2c1-9a69-4c4a-8593-30833cf6d5f6",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "Semakan sambungan direktori"
+    },
+    {
+      "language": "zh-Hans",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-25e2f2c1-9a69-4c4a-8593-30833cf6d5f6",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "商家目录联动检查"
+    },
+    {
+      "language": "zh-Hant",
+      "links": [
+        "map.html?source=demo&station=S07&scenario=DEMO-S07&business=BU-25e2f2c1-9a69-4c4a-8593-30833cf6d5f6",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "title": "商家目錄聯動檢查"
+    }
+  ],
+  "feedback": [
+    {
+      "language": "en",
+      "station": "S19",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19"
+    },
+    {
+      "language": "ms",
+      "station": "S19",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19"
+    },
+    {
+      "language": "zh-Hans",
+      "station": "S19",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19"
+    },
+    {
+      "language": "zh-Hant",
+      "station": "S19",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S19"
+    }
+  ],
+  "mobile": [
+    {
+      "dialogWidth": 322,
+      "language": "en",
+      "overflow": false,
+      "title": "Directory connection check",
+      "width": 375
+    },
+    {
+      "dialogWidth": 322,
+      "language": "ms",
+      "overflow": false,
+      "title": "Semakan sambungan direktori",
+      "width": 375
+    },
+    {
+      "dialogWidth": 322,
+      "language": "zh-Hans",
+      "overflow": false,
+      "title": "商家目录联动检查",
+      "width": 375
+    },
+    {
+      "dialogWidth": 322,
+      "language": "zh-Hant",
+      "overflow": false,
+      "title": "商家目錄聯動檢查",
+      "width": 375
+    }
+  ]
+}

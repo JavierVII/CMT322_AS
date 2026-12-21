@@ -1,0 +1,334 @@
+[
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "en",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "ms",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "en",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "ms",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "cards": 1,
+    "category": "roadClosure",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "page": "announcements",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "announcement-detail"
+  },
+  {
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "announcement-detail"
+  },
+  {
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "announcement-detail"
+  },
+  {
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "announcement-detail"
+  },
+  {
+    "category": "food",
+    "lang": "en",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "lang": "ms",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "lang": "zh-Hant",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "lang": "zh-Hans",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "lang": "en",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "lang": "ms",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "lang": "zh-Hant",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "lang": "zh-Hans",
+    "openButtons": 1,
+    "overflow": false,
+    "page": "directory",
+    "sourceControls": 0,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "business-detail"
+  },
+  {
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "business-detail"
+  },
+  {
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "business-detail"
+  },
+  {
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "page": "business-detail"
+  },
+  {
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "page": "map-legacy-satellite",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&business=DB01&scenario=DEMO-S07&hoarding=1&detour=0&pedestrian=1&impacts=1",
+    "views": [
+      "schematic",
+      "streets"
+    ]
+  },
+  {
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "page": "map-legacy-satellite",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&business=DB01&scenario=DEMO-S07&hoarding=1&detour=0&pedestrian=1&impacts=1",
+    "views": [
+      "schematic",
+      "streets"
+    ]
+  },
+  {
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "page": "map-legacy-satellite",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&business=DB01&scenario=DEMO-S07&hoarding=1&detour=0&pedestrian=1&impacts=1",
+    "views": [
+      "schematic",
+      "streets"
+    ]
+  },
+  {
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "page": "map-legacy-satellite",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&business=DB01&scenario=DEMO-S07&hoarding=1&detour=0&pedestrian=1&impacts=1",
+    "views": [
+      "schematic",
+      "streets"
+    ]
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "keyboardToggle": true,
+  "locales": [
+    {
+      "category": "food",
+      "expanded": true,
+      "ids": [
+        "DB01"
+      ],
+      "locale": "en",
+      "station": "S07"
+    },
+    {
+      "category": "food",
+      "expanded": true,
+      "ids": [
+        "DB01"
+      ],
+      "locale": "ms",
+      "station": "S07"
+    },
+    {
+      "category": "food",
+      "expanded": true,
+      "ids": [
+        "DB01"
+      ],
+      "locale": "zh-Hans",
+      "station": "S07"
+    },
+    {
+      "category": "food",
+      "expanded": true,
+      "ids": [
+        "DB01"
+      ],
+      "locale": "zh-Hant",
+      "station": "S07"
+    }
+  ],
+  "dialog": {
+    "columns": "272px",
+    "fields": [
+      "Opening hours",
+      "Temporary entrance & access",
+      "Location"
+    ],
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "text": "Shop access point · View on map"
+      },
+      {
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "title": "Canopy Coffee"
+  },
+  "focusRestored": "business-open-DB01",
+  "empty": {
+    "count": 0,
+    "title": "No places match these filters"
+  },
+  "official": [
+    {
+      "expanded": true,
+      "locale": "en",
+      "overflow": false,
+      "status": "Access unverified",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "expanded": true,
+      "locale": "ms",
+      "overflow": false,
+      "status": "Akses belum disahkan",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "expanded": true,
+      "locale": "zh-Hans",
+      "overflow": false,
+      "status": "出入情况未核实",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "expanded": true,
+      "locale": "zh-Hant",
+      "overflow": false,
+      "status": "出入情況未核實",
+      "title": "Penang Waterfront Convention Centre"
+    }
+  ],
+  "officialLinks": [
+    "map.html?source=official&station=S15&impacts=1",
+    "feedback.html?source=official&station=S15"
+  ],
+  "map": {
+    "locale": "zh-Hant",
+    "mapStatus": "",
+    "selectedBusiness": [
+      "Canopy Coffee所選商家"
+    ],
+    "selectedScenario": [],
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  "feedback": {
+    "descriptionEmpty": true,
+    "locale": "zh-Hant",
+    "station": "S07",
+    "titleEmpty": true,
+    "url": "http://localhost:3220/feedback.html?source=demo&station=S07"
+  },
+  "errors": []
+}

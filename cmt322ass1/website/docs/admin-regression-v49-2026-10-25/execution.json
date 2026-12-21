@@ -1,0 +1,8 @@
+{
+  "startedAt": "2026-10-25T10:14:14.6010918Z",
+  "completedAt": "2026-10-25T10:14:15.4077045Z",
+  "command": "node --test --test-reporter=tap tests/*.test.mjs",
+  "sdkModule": "file:///E:/web/sites/mutialine-hub/node_modules/@supabase/supabase-js/dist/index.mjs",
+  "exitCode": 0,
+  "nodeVersion": "v24.19.0"
+}

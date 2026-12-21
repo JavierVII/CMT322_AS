@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "name": "Official EIA Segment 2 planning station points — draft datum assumption",
+  "metadata": {
+    "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+    "warning": "Only two documented points. No line geometry is inferred. WGS84 is a display assumption because the coordinate table does not state its datum. Not final station footprint, entrance, or engineering coordinates."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "S30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3684472,
+          5.4009444
+        ]
+      },
+      "properties": {
+        "stationCode": "S30",
+        "name": "Jalan Bagan Luar",
+        "provisional": true,
+        "stationStatus": "planned_not_operational",
+        "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+        "sourcePdfPage": 7,
+        "sourcePrintedPage": 5,
+        "sourceLongitudeDMS": "100°22′6.41″E",
+        "sourceLatitudeDMS": "5°24′3.40″N",
+        "sourceDatum": "not stated in coordinate table",
+        "displayCRSAssumption": "WGS84 longitude/latitude for draft web-map display; not a verified datum transformation",
+        "accuracy": "unknown; printed decimal seconds do not establish survey accuracy",
+        "evidenceImage": "eia-segment2-page-007.png",
+        "checkedOn": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3679222,
+          5.3939944
+        ]
+      },
+      "properties": {
+        "stationCode": "S31",
+        "name": "Penang Sentral",
+        "provisional": false,
+        "stationStatus": "planned_not_operational",
+        "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+        "sourcePdfPage": 7,
+        "sourcePrintedPage": 5,
+        "sourceLongitudeDMS": "100°22′4.52″E",
+        "sourceLatitudeDMS": "5°23′38.38″N",
+        "sourceDatum": "not stated in coordinate table",
+        "displayCRSAssumption": "WGS84 longitude/latitude for draft web-map display; not a verified datum transformation",
+        "accuracy": "unknown; printed decimal seconds do not establish survey accuracy",
+        "evidenceImage": "eia-segment2-page-007.png",
+        "checkedOn": "2026-10-18"
+      }
+    }
+  ]
+}

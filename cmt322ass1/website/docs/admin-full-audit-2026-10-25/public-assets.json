@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/js/admin.js",
+    "status": 200,
+    "matches": true
+  },
+  {
+    "file": "assets/js/admin-announcements.js",
+    "status": 200,
+    "matches": true
+  },
+  {
+    "file": "assets/js/admin-businesses.js",
+    "status": 200,
+    "matches": true
+  },
+  {
+    "file": "assets/js/admin-scenarios.js",
+    "status": 200,
+    "matches": true
+  },
+  {
+    "file": "assets/js/route-page.js",
+    "status": 200,
+    "matches": true
+  },
+  {
+    "file": "assets/css/admin.css",
+    "status": 200,
+    "matches": true
+  }
+]

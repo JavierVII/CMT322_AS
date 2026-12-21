@@ -1,0 +1,434 @@
+[
+  {
+    "module": "feedback",
+    "lang": "en",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "en",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "ms",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hans",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hant",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "en",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "ms",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hans",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hant",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "en",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "ms",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hans",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hant",
+    "width": 375,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "en",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "en",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "ms",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hans",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hant",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "en",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "ms",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hans",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hant",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "en",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "ms",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hans",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hant",
+    "width": 768,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "en",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "en",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "ms",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hans",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hant",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "en",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "ms",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hans",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hant",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "en",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "ms",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hans",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hant",
+    "width": 1280,
+    "badFields": [],
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false
+  }
+]

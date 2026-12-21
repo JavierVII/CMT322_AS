@@ -1,0 +1,79 @@
+{
+  "origin": "https://mutialine-hub.hanbowen9698397.chatgpt.site",
+  "checkedAt": "2026-10-23T07:33:45.709Z",
+  "results": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/project",
+      "status": 200
+    },
+    {
+      "path": "/announcements",
+      "status": 200
+    },
+    {
+      "path": "/map",
+      "status": 200
+    },
+    {
+      "path": "/directory",
+      "status": 200
+    },
+    {
+      "path": "/feedback",
+      "status": 200
+    },
+    {
+      "path": "/track",
+      "status": 200
+    },
+    {
+      "path": "/admin",
+      "status": 200
+    },
+    {
+      "path": "/index.html",
+      "status": 307,
+      "queryPreserved": true
+    },
+    {
+      "path": "/map.html",
+      "status": 307,
+      "queryPreserved": true
+    },
+    {
+      "path": "/feedback.html",
+      "status": 307,
+      "queryPreserved": true
+    },
+    {
+      "path": "/track.html",
+      "status": 307,
+      "queryPreserved": true
+    },
+    {
+      "path": "/admin.html",
+      "status": 307,
+      "queryPreserved": true
+    },
+    {
+      "test": "anonymous session",
+      "passed": true
+    },
+    {
+      "test": "forged identity stripped",
+      "passed": true
+    },
+    {
+      "test": "anonymous queue denied",
+      "status": 401
+    },
+    {
+      "test": "missing page",
+      "status": 404
+    }
+  ]
+}

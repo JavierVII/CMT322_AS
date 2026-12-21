@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-10-17T23:30:01.439Z",
+  "version": 10,
+  "origin": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/",
+  "assets": [
+    {
+      "path": "assets/js/home.js",
+      "status": 200,
+      "sha256": "132c049aa78b3e403ffb9bbd7d0288dfe614361a84a4603067bbfdaecbf1cd30",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/home-service-strings.js",
+      "status": 200,
+      "sha256": "ecefc46c3c76f6c747a4040a733bfbde34c9326ab35d209ef2c2b2d92bd21fb5",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/home-reference.css",
+      "status": 200,
+      "sha256": "ba718abdcb1b39324125e6e7aa56e995c5ec4e19e547ccefca7af044179a4774",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/directory.js",
+      "status": 200,
+      "sha256": "ddda759d05be80bed9e56c631ac45761467be146f2034df67a64487776428c81",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/info-strings.js",
+      "status": 200,
+      "sha256": "56c916545cfa7fbc79ca2872aa18370821bdee2d80ac33bec5f45b8d2aeae34a",
+      "matchesLocal": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "announcements",
+      "status": 200
+    },
+    {
+      "path": "map",
+      "status": 200
+    },
+    {
+      "path": "directory",
+      "status": 200
+    },
+    {
+      "path": "feedback",
+      "status": 200
+    },
+    {
+      "path": "track",
+      "status": 200
+    }
+  ],
+  "passed": true
+}

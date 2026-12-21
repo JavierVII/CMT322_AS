@@ -1,0 +1,2982 @@
+[
+  {
+    "check": "home-carousel-services",
+    "dot": "1",
+    "lang": "en",
+    "links": [
+      "project.html?source=demo",
+      "announcements.html?source=demo",
+      "feedback.html?source=demo",
+      "map.html?source=demo",
+      "announcements.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false,
+    "paused": "true",
+    "width": 375
+  },
+  {
+    "check": "home-carousel-services",
+    "dot": "1",
+    "lang": "ms",
+    "links": [
+      "project.html?source=demo",
+      "announcements.html?source=demo",
+      "feedback.html?source=demo",
+      "map.html?source=demo",
+      "announcements.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false,
+    "paused": "true",
+    "width": 375
+  },
+  {
+    "check": "home-carousel-services",
+    "dot": "1",
+    "lang": "zh-Hans",
+    "links": [
+      "project.html?source=demo",
+      "announcements.html?source=demo",
+      "feedback.html?source=demo",
+      "map.html?source=demo",
+      "announcements.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false,
+    "paused": "true",
+    "width": 375
+  },
+  {
+    "check": "home-carousel-services",
+    "dot": "1",
+    "lang": "zh-Hant",
+    "links": [
+      "project.html?source=demo",
+      "announcements.html?source=demo",
+      "feedback.html?source=demo",
+      "map.html?source=demo",
+      "announcements.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false,
+    "paused": "true",
+    "width": 375
+  },
+  {
+    "check": "project-route-places",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S03&view=streets",
+      "map.html?source=demo&station=S05&view=streets",
+      "map.html?source=demo&station=S13&view=streets",
+      "map.html?source=demo&station=S20&view=streets",
+      "map.html?source=demo&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "replay": true,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/project?source=demo"
+  },
+  {
+    "check": "project-route-places",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S03&view=streets",
+      "map.html?source=demo&station=S05&view=streets",
+      "map.html?source=demo&station=S13&view=streets",
+      "map.html?source=demo&station=S20&view=streets",
+      "map.html?source=demo&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "replay": true,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/project?source=demo"
+  },
+  {
+    "check": "project-route-places",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S03&view=streets",
+      "map.html?source=demo&station=S05&view=streets",
+      "map.html?source=demo&station=S13&view=streets",
+      "map.html?source=demo&station=S20&view=streets",
+      "map.html?source=demo&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "replay": true,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/project?source=demo"
+  },
+  {
+    "check": "project-route-places",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S03&view=streets",
+      "map.html?source=demo&station=S05&view=streets",
+      "map.html?source=demo&station=S13&view=streets",
+      "map.html?source=demo&station=S20&view=streets",
+      "map.html?source=demo&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "replay": true,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/project?source=demo"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 closure",
+    "id": "DA01"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Penutupan Lintang Mayang Pasir 5",
+    "id": "DA01"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 道路封闭",
+    "id": "DA01"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 道路封閉",
+    "id": "DA01"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA01",
+    "open": false
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Planned diversion at Persiaran Mahsuri",
+    "id": "DA02"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lencongan dirancang di Persiaran Mahsuri",
+    "id": "DA02"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Persiaran Mahsuri 绕行计划",
+    "id": "DA02"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Persiaran Mahsuri 繞行計劃",
+    "id": "DA02"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA02",
+    "open": false
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Relau walking connection update",
+    "id": "DA03"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Kemas kini sambungan berjalan Relau",
+    "id": "DA03"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Relau 步行连接进展",
+    "id": "DA03"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Relau 步行連接進展",
+    "id": "DA03"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA03",
+    "open": false
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&notice=DA04",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Macallum 1 access archive",
+    "id": "DA04"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&notice=DA04",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Arkib akses Lintang Macallum 1",
+    "id": "DA04"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&notice=DA04",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Macallum 1 过往通行安排",
+    "id": "DA04"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&notice=DA04",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lintang Macallum 1 過往通行安排",
+    "id": "DA04"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA04",
+    "open": false
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=DA05",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Cheong Fatt Tze access arrangements",
+    "id": "DA05"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=DA05",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Aturan akses Cheong Fatt Tze",
+    "id": "DA05"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=DA05",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Cheong Fatt Tze 通行安排说明",
+    "id": "DA05"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&notice=DA05",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Cheong Fatt Tze 通行安排說明",
+    "id": "DA05"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA05",
+    "open": false
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Mayang Pasir shop access arrangements",
+    "id": "DA06"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Aturan akses kedai Mayang Pasir",
+    "id": "DA06"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Mayang Pasir 商家接入说明",
+    "id": "DA06"
+  },
+  {
+    "check": "demo-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Mayang Pasir 商家接入說明",
+    "id": "DA06"
+  },
+  {
+    "check": "announcement-close-focus",
+    "focus": "announcement-open-DA06",
+    "open": false
+  },
+  {
+    "category": "roadClosure",
+    "check": "announcement-category",
+    "empty": false,
+    "ids": [
+      "DA01",
+      "DA02"
+    ]
+  },
+  {
+    "category": "progressUpdate",
+    "check": "announcement-category",
+    "empty": false,
+    "ids": [
+      "DA03",
+      "DA04"
+    ]
+  },
+  {
+    "category": "officialStatement",
+    "check": "announcement-category",
+    "empty": false,
+    "ids": [
+      "DA05",
+      "DA06"
+    ]
+  },
+  {
+    "category": "all",
+    "check": "announcement-category",
+    "empty": false,
+    "ids": [
+      "DA01",
+      "DA02",
+      "DA03",
+      "DA04",
+      "DA05",
+      "DA06"
+    ]
+  },
+  {
+    "check": "announcement-station",
+    "ids": [
+      "DA01",
+      "DA06"
+    ],
+    "station": "S07"
+  },
+  {
+    "check": "announcement-empty",
+    "count": 0,
+    "empty": true,
+    "text": "此類別暫無公告選擇全部類別和全部車站，瀏覽目前資訊模式的紀錄。"
+  },
+  {
+    "check": "announcement-filter-locale",
+    "ids": [
+      "DA02"
+    ],
+    "lang": "en",
+    "station": "S08"
+  },
+  {
+    "check": "announcement-filter-locale",
+    "ids": [
+      "DA02"
+    ],
+    "lang": "ms",
+    "station": "S08"
+  },
+  {
+    "check": "announcement-filter-locale",
+    "ids": [
+      "DA02"
+    ],
+    "lang": "zh-Hans",
+    "station": "S08"
+  },
+  {
+    "check": "announcement-filter-locale",
+    "ids": [
+      "DA02"
+    ],
+    "lang": "zh-Hant",
+    "station": "S08"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01571#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "JPJ Batu Uban–Sunny Point: lane diversion",
+    "id": "TA01571"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01571#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "JPJ Batu Uban–Sunny Point: lencongan laluan",
+    "id": "TA01571"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01571#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "JPJ Batu Uban 至 Sunny Point：车道改道",
+    "id": "TA01571"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01571#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "JPJ Batu Uban 至 Sunny Point：車道改道",
+    "id": "TA01571"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01469#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tun Dr Awang: night utility works",
+    "id": "TA01469"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01469#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tun Dr Awang: kerja utiliti malam",
+    "id": "TA01469"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01469#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tun Dr Awang：夜间管线工程",
+    "id": "TA01469"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01469#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tun Dr Awang：夜間管線工程",
+    "id": "TA01469"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01403#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Sunny Point–USM: night tree works",
+    "id": "TA01403"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01403#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Sunny Point–USM: kerja pokok pada waktu malam",
+    "id": "TA01403"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01403#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Sunny Point 至 USM：夜间树木工程",
+    "id": "TA01403"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01403#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Sunny Point 至 USM：夜間樹木工程",
+    "id": "TA01403"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01395#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Gelugor: short night lane closures",
+    "id": "TA01395"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01395#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Gelugor: penutupan lorong malam jangka pendek",
+    "id": "TA01395"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01395#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Gelugor：短期夜间车道封闭",
+    "id": "TA01395"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01395#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Gelugor：短期夜間車道封閉",
+    "id": "TA01395"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01387#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah: staged night lane closures",
+    "id": "TA01387"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01387#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah: penutupan lorong malam berperingkat",
+    "id": "TA01387"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01387#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah：分阶段夜间封道",
+    "id": "TA01387"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01387#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah：分階段夜間封道",
+    "id": "TA01387"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01391#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah Apartment–Snake Temple: utility works",
+    "id": "TA01391"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01391#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah Apartment–Tokong Ular: kerja utiliti",
+    "id": "TA01391"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01391#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah Apartment 至蛇庙：管线工程",
+    "id": "TA01391"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&impacts=1&notice=TA01391#construction-content",
+      "feedback.html?source=official"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Jalan Tengah Apartment 至蛇廟：管線工程",
+    "id": "TA01391"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Segment 2: potential construction access impacts",
+    "id": "EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Segmen 2: potensi kesan akses semasa pembinaan",
+    "id": "EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "第二段：施工期潜在通行影响",
+    "id": "EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "第二段：施工期潛在通行影響",
+    "id": "EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "announcement-to-map",
+    "station": "S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "map-layer-off",
+    "layers": [
+      {
+        "checked": false,
+        "layer": "hoarding"
+      },
+      {
+        "checked": true,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "sketch": {
+      "detour": 1,
+      "entrances": 2,
+      "hoarding": 0,
+      "pedestrian": 1
+    },
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=schematic&impacts=1&hoarding=0&detour=1&pedestrian=1",
+    "layer": "hoarding"
+  },
+  {
+    "check": "map-layer-off",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": false,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "sketch": {
+      "detour": 0,
+      "entrances": 2,
+      "hoarding": 1,
+      "pedestrian": 1
+    },
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "layer": "detour"
+  },
+  {
+    "check": "map-layer-off",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": true,
+        "layer": "detour"
+      },
+      {
+        "checked": false,
+        "layer": "pedestrian"
+      }
+    ],
+    "sketch": {
+      "detour": 1,
+      "entrances": 0,
+      "hoarding": 1,
+      "pedestrian": 0
+    },
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=0",
+    "layer": "pedestrian"
+  },
+  {
+    "check": "map-master-off",
+    "checked": false,
+    "constructionHidden": true,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=schematic&impacts=0&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07"
+    ],
+    "overflow": false,
+    "station": "S07",
+    "title": "Jalan Tengah · Mayang Pasir 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-schematic"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA02",
+      "feedback.html?source=demo&station=S08",
+      "directory.html?source=demo&station=S08"
+    ],
+    "overflow": false,
+    "station": "S08",
+    "title": "SPICE · Persiaran Mahsuri 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-schematic"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA03",
+      "feedback.html?source=demo&station=S09",
+      "directory.html?source=demo&station=S09"
+    ],
+    "overflow": false,
+    "station": "S09",
+    "title": "Bukit Jambul · Relau 路網連接",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S09&scenario=DEMO-S09&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-schematic"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA04",
+      "feedback.html?source=demo&station=S19",
+      "directory.html?source=demo&station=S19"
+    ],
+    "overflow": false,
+    "station": "S19",
+    "title": "Macallum · 過往通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S19&scenario=DEMO-S19&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-schematic"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA05",
+      "feedback.html?source=demo&station=S20",
+      "directory.html?source=demo&station=S20"
+    ],
+    "overflow": false,
+    "station": "S20",
+    "title": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-schematic"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07"
+    ],
+    "overflow": false,
+    "station": "S07",
+    "title": "Jalan Tengah · Mayang Pasir 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA02",
+      "feedback.html?source=demo&station=S08",
+      "directory.html?source=demo&station=S08"
+    ],
+    "overflow": false,
+    "station": "S08",
+    "title": "SPICE · Persiaran Mahsuri 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA03",
+      "feedback.html?source=demo&station=S09",
+      "directory.html?source=demo&station=S09"
+    ],
+    "overflow": false,
+    "station": "S09",
+    "title": "Bukit Jambul · Relau 路網連接",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S09&scenario=DEMO-S09&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA04",
+      "feedback.html?source=demo&station=S19",
+      "directory.html?source=demo&station=S19"
+    ],
+    "overflow": false,
+    "station": "S19",
+    "title": "Macallum · 過往通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S19&scenario=DEMO-S19&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA05",
+      "feedback.html?source=demo&station=S20",
+      "directory.html?source=demo&station=S20"
+    ],
+    "overflow": false,
+    "station": "S20",
+    "title": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07"
+    ],
+    "overflow": false,
+    "station": "S07",
+    "title": "Jalan Tengah · Mayang Pasir 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA02&view=satellite&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-satellite"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA02",
+      "feedback.html?source=demo&station=S08",
+      "directory.html?source=demo&station=S08"
+    ],
+    "overflow": false,
+    "station": "S08",
+    "title": "SPICE · Persiaran Mahsuri 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&notice=DA02&view=satellite&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-satellite"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA03",
+      "feedback.html?source=demo&station=S09",
+      "directory.html?source=demo&station=S09"
+    ],
+    "overflow": false,
+    "station": "S09",
+    "title": "Bukit Jambul · Relau 路網連接",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S09&scenario=DEMO-S09&notice=DA02&view=satellite&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-satellite"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA04",
+      "feedback.html?source=demo&station=S19",
+      "directory.html?source=demo&station=S19"
+    ],
+    "overflow": false,
+    "station": "S19",
+    "title": "Macallum · 過往通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S19&scenario=DEMO-S19&notice=DA02&view=satellite&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-satellite"
+  },
+  {
+    "check": "map-view-scenario",
+    "links": [
+      "announcements.html?source=demo&announcement=DA05",
+      "feedback.html?source=demo&station=S20",
+      "directory.html?source=demo&station=S20"
+    ],
+    "overflow": false,
+    "station": "S20",
+    "title": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=satellite&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-satellite"
+  },
+  {
+    "check": "map-four-languages",
+    "lang": "en",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S20",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "map-four-languages",
+    "lang": "ms",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S20",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "map-four-languages",
+    "lang": "zh-Hans",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S20",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "map-four-languages",
+    "lang": "zh-Hant",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S20",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&scenario=DEMO-S20&notice=DA02&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "unlocated-S17",
+    "detail": "S17規劃車站Sungai PinangS17 位置仍待核實。官網說明其鄰近 Fisherman’s Wharf 和 Hean Chooi Temple，但這些地標不能確定站址。未推測坐標，仍可在路線示意圖中查看 S17。\n    周邊地點Fisherman’s Wharf Hean Chooi Temple 以下為官方項目資料關聯的地點，不表示已核實步行路線或距離。\n    該站相關資料本站暫無關聯公告。回饋此地點的問題查看相關商家",
+    "scenario": null,
+    "station": "S17",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S17&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "official-impact-filter",
+    "count": 6,
+    "empty": false,
+    "type": "roadClosure"
+  },
+  {
+    "check": "official-impact-filter",
+    "count": 1,
+    "empty": false,
+    "type": "works"
+  },
+  {
+    "check": "official-impact-filter",
+    "count": 0,
+    "empty": true,
+    "type": "pedestrian"
+  },
+  {
+    "check": "official-impact-filter",
+    "count": 7,
+    "empty": false,
+    "type": "all"
+  },
+  {
+    "check": "official-impact-expanded-locale",
+    "lang": "en",
+    "links": [
+      "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+    ],
+    "open": true,
+    "scope": "selected"
+  },
+  {
+    "check": "official-impact-expanded-locale",
+    "lang": "ms",
+    "links": [
+      "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+    ],
+    "open": true,
+    "scope": "selected"
+  },
+  {
+    "check": "official-impact-expanded-locale",
+    "lang": "zh-Hans",
+    "links": [
+      "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+    ],
+    "open": true,
+    "scope": "selected"
+  },
+  {
+    "check": "official-impact-expanded-locale",
+    "lang": "zh-Hant",
+    "links": [
+      "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+    ],
+    "open": true,
+    "scope": "selected"
+  },
+  {
+    "check": "official-impact-empty-recovery",
+    "count": 7,
+    "focus": "impact-location-filter",
+    "scope": "all"
+  },
+  {
+    "category": "food",
+    "check": "business-category",
+    "ids": [
+      "DB01",
+      "DB03",
+      "DB06"
+    ]
+  },
+  {
+    "category": "retail",
+    "check": "business-category",
+    "ids": [
+      "DB02",
+      "DB04",
+      "DB07"
+    ]
+  },
+  {
+    "category": "service",
+    "check": "business-category",
+    "ids": [
+      "DB05",
+      "DB08"
+    ]
+  },
+  {
+    "category": "all",
+    "check": "business-category",
+    "ids": [
+      "DB01",
+      "DB02",
+      "DB03",
+      "DB04",
+      "DB05",
+      "DB06",
+      "DB07",
+      "DB08"
+    ]
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "id": "DB01"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "id": "DB01"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "id": "DB01"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "id": "DB01"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB01",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB02",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Paper & Thread",
+    "id": "DB02"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB02",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Paper & Thread",
+    "id": "DB02"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB02",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Paper & Thread",
+    "id": "DB02"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB02",
+      "feedback.html?source=demo&station=S07"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Paper & Thread",
+    "id": "DB02"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB02",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB03",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Courtyard Bites",
+    "id": "DB03"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB03",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Courtyard Bites",
+    "id": "DB03"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB03",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Courtyard Bites",
+    "id": "DB03"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB03",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Courtyard Bites",
+    "id": "DB03"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB03",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lantern Gifts",
+    "id": "DB04"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lantern Gifts",
+    "id": "DB04"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lantern Gifts",
+    "id": "DB04"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lantern Gifts",
+    "id": "DB04"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB04",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&business=DB05",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Neighbour Repair",
+    "id": "DB05"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&business=DB05",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Neighbour Repair",
+    "id": "DB05"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&business=DB05",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Neighbour Repair",
+    "id": "DB05"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&business=DB05",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Neighbour Repair",
+    "id": "DB05"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB05",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&business=DB06",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Harbour Cup",
+    "id": "DB06"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&business=DB06",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Harbour Cup",
+    "id": "DB06"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&business=DB06",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Harbour Cup",
+    "id": "DB06"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S19&scenario=DEMO-S19&business=DB06",
+      "feedback.html?source=demo&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Harbour Cup",
+    "id": "DB06"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB06",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Arcade Books",
+    "id": "DB07"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Arcade Books",
+    "id": "DB07"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Arcade Books",
+    "id": "DB07"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Arcade Books",
+    "id": "DB07"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB07",
+    "open": false
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB08",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "City Print",
+    "id": "DB08"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB08",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "City Print",
+    "id": "DB08"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB08",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "City Print",
+    "id": "DB08"
+  },
+  {
+    "check": "demo-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB08",
+      "feedback.html?source=demo&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "City Print",
+    "id": "DB08"
+  },
+  {
+    "check": "business-close-focus",
+    "focus": "business-open-DB08",
+    "open": false
+  },
+  {
+    "category": "retail",
+    "check": "business-station-locale",
+    "ids": [
+      "DB04"
+    ],
+    "lang": "en",
+    "station": "S08"
+  },
+  {
+    "category": "retail",
+    "check": "business-station-locale",
+    "ids": [
+      "DB04"
+    ],
+    "lang": "ms",
+    "station": "S08"
+  },
+  {
+    "category": "retail",
+    "check": "business-station-locale",
+    "ids": [
+      "DB04"
+    ],
+    "lang": "zh-Hans",
+    "station": "S08"
+  },
+  {
+    "category": "retail",
+    "check": "business-station-locale",
+    "ids": [
+      "DB04"
+    ],
+    "lang": "zh-Hant",
+    "station": "S08"
+  },
+  {
+    "check": "business-empty",
+    "count": 0,
+    "empty": true
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S08&impacts=1",
+      "feedback.html?source=official&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "SPICE Arena",
+    "id": "PLACE-SPICE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S08&impacts=1",
+      "feedback.html?source=official&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "SPICE Arena",
+    "id": "PLACE-SPICE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S08&impacts=1",
+      "feedback.html?source=official&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "SPICE Arena",
+    "id": "PLACE-SPICE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S08&impacts=1",
+      "feedback.html?source=official&station=S08"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "SPICE Arena",
+    "id": "PLACE-SPICE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S09&impacts=1",
+      "feedback.html?source=official&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Bukit Jambul Complex",
+    "id": "PLACE-BJ"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S09&impacts=1",
+      "feedback.html?source=official&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Bukit Jambul Complex",
+    "id": "PLACE-BJ"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S09&impacts=1",
+      "feedback.html?source=official&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Bukit Jambul Complex",
+    "id": "PLACE-BJ"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S09&impacts=1",
+      "feedback.html?source=official&station=S09"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Bukit Jambul Complex",
+    "id": "PLACE-BJ"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Penang Waterfront Convention Centre",
+    "id": "PLACE-PWCC"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Penang Waterfront Convention Centre",
+    "id": "PLACE-PWCC"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Penang Waterfront Convention Centre",
+    "id": "PLACE-PWCC"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Penang Waterfront Convention Centre",
+    "id": "PLACE-PWCC"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lotus Hypermarket",
+    "id": "PLACE-LOTUS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lotus Hypermarket",
+    "id": "PLACE-LOTUS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lotus Hypermarket",
+    "id": "PLACE-LOTUS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S15&impacts=1",
+      "feedback.html?source=official&station=S15"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Lotus Hypermarket",
+    "id": "PLACE-LOTUS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S17&impacts=1",
+      "feedback.html?source=official&station=S17",
+      "https://www.tripadvisor.com/Restaurant_Review-g298303-d13510688-Reviews-Fisherman_s_Wharf_Food_Corner_Penang-George_Town_Penang_Island_Penang.html"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Fisherman’s Wharf",
+    "id": "PLACE-FISHERMANS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S17&impacts=1",
+      "feedback.html?source=official&station=S17",
+      "https://www.tripadvisor.com/Restaurant_Review-g298303-d13510688-Reviews-Fisherman_s_Wharf_Food_Corner_Penang-George_Town_Penang_Island_Penang.html"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Fisherman’s Wharf",
+    "id": "PLACE-FISHERMANS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S17&impacts=1",
+      "feedback.html?source=official&station=S17",
+      "https://www.tripadvisor.com/Restaurant_Review-g298303-d13510688-Reviews-Fisherman_s_Wharf_Food_Corner_Penang-George_Town_Penang_Island_Penang.html"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Fisherman’s Wharf",
+    "id": "PLACE-FISHERMANS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S17&impacts=1",
+      "feedback.html?source=official&station=S17",
+      "https://www.tripadvisor.com/Restaurant_Review-g298303-d13510688-Reviews-Fisherman_s_Wharf_Food_Corner_Penang-George_Town_Penang_Island_Penang.html"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Fisherman’s Wharf",
+    "id": "PLACE-FISHERMANS"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "D’orient Mall",
+    "id": "PLACE-DORIENT"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "D’orient Mall",
+    "id": "PLACE-DORIENT"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "D’orient Mall",
+    "id": "PLACE-DORIENT"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "D’orient Mall",
+    "id": "PLACE-DORIENT"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S20&impacts=1",
+      "feedback.html?source=official&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "1st Avenue Mall",
+    "id": "PLACE-1STAVENUE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S20&impacts=1",
+      "feedback.html?source=official&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "1st Avenue Mall",
+    "id": "PLACE-1STAVENUE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S20&impacts=1",
+      "feedback.html?source=official&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "1st Avenue Mall",
+    "id": "PLACE-1STAVENUE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S20&impacts=1",
+      "feedback.html?source=official&station=S20"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "1st Avenue Mall",
+    "id": "PLACE-1STAVENUE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S30&impacts=1",
+      "feedback.html?source=official&station=S30"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Crowne Plaza Penang Straits City",
+    "id": "PLACE-CROWNE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S30&impacts=1",
+      "feedback.html?source=official&station=S30"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Crowne Plaza Penang Straits City",
+    "id": "PLACE-CROWNE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S30&impacts=1",
+      "feedback.html?source=official&station=S30"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Crowne Plaza Penang Straits City",
+    "id": "PLACE-CROWNE"
+  },
+  {
+    "check": "official-business-detail",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S30&impacts=1",
+      "feedback.html?source=official&station=S30"
+    ],
+    "open": true,
+    "overflow": false,
+    "title": "Crowne Plaza Penang Straits City",
+    "id": "PLACE-CROWNE"
+  },
+  {
+    "check": "business-to-map",
+    "selectedBusiness": "Lantern Gifts所選商家暫時停業商家暫時停業；接入點仍保留供查閱，不表示可以進入。",
+    "station": "S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&scenario=DEMO-S08&business=DB04&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "business-to-feedback",
+    "station": "S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S08"
+  },
+  {
+    "check": "feedback-empty",
+    "focus": "locationId",
+    "invalid": [
+      "locationId",
+      "category",
+      "title",
+      "description",
+      "consent"
+    ]
+  },
+  {
+    "check": "feedback-boundary-errors",
+    "descriptionLength": 19,
+    "errors": [
+      {
+        "id": "title",
+        "text": "Enter a title of 1–100 characters."
+      },
+      {
+        "id": "description",
+        "text": "Enter a description of 20–2,000 characters after trimming spaces."
+      },
+      {
+        "id": "email",
+        "text": "Enter a valid email address of no more than 254 characters, or leave it blank."
+      }
+    ],
+    "lang": "en",
+    "overflow": false,
+    "titleLength": 101
+  },
+  {
+    "check": "feedback-boundary-errors",
+    "descriptionLength": 19,
+    "errors": [
+      {
+        "id": "title",
+        "text": "Masukkan tajuk sepanjang 1–100 aksara."
+      },
+      {
+        "id": "description",
+        "text": "Masukkan penerangan sepanjang 20–2,000 aksara selepas ruang di awal dan akhir dibuang."
+      },
+      {
+        "id": "email",
+        "text": "Masukkan alamat e-mel yang sah, maksimum 254 aksara, atau biarkan kosong."
+      }
+    ],
+    "lang": "ms",
+    "overflow": false,
+    "titleLength": 101
+  },
+  {
+    "check": "feedback-boundary-errors",
+    "descriptionLength": 19,
+    "errors": [
+      {
+        "id": "title",
+        "text": "请输入 1–100 个字符的标题。"
+      },
+      {
+        "id": "description",
+        "text": "去除首尾空白后，描述须为 20–2,000 个字符。"
+      },
+      {
+        "id": "email",
+        "text": "请输入有效邮箱，最多 254 个字符；也可留空。"
+      }
+    ],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "titleLength": 101
+  },
+  {
+    "check": "feedback-boundary-errors",
+    "descriptionLength": 19,
+    "errors": [
+      {
+        "id": "title",
+        "text": "請輸入 1–100 個字元的標題。"
+      },
+      {
+        "id": "description",
+        "text": "去除首尾空白後，描述須為 20–2,000 個字元。"
+      },
+      {
+        "id": "email",
+        "text": "請輸入有效電子郵件，最多 254 個字元；也可留空。"
+      }
+    ],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "titleLength": 101
+  },
+  {
+    "check": "feedback-description-max",
+    "counter": "2001 / 2,000 字元",
+    "descriptionLength": 2001,
+    "invalid": [
+      "description"
+    ],
+    "titleLength": 100
+  },
+  {
+    "check": "feedback-filled-locale",
+    "counter": "53 / 2,000 characters",
+    "lang": "en",
+    "localOpen": true,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S08"
+      },
+      {
+        "name": "category",
+        "value": "complaint"
+      },
+      {
+        "name": "title",
+        "value": "QA 全功能回归 2026-10-19 · <文字> & S08"
+      },
+      {
+        "name": "description",
+        "value": "仅用于本轮全功能测试：检查中文与 emoji 👷、地点带入、语言切换及记录保存，不代表实际投诉或通行问题。"
+      },
+      {
+        "name": "email",
+        "value": ""
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ]
+  },
+  {
+    "check": "feedback-filled-locale",
+    "counter": "53 / 2,000 aksara",
+    "lang": "ms",
+    "localOpen": true,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S08"
+      },
+      {
+        "name": "category",
+        "value": "complaint"
+      },
+      {
+        "name": "title",
+        "value": "QA 全功能回归 2026-10-19 · <文字> & S08"
+      },
+      {
+        "name": "description",
+        "value": "仅用于本轮全功能测试：检查中文与 emoji 👷、地点带入、语言切换及记录保存，不代表实际投诉或通行问题。"
+      },
+      {
+        "name": "email",
+        "value": ""
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ]
+  },
+  {
+    "check": "feedback-filled-locale",
+    "counter": "53 / 2,000 字符",
+    "lang": "zh-Hans",
+    "localOpen": true,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S08"
+      },
+      {
+        "name": "category",
+        "value": "complaint"
+      },
+      {
+        "name": "title",
+        "value": "QA 全功能回归 2026-10-19 · <文字> & S08"
+      },
+      {
+        "name": "description",
+        "value": "仅用于本轮全功能测试：检查中文与 emoji 👷、地点带入、语言切换及记录保存，不代表实际投诉或通行问题。"
+      },
+      {
+        "name": "email",
+        "value": ""
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ]
+  },
+  {
+    "check": "feedback-filled-locale",
+    "counter": "53 / 2,000 字元",
+    "lang": "zh-Hant",
+    "localOpen": true,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S08"
+      },
+      {
+        "name": "category",
+        "value": "complaint"
+      },
+      {
+        "name": "title",
+        "value": "QA 全功能回归 2026-10-19 · <文字> & S08"
+      },
+      {
+        "name": "description",
+        "value": "仅用于本轮全功能测试：检查中文与 emoji 👷、地点带入、语言切换及记录保存，不代表实际投诉或通行问题。"
+      },
+      {
+        "name": "email",
+        "value": ""
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ]
+  },
+  {
+    "check": "demo-feedback-saved",
+    "complete": 0,
+    "pending": 0,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006",
+    "note": "Navigation arrived before record rendering; settled result is demo-feedback-saved-ready."
+  },
+  {
+    "check": "feedback-back-navigation",
+    "formPresent": true,
+    "submitDisabled": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=demo&station=S08"
+  },
+  {
+    "check": "track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "lang": "en",
+    "links": [
+      "map.html?source=demo&station=S08&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "title": "QA 全功能回归 2026-10-19 · <文字> & S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "lang": "ms",
+    "links": [
+      "map.html?source=demo&station=S08&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "title": "QA 全功能回归 2026-10-19 · <文字> & S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=demo&station=S08&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "title": "QA 全功能回归 2026-10-19 · <文字> & S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=demo&station=S08&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "title": "QA 全功能回归 2026-10-19 · <文字> & S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "demo-feedback-saved-ready",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "pending": 3,
+    "title": "QA 全功能回归 2026-10-19 · <文字> & S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "lang": "en",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 3
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "lang": "ms",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 3
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "lang": "zh-Hans",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 3
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "lang": "zh-Hant",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 3
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "lang": "en",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 2
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "lang": "ms",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 2
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "lang": "zh-Hans",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 2
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "lang": "zh-Hant",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 2
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "lang": "en",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 1
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "lang": "ms",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 1
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "lang": "zh-Hans",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 1
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "lang": "zh-Hant",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 1
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "lang": "en",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 0
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "lang": "ms",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 0
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "lang": "zh-Hans",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 0
+  },
+  {
+    "check": "historical-status-four-languages",
+    "complete": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "lang": "zh-Hant",
+    "mapLinks": [],
+    "overflow": false,
+    "pending": 0
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "en",
+    "message": "Enter a feedback ID to begin.",
+    "overflow": false,
+    "input": ""
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "en",
+    "message": "Use a valid ID such as FB-20261012-A1B2C3D4. The date must be a real calendar date.",
+    "overflow": false,
+    "input": "FB-20260230-A1B2C3D4"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": null,
+    "lang": "en",
+    "message": "No record was found for this ID. Only reference records and records saved in this browser at this website address are available.Submit new feedback",
+    "overflow": false,
+    "input": "FB-20990101-FFFFFFFF"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "ms",
+    "message": "Masukkan ID maklum balas untuk bermula.",
+    "overflow": false,
+    "input": ""
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "ms",
+    "message": "Gunakan ID sah seperti FB-20261012-A1B2C3D4. Tarikh mesti merupakan tarikh kalendar sebenar.",
+    "overflow": false,
+    "input": "FB-20260230-A1B2C3D4"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": null,
+    "lang": "ms",
+    "message": "Tiada rekod ditemui untuk ID ini. Hanya rekod rujukan dan rekod yang disimpan dalam pelayar ini pada alamat laman ini tersedia.Hantar maklum balas baharu",
+    "overflow": false,
+    "input": "FB-20990101-FFFFFFFF"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "zh-Hans",
+    "message": "请输入反馈编号。",
+    "overflow": false,
+    "input": ""
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "zh-Hans",
+    "message": "请输入有效编号，例如 FB-20261012-A1B2C3D4。编号中的日期必须为有效日历日期。",
+    "overflow": false,
+    "input": "FB-20260230-A1B2C3D4"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": null,
+    "lang": "zh-Hans",
+    "message": "未找到此编号的记录。仅支持参考记录，以及本浏览器在相同网站地址保存的记录。提交新反馈",
+    "overflow": false,
+    "input": "FB-20990101-FFFFFFFF"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "zh-Hant",
+    "message": "請輸入回饋編號。",
+    "overflow": false,
+    "input": ""
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": "true",
+    "lang": "zh-Hant",
+    "message": "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。",
+    "overflow": false,
+    "input": "FB-20260230-A1B2C3D4"
+  },
+  {
+    "check": "track-query-errors",
+    "invalid": null,
+    "lang": "zh-Hant",
+    "message": "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。提交新回饋",
+    "overflow": false,
+    "input": "FB-20990101-FFFFFFFF"
+  },
+  {
+    "check": "new-record-manual-lookup",
+    "complete": 1,
+    "id": "FB-20261019-70668006",
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-70668006"
+  },
+  {
+    "check": "track-map-return",
+    "station": "S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&view=streets&impacts=1&scenario=DEMO-S08&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "official-feedback-form",
+    "consent": true,
+    "lang": "en",
+    "station": "S31",
+    "title": "QA 全功能回归 2026-10-19 · 官方模式 S31",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S31"
+  },
+  {
+    "check": "official-feedback-form",
+    "consent": true,
+    "lang": "ms",
+    "station": "S31",
+    "title": "QA 全功能回归 2026-10-19 · 官方模式 S31",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S31"
+  },
+  {
+    "check": "official-feedback-form",
+    "consent": true,
+    "lang": "zh-Hans",
+    "station": "S31",
+    "title": "QA 全功能回归 2026-10-19 · 官方模式 S31",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S31"
+  },
+  {
+    "check": "official-feedback-form",
+    "consent": true,
+    "lang": "zh-Hant",
+    "station": "S31",
+    "title": "QA 全功能回归 2026-10-19 · 官方模式 S31",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S31"
+  },
+  {
+    "check": "official-track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-CF1B7D75",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-CF1B7D75"
+  },
+  {
+    "check": "official-track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-CF1B7D75",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-CF1B7D75"
+  },
+  {
+    "check": "official-track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-CF1B7D75",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-CF1B7D75"
+  },
+  {
+    "check": "official-track-each-language-reload",
+    "complete": 1,
+    "id": "FB-20261019-CF1B7D75",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S31&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-CF1B7D75"
+  },
+  {
+    "check": "official-track-map-return",
+    "station": "S31",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=official&station=S31&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "mobile-menu-four-languages",
+    "expanded": "true",
+    "lang": "en",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu-four-languages",
+    "expanded": "true",
+    "lang": "ms",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu-four-languages",
+    "expanded": "true",
+    "lang": "zh-Hans",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu-four-languages",
+    "expanded": "true",
+    "lang": "zh-Hant",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu-close",
+    "expanded": "false",
+    "focus": "menu-toggle"
+  },
+  {
+    "check": "footer-disclosure-four-languages",
+    "lang": "en",
+    "open": true,
+    "overflow": false
+  },
+  {
+    "check": "footer-disclosure-four-languages",
+    "lang": "ms",
+    "open": true,
+    "overflow": false
+  },
+  {
+    "check": "footer-disclosure-four-languages",
+    "lang": "zh-Hans",
+    "open": true,
+    "overflow": false
+  },
+  {
+    "check": "footer-disclosure-four-languages",
+    "lang": "zh-Hant",
+    "open": true,
+    "overflow": false
+  },
+  {
+    "check": "unknown-detail-url",
+    "dialog": false,
+    "listCount": 6,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=demo&announcement=QA-NOT-FOUND",
+    "warning": "目前資訊模式中找不到這則紀錄。請瀏覽下方內容或切換資訊模式。"
+  },
+  {
+    "check": "unknown-detail-url",
+    "dialog": false,
+    "listCount": 8,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=demo&business=QA-NOT-FOUND",
+    "warning": "目前資料模式中找不到該商家。請瀏覽下方目錄或切換資料模式。"
+  },
+  {
+    "check": "station-reload-with-old-notice",
+    "detail": "S17規劃車站Sungai PinangS17 位置仍待核實。官網說明其鄰近 Fisherman’s Wharf 和 Hean Chooi Temple，但這些地標不能確定站址。未推測坐標，仍可在路線示意圖中查看 S17。\n    周邊地點Fisherman’s Wharf Hean Chooi Temple 以下為官方項目資料關聯的地點，不表示已核實步行路線或距離。\n    該站相關資料本站暫無關聯公告。回饋此地點的問題查看相關商家",
+    "station": "S17",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S17&notice=DA02&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  }
+]

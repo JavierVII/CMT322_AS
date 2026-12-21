@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-10-17T22:54:02.810Z",
+  "version": 9,
+  "origin": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/",
+  "assets": [
+    {
+      "path": "assets/js/demo-impact-data.js",
+      "status": 200,
+      "sha256": "f880a0adee182aa63cd6aee550ec5e111d1cd056f730522c1dcfffbfd354df59",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/demo-road-network.js",
+      "status": 200,
+      "sha256": "d44e995a1d0bd9087cfd11c3f8b2c020bc565d03c4a1b973c9df7e4bd7ccab60",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/course-strings.js",
+      "status": 200,
+      "sha256": "d1f8e30d9142df7ccff7defe0e99544f573921b012fa6cd3267058f9a79df42a",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/course-panel.js",
+      "status": 200,
+      "sha256": "73d0ef916b960d7715e0d3a316c85363e0c9856c6fc87e3ffa0e463c1b66fdae",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/route-page.js",
+      "status": 200,
+      "sha256": "728b1b4abc7ac77402433c5036578a8845a0c5c3fef7eda3c5b67a85313891d9",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/route-geographic.js",
+      "status": 200,
+      "sha256": "69410c871fd4030a5a8b06175118f06b5cc42165ea7a7e8b7fbea6970478042d",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/route-explorer.css",
+      "status": 200,
+      "sha256": "4952259ef93bc855413576a1e83863fb3350e9f7b7e962c8eab1776e04b56919",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/data/course-road-network.geojson",
+      "status": 200,
+      "sha256": "bc91f8e02bf29ff01ff87c81d09a4227350c483451169ad17ed33e528c135ab8",
+      "matchesLocal": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "announcements",
+      "status": 200
+    },
+    {
+      "path": "map",
+      "status": 200
+    },
+    {
+      "path": "directory",
+      "status": 200
+    },
+    {
+      "path": "feedback",
+      "status": 200
+    },
+    {
+      "path": "track",
+      "status": 200
+    }
+  ],
+  "passed": true
+}

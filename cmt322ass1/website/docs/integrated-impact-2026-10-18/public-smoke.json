@@ -1,0 +1,42 @@
+[
+  {
+    "heading": "MutiaLine Hub",
+    "oldZoneLink": false,
+    "overflow": false,
+    "page": "index",
+    "stationOptions": 0
+  },
+  {
+    "heading": "公告板",
+    "oldZoneLink": false,
+    "overflow": false,
+    "page": "announcements",
+    "stationOptions": 0
+  },
+  {
+    "heading": "商家目录",
+    "oldZoneLink": false,
+    "overflow": false,
+    "page": "directory",
+    "stationOptions": 0
+  },
+  {
+    "heading": "提交反馈",
+    "oldZoneLink": false,
+    "overflow": false,
+    "page": "feedback",
+    "stationOptions": 22
+  },
+  {
+    "heading": "串联槟城的珍珠线",
+    "overflow": false,
+    "page": "map",
+    "records": 7
+  },
+  {
+    "heading": "查询反馈进度",
+    "overflow": false,
+    "page": "track",
+    "samples": 4
+  }
+]

@@ -1,0 +1,335 @@
+{
+ "isCoGoEnabled": false,
+ "extent": {
+  "ymin": 5.261053344000004,
+  "xmin": 100.19501516899999,
+  "ymax": 5.414500320999991,
+  "xmax": 100.33464090000001,
+  "spatialReference": {
+   "falseM": -100000,
+   "xyTolerance": 8.983152841195215E-9,
+   "mUnits": 10000,
+   "zUnits": 10000,
+   "latestWkid": 4326,
+   "zTolerance": 0.001,
+   "wkid": 4326,
+   "xyUnits": 9.999999999999999E8,
+   "mTolerance": 0.001,
+   "falseX": -400,
+   "falseY": -400,
+   "falseZ": -100000
+  }
+ },
+ "isDataBranchVersioned": false,
+ "supportsApplyEditsWithGlobalIds": false,
+ "maxRecordCount": 2000,
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "datesInUnknownTimezone": false,
+ "type": "Feature Layer",
+ "onlyAllowTrueCurveUpdatesByTrueCurveClients": true,
+ "supportsAttachmentsByUploadId": true,
+ "editingInfo": {},
+ "relationships": [],
+ "supportsAttachmentsResizing": true,
+ "cimVersion": "3.1.0",
+ "isDataArchived": false,
+ "id": 90,
+ "supportsStatistics": true,
+ "supportedExportFormats": "sqlite,filegdb,shapefile,csv,geojson",
+ "standardMaxRecordCount": 2000,
+ "isDataVersioned": false,
+ "templates": [
+  {
+   "name": "LRTTrackPoly",
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPolygon",
+   "prototype": {
+    "attributes": {
+     "hgt": null,
+     "nam": null,
+     "type": null,
+     "objectid_1": null,
+     "shape_leng": null
+    }
+   }
+  }
+ ],
+ "hasGeometryProperties": true,
+ "supportsAdvancedQueries": true,
+ "parentLayer": {
+  "name": "Track",
+  "id": 87
+ },
+ "currentVersion": 11.4,
+ "canScaleSymbols": false,
+ "hasZ": true,
+ "advancedEditingCapabilities": {
+  "supportsAsyncApplyEdits": true,
+  "supportsApplyEditsbyUploadID": true,
+  "supportsReturnEditResults": true,
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF"
+ },
+ "objectIdField": "objectid",
+ "supportsQuantizationEditMode": true,
+ "name": "LRTTrackPoly",
+ "allowTrueCurvesUpdates": false,
+ "displayField": "type",
+ "supportsCalculate": true,
+ "fields": [
+  {
+   "nullable": false,
+   "defaultValue": null,
+   "editable": false,
+   "length": 4,
+   "type": "esriFieldTypeOID",
+   "modelName": "objectid",
+   "domain": null,
+   "name": "objectid",
+   "alias": "OBJECTID"
+  },
+  {
+   "modelName": "objectid_1",
+   "nullable": true,
+   "editable": true,
+   "defaultValue": null,
+   "domain": null,
+   "name": "objectid_1",
+   "alias": "OBJECTID",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "modelName": "nam",
+   "nullable": true,
+   "editable": true,
+   "defaultValue": null,
+   "domain": null,
+   "name": "nam",
+   "length": 30,
+   "alias": "NAM",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "modelName": "shape_leng",
+   "nullable": true,
+   "editable": true,
+   "defaultValue": null,
+   "domain": null,
+   "name": "shape_leng",
+   "alias": "Shape_Leng",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "modelName": "type",
+   "nullable": true,
+   "editable": true,
+   "defaultValue": null,
+   "domain": null,
+   "name": "type",
+   "length": 30,
+   "alias": "TYPE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "modelName": "hgt",
+   "nullable": true,
+   "editable": true,
+   "defaultValue": null,
+   "domain": null,
+   "name": "hgt",
+   "alias": "HEIGHT",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "virtual": true,
+   "nullable": true,
+   "editable": false,
+   "defaultValue": null,
+   "domain": null,
+   "name": "SHAPE__Length",
+   "alias": "SHAPE__Length",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "virtual": true,
+   "nullable": true,
+   "editable": false,
+   "defaultValue": null,
+   "domain": null,
+   "name": "SHAPE__Area",
+   "alias": "SHAPE__Area",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "maxRecordCountFactor": 1,
+ "dateFieldsTimeReference": {
+  "timeZoneIANA": "Etc/UTC",
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC"
+ },
+ "supportsFieldDescriptionProperty": true,
+ "hasM": false,
+ "allowGeometryUpdates": true,
+ "useStandardizedQueries": true,
+ "globalIdField": null,
+ "description": "",
+ "syncCanReturnChanges": true,
+ "supportsAsyncDelete": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin"
+ ],
+ "geometryProperties": {
+  "shapeAreaFieldName": "SHAPE__Area",
+  "shapeLengthFieldName": "SHAPE__Length",
+  "units": "esriDecimalDegrees"
+ },
+ "supportsRollbackOnFailureParameter": true,
+ "isDataReplicaTracked": false,
+ "standardMaxRecordCountNoGeometry": 16000,
+ "supportsTruncate": true,
+ "indexes": [
+  {
+   "name": "r1302_sde_rowid_uk",
+   "isUnique": true,
+   "description": "",
+   "fields": "objectid",
+   "isAscending": true
+  },
+  {
+   "name": "a1147_ix1",
+   "isUnique": false,
+   "description": "",
+   "fields": "shape",
+   "isAscending": true
+  }
+ ],
+ "supportedAppendSourceFilterFormats": "featureService",
+ "editFieldsInfo": null,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "GUIDFormat": "O",
+ "minScale": 0,
+ "hasAttachments": false,
+ "queryBinsCapabilities": {
+  "supportedStatisticTypes": [
+   "count",
+   "sum",
+   "min",
+   "max",
+   "avg",
+   "stddev",
+   "var",
+   "percentile_cont",
+   "percentile_disc"
+  ],
+  "supportsFixedIntervalBin": true,
+  "supportsAutoIntervalBin": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsDateBin": true
+ },
+ "advancedQueryCapabilities": {
+  "supportsSqlExpression": true,
+  "supportsQueryWithResultType": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": false,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsCurrentUserQueries": true,
+  "supportsQueryAttachmentsWithReturnUrl": true,
+  "supportsDefaultSR": true,
+  "supportsQueryDateBins": false,
+  "supportsQueryWithLodSR": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPagination": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsStatistics": true,
+  "supportsOrderBy": true,
+  "supportsReturningGeometryProperties": true,
+  "supportsFullTextSearch": true,
+  "supportsQueryWithDistance": true,
+  "supportsLod": true,
+  "supportsSpatialAggregationStatistics": false,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryAttachments": true,
+  "supportsReturningQueryExtent": true,
+  "supportsQueryAttachmentsCountOnly": true,
+  "supportsOrderByOnlyOnLayerFields": false,
+  "supportsOutFieldSqlExpression": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsReturningGeometryEnvelope": true,
+  "supportsDistinct": true,
+  "supportsReturningGeometryCentroid": true,
+  "supportsQueryAnalytic": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true
+ },
+ "supportsValidateSQL": true,
+ "enableZDefaults": true,
+ "serviceItemId": "5a8ea3755144468697f6c089e5a8fbd1",
+ "allowUpdateWithoutMValues": true,
+ "supportsCoordinatesQuantization": true,
+ "types": [],
+ "capabilities": "Query",
+ "maxScale": 0,
+ "supportsAppend": true,
+ "supportsExceedsLimitStatistics": true,
+ "defaultVisibility": true,
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": false
+ },
+ "hasMetadata": true,
+ "supportedAppendFormats": "csv,excel,featureCollection,featureService,geojson,jsonl,pbf,shapefile",
+ "tileMaxRecordCount": 2000,
+ "typeIdField": "",
+ "supportsASyncCalculate": true,
+ "supportsVCSProjection": true,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "sqlParserVersion": "PG_11.4.0",
+ "drawingInfo": {
+  "renderer": {
+   "symbol": {
+    "outline": null,
+    "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAANElEQVQ4jWOZPWPKfwYqAhZqGgYCowZSDlioYAYKGDWQcsBCBTNQwKiBlAMWKpjBMMINBACWnwMXYfJ4WwAAAABJRU5ErkJggg==",
+    "yoffset": 0,
+    "width": 15,
+    "xoffset": 0,
+    "angle": 0,
+    "xscale": 1,
+    "type": "esriPFS",
+    "yscale": 1,
+    "contentType": "image/png",
+    "url": "42ecefecce351282b65431564019820c",
+    "height": 15
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "geometryField": {
+  "sqlType": "sqlTypeOther",
+  "nullable": true,
+  "editable": true,
+  "name": "shape",
+  "typeName": "st_geometry",
+  "length": 2147483647,
+  "type": "esriFieldTypeGeometry"
+ },
+ "copyrightText": "",
+ "zDefault": 0,
+ "geometryType": "esriGeometryPolygon",
+ "supportsLayerOverrides": true
+}

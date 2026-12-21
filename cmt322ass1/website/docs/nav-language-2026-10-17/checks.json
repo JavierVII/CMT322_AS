@@ -1,0 +1,226 @@
+{
+  "desktop": [
+    {
+      "inside": true,
+      "lang": "en",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1440
+    },
+    {
+      "inside": true,
+      "lang": "ms",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1440
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hans",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1440
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hant",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1440
+    },
+    {
+      "inside": true,
+      "lang": "en",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1280
+    },
+    {
+      "inside": true,
+      "lang": "ms",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1280
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hans",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1280
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hant",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1280
+    },
+    {
+      "inside": true,
+      "lang": "en",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1201
+    },
+    {
+      "inside": true,
+      "lang": "ms",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1201
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hans",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1201
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hant",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1201
+    },
+    {
+      "inside": true,
+      "lang": "en",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1100
+    },
+    {
+      "inside": true,
+      "lang": "ms",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1100
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hans",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1100
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hant",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1100
+    },
+    {
+      "inside": true,
+      "lang": "en",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1025
+    },
+    {
+      "inside": true,
+      "lang": "ms",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1025
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hans",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1025
+    },
+    {
+      "inside": true,
+      "lang": "zh-Hant",
+      "noOverlap": true,
+      "options": 4,
+      "overflow": false,
+      "selectHeight": 44,
+      "width": 1025
+    }
+  ],
+  "pages": [
+    {
+      "fits": true,
+      "inNav": true,
+      "lang": "ms",
+      "options": 4,
+      "overflow": false,
+      "page": "announcements"
+    },
+    {
+      "fits": true,
+      "inNav": true,
+      "lang": "ms",
+      "options": 4,
+      "overflow": false,
+      "page": "map"
+    },
+    {
+      "fits": true,
+      "inNav": true,
+      "lang": "ms",
+      "options": 4,
+      "overflow": false,
+      "page": "directory"
+    },
+    {
+      "fits": true,
+      "inNav": true,
+      "lang": "ms",
+      "options": 4,
+      "overflow": false,
+      "page": "feedback"
+    },
+    {
+      "fits": true,
+      "inNav": true,
+      "lang": "ms",
+      "options": 4,
+      "overflow": false,
+      "page": "track"
+    }
+  ]
+}

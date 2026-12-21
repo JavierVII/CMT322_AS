@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-10-25T10:29:18.8554323Z",
+  "completedAt": "2026-10-25T10:29:19.8238857Z",
+  "command": "node --test --test-reporter=tap tests/*.test.mjs",
+  "sdkModule": "file:///E:/web/sites/mutialine-hub/node_modules/@supabase/supabase-js/dist/index.mjs",
+  "exitCode": 0,
+  "nodeVersion": "v24.19.0",
+  "tests": 361,
+  "passed": 361,
+  "failed": 0,
+  "skipped": 0,
+  "syntaxChecks": [
+    "node --check assets/js/admin.js: exit 0",
+    "node --check assets/js/admin-announcements.js: exit 0",
+    "node --check assets/js/admin-businesses.js: exit 0",
+    "node --check assets/js/admin-scenarios.js: exit 0"
+  ]
+}

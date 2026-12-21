@@ -1,0 +1,30 @@
+[
+  {
+    "details": "View details",
+    "inside": true,
+    "lang": "en",
+    "overflow": false,
+    "title": "Canopy Coffee"
+  },
+  {
+    "details": "Lihat butiran",
+    "inside": true,
+    "lang": "ms",
+    "overflow": false,
+    "title": "Canopy Coffee"
+  },
+  {
+    "details": "詳細資訊",
+    "inside": true,
+    "lang": "zh-Hant",
+    "overflow": false,
+    "title": "Canopy Coffee"
+  },
+  {
+    "details": "详细信息",
+    "inside": true,
+    "lang": "zh-Hans",
+    "overflow": false,
+    "title": "Canopy Coffee"
+  }
+]

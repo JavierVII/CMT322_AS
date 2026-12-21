@@ -10,3 +10,24 @@ Desktop.ini
 # Server runtime logs (test evidence logs under docs are intentionally tracked)
 **/server.log
 **/server-error.log
+
+# Authentication, local databases and generated hosting output
+.dev.vars*
+!.dev.vars.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+.wrangler/
+.sites-runtime/
+.next/
+.vinext/
+dist/
+outputs/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.pyc

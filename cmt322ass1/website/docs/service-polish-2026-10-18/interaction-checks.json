@@ -1,0 +1,530 @@
+[
+  {
+    "check": "business-detail",
+    "lang": "en",
+    "access": "Road access\n\nRoute reference: closure on Jalan Cheong Fatt Tze; amber diversion via Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon. Based on the mapped road network; current access and driving restrictions have not been verified.\n\nWalking access\n\nThe teal route follows Jalan Cheong Fatt Tze → Jalan Pintal Tali → mapped footway. It combines mapped footways and road corridors; a separate pavement is not established along every section. Crossings, kerbs and step-free access have not been checked on site.",
+    "buttons": "Shop access point · View on map\nReport an access issue here",
+    "missing": false,
+    "open": true,
+    "overflow": false,
+    "sourceOpen": true
+  },
+  {
+    "check": "business-detail",
+    "lang": "ms",
+    "access": "Akses jalan raya\n\nRujukan laluan: penutupan di Jalan Cheong Fatt Tze; lencongan ambar melalui Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon. Berdasarkan rangkaian jalan yang dipetakan; akses dan sekatan memandu semasa belum disahkan.\n\nAkses pejalan kaki\n\nLaluan hijau kebiruan mengikuti Jalan Cheong Fatt Tze → Jalan Pintal Tali → laluan pejalan kaki yang dipetakan. Ia menggabungkan laluan pejalan kaki dan koridor jalan; kaki lima berasingan belum dipastikan di setiap segmen. Lintasan, bendul dan akses tanpa anak tangga belum diperiksa di lokasi.",
+    "buttons": "Titik akses kedai · Lihat pada peta\nLaporkan masalah akses di sini",
+    "missing": false,
+    "open": true,
+    "overflow": false,
+    "sourceOpen": true
+  },
+  {
+    "check": "business-detail",
+    "lang": "zh-Hans",
+    "access": "车辆通行\n\n路线参考：封闭路段为Jalan Cheong Fatt Tze；橙色绕行路线经Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon。依据已映射路网，当前开放及驾车限制尚未核实。\n\n行人通行\n\n青色路线沿Jalan Cheong Fatt Tze → Jalan Pintal Tali → 已映射人行路径。路线结合已映射步道与道路走廊，未确认各段均有独立人行道。过街、路缘及无台阶条件尚未现场核查。",
+    "buttons": "商家接入点 · 在地图查看\n反馈此处出入问题",
+    "missing": false,
+    "open": true,
+    "overflow": false,
+    "sourceOpen": true
+  },
+  {
+    "check": "business-detail",
+    "lang": "zh-Hant",
+    "access": "車輛通行\n\n路線參考：封閉路段為Jalan Cheong Fatt Tze；橙色繞行路線經Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon。依據已映射路網，目前開放及駕車限制尚未核實。\n\n行人通行\n\n青色路線沿Jalan Cheong Fatt Tze → Jalan Pintal Tali → 已映射人行路徑。路線結合已映射步道與道路走廊，未確認各段均有獨立人行道。過街、路緣及無階梯條件尚未現場核查。",
+    "buttons": "商家接入點 · 在地圖查看\n反映此處出入問題",
+    "missing": false,
+    "open": true,
+    "overflow": false,
+    "sourceOpen": true
+  },
+  {
+    "check": "deep-link-close",
+    "active": "business-summary-DB07",
+    "tag": "SUMMARY",
+    "visible": true
+  },
+  {
+    "check": "wrong-mode-business",
+    "text": "目前資料模式中找不到該商家。請瀏覽下方目錄或切換資料模式。"
+  },
+  {
+    "check": "layer-off",
+    "station": "S07",
+    "layer": "hoarding",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S07",
+    "layer": "detour",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S07",
+    "layer": "pedestrian",
+    "entrances": 0,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S08",
+    "layer": "hoarding",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S08",
+    "layer": "detour",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S08",
+    "layer": "pedestrian",
+    "entrances": 0,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S09",
+    "layer": "hoarding",
+    "entrances": 1,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S09",
+    "layer": "detour",
+    "entrances": 1,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S09",
+    "layer": "pedestrian",
+    "entrances": 0,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S19",
+    "layer": "hoarding",
+    "entrances": 1,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S19",
+    "layer": "detour",
+    "entrances": 1,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S19",
+    "layer": "pedestrian",
+    "entrances": 0,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S20",
+    "layer": "hoarding",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S20",
+    "layer": "detour",
+    "entrances": 2,
+    "remaining": 0
+  },
+  {
+    "check": "layer-off",
+    "station": "S20",
+    "layer": "pedestrian",
+    "entrances": 0,
+    "remaining": 0
+  },
+  {
+    "check": "map-language-state",
+    "lang": "en",
+    "disclosures": [
+      true,
+      true,
+      true
+    ],
+    "layerHeights": [
+      44,
+      44,
+      44
+    ],
+    "missing": false,
+    "station": "S07",
+    "zoom": [
+      "Zoom in",
+      "Zoom out",
+      "Reset map orientation"
+    ]
+  },
+  {
+    "check": "map-language-state",
+    "lang": "ms",
+    "disclosures": [
+      true,
+      true,
+      true
+    ],
+    "layerHeights": [
+      44,
+      44,
+      44
+    ],
+    "missing": false,
+    "station": "S07",
+    "zoom": [
+      "Zum masuk",
+      "Zum keluar",
+      "Tetapkan semula orientasi peta"
+    ]
+  },
+  {
+    "check": "map-language-state",
+    "lang": "zh-Hans",
+    "disclosures": [
+      true,
+      true,
+      true
+    ],
+    "layerHeights": [
+      44,
+      44,
+      44
+    ],
+    "missing": false,
+    "station": "S07",
+    "zoom": [
+      "放大",
+      "缩小",
+      "重置地图方向"
+    ]
+  },
+  {
+    "check": "map-language-state",
+    "lang": "zh-Hant",
+    "disclosures": [
+      true,
+      true,
+      true
+    ],
+    "layerHeights": [
+      44,
+      44,
+      44
+    ],
+    "missing": false,
+    "station": "S07",
+    "zoom": [
+      "放大",
+      "縮小",
+      "重設地圖方向"
+    ]
+  },
+  {
+    "check": "satellite-tab",
+    "canvas": true,
+    "selected": "true",
+    "status": "正在載入線上地圖…"
+  },
+  {
+    "check": "announcement-filters",
+    "lang": "en",
+    "category": "officialStatement",
+    "count": "1 announcements",
+    "station": "S07"
+  },
+  {
+    "check": "announcement-filters",
+    "lang": "ms",
+    "category": "officialStatement",
+    "count": "1 pengumuman",
+    "station": "S07"
+  },
+  {
+    "check": "announcement-filters",
+    "lang": "zh-Hans",
+    "category": "officialStatement",
+    "count": "1 条公告",
+    "station": "S07"
+  },
+  {
+    "check": "announcement-filters",
+    "lang": "zh-Hant",
+    "category": "officialStatement",
+    "count": "1 則公告",
+    "station": "S07"
+  },
+  {
+    "check": "announcement-detail",
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06",
+        "text": "在地图查看: Jalan Tengah"
+      }
+    ],
+    "sourceOpen": true,
+    "text": "项目声明\n示例数据\n\n发布日期: 2026年10月18日\n\n状态: 施工中 · 状态截至 2026年10月26日\n\nLintang Mayang Pasir 5 局部封闭，车辆绕行经 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路线连接两处商家接入点。\n\n施工时段\n开始日期\n2026年10月19日\n结束日期\n2026年11月8日\n每日施工时段\n08:00–18:00\n位置\nJalan Tengah\n\n所有时间均为马来西亚时间（UTC+8）。\n\n车辆通行\n\n路线参考：封闭路段为Lintang Mayang Pasir 5；橙色绕行路线经未命名道路连接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。依据已映射路网，当前开放及驾车限制尚未核实。\n\n行人通行\n\n青色路线沿未命名道路连接段 → Jalan Mayang Pasir 2 → 已映射自行车路径段 → 已映射人行路径 → Jalan Mayang Pasir 3。路线结合已映射步道与道路走廊，未确认各段均有独立人行道。过街、路缘及无台阶条件尚未现场核查。\n\n商家出入\n\n商家接入点连接青色步行路线，代表虚构商家，并非实测店址或入口。\n\n在地图查看: Jalan Tengah\n职责分工\n\n以下为职责设计，已保存的反馈不会转交给这些参与方。\n\n平台管理员\n维护发布内容、登记问题并协调转交。\n政府／项目团队\n核查反馈问题、发布项目信息，并复查所报告的处理结果。\n施工方／承包商\n检查所报告的出入问题，执行分派的现场改善工作。\n资料说明与来源\n发布角色\n\n项目团队 · 示例\n\n此公告为示例，非政府机构或施工方发布。\n\n路线参考已保存的 OpenStreetMap 道路与路径；围挡范围和商家接入为示意，不可用于现场导航。"
+  },
+  {
+    "check": "announcement-map-link",
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "business-feedback-link",
+    "station": "S07",
+    "url": "http://localhost:3220/feedback.html?source=demo&station=S07"
+  },
+  {
+    "check": "feedback-validation",
+    "focus": "category",
+    "invalid": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ]
+  },
+  {
+    "check": "feedback-draft-language",
+    "lang": "en",
+    "category": "enquiry",
+    "consent": true,
+    "description": "Verification record: check that the station association and information mode remain unchanged after saving.",
+    "station": "S07",
+    "title": "Service review — access connection"
+  },
+  {
+    "check": "feedback-draft-language",
+    "lang": "ms",
+    "category": "enquiry",
+    "consent": true,
+    "description": "Verification record: check that the station association and information mode remain unchanged after saving.",
+    "station": "S07",
+    "title": "Service review — access connection"
+  },
+  {
+    "check": "feedback-draft-language",
+    "lang": "zh-Hans",
+    "category": "enquiry",
+    "consent": true,
+    "description": "Verification record: check that the station association and information mode remain unchanged after saving.",
+    "station": "S07",
+    "title": "Service review — access connection"
+  },
+  {
+    "check": "feedback-draft-language",
+    "lang": "zh-Hant",
+    "category": "enquiry",
+    "consent": true,
+    "description": "Verification record: check that the station association and information mode remain unchanged after saving.",
+    "station": "S07",
+    "title": "Service review — access connection"
+  },
+  {
+    "check": "demo-submit-track",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "map": "map.html?source=demo&station=S07&view=impact",
+    "pending": 3,
+    "receipt": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "demo-refresh",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "map": "map.html?source=demo&station=S07&view=impact",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "track-language",
+    "lang": "en",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "status": "Submitted",
+    "title": "Service review — access connection",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "track-language",
+    "lang": "ms",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "status": "Dihantar",
+    "title": "Service review — access connection",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "track-language",
+    "lang": "zh-Hans",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "status": "已提交",
+    "title": "Service review — access connection",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "track-language",
+    "lang": "zh-Hant",
+    "dates": 1,
+    "id": "FB-20261018-9F424A3F",
+    "status": "已提交",
+    "title": "Service review — access connection",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-9F424A3F"
+  },
+  {
+    "check": "historical-record",
+    "id": "FB-20261012-A1B2C3D4",
+    "dates": 1,
+    "legacy": "回饋編號\nFB-20261012-A1B2C3D4\n類別\n諮詢\n歷史示例區域\nZ01 · 濱海廣場邊區\n提交時間\n2026年10月12日 09:10\n預計答覆\n待評估",
+    "roles": 0,
+    "status": "已提交"
+  },
+  {
+    "check": "historical-record",
+    "id": "FB-20261012-B2C3D4E5",
+    "dates": 2,
+    "legacy": "回饋編號\nFB-20261012-B2C3D4E5\n類別\n投訴\n歷史示例區域\nZ02 · Market Street 市集區\n提交時間\n2026年10月12日 10:20\n預計答覆\n2026年10月16日 17:00",
+    "roles": 1,
+    "status": "審核中"
+  },
+  {
+    "check": "historical-record",
+    "id": "FB-20261012-C3D4E5F6",
+    "dates": 3,
+    "legacy": "回饋編號\nFB-20261012-C3D4E5F6\n類別\n建議\n歷史示例區域\nZ03 · Kampung Baru 連接區\n提交時間\n2026年10月12日 11:30\n預計答覆\n2026年10月17日 17:00",
+    "roles": 2,
+    "status": "處理中"
+  },
+  {
+    "check": "historical-record",
+    "id": "FB-20261012-D4E5F6A7",
+    "dates": 4,
+    "legacy": "回饋編號\nFB-20261012-D4E5F6A7\n類別\n投訴\n歷史示例區域\nZ05 · 社區過街區\n提交時間\n2026年10月12日 12:40\n預計答覆\n2026年10月15日 17:00",
+    "roles": 3,
+    "status": "已辦結"
+  },
+  {
+    "check": "track-invalid",
+    "focus": "feedback-id",
+    "text": "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。"
+  },
+  {
+    "check": "official-submit-track",
+    "dates": 1,
+    "id": "FB-20261018-4E04C309",
+    "local": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "map": "map.html?source=official&station=S17&view=impact",
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261018-4E04C309"
+  },
+  {
+    "check": "official-track-map",
+    "missing": false,
+    "source": "true",
+    "station": "S17",
+    "url": "http://localhost:3220/map.html?source=official&station=S17&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "directory-filters",
+    "lang": "en",
+    "category": "food",
+    "count": "1 places",
+    "station": "S07"
+  },
+  {
+    "check": "directory-filters",
+    "lang": "ms",
+    "category": "food",
+    "count": "1 tempat",
+    "station": "S07"
+  },
+  {
+    "check": "directory-filters",
+    "lang": "zh-Hans",
+    "category": "food",
+    "count": "1 个场所",
+    "station": "S07"
+  },
+  {
+    "check": "directory-filters",
+    "lang": "zh-Hant",
+    "category": "food",
+    "count": "1 個場所",
+    "station": "S07"
+  },
+  {
+    "check": "home-official-links",
+    "courseText": false,
+    "map": "map.html?source=official&view=streets&station=S07",
+    "services": [
+      "announcements.html?source=official",
+      "feedback.html?source=official",
+      "map.html?source=official",
+      "announcements.html?source=official",
+      "directory.html?source=official",
+      "feedback.html?source=official"
+    ]
+  },
+  {
+    "check": "mobile-menu-open",
+    "expanded": "true",
+    "focus": true
+  },
+  {
+    "check": "mobile-menu-close",
+    "expanded": "false",
+    "focus": "menu-toggle"
+  },
+  {
+    "check": "mobile-dialog",
+    "links": [
+      {
+        "height": 72.83235931396484,
+        "width": 270.14190673828125
+      },
+      {
+        "height": 48.99642181396485,
+        "width": 258.5652770996094
+      }
+    ],
+    "overflow": false,
+    "visible": true
+  },
+  {
+    "check": "english-count-confirmation",
+    "type": "announcement",
+    "text": "Announcements: 1"
+  },
+  {
+    "check": "english-count-confirmation",
+    "type": "directory",
+    "text": "Places: 1"
+  },
+  {
+    "check": "satellite-load-result",
+    "attribution": "Route geometry: © OpenStreetMap contributors · ODbL | Terrain: Mapzen · USGS · NOAA | EOX::Maps · EOxCloudless by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024) · CC BY-NC-SA 4.0",
+    "canvas": true,
+    "status": ""
+  }
+]

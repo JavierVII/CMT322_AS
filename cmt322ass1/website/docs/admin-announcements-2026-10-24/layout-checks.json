@@ -1,0 +1,187 @@
+{
+  "environment": "Local 3222; mocked Supabase identity, real handler with in-memory SQLite",
+  "announcements": [
+    {
+      "badFields": [],
+      "lang": "en",
+      "overflow": false,
+      "title": "Announcement management · MutiaLine Hub",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "lang": "ms",
+      "overflow": false,
+      "title": "Pengurusan pengumuman · MutiaLine Hub",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hans",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hant",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "lang": "en",
+      "overflow": false,
+      "title": "Announcement management · MutiaLine Hub",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "lang": "ms",
+      "overflow": false,
+      "title": "Pengurusan pengumuman · MutiaLine Hub",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hans",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hant",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "lang": "en",
+      "overflow": false,
+      "title": "Announcement management · MutiaLine Hub",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "lang": "ms",
+      "overflow": false,
+      "title": "Pengurusan pengumuman · MutiaLine Hub",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hans",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "lang": "zh-Hant",
+      "overflow": false,
+      "title": "公告管理 · MutiaLine Hub",
+      "width": 1280
+    }
+  ],
+  "feedback": [
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "en",
+      "overflow": false,
+      "status": "In Review",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "ms",
+      "overflow": false,
+      "status": "In Review",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "status": "In Review",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "status": "In Review",
+      "width": 375
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "en",
+      "overflow": false,
+      "status": "In Review",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "ms",
+      "overflow": false,
+      "status": "In Review",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "status": "In Review",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "status": "In Review",
+      "width": 768
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "en",
+      "overflow": false,
+      "status": "In Review",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "ms",
+      "overflow": false,
+      "status": "In Review",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hans",
+      "overflow": false,
+      "status": "In Review",
+      "width": 1280
+    },
+    {
+      "badFields": [],
+      "draft": "Local verification: the reported pedestrian sign is under review.",
+      "lang": "zh-Hant",
+      "overflow": false,
+      "status": "In Review",
+      "width": 1280
+    }
+  ]
+}

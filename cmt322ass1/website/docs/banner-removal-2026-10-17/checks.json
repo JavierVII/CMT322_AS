@@ -1,0 +1,64 @@
+[
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "88px",
+    "overflow": false,
+    "page": "/announcements.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "60px",
+    "overflow": false,
+    "page": "/map.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "88px",
+    "overflow": false,
+    "page": "/directory.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "88px",
+    "overflow": false,
+    "page": "/feedback.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "88px",
+    "overflow": false,
+    "page": "/track.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "navOrigin": "88px",
+    "overflow": false,
+    "page": "/index.html"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "locale": "en"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "locale": "ms"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "locale": "zh-Hans"
+  },
+  {
+    "banner": false,
+    "heading": true,
+    "locale": "zh-Hant"
+  }
+]

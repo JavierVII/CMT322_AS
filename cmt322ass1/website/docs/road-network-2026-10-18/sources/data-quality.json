@@ -1,0 +1,760 @@
+[
+  {
+    "stationId": "S07",
+    "highwayTypes": {
+      "trunk": 4,
+      "tertiary": 73,
+      "residential": 64,
+      "service": 174,
+      "primary": 28,
+      "unclassified": 12,
+      "footway": 24,
+      "primary_link": 7,
+      "steps": 2,
+      "tertiary_link": 13,
+      "cycleway": 4,
+      "path": 3
+    },
+    "accessTagPresence": {
+      "oneway": 171,
+      "access": 2,
+      "foot": 5,
+      "motor_vehicle": 0,
+      "bridge": 8,
+      "tunnel": 2,
+      "layer": 9,
+      "sidewalk": 1
+    },
+    "restrictionRelations": 67,
+    "buildingRelations": 0,
+    "missingRelationMembers": [
+      {
+        "relationId": "8175443",
+        "member": {
+          "type": "way",
+          "ref": "575907000",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "8175443",
+        "member": {
+          "type": "way",
+          "ref": "575906999",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "8175444",
+        "member": {
+          "type": "way",
+          "ref": "118276472",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "8175444",
+        "member": {
+          "type": "way",
+          "ref": "118276472",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "14525680",
+        "member": {
+          "type": "way",
+          "ref": "1090812076",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "16730548",
+        "member": {
+          "type": "way",
+          "ref": "1528090138",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "17038581",
+        "member": {
+          "type": "way",
+          "ref": "379239636",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "17038581",
+        "member": {
+          "type": "way",
+          "ref": "843679962",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "19529042",
+        "member": {
+          "type": "way",
+          "ref": "1425225552",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "20340906",
+        "member": {
+          "type": "way",
+          "ref": "695935998",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "20340907",
+        "member": {
+          "type": "way",
+          "ref": "695935998",
+          "role": "from"
+        }
+      }
+    ],
+    "namedHighways": [
+      "Cangkat Mayang Pasir",
+      "Halaman Mayang 1",
+      "Halaman Mayang 2",
+      "Halaman Mayang 3",
+      "Halaman Mayang 4",
+      "Halaman Mayang 5",
+      "Halaman Mayang 6",
+      "Jalan Bayan Lepas",
+      "Jalan Mayang Pasir",
+      "Jalan Mayang Pasir 1",
+      "Jalan Mayang Pasir 2",
+      "Jalan Mayang Pasir 3",
+      "Jalan Sungai Keluang",
+      "Jalan Tengah",
+      "Lebuh Mayang Pasir",
+      "Lebuhraya Mayang Pasir",
+      "Lengkok Mayang Pasir 1",
+      "Lintang Mayang Pasir 4",
+      "Lintang Mayang Pasir 5",
+      "Lorong Mayang Pasir 2",
+      "Lorong Mayang Pasir 3",
+      "Lorong Mayang Pasir 4",
+      "Lorong Mayang Pasir 5",
+      "Medan Mahsuri",
+      "Medan Mahsuri 1",
+      "Medan Mayang Pasir",
+      "Persiaran Mahsuri",
+      "Persiaran Mahsuri 1",
+      "Persiaran Mahsuri 1/3",
+      "Persiaran Mahsuri 2",
+      "Persiaran Mahsuri 2/1",
+      "Persiaran Mahsuri 2/2",
+      "Persiaran Mahsuri 2/3",
+      "Persiaran Mayang Pasir",
+      "Persiaran Mayang Pasir 1",
+      "Persiaran Mayang Pasir 2",
+      "Persiaran Mayang Pasir 3",
+      "Persiaran Mayang Pasir 4",
+      "Persiaran Mayang Pasir 5",
+      "Persiaran Mayang Pasir 6",
+      "Persiaran Mayang Pasir 7",
+      "Tingkat Mayang Pasir"
+    ]
+  },
+  {
+    "stationId": "S08",
+    "highwayTypes": {
+      "unclassified": 74,
+      "residential": 53,
+      "primary_link": 17,
+      "tertiary": 55,
+      "service": 188,
+      "tertiary_link": 7,
+      "primary": 32,
+      "footway": 35,
+      "steps": 4,
+      "cycleway": 18,
+      "path": 4,
+      "corridor": 2
+    },
+    "accessTagPresence": {
+      "oneway": 292,
+      "access": 28,
+      "foot": 17,
+      "motor_vehicle": 1,
+      "bridge": 6,
+      "tunnel": 8,
+      "layer": 18,
+      "sidewalk": 0
+    },
+    "restrictionRelations": 84,
+    "buildingRelations": 10,
+    "missingRelationMembers": [
+      {
+        "relationId": "8175817",
+        "member": {
+          "type": "way",
+          "ref": "575957467",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "8175819",
+        "member": {
+          "type": "way",
+          "ref": "575957491",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "8175824",
+        "member": {
+          "type": "way",
+          "ref": "575957493",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "15518768",
+        "member": {
+          "type": "way",
+          "ref": "1148366663",
+          "role": "inner"
+        }
+      }
+    ],
+    "namedHighways": [
+      "Hilir Paya Terubong 5",
+      "Hilir Paya Terubung 4",
+      "Jalan Dato Ismail Hashim",
+      "Jalan Mahsuri",
+      "Jalan Mayang Pasir 1",
+      "Jalan Tengah",
+      "Jalan Tun Dr Awang",
+      "Lengkok Mayang Pasir 1",
+      "Lengkok Mayang Pasir 2",
+      "Lintang Bayan 12",
+      "Lintang Mayang Pasir 3",
+      "Lintang Mayang Pasir 4",
+      "Lorong Mahsuri 1",
+      "Lorong Mahsuri 2",
+      "Lorong Mahsuri 3",
+      "Lorong Mahsuri 4",
+      "Lorong Mahsuri 6",
+      "Medan Bayan",
+      "Persiaran Bukit Jambul",
+      "Persiaran Bukit Jambul 1",
+      "Persiaran Bukit Jambul 2",
+      "Persiaran Mahsuri",
+      "Persiaran Mahsuri 1",
+      "Persiaran Mahsuri 1/1",
+      "Persiaran Mahsuri 1/2",
+      "Persiaran Mahsuri 1/3",
+      "Persiaran Mahsuri 2",
+      "Persiaran Mahsuri 2/4",
+      "Persiaran Mahsuri 2/5",
+      "Persiaran Mahsuri 2/6",
+      "Persiaran Paya Terubong",
+      "Persiaran Paya Terubong 1",
+      "Pesara Mahsuri 1",
+      "Pesara Mahsuri 2",
+      "Pesara Mahsuri 3",
+      "Pesara Mahsuri 4",
+      "Pesara Mahsuri 5",
+      "Solok Mayang Pasir",
+      "Tingkat Mahsuri",
+      "Tingkat Mahsuri 1",
+      "Tingkat Mahsuri 2",
+      "Tingkat Mahsuri 3",
+      "Tingkat Mahsuri 4",
+      "Tingkat Mahsuri 5"
+    ]
+  },
+  {
+    "stationId": "S09",
+    "highwayTypes": {
+      "primary": 40,
+      "trunk": 2,
+      "service": 115,
+      "residential": 90,
+      "tertiary": 11,
+      "unclassified": 18,
+      "primary_link": 5,
+      "footway": 17,
+      "cycleway": 5,
+      "steps": 5,
+      "path": 3,
+      "construction": 1,
+      "pedestrian": 1
+    },
+    "accessTagPresence": {
+      "oneway": 127,
+      "access": 18,
+      "foot": 9,
+      "motor_vehicle": 4,
+      "bridge": 6,
+      "tunnel": 0,
+      "layer": 6,
+      "sidewalk": 0
+    },
+    "restrictionRelations": 33,
+    "buildingRelations": 12,
+    "missingRelationMembers": [
+      {
+        "relationId": "9883534",
+        "member": {
+          "type": "way",
+          "ref": "710704938",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "9883534",
+        "member": {
+          "type": "way",
+          "ref": "710704938",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "17038702",
+        "member": {
+          "type": "way",
+          "ref": "1240346447",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "17038702",
+        "member": {
+          "type": "way",
+          "ref": "1240346446",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "17096075",
+        "member": {
+          "type": "way",
+          "ref": "1243960540",
+          "role": "via"
+        }
+      },
+      {
+        "relationId": "21363892",
+        "member": {
+          "type": "way",
+          "ref": "1231334637",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "21425986",
+        "member": {
+          "type": "way",
+          "ref": "572397063",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "21425986",
+        "member": {
+          "type": "way",
+          "ref": "575957531",
+          "role": "to"
+        }
+      }
+    ],
+    "namedHighways": [
+      "Halaman Mahsuri",
+      "Halaman Mayang Pasir",
+      "Jalan Bahagia",
+      "Jalan Bukit Gambir",
+      "Jalan Kampung Relau",
+      "Jalan Rumbia",
+      "Jalan Sultan Azlan Shah",
+      "Jalan Tun Dr Awang",
+      "Lebuh Mahsuri",
+      "Lebuh Nipah",
+      "Lebuh Nipah 2",
+      "Lebuh Nipah 4",
+      "Lebuh Nipah 6",
+      "Lebuh Nipah 7",
+      "Lengkok Mahsuri",
+      "Lintang Mahsuri",
+      "Lorong Kampung Jawa",
+      "Lorong Mahsuri 12",
+      "Lorong Mahsuri 5",
+      "Lorong Mahsuri 6",
+      "Lorong Mahsuri 7",
+      "Lorong Relau 1",
+      "Lorong Relau 2",
+      "Lorong Relau 3",
+      "Lorong Rumbia 1",
+      "Lorong Rumbia 2",
+      "Medan Kampung Relau",
+      "Medan Kampung Relau 1",
+      "Medan Kampung Relau 2",
+      "Pintasan Bahagia 4",
+      "Pintasan Bahagia 6",
+      "Pintasan Bahagia 7",
+      "Pintasan Bahagia 8",
+      "Solok Bukit Jambul",
+      "Solok Kampung Relau 1",
+      "Solok Mahsuri 1",
+      "Solok Mahsuri 2",
+      "Solok Mahsuri 3",
+      "Solok Mahsuri 4",
+      "Solok Mahsuri 5"
+    ]
+  },
+  {
+    "stationId": "S19",
+    "highwayTypes": {
+      "trunk": 22,
+      "primary": 36,
+      "residential": 34,
+      "unclassified": 38,
+      "tertiary": 30,
+      "primary_link": 2,
+      "service": 162,
+      "secondary": 2,
+      "construction": 1,
+      "trunk_link": 10,
+      "path": 14,
+      "footway": 37,
+      "cycleway": 1,
+      "steps": 1
+    },
+    "accessTagPresence": {
+      "oneway": 173,
+      "access": 31,
+      "foot": 16,
+      "motor_vehicle": 36,
+      "bridge": 15,
+      "tunnel": 1,
+      "layer": 22,
+      "sidewalk": 0
+    },
+    "restrictionRelations": 45,
+    "buildingRelations": 4,
+    "missingRelationMembers": [
+      {
+        "relationId": "10568089",
+        "member": {
+          "type": "way",
+          "ref": "762328095",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "10568089",
+        "member": {
+          "type": "way",
+          "ref": "762328095",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "20305054",
+        "member": {
+          "type": "way",
+          "ref": "989859763",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "20305054",
+        "member": {
+          "type": "way",
+          "ref": "290825444",
+          "role": "to"
+        }
+      }
+    ],
+    "namedHighways": [
+      "Gat Jalan Magazine",
+      "Gat Jalan Prangin",
+      "Gat Lebuh Cecil",
+      "Gat Lebuh Maccallum",
+      "Gat Lebuh Melayu",
+      "Gat Lebuh Noordin",
+      "Gat Lebuh Presgrave",
+      "Gat Lebuh Sandilands",
+      "Jalan C.Y. Choy",
+      "Jalan Doktor Lim Chwee Leong",
+      "Jalan Magazine",
+      "Jalan Merdeka",
+      "Jambatan Anson",
+      "Lebuh Carnarvon",
+      "Lebuh Cecil",
+      "Lebuh Katz",
+      "Lebuh Macallum",
+      "Lebuh McNair",
+      "Lebuh Melayu",
+      "Lebuh Noordin",
+      "Lebuh Pantai",
+      "Lebuh Peking",
+      "Lebuh Presgrave",
+      "Lebuh Tye Sin",
+      "Lebuh Victoria",
+      "Lebuhraya Merdeka",
+      "Lebuhraya Tun Doktor Lim Chong Eu",
+      "Lintang Macallum 1",
+      "Lintang Macallum 2",
+      "Lintang Merdeka",
+      "Lorong Ikan",
+      "Lorong Prangin",
+      "Pengkalan Weld",
+      "Pintasan Cecil",
+      "Pintasan Cecil 2",
+      "Pintasan Cecil 3",
+      "Pintasan Cecil 4",
+      "Pintasan Cecil 8",
+      "Pintasan Pengkalan Dua",
+      "Pintasan Pengkalan Empat",
+      "Pintasan Pengkalan Tiga"
+    ]
+  },
+  {
+    "stationId": "S20",
+    "highwayTypes": {
+      "trunk": 3,
+      "primary": 50,
+      "residential": 51,
+      "secondary": 24,
+      "tertiary": 45,
+      "unclassified": 29,
+      "primary_link": 3,
+      "service": 165,
+      "pedestrian": 3,
+      "footway": 102,
+      "path": 13,
+      "trunk_link": 1,
+      "cycleway": 8,
+      "steps": 2
+    },
+    "accessTagPresence": {
+      "oneway": 225,
+      "access": 39,
+      "foot": 29,
+      "motor_vehicle": 21,
+      "bridge": 11,
+      "tunnel": 32,
+      "layer": 18,
+      "sidewalk": 0
+    },
+    "restrictionRelations": 38,
+    "buildingRelations": 2,
+    "missingRelationMembers": [
+      {
+        "relationId": "10475276",
+        "member": {
+          "type": "way",
+          "ref": "758391368",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "10568089",
+        "member": {
+          "type": "way",
+          "ref": "762328095",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "10568089",
+        "member": {
+          "type": "way",
+          "ref": "762328095",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "13284837",
+        "member": {
+          "type": "way",
+          "ref": "988994884",
+          "role": "inner"
+        }
+      },
+      {
+        "relationId": "13303195",
+        "member": {
+          "type": "way",
+          "ref": "758391357",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "13303195",
+        "member": {
+          "type": "way",
+          "ref": "758391359",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "17473143",
+        "member": {
+          "type": "way",
+          "ref": "758465528",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "17473143",
+        "member": {
+          "type": "way",
+          "ref": "758465528",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "18039305",
+        "member": {
+          "type": "way",
+          "ref": "168175854",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "18039305",
+        "member": {
+          "type": "way",
+          "ref": "1341687299",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "18039306",
+        "member": {
+          "type": "way",
+          "ref": "168175854",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "18039306",
+        "member": {
+          "type": "way",
+          "ref": "168175854",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "18039307",
+        "member": {
+          "type": "way",
+          "ref": "1341687299",
+          "role": "from"
+        }
+      },
+      {
+        "relationId": "18039307",
+        "member": {
+          "type": "way",
+          "ref": "1341687299",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "18496225",
+        "member": {
+          "type": "way",
+          "ref": "787243334",
+          "role": "via"
+        }
+      },
+      {
+        "relationId": "18496225",
+        "member": {
+          "type": "way",
+          "ref": "23159712",
+          "role": "to"
+        }
+      },
+      {
+        "relationId": "18496226",
+        "member": {
+          "type": "way",
+          "ref": "787243334",
+          "role": "via"
+        }
+      },
+      {
+        "relationId": "18496226",
+        "member": {
+          "type": "way",
+          "ref": "23159712",
+          "role": "to"
+        }
+      }
+    ],
+    "namedHighways": [
+      "Gat Jalan Magazine",
+      "Gat Jalan Prangin",
+      "Gat Lebuh Acheh",
+      "Gat Lebuh Maccallum",
+      "Gat Lebuh Melayu",
+      "Gat Lebuh Noordin",
+      "Gat Lebuh Presgrave",
+      "Halaman Seh Tan",
+      "Jalan C.Y. Choy",
+      "Jalan Cheong Fatt Tze",
+      "Jalan Doktor Lim Chwee Leong",
+      "Jalan Kuala Kangsar",
+      "Jalan Magazine",
+      "Jalan Masjid Kapitan Keling",
+      "Jalan Merdeka",
+      "Jalan Penang",
+      "Jalan Pintal Tali",
+      "Jalan Ria",
+      "Jalan Sungai Ujong",
+      "Jambatan Anson",
+      "Kampung Kaka",
+      "Kampung Kolam",
+      "Lane 1",
+      "Lane 2",
+      "Lane 3",
+      "Lane 4",
+      "Lane 5",
+      "Lebuh Acheh",
+      "Lebuh Armenian",
+      "Lebuh Cannon",
+      "Lebuh Carnarvon",
+      "Lebuh Katz",
+      "Lebuh Kimberley",
+      "Lebuh Lintang",
+      "Lebuh Macallum",
+      "Lebuh McNair",
+      "Lebuh Melayu",
+      "Lebuh Noordin",
+      "Lebuh Pantai",
+      "Lebuh Peking",
+      "Lebuh Presgrave",
+      "Lebuh Tek Soon",
+      "Lebuh Tye Sin",
+      "Lebuh Victoria",
+      "Lebuhraya Merdeka",
+      "Lebuhraya Tun Doktor Lim Chong Eu",
+      "Lintang Macallum 1",
+      "Lintang Merdeka",
+      "Lorong Carnarvon",
+      "Lorong Ikan",
+      "Lorong Lumut",
+      "Lorong Ngah Aboo",
+      "Lorong Prangin",
+      "Lorong Soo Hong",
+      "Lorong Toh Aka",
+      "Medan Cannon",
+      "Pengkalan Weld",
+      "Pintasan Pengkalan Dua",
+      "Pintasan Pengkalan Empat",
+      "Pintasan Pengkalan Tiga",
+      "Prangin Road"
+    ]
+  }
+]

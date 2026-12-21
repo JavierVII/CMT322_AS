@@ -1,0 +1,64 @@
+.account-main { width:min(1320px,calc(100% - 96px)); margin:30px auto 72px; min-height:60vh; }
+.account-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:30px; padding-bottom:30px; }
+.account-heading h1 { font-size:44px; margin:0 0 14px; }
+.account-heading p { font-size:18px; color:#536f7b; margin:0; }
+.account-heading-actions { display:flex; flex-wrap:wrap; align-items:center; gap:16px; padding-top:12px; }
+.account-link { display:inline-flex; align-items:center; justify-content:center; padding:10px 16px; min-height:44px; border:1px solid #adc3ce; border-radius:24px; background:transparent; color:#00678f; text-decoration:none; font-size:14px; font-weight:700; }
+.account-link:hover { background:#e3eef3; }
+.account-tabs { display:flex; border-top:1px solid #cbd8de; border-bottom:1px solid #cbd8de; gap:26px; margin-bottom:32px; }
+.account-tabs button { background:transparent; border:0; border-bottom:3px solid transparent; padding:18px 2px 15px; color:#536d79; font-size:16px; }
+.account-tabs [aria-current=page] { border-bottom-color:#0071a1; color:#0071a1; font-weight:700; }
+.account-feedback-header { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-bottom:18px; }
+.account-feedback-header h2 { font-size:26px; margin:0; }
+.account-feedback-header>div { display:flex; gap:12px; }
+.account-feedback-list { list-style:none; margin:0; padding:0; }
+.account-feedback-list li { border-bottom:1px solid #cbd8de; }
+.account-feedback-row { display:grid; grid-template-columns:1fr auto; gap:12px 30px; padding:25px 0; }
+.account-feedback-row h3 { font-size:23px; line-height:1.3; margin:8px 0; overflow-wrap:anywhere; }
+.account-feedback-row h3 button { background:transparent; border:0; padding:0; text-align:left; font:inherit; color:#214e61; }
+.account-record-meta { display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; color:#5c7681; font-size:13px; font-variant-numeric:tabular-nums; }
+.account-record-meta time { white-space:nowrap; }
+.account-record-status { align-self:center; font-size:13px; color:#355b70; background:#e1ebf1; border-radius:20px; padding:6px 12px; }
+.account-record-status.is-resolved { color:#266347; background:#e3f0e9; }
+.account-record-status.is-review { color:#775a17; background:#f9efcf; }
+.account-pagination { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:24px 0; font-size:13px; color:#536f7b; }
+.account-empty { padding:44px 0; border-block:1px solid #cbd8de; }
+.account-empty h3 { font-size:25px; margin-bottom:12px; }
+.account-empty p { max-width:60ch; color:#58727e; }
+.account-claim { margin-top:30px; border-top:1px solid #cbd8de; padding-top:22px; }
+.account-claim summary { font-size:18px; font-weight:700; cursor:pointer; min-height:44px; color:#00678f; }
+.account-claim>p { max-width:70ch; margin:12px 0 24px; color:#58727e; }
+.account-claim form { display:grid; grid-template-columns:1fr 1.5fr auto; align-items:end; gap:20px; }
+.account-claim form .auth-field { margin:0; }
+.account-claim .auth-primary { width:auto; min-height:52px; margin:0; font-size:14px; }
+.account-profile-layout,.account-security-layout { display:grid; grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr); gap:72px; }
+.account-profile-layout h2,.account-security-layout h2 { font-size:28px; }
+.account-profile-layout>div>p,.account-security-layout>div>p { color:#58727e; max-width:45ch; }
+#account-profile-form { max-width:600px; }
+#account-profile-form>.auth-primary { width:auto; min-width:200px; }
+.security-details { margin:0 0 20px; padding:0 0 20px; border-bottom:1px solid #cbd8de; }
+.security-details dt { font-size:13px; color:#58727e; }
+.security-details dd { margin:6px 0 0; overflow-wrap:anywhere; }
+.security-signout { margin-top:36px; padding-top:26px; border-top:1px solid #cbd8de; }
+.security-signout p { max-width:50ch; color:#58727e; }
+#account-gate { max-width:500px; padding:40px 0; }
+#account-gate .auth-primary { max-width:220px; text-decoration:none; }
+.account-detail { padding:26px 0; }
+.account-detail-title { display:flex; justify-content:space-between; align-items:start; gap:20px; padding:22px 0; }
+.account-detail-title h2 { max-width:32ch; font-size:32px; overflow-wrap:anywhere; margin:0; }
+.account-detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:52px; border-top:1px solid #cbd8de; padding-top:26px; }
+.account-detail dl { margin:0 0 26px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.account-detail dt { color:#5c7681; font-size:13px; }
+.account-detail dd { margin:4px 0 0; overflow-wrap:anywhere; font-size:15px; }
+.account-detail h3 { font-size:22px; }
+.account-user-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+.account-events { list-style:none; margin:0; padding:0; }
+.account-events li { border-bottom:1px solid #cbd8de; padding:0 0 20px; margin:0 0 20px; }
+.account-events h4 { font-size:17px; margin:0 0 4px; }
+.account-events time { font-size:13px; color:#5c7681; }
+.account-events p { white-space:pre-wrap; overflow-wrap:anywhere; margin:12px 0 0; }
+.account-detail .quiet-note { margin-top:0; }
+.account-main>.auth-privacy { margin-top:40px; }
+@media(max-width:1000px) { .account-main { width:calc(100% - 64px); } .account-profile-layout,.account-security-layout { gap:35px; grid-template-columns:.8fr 1.2fr; } .account-claim form { grid-template-columns:1fr 1.4fr; } .account-claim .auth-primary { grid-column:1/-1; justify-self:start; } }
+@media(max-width:760px) { .account-main { width:calc(100% - 40px); margin:22px auto 40px; } .account-heading { display:block; padding-bottom:24px; } .account-heading h1 { font-size:34px; } .account-heading p { font-size:16px; } .account-heading-actions { gap:12px; padding-top:16px; } .account-tabs { gap:16px; margin-bottom:24px; } .account-tabs button { font-size:14px; padding:15px 0 12px; flex:1; } .account-feedback-header { align-items:start; flex-direction:column; gap:12px; } .account-feedback-header h2 { font-size:24px; } .account-feedback-row { gap:12px; } .account-feedback-row h3 { font-size:20px; } .account-record-status { padding:5px 9px; font-size:12px; max-width:110px; } .account-record-meta { gap:6px 12px; font-size:12px; } .account-profile-layout,.account-security-layout,.account-detail-grid { grid-template-columns:1fr; gap:24px; } .account-claim form { grid-template-columns:1fr; } .account-claim .auth-primary { width:100%; } .account-detail-title { flex-direction:column; gap:14px; } .account-detail-title h2 { font-size:27px; } .account-detail-grid { padding-top:22px; } .account-detail dl { gap:18px; } .account-pagination { gap:12px; } .account-pagination .account-link { padding:9px 13px; } }
+@media(max-width:380px) { .account-main { width:calc(100% - 32px); } .account-detail dl { grid-template-columns:1fr; } }

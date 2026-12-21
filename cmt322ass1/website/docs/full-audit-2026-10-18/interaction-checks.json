@@ -1,0 +1,601 @@
+[
+  {
+    "case": "business-detail-language",
+    "feedback": "feedback.html?source=demo&station=S20",
+    "lang": "en",
+    "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+    "title": "Demo Arcade Books"
+  },
+  {
+    "case": "business-detail-language",
+    "feedback": "feedback.html?source=demo&station=S20",
+    "lang": "ms",
+    "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+    "title": "Demo Arcade Books"
+  },
+  {
+    "case": "business-detail-language",
+    "feedback": "feedback.html?source=demo&station=S20",
+    "lang": "zh-Hans",
+    "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+    "title": "Demo Arcade Books"
+  },
+  {
+    "case": "business-detail-language",
+    "feedback": "feedback.html?source=demo&station=S20",
+    "lang": "zh-Hant",
+    "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+    "title": "Demo Arcade Books"
+  },
+  {
+    "active": "BODY",
+    "activeId": "top",
+    "case": "deep-link-close-focus",
+    "detailsOpen": false,
+    "open": false,
+    "targetVisible": true
+  },
+  {
+    "case": "map-details-language",
+    "lang": "ms",
+    "openedAfter": [
+      ""
+    ],
+    "selected": "S20",
+    "zoomLabels": [
+      "Lihat stesen +",
+      "Lihat seluruh laluan −"
+    ]
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "hoarding"
+    ],
+    "entrances": 2,
+    "hoarding": 0,
+    "pedestrian": 1,
+    "station": "S07"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 0,
+    "disabled": [
+      "detour"
+    ],
+    "entrances": 2,
+    "hoarding": 1,
+    "pedestrian": 1,
+    "station": "S07"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "pedestrian"
+    ],
+    "entrances": 0,
+    "hoarding": 1,
+    "pedestrian": 0,
+    "station": "S07"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "hoarding"
+    ],
+    "entrances": 2,
+    "hoarding": 0,
+    "pedestrian": 1,
+    "station": "S08"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 0,
+    "disabled": [
+      "detour"
+    ],
+    "entrances": 2,
+    "hoarding": 1,
+    "pedestrian": 1,
+    "station": "S08"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "pedestrian"
+    ],
+    "entrances": 0,
+    "hoarding": 1,
+    "pedestrian": 0,
+    "station": "S08"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "hoarding"
+    ],
+    "entrances": 1,
+    "hoarding": 0,
+    "pedestrian": 1,
+    "station": "S09"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 0,
+    "disabled": [
+      "detour"
+    ],
+    "entrances": 1,
+    "hoarding": 1,
+    "pedestrian": 1,
+    "station": "S09"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "pedestrian"
+    ],
+    "entrances": 0,
+    "hoarding": 1,
+    "pedestrian": 0,
+    "station": "S09"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "hoarding"
+    ],
+    "entrances": 1,
+    "hoarding": 0,
+    "pedestrian": 1,
+    "station": "S19"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 0,
+    "disabled": [
+      "detour"
+    ],
+    "entrances": 1,
+    "hoarding": 1,
+    "pedestrian": 1,
+    "station": "S19"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "pedestrian"
+    ],
+    "entrances": 0,
+    "hoarding": 1,
+    "pedestrian": 0,
+    "station": "S19"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "hoarding"
+    ],
+    "entrances": 2,
+    "hoarding": 0,
+    "pedestrian": 1,
+    "station": "S20"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 0,
+    "disabled": [
+      "detour"
+    ],
+    "entrances": 2,
+    "hoarding": 1,
+    "pedestrian": 1,
+    "station": "S20"
+  },
+  {
+    "case": "map-layer-off",
+    "detour": 1,
+    "disabled": [
+      "pedestrian"
+    ],
+    "entrances": 0,
+    "hoarding": 1,
+    "pedestrian": 0,
+    "station": "S20"
+  },
+  {
+    "case": "map-language-state",
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "source": "demo",
+    "station": "S20",
+    "view": "schematic"
+  },
+  {
+    "case": "map-language-state",
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "source": "demo",
+    "station": "S20",
+    "view": "schematic"
+  },
+  {
+    "case": "map-language-state",
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "source": "demo",
+    "station": "S20",
+    "view": "schematic"
+  },
+  {
+    "case": "map-language-state",
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "source": "demo",
+    "station": "S20",
+    "view": "schematic"
+  },
+  {
+    "case": "map-source-official",
+    "demoLayers": 0,
+    "demoPanel": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=official&station=S20&view=schematic&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "case": "feedback-language-state",
+    "consent": true,
+    "description": "Coursework audit only: verify station context and browser-local feedback tracking. No real issue is being reported.",
+    "lang": "en",
+    "source": "official",
+    "station": "S17",
+    "title": "[QA full audit] official S17"
+  },
+  {
+    "case": "feedback-language-state",
+    "consent": true,
+    "description": "Coursework audit only: verify station context and browser-local feedback tracking. No real issue is being reported.",
+    "lang": "ms",
+    "source": "official",
+    "station": "S17",
+    "title": "[QA full audit] official S17"
+  },
+  {
+    "case": "feedback-language-state",
+    "consent": true,
+    "description": "Coursework audit only: verify station context and browser-local feedback tracking. No real issue is being reported.",
+    "lang": "zh-Hans",
+    "source": "official",
+    "station": "S17",
+    "title": "[QA full audit] official S17"
+  },
+  {
+    "case": "feedback-language-state",
+    "consent": true,
+    "description": "Coursework audit only: verify station context and browser-local feedback tracking. No real issue is being reported.",
+    "lang": "zh-Hant",
+    "source": "official",
+    "station": "S17",
+    "title": "[QA full audit] official S17"
+  },
+  {
+    "case": "official-feedback-saved",
+    "mapLink": "map.html?source=official&station=S17&view=impact",
+    "roleLabels": 0,
+    "scope": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "timelineTimes": 1,
+    "title": "[QA full audit] official S17",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261018-01BB43AE"
+  },
+  {
+    "case": "official-feedback-reload",
+    "timeline": "已提交\n目前階段\n2026年10月18日 08:33\n\n回饋已記錄，尚未進行審核或採取處理行動。\n\n2\n審核中\n待處理\n\n待處理\n\n3\n處理中\n待處理\n\n待處理\n\n4\n已辦結\n待處理\n\n待處理",
+    "title": "[QA full audit] official S17",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261018-01BB43AE"
+  },
+  {
+    "case": "official-feedback-return-map",
+    "source": "official"
+  },
+  {
+    "case": "announcement-filter",
+    "category": "roadClosure",
+    "count": 2
+  },
+  {
+    "case": "announcement-filter",
+    "category": "progressUpdate",
+    "count": 2
+  },
+  {
+    "case": "announcement-filter",
+    "category": "officialStatement",
+    "count": 2
+  },
+  {
+    "case": "announcement-language-filter",
+    "category": "officialStatement",
+    "ids": [
+      "DA06"
+    ],
+    "lang": "en",
+    "station": "S07"
+  },
+  {
+    "case": "announcement-language-filter",
+    "category": "officialStatement",
+    "ids": [
+      "DA06"
+    ],
+    "lang": "ms",
+    "station": "S07"
+  },
+  {
+    "case": "announcement-language-filter",
+    "category": "officialStatement",
+    "ids": [
+      "DA06"
+    ],
+    "lang": "zh-Hans",
+    "station": "S07"
+  },
+  {
+    "case": "announcement-language-filter",
+    "category": "officialStatement",
+    "ids": [
+      "DA06"
+    ],
+    "lang": "zh-Hant",
+    "station": "S07"
+  },
+  {
+    "case": "announcement-language-detail",
+    "lang": "en",
+    "mapLinks": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "open": true,
+    "roles": 3,
+    "title": "Example project statement: Mayang Pasir shop connections"
+  },
+  {
+    "case": "announcement-language-detail",
+    "lang": "ms",
+    "mapLinks": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "open": true,
+    "roles": 3,
+    "title": "Contoh kenyataan projek: sambungan kedai Mayang Pasir"
+  },
+  {
+    "case": "announcement-language-detail",
+    "lang": "zh-Hans",
+    "mapLinks": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "open": true,
+    "roles": 3,
+    "title": "模拟项目说明：Mayang Pasir 商家接入"
+  },
+  {
+    "case": "announcement-language-detail",
+    "lang": "zh-Hant",
+    "mapLinks": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "open": true,
+    "roles": 3,
+    "title": "模擬項目說明：Mayang Pasir 商家接入"
+  },
+  {
+    "case": "demo-feedback-full-chain",
+    "mapLinks": [
+      "map.html?source=demo&station=S07&view=impact"
+    ],
+    "roles": 0,
+    "scope": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "timeline": "已提交\n目前階段\n2026年10月18日 08:33\n\n回饋已記錄，尚未進行審核或採取處理行動。\n\n2\n審核中\n待處理\n\n待處理\n\n3\n處理中\n待處理\n\n待處理\n\n4\n已辦結\n待處理\n\n待處理",
+    "title": "[QA full audit] demo business route",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261018-8A041DBD"
+  },
+  {
+    "case": "track-language-result",
+    "id": "FB-20261018-8A041DBD",
+    "lang": "en",
+    "title": "[QA full audit] demo business route",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261018-8A041DBD"
+  },
+  {
+    "case": "track-language-result",
+    "id": "FB-20261018-8A041DBD",
+    "lang": "ms",
+    "title": "[QA full audit] demo business route",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261018-8A041DBD"
+  },
+  {
+    "case": "track-language-result",
+    "id": "FB-20261018-8A041DBD",
+    "lang": "zh-Hans",
+    "title": "[QA full audit] demo business route",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261018-8A041DBD"
+  },
+  {
+    "case": "track-language-result",
+    "id": "FB-20261018-8A041DBD",
+    "lang": "zh-Hant",
+    "title": "[QA full audit] demo business route",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261018-8A041DBD"
+  },
+  {
+    "case": "track-invalid-format",
+    "idInvalid": "true",
+    "text": "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。"
+  },
+  {
+    "case": "track-not-found",
+    "result": "找不到此編號的紀錄。僅支援示例紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。\n\n提交新回饋",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20991231-FFFFFFFF"
+  },
+  {
+    "case": "track-historical",
+    "id": "FB-20261012-A1B2C3D4",
+    "roles": 0,
+    "scope": "以下角色來自預先編寫的課程案例，不代表真實施工或對您回饋的實際回覆。",
+    "times": 1
+  },
+  {
+    "case": "track-historical",
+    "id": "FB-20261012-B2C3D4E5",
+    "roles": 1,
+    "scope": "以下角色來自預先編寫的課程案例，不代表真實施工或對您回饋的實際回覆。",
+    "times": 2
+  },
+  {
+    "case": "track-historical",
+    "id": "FB-20261012-C3D4E5F6",
+    "roles": 2,
+    "scope": "以下角色來自預先編寫的課程案例，不代表真實施工或對您回饋的實際回覆。",
+    "times": 3
+  },
+  {
+    "case": "track-historical",
+    "id": "FB-20261012-D4E5F6A7",
+    "roles": 3,
+    "scope": "以下角色來自預先編寫的課程案例，不代表真實施工或對您回饋的實際回覆。",
+    "times": 4
+  },
+  {
+    "case": "business-filter",
+    "category": "food",
+    "count": 3,
+    "text": "餐飲\n課程示例\nDemo Canopy Coffee\nS07 · Jalan Tengah\n示例中照常營業\n示例營業時間\n示例：每日 09:00–18:00。\n臨時入口與通行\n僅作示例：青色步行路線連接這個已儲存的 OSM 路網節點。標記是"
+  },
+  {
+    "case": "business-filter",
+    "category": "retail",
+    "count": 3,
+    "text": "零售\n課程示例\nDemo Paper & Thread\nS07 · Jalan Tengah\n示例中照常營業\n零售\n課程示例\nDemo Lantern Gifts\nS08 · SPICE\n示例中暫時停業\n零售\n課程示例\nDemo Arcad"
+  },
+  {
+    "case": "business-filter",
+    "category": "service",
+    "count": 2,
+    "text": "服務\n課程示例\nDemo Neighbour Repair\nS09 · Bukit Jambul\n示例中照常營業\n服務\n課程示例\nDemo City Print\nS20 · KOMTAR\n示例中暫時停業"
+  },
+  {
+    "case": "business-filter-language",
+    "category": "service",
+    "ids": [
+      "business-title-DB08"
+    ],
+    "lang": "en",
+    "station": "S20"
+  },
+  {
+    "case": "business-filter-language",
+    "category": "service",
+    "ids": [
+      "business-title-DB08"
+    ],
+    "lang": "ms",
+    "station": "S20"
+  },
+  {
+    "case": "business-filter-language",
+    "category": "service",
+    "ids": [
+      "business-title-DB08"
+    ],
+    "lang": "zh-Hans",
+    "station": "S20"
+  },
+  {
+    "case": "business-filter-language",
+    "category": "service",
+    "ids": [
+      "business-title-DB08"
+    ],
+    "lang": "zh-Hant",
+    "station": "S20"
+  },
+  {
+    "case": "mobile-menu-open",
+    "expanded": "true",
+    "focus": "BUTTON",
+    "navTexts": [
+      "首頁",
+      "公告板",
+      "施工影響地圖",
+      "商家目錄",
+      "提交回饋",
+      "追蹤狀態",
+      "提交回饋"
+    ]
+  },
+  {
+    "case": "mobile-menu-escape",
+    "expanded": "false",
+    "focus": "menu-toggle"
+  }
+]

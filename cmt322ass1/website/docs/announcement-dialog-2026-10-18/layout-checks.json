@@ -1,0 +1,314 @@
+[
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "View on map: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "area": "Affected area",
+    "dates": [
+      "Oct 19, 2026",
+      "Nov 8, 2026",
+      "08:00–18:00"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 closure",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "Lihat pada peta: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Laporkan masalah akses di sini"
+      }
+    ],
+    "area": "Kawasan terjejas",
+    "dates": [
+      "19 Okt 2026",
+      "8 Nov 2026",
+      "08:00–18:00"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Penutupan Lintang Mayang Pasir 5",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地图查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反馈此处出入问题"
+      }
+    ],
+    "area": "影响范围",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封闭",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地圖查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反映此處出入問題"
+      }
+    ],
+    "area": "影響範圍",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封閉",
+    "width": 1280
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "View on map: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "area": "Affected area",
+    "dates": [
+      "Oct 19, 2026",
+      "Nov 8, 2026",
+      "08:00–18:00"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 closure",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "Lihat pada peta: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Laporkan masalah akses di sini"
+      }
+    ],
+    "area": "Kawasan terjejas",
+    "dates": [
+      "19 Okt 2026",
+      "8 Nov 2026",
+      "08:00–18:00"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Penutupan Lintang Mayang Pasir 5",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地图查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反馈此处出入问题"
+      }
+    ],
+    "area": "影响范围",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封闭",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地圖查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反映此處出入問題"
+      }
+    ],
+    "area": "影響範圍",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封閉",
+    "width": 768
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "View on map: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "area": "Affected area",
+    "dates": [
+      "Oct 19, 2026",
+      "Nov 8, 2026",
+      "08:00–18:00"
+    ],
+    "locale": "en",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 closure",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 74,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "Lihat pada peta: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "Laporkan masalah akses di sini"
+      }
+    ],
+    "area": "Kawasan terjejas",
+    "dates": [
+      "19 Okt 2026",
+      "8 Nov 2026",
+      "08:00–18:00"
+    ],
+    "locale": "ms",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Penutupan Lintang Mayang Pasir 5",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地图查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反馈此处出入问题"
+      }
+    ],
+    "area": "影响范围",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hans",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封闭",
+    "width": 375
+  },
+  {
+    "actions": [
+      {
+        "height": 50,
+        "href": "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地圖查看: Jalan Tengah"
+      },
+      {
+        "height": 50,
+        "href": "feedback.html?source=demo&station=S07",
+        "text": "反映此處出入問題"
+      }
+    ],
+    "area": "影響範圍",
+    "dates": [
+      "2026年10月19日",
+      "2026年11月8日",
+      "08:00–18:00"
+    ],
+    "locale": "zh-Hant",
+    "open": true,
+    "overflow": false,
+    "roles": 3,
+    "title": "Lintang Mayang Pasir 5 道路封閉",
+    "width": 375
+  }
+]

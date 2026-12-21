@@ -1,0 +1,274 @@
+{
+  "origin": "https://mutialine-hub.hanbowen9698397.chatgpt.site",
+  "version": 31,
+  "startedAt": "2026-10-23T10:15:28.380Z",
+  "recordId": "FB-20261023-3DC00F7D",
+  "phase": "complete",
+  "checks": [
+    {
+      "name": "/api/auth/session: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/auth/session: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Anonymous auth session exposes configured email and Google, without identity",
+      "pass": true
+    },
+    {
+      "name": "/api/admin/session: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/admin/session: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Anonymous admin session is unauthorized without identity",
+      "pass": true
+    },
+    {
+      "name": "/api/account/profile: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/account/profile: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "/api/account/profile: anonymous access denied",
+      "pass": true,
+      "status": 401
+    },
+    {
+      "name": "/api/account/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/account/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "/api/account/feedback: anonymous access denied",
+      "pass": true,
+      "status": 401
+    },
+    {
+      "name": "/api/admin/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/admin/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "/api/admin/feedback: anonymous access denied",
+      "pass": true,
+      "status": 401
+    },
+    {
+      "name": "/api/admin/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/admin/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Forged platform identity headers cannot authorize admin access",
+      "pass": true,
+      "status": 401
+    },
+    {
+      "name": "/api/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Cross-origin feedback write is rejected before validation or mutation",
+      "pass": true,
+      "status": 403
+    },
+    {
+      "name": "/: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/announcements: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/map: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/directory: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/feedback: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/track: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/login: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/login: account page framing/indexing protection",
+      "pass": true
+    },
+    {
+      "name": "/account: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/account: account page framing/indexing protection",
+      "pass": true
+    },
+    {
+      "name": "/project: HTML page is available and no-store",
+      "pass": true,
+      "status": 200,
+      "cacheControl": "no-store"
+    },
+    {
+      "name": "/api/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Exactly one new QA feedback is created",
+      "pass": true,
+      "status": 201
+    },
+    {
+      "name": "New QA feedback starts Submitted with exactly one event and version 1",
+      "pass": true
+    },
+    {
+      "name": "QA feedback preserves title, source, station and category",
+      "pass": true
+    },
+    {
+      "name": "Creation response is a public projection without private fields",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Same request is idempotent and adds no extra event",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "/api/feedback: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Same request identity with changed payload is rejected",
+      "pass": true,
+      "status": 409
+    },
+    {
+      "name": "/api/feedback/lookup: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback/lookup: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Private-key lookup returns only the matching Submitted public record",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback/lookup: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback/lookup: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Wrong private key cannot retrieve the record",
+      "pass": true,
+      "status": 404
+    },
+    {
+      "name": "/api/feedback/lookup: no-store",
+      "pass": true
+    },
+    {
+      "name": "/api/feedback/lookup: no-referrer",
+      "pass": true
+    },
+    {
+      "name": "Updated record can be read with its original private key",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "Administrator review reaches the public timeline exactly once",
+      "pass": true
+    },
+    {
+      "name": "Administrator public reply is visible unchanged",
+      "pass": true
+    },
+    {
+      "name": "Internal notes, assignment and actor identity never enter the public projection",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Anonymous HTTP checks only; real authenticated browser/provider checks are separate.",
+    "Exactly one labelled QA feedback record is intentionally retained in production.",
+    "The private lookup key is held only in process memory."
+  ],
+  "completedAt": "2026-10-23T10:19:02.280Z",
+  "finalRecord": {
+    "id": "FB-20261023-3DC00F7D",
+    "status": "In Review",
+    "version": 2,
+    "historyCount": 2,
+    "publicReply": "Deployment QA v31: admin review confirmed. This is a test record, not a real report."
+  }
+}

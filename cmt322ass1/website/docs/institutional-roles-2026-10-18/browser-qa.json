@@ -1,0 +1,579 @@
+{
+  "layoutStates": [
+    {
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 1280
+    },
+    {
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 1280
+    },
+    {
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 1280
+    },
+    {
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 1280
+    },
+    {
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 768
+    },
+    {
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 768
+    },
+    {
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 768
+    },
+    {
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 768
+    },
+    {
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 375
+    },
+    {
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 375
+    },
+    {
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 375
+    },
+    {
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "track",
+      "query": "FB-20261012-D4E5F6A7",
+      "roleEvents": 3,
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "rolesOpen": true,
+      "source": "official",
+      "width": 375
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Example publishing roleProject team role · course simulationThis notice is authored coursework, not an announcement issued by a government agency or contractor.",
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "source": "demo",
+      "width": 1280
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Peranan penerbit contohPeranan pasukan projek · simulasi kursusNotis ini ialah bahan tugasan kursus, bukan pengumuman yang dikeluarkan oleh agensi kerajaan atau kontraktor.",
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "source": "demo",
+      "width": 1280
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例发布角色项目团队角色 · 课程模拟本公告为课程编写的示例，并非政府部门或施工方发布的通告。",
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 1280
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例發布角色項目團隊角色 · 課程模擬本公告為課程編寫的示例，並非政府部門或施工方發布的通告。",
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 1280
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Example publishing roleProject team role · course simulationThis notice is authored coursework, not an announcement issued by a government agency or contractor.",
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "source": "demo",
+      "width": 768
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Peranan penerbit contohPeranan pasukan projek · simulasi kursusNotis ini ialah bahan tugasan kursus, bukan pengumuman yang dikeluarkan oleh agensi kerajaan atau kontraktor.",
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "source": "demo",
+      "width": 768
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例发布角色项目团队角色 · 课程模拟本公告为课程编写的示例，并非政府部门或施工方发布的通告。",
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 768
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例發布角色項目團隊角色 · 課程模擬本公告為課程編寫的示例，並非政府部門或施工方發布的通告。",
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 768
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Example publishing roleProject team role · course simulationThis notice is authored coursework, not an announcement issued by a government agency or contractor.",
+      "roles": [
+        "Platform administrator",
+        "Government / project team role",
+        "Contractor"
+      ],
+      "source": "demo",
+      "width": 375
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "Peranan penerbit contohPeranan pasukan projek · simulasi kursusNotis ini ialah bahan tugasan kursus, bukan pengumuman yang dikeluarkan oleh agensi kerajaan atau kontraktor.",
+      "roles": [
+        "Pentadbir platform",
+        "Peranan kerajaan / pasukan projek",
+        "Kontraktor"
+      ],
+      "source": "demo",
+      "width": 375
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例发布角色项目团队角色 · 课程模拟本公告为课程编写的示例，并非政府部门或施工方发布的通告。",
+      "roles": [
+        "平台管理员",
+        "政府／项目团队角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 375
+    },
+    {
+      "dialogOpen": true,
+      "dialogOverflow": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "page": "announcement",
+      "publisher": "示例發布角色項目團隊角色 · 課程模擬本公告為課程編寫的示例，並非政府部門或施工方發布的通告。",
+      "roles": [
+        "平台管理員",
+        "政府／項目團隊角色",
+        "施工方／承包商"
+      ],
+      "source": "demo",
+      "width": 375
+    }
+  ],
+  "formLanguageStates": [
+    {
+      "consent": true,
+      "crosslink": "track.html?source=official",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "en",
+      "source": "official",
+      "station": "S08",
+      "title": "[QA] official navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=official",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "ms",
+      "source": "official",
+      "station": "S08",
+      "title": "[QA] official navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=official",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "zh-Hans",
+      "source": "official",
+      "station": "S08",
+      "title": "[QA] official navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=official",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "zh-Hant",
+      "source": "official",
+      "station": "S08",
+      "title": "[QA] official navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=demo",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "en",
+      "source": "demo",
+      "station": "S20",
+      "title": "[QA] demo navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=demo",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "ms",
+      "source": "demo",
+      "station": "S20",
+      "title": "[QA] demo navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=demo",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "zh-Hans",
+      "source": "demo",
+      "station": "S20",
+      "title": "[QA] demo navigation check"
+    },
+    {
+      "consent": true,
+      "crosslink": "track.html?source=demo",
+      "description": "Course verification only: check that this sample entrance report remains a local submission with no institutional receipt.",
+      "language": "zh-Hant",
+      "source": "demo",
+      "station": "S20",
+      "title": "[QA] demo navigation check"
+    }
+  ],
+  "disclosure": {
+    "open": false,
+    "query": "FB-20261012-D4E5F6A7",
+    "source": "official"
+  },
+  "flows": [
+    {
+      "eventRoles": 0,
+      "id": "FB-20261018-2C6B4C73",
+      "map": "map.html?source=official&station=S08&view=impact",
+      "newFeedback": "feedback.html?source=official",
+      "params": [
+        "source",
+        "id"
+      ],
+      "pending": 3,
+      "phase": "submit",
+      "recorded": 1,
+      "scope": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+      "status": "已提交",
+      "title": "[QA] official navigation check",
+      "url": "http://localhost:3220/track.html?source=official&id=FB-20261018-2C6B4C73",
+      "mode": "official",
+      "station": "S08"
+    },
+    {
+      "id": "FB-20261018-2C6B4C73",
+      "pending": 3,
+      "phase": "reload",
+      "recorded": 1,
+      "url": "http://localhost:3220/track.html?source=official&id=FB-20261018-2C6B4C73"
+    },
+    {
+      "phase": "map-return",
+      "source": "official",
+      "station": "S08",
+      "url": "http://localhost:3220/map.html?source=official&station=S08&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    },
+    {
+      "eventRoles": 0,
+      "id": "FB-20261018-292A0625",
+      "map": "map.html?source=demo&station=S20&view=impact",
+      "newFeedback": "feedback.html?source=demo",
+      "params": [
+        "source",
+        "id"
+      ],
+      "pending": 3,
+      "phase": "submit",
+      "recorded": 1,
+      "scope": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+      "status": "已提交",
+      "title": "[QA] demo navigation check",
+      "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-292A0625",
+      "mode": "demo",
+      "station": "S20"
+    },
+    {
+      "id": "FB-20261018-292A0625",
+      "pending": 3,
+      "phase": "reload",
+      "recorded": 1,
+      "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-292A0625"
+    },
+    {
+      "phase": "map-return",
+      "source": "demo",
+      "station": "S20",
+      "url": "http://localhost:3220/map.html?source=demo&station=S20&view=streets&impacts=1&scenario=DEMO-S20&hoarding=1&detour=1&pedestrian=1"
+    },
+    {
+      "feedback": "feedback.html?source=official",
+      "hasError": true,
+      "phase": "not-found",
+      "url": "http://localhost:3220/track.html?source=official&id=FB-20991231-FFFFFFFF"
+    },
+    {
+      "newFeedback": "feedback.html?source=official",
+      "phase": "crosslink",
+      "url": "http://localhost:3220/track.html?source=official"
+    },
+    {
+      "phase": "new-feedback",
+      "url": "http://localhost:3220/feedback.html?source=official"
+    },
+    {
+      "phase": "invalid-source-query",
+      "query": "FB-20261012-D4E5F6A7",
+      "url": "http://localhost:3220/track.html?source=demo&id=FB-20261012-D4E5F6A7"
+    },
+    {
+      "boundary": "以下僅為角色說明，不是已發生的處理記錄。本網站不會將回饋傳送給這些參與方。",
+      "links": [
+        {
+          "href": "https://www.mymrt.com.my/wp-content/uploads/2026/04/TA01571-FINAL.pdf",
+          "label": "MRT Corp · TA01571 · PDF ↗"
+        }
+      ],
+      "phase": "official-announcement",
+      "roles": 3,
+      "source": "資料來源以下連結列出本摘要採用的原始資料。不根據這些資料推斷額外的發布方或施工方責任。MRT Corp · TA01571 · PDF ↗"
+    }
+  ],
+  "localTestRecords": [
+    {
+      "mode": "official",
+      "station": "S08",
+      "id": "FB-20261018-2C6B4C73",
+      "url": "http://localhost:3220/track.html?source=official&id=FB-20261018-2C6B4C73"
+    },
+    {
+      "mode": "demo",
+      "station": "S20",
+      "id": "FB-20261018-292A0625",
+      "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-292A0625"
+    }
+  ]
+}

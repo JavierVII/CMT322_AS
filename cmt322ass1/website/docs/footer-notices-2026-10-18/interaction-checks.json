@@ -1,0 +1,238 @@
+[
+  {
+    "roadInFooter": true,
+    "roadOpen": true,
+    "sourcesInMain": false,
+    "sourcesOpen": true,
+    "step": "map footer language en"
+  },
+  {
+    "roadInFooter": true,
+    "roadOpen": true,
+    "sourcesInMain": false,
+    "sourcesOpen": true,
+    "step": "map footer language ms"
+  },
+  {
+    "roadInFooter": true,
+    "roadOpen": true,
+    "sourcesInMain": false,
+    "sourcesOpen": true,
+    "step": "map footer language zh-Hans"
+  },
+  {
+    "roadInFooter": true,
+    "roadOpen": true,
+    "sourcesInMain": false,
+    "sourcesOpen": true,
+    "step": "map footer language zh-Hant"
+  },
+  {
+    "roadKey": "map-road-basis-S20",
+    "roadOpen": false,
+    "sourcesOpen": true,
+    "step": "switch to S20"
+  },
+  {
+    "roadOpen": true,
+    "selected": "S07",
+    "sourcesOpen": true,
+    "step": "return S07 streets",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&view=streets&impacts=1&scenario=DEMO-S07&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "detour": false,
+    "hoarding": true,
+    "source": "true",
+    "step": "layer state after language"
+  },
+  {
+    "detour": false,
+    "roadOpen": true,
+    "sourcesOpen": true,
+    "step": "satellite view"
+  },
+  {
+    "noCoordinateMessage": true,
+    "roadBasisAbsent": true,
+    "step": "S17 evidence retained"
+  },
+  {
+    "headerHrefs": [
+      "index.html?source=official",
+      "announcements.html?source=official",
+      "map.html?source=official",
+      "directory.html?source=official",
+      "feedback.html?source=official",
+      "track.html?source=official"
+    ],
+    "roadBasisAbsent": true,
+    "source": "true",
+    "sourcesOpen": true,
+    "step": "official mode"
+  },
+  {
+    "feedbackLink": "feedback.html?source=demo&station=S20",
+    "hasRepeatedLabel": false,
+    "mapLinks": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07"
+    ],
+    "step": "business detail en",
+    "title": "Arcade Books"
+  },
+  {
+    "feedbackLink": "feedback.html?source=demo&station=S20",
+    "hasRepeatedLabel": false,
+    "mapLinks": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07"
+    ],
+    "step": "business detail ms",
+    "title": "Arcade Books"
+  },
+  {
+    "feedbackLink": "feedback.html?source=demo&station=S20",
+    "hasRepeatedLabel": false,
+    "mapLinks": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07"
+    ],
+    "step": "business detail zh-Hans",
+    "title": "Arcade Books"
+  },
+  {
+    "feedbackLink": "feedback.html?source=demo&station=S20",
+    "hasRepeatedLabel": false,
+    "mapLinks": [
+      "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07"
+    ],
+    "step": "business detail zh-Hant",
+    "title": "Arcade Books"
+  },
+  {
+    "body": "回饋編號\nFB-20261018-67D4845D\n類別\n建議\n關聯車站\nS20 · KOMTAR 查看車站\n提交時間\n2026年10月18日 16:30\n預計答覆\n待評估",
+    "completedStages": 1,
+    "eventTimes": 1,
+    "receipt": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "status": "已提交",
+    "step": "new feedback receipt",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-67D4845D"
+  },
+  {
+    "completedStages": 1,
+    "localReceipt": "Saved in this browser only. No administrator, project team or contractor has received this feedback through the website.",
+    "status": "Submitted",
+    "step": "receipt language en",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-67D4845D"
+  },
+  {
+    "completedStages": 1,
+    "localReceipt": "Disimpan dalam pelayar ini sahaja. Tiada pentadbir, pasukan projek atau kontraktor menerima maklum balas ini melalui laman web.",
+    "status": "Dihantar",
+    "step": "receipt language ms",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-67D4845D"
+  },
+  {
+    "completedStages": 1,
+    "localReceipt": "仅保存在当前浏览器中。管理员、项目团队和施工方均未通过本网站收到这条反馈。",
+    "status": "已提交",
+    "step": "receipt language zh-Hans",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-67D4845D"
+  },
+  {
+    "completedStages": 1,
+    "localReceipt": "僅儲存在目前瀏覽器中。管理員、項目團隊和施工方均未透過本網站收到這條回饋。",
+    "status": "已提交",
+    "step": "receipt language zh-Hant",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-67D4845D"
+  },
+  {
+    "genericSampleRepeat": false,
+    "heading": "參考紀錄\n已辦結",
+    "legacyNote": "此紀錄保留原來的虛構區域名稱，未將其改成任何真實珍珠線車站。",
+    "stages": 4,
+    "step": "reference history"
+  },
+  {
+    "filter": "officialStatement",
+    "hasRepeatedLabel": false,
+    "labels": [
+      "Start date",
+      "End date",
+      "Daily hours",
+      "Location",
+      "Platform administrator",
+      "Government / project team",
+      "Contractor"
+    ],
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "station": "S07",
+    "step": "filtered announcement en",
+    "title": "Mayang Pasir shop access arrangements"
+  },
+  {
+    "filter": "officialStatement",
+    "hasRepeatedLabel": false,
+    "labels": [
+      "Tarikh mula",
+      "Tarikh tamat",
+      "Waktu harian",
+      "Lokasi",
+      "Pentadbir platform",
+      "Kerajaan / pasukan projek",
+      "Kontraktor"
+    ],
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "station": "S07",
+    "step": "filtered announcement ms",
+    "title": "Aturan akses kedai Mayang Pasir"
+  },
+  {
+    "filter": "officialStatement",
+    "hasRepeatedLabel": false,
+    "labels": [
+      "开始日期",
+      "结束日期",
+      "每日时段",
+      "位置",
+      "平台管理员",
+      "政府／项目团队",
+      "施工方／承包商"
+    ],
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "station": "S07",
+    "step": "filtered announcement zh-Hans",
+    "title": "Mayang Pasir 商家接入说明"
+  },
+  {
+    "filter": "officialStatement",
+    "hasRepeatedLabel": false,
+    "labels": [
+      "開始日期",
+      "結束日期",
+      "每日時段",
+      "位置",
+      "平台管理員",
+      "政府／項目團隊",
+      "施工方／承包商"
+    ],
+    "links": [
+      "map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA06"
+    ],
+    "station": "S07",
+    "step": "filtered announcement zh-Hant",
+    "title": "Mayang Pasir 商家接入說明"
+  },
+  {
+    "hasDates": 3,
+    "sourceLinks": [
+      "https://www.mymrt.com.my/wp-content/uploads/2026/04/TA01571-FINAL.pdf"
+    ],
+    "sourceNotes": true,
+    "step": "official sources retained"
+  }
+]

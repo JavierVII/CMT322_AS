@@ -1,0 +1,365 @@
+{
+  "classification": "EIA-map-digitized-reference",
+  "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+  "sourcePagePhysical": 78,
+  "sourcePagePrinted": 76,
+  "sourceFigure": "Proposed Environmental Monitoring - Bathymetry Profiling Locations",
+  "sourcePublicationDirectory": "2026/03",
+  "sourceFigureLastModifiedText": "04 Sep 2025",
+  "sourceSha256": "0d546cf2da7d33f841a0cc2abf0757248da819f97cafe17b093b84f837cca8ed",
+  "imageSha256": "df19ecfc8f2e2cfe618d3eda49f85dcef7ffe57ff6f93355213e19b39381ed84",
+  "imageSizePixels": [
+    940,
+    650
+  ],
+  "sourceCRS": "WGS 1984 UTM zone 47N, EPSG:32647, explicitly printed on the figure.",
+  "outputCRS": "EPSG:4326, longitude then latitude",
+  "pixelTransform": {
+    "formula": "E=e0+sx*x, N=n0-sy*y; EPSG:32647 -> EPSG:4326",
+    "e0": 646956.1147339832,
+    "n0": 599846.1838004126,
+    "sxMetresPerPixel": 7.594167102952486,
+    "syMetresPerPixel": 7.58365780564963
+  },
+  "longitudeTicks": [
+    {
+      "pixel": [
+        102,
+        635
+      ],
+      "longitude": 100.33333333333333,
+      "label": "100 20 00 E"
+    },
+    {
+      "pixel": [
+        224,
+        635
+      ],
+      "longitude": 100.34166666666667,
+      "label": "100 20 30 E"
+    },
+    {
+      "pixel": [
+        345,
+        635
+      ],
+      "longitude": 100.35,
+      "label": "100 21 00 E"
+    },
+    {
+      "pixel": [
+        467,
+        635
+      ],
+      "longitude": 100.35833333333333,
+      "label": "100 21 30 E"
+    },
+    {
+      "pixel": [
+        589,
+        635
+      ],
+      "longitude": 100.36666666666666,
+      "label": "100 22 00 E"
+    },
+    {
+      "pixel": [
+        710,
+        635
+      ],
+      "longitude": 100.375,
+      "label": "100 22 30 E"
+    }
+  ],
+  "latitudeTicks": [
+    {
+      "pixel": [
+        10,
+        127
+      ],
+      "latitude": 5.416666666666667,
+      "label": "5 25 00 N"
+    },
+    {
+      "pixel": [
+        10,
+        249
+      ],
+      "latitude": 5.408333333333334,
+      "label": "5 24 30 N"
+    },
+    {
+      "pixel": [
+        10,
+        370
+      ],
+      "latitude": 5.4,
+      "label": "5 24 00 N"
+    },
+    {
+      "pixel": [
+        10,
+        491
+      ],
+      "latitude": 5.3916666666666675,
+      "label": "5 23 30 N"
+    },
+    {
+      "pixel": [
+        10,
+        613
+      ],
+      "latitude": 5.383333333333334,
+      "label": "5 23 00 N"
+    }
+  ],
+  "trainingTickIndices": {
+    "longitude": [
+      0,
+      2,
+      5
+    ],
+    "latitude": [
+      0,
+      2,
+      4
+    ]
+  },
+  "holdoutTickIndices": {
+    "longitude": [
+      1,
+      3,
+      4
+    ],
+    "latitude": [
+      1,
+      3
+    ]
+  },
+  "trainingConstraintResidualsMetres": [
+    0.5960675258403825,
+    -0.9928879611834418,
+    0.3968240403303014,
+    -0.00016040967299346676,
+    0.0003471979390425872,
+    -0.0001808665851754654
+  ],
+  "holdoutConstraintResidualsMetres": [
+    3.6004977950543804,
+    2.005118151468821,
+    4.999869022063308,
+    -3.792094151562395,
+    3.7925317559313143
+  ],
+  "maxAbsHoldoutConstraintResidualMetres": 4.999869022063308,
+  "stationHoldouts": {
+    "S30": {
+      "coordinates": [
+        100.36844722222222,
+        5.400944444444445
+      ],
+      "distanceMetres": 7.39,
+      "nearestCoordinateOnDigitizedLine": [
+        100.368513,
+        5.400933
+      ],
+      "use": "Independent holdout only; never fitted or snapped.",
+      "source": "Same EIA, physical page 7 / printed page 5 coordinate table; table datum unstated.",
+      "interpretation": "Distance from a separately published station-table point to this traced corridor. The figure has no distinct S30/S31 station-centre symbols; this is NOT an independently measured positional error for the line or station."
+    },
+    "S31": {
+      "coordinates": [
+        100.36792222222222,
+        5.393994444444445
+      ],
+      "distanceMetres": 15.94,
+      "nearestCoordinateOnDigitizedLine": [
+        100.367811,
+        5.393902
+      ],
+      "use": "Independent holdout only; never fitted or snapped.",
+      "source": "Same EIA, physical page 7 / printed page 5 coordinate table; table datum unstated.",
+      "interpretation": "Distance from a separately published station-table point to this traced corridor. The figure has no distinct S30/S31 station-centre symbols; this is NOT an independently measured positional error for the line or station."
+    }
+  },
+  "legacyMacallumCheck": {
+    "coordinates": [
+      100.3335301,
+      5.408674
+    ],
+    "source": "Earlier PEGIS /86 station-roof centroid, not current surveyed station.",
+    "distanceToTracedWestEndpointMetres": 56.53,
+    "distanceToTracedCorridor": {
+      "distanceMetres": 56.53,
+      "nearestCoordinateOnDigitizedLine": [
+        100.333946,
+        5.40897
+      ]
+    },
+    "action": "No movement, snap or synthetic connecting segment. Different geometry vintages and map stroke ambiguity remain visible."
+  },
+  "tracedPixelCoordinates": [
+    [
+      110,
+      239
+    ],
+    [
+      118,
+      236
+    ],
+    [
+      124,
+      237
+    ],
+    [
+      130,
+      244
+    ],
+    [
+      136,
+      256
+    ],
+    [
+      142,
+      267
+    ],
+    [
+      149,
+      274
+    ],
+    [
+      159,
+      280
+    ],
+    [
+      172,
+      286
+    ],
+    [
+      185,
+      291
+    ],
+    [
+      197,
+      292
+    ],
+    [
+      250,
+      292
+    ],
+    [
+      320,
+      292
+    ],
+    [
+      400,
+      292
+    ],
+    [
+      480,
+      292
+    ],
+    [
+      550,
+      292
+    ],
+    [
+      564,
+      292
+    ],
+    [
+      575,
+      289
+    ],
+    [
+      583,
+      289
+    ],
+    [
+      591,
+      291
+    ],
+    [
+      602,
+      294
+    ],
+    [
+      614,
+      297
+    ],
+    [
+      621,
+      300
+    ],
+    [
+      623,
+      304
+    ],
+    [
+      622,
+      313
+    ],
+    [
+      619,
+      329
+    ],
+    [
+      616,
+      347
+    ],
+    [
+      613,
+      365
+    ],
+    [
+      609,
+      387
+    ],
+    [
+      605,
+      409
+    ],
+    [
+      601,
+      427
+    ],
+    [
+      598,
+      439
+    ],
+    [
+      598,
+      446
+    ],
+    [
+      600,
+      452
+    ],
+    [
+      605,
+      458
+    ],
+    [
+      614,
+      466
+    ],
+    [
+      625,
+      476
+    ],
+    [
+      638,
+      486
+    ]
+  ],
+  "sourceStrokeUncertainty": "Typical 2-5 native pixels, wider at the split; approximately 15-40 m for stroke selection alone. This is not a total error estimate or survey accuracy.",
+  "accuracyLimitations": [
+    "Only a digitization of the published illustrative EIA map, not authoritative GIS or a final centreline.",
+    "One-dimensional axis tick checks measure internal registration consistency, not absolute route accuracy.",
+    "Six-decimal output is for storage and does not imply sub-metre accuracy.",
+    "No source station was moved or snapped. S30/S31 table datum is unstated, so those comparisons are approximate.",
+    "Legacy Macallum station and this branch can differ; no unverified connector is synthesized.",
+    "The 2026/02 Plan & Profile CMC2 drawings are dated 19/12/2025, later than this map figure. Their detailed geometry has no verified georeference and is not merged into this trace.",
+    "The figure includes terminal track beyond S31; the line end is not the station coordinate."
+  ]
+}

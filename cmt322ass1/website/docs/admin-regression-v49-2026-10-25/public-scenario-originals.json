@@ -1,0 +1,56 @@
+{
+  "S07": {
+    "dailyEnd": "18:00",
+    "dailyStart": "08:00",
+    "expectedCompletionAt": "2026-11-08",
+    "impactEndAt": "2026-11-08",
+    "impactStartAt": "2026-10-19",
+    "status": "inProgress",
+    "content": {
+      "en": {
+        "businessAccess": "Shop access points connect to the teal walking route. Select a business marker to see its opening hours and access arrangements.",
+        "description": "A partial closure of Lintang Mayang Pasir 5 is shown, with a diversion via Jalan Mayang Pasir 2, Persiaran Mahsuri and Jalan Mayang Pasir 3. The walking route connects two shop access points.",
+        "pedestrianAccess": "The teal route follows unnamed road connector → Jalan Mayang Pasir 2 → mapped cycleway segment → mapped footway → Jalan Mayang Pasir 3. It combines mapped footways and road corridors; a separate pavement is not established along every section.",
+        "vehicleAccess": "Route reference: closure on Lintang Mayang Pasir 5; amber diversion via unnamed road connector → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3."
+      },
+      "ms": {
+        "businessAccess": "Titik akses kedai bersambung dengan laluan berjalan hijau kebiruan. Pilih penanda perniagaan untuk melihat waktu operasi dan aturan aksesnya.",
+        "description": "Penutupan sebahagian Lintang Mayang Pasir 5 ditunjukkan, dengan lencongan melalui Jalan Mayang Pasir 2, Persiaran Mahsuri dan Jalan Mayang Pasir 3. Laluan berjalan menghubungkan dua titik akses kedai.",
+        "pedestrianAccess": "Laluan hijau kebiruan mengikuti penyambung jalan tanpa nama → Jalan Mayang Pasir 2 → segmen laluan basikal yang dipetakan → laluan pejalan kaki yang dipetakan → Jalan Mayang Pasir 3. Ia menggabungkan laluan pejalan kaki dan koridor jalan; kaki lima berasingan belum dipastikan di setiap segmen.",
+        "vehicleAccess": "Rujukan laluan: penutupan di Lintang Mayang Pasir 5; lencongan ambar melalui penyambung jalan tanpa nama → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3."
+      },
+      "zh-Hans": {
+        "businessAccess": "商家接入点连接青色步行路线。选择商家标记可查看营业时间与出入安排。",
+        "description": "Lintang Mayang Pasir 5 局部封闭，车辆绕行经 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路线连接两处商家接入点。",
+        "pedestrianAccess": "青色路线沿未命名道路连接段 → Jalan Mayang Pasir 2 → 已映射自行车路径段 → 已映射人行路径 → Jalan Mayang Pasir 3。路线结合已映射步道与道路走廊，未确认各段均有独立人行道。",
+        "vehicleAccess": "路线参考：封闭路段为Lintang Mayang Pasir 5；橙色绕行路线经未命名道路连接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。"
+      },
+      "zh-Hant": {
+        "businessAccess": "商家接入點連接青色步行路線。選擇商家標記可查看營業時間與出入安排。",
+        "description": "Lintang Mayang Pasir 5 局部封閉，車輛繞行經 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路線連接兩處商家接入點。",
+        "pedestrianAccess": "青色路線沿未命名道路連接段 → Jalan Mayang Pasir 2 → 已映射自行車路徑段 → 已映射人行路徑 → Jalan Mayang Pasir 3。路線結合已映射步道與道路走廊，未確認各段均有獨立人行道。",
+        "vehicleAccess": "路線參考：封閉路段為Lintang Mayang Pasir 5；橙色繞行路線經未命名道路連接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。"
+      }
+    }
+  },
+  "S08": {
+    "dailyEnd": "18:00",
+    "status": "planned",
+    "description": "A short closure is planned on Persiaran Mahsuri. The diversion follows connecting service roads and Jalan Mahsuri; the walking route includes mapped footways. Check each listed business for its opening arrangements."
+  },
+  "S09": {
+    "dailyEnd": "18:00",
+    "status": "inProgress",
+    "description": "A short unnamed road section is closed in this arrangement. Vehicles use Jalan Kampung Relau, Lorong Relau 2 and connecting access roads. The walking route takes a shorter connection to the repair shop access point."
+  },
+  "S19": {
+    "dailyEnd": "18:00",
+    "status": "completed",
+    "description": "This archived arrangement retains the closure and diversion via Lintang Macallum 1 and connecting service roads for reference. The walking route follows road corridors; no separate pavement is represented."
+  },
+  "S20": {
+    "dailyEnd": "18:00",
+    "status": "planned",
+    "description": "A partial closure is planned on Jalan Cheong Fatt Tze. Vehicles are routed via Jalan Pintal Tali, Jalan Doktor Lim Chwee Leong and Lebuh Carnarvon. Mapped footways connect the two shop access points shown."
+  }
+}

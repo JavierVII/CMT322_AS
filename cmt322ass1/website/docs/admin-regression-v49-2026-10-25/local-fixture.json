@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-10-25T18:19:13.4245990+08:00",
+  "origin": "http://localhost:3222",
+  "processId": 27464,
+  "processCreatedAt": "2026-10-25T16:39:34.2440200+08:00",
+  "commandLine": "\"C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe\" E:/web/.qa/scenario-admin-server.mjs",
+  "fixturePath": "E:\\web\\.qa\\scenario-admin-server.mjs",
+  "fixtureSha256": "333279A9CE933A2D6B0FCA07D82116E3BA8FFA88FD5FC0A31BE980269118FB67",
+  "binding": "localhost (observed ::1:3222)",
+  "database": "node:sqlite :memory:",
+  "identity": "Simulated administrator injected by local fixture",
+  "publicRequests": "None"
+}

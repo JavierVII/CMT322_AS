@@ -17,7 +17,7 @@ for(const [name,executablePath] of [['Chrome','C:/Program Files/Google/Chrome/Ap
   for(const lang of ['en','ms','zh-Hans','zh-Hant']){
    const ctx=await browser.newContext({viewport:{width:375,height:812}});const page=await ctx.newPage();
    page.on('pageerror',e=>report.errors.push(e.message));
-   await page.goto(base+'feedback.html');await page.locator('#site-locale').selectOption(lang);
+   await page.goto(base+'feedback.html');await page.locator(`button[data-locale-code="${lang}"]`).click();assert.equal(await page.locator('button[data-locale-code][aria-pressed="true"]').getAttribute('data-locale-code'),lang);
    await page.locator('#category').selectOption('complaint');await page.locator('#title').fill('Preserve my original feedback');
    await page.locator('#description').fill('Please keep the temporary walking route clearly signed.');await page.locator('#zoneId').selectOption('Z02');await page.locator('#consent').check();
    for(const email of invalidEmails){
@@ -47,13 +47,6 @@ for(const [name,executablePath] of [['Chrome','C:/Program Files/Google/Chrome/Ap
    assert.equal(await page.evaluate(()=>document.activeElement.id),'dialog-locale');
   }
   await ctx.close();return {languages:4,warningVisibleInsideModal:true};
- });
- await check('demo-disclosure-preserves-language-and-scope',async()=>{
-  const ctx=await browser.newContext();const page=await ctx.newPage();await page.goto(base);
-  assert.equal(await page.locator('.demo-disclosure').evaluate(e=>e.open),false);await page.locator('.demo-disclosure summary').click();
-  for(const lang of ['en','ms','zh-Hans','zh-Hant']) {await page.locator('#site-locale').selectOption(lang);assert.equal(await page.locator('.demo-disclosure').evaluate(e=>e.open),true);assert.equal(await page.locator('.demo-disclosure p').textContent(),dictionaries[lang]['common.demoText']);}
-  await page.locator('.demo-disclosure summary').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('.demo-disclosure').evaluate(e=>e.open),false);
-  await ctx.close();return {languages:4,nativeKeyboardToggle:true};
  });
  await check('mobile-dialog-scroll-return',async()=>{
   const ctx=await browser.newContext({viewport:{width:375,height:812}});const page=await ctx.newPage();

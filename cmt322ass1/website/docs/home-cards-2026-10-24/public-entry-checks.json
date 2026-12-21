@@ -1,0 +1,34 @@
+[
+  {
+    "entries": [
+      "Sign in",
+      "Register"
+    ],
+    "locale": "en",
+    "overflow": false
+  },
+  {
+    "entries": [
+      "Log masuk",
+      "Daftar"
+    ],
+    "locale": "ms",
+    "overflow": false
+  },
+  {
+    "entries": [
+      "登录",
+      "注册"
+    ],
+    "locale": "zh-Hans",
+    "overflow": false
+  },
+  {
+    "entries": [
+      "登入",
+      "註冊"
+    ],
+    "locale": "zh-Hant",
+    "overflow": false
+  }
+]

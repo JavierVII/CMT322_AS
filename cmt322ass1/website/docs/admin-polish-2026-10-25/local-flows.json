@@ -1,0 +1,144 @@
+[
+  {
+    "module": "notice",
+    "lang": "en",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "notice",
+    "lang": "ms",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "notice",
+    "lang": "zh-Hans",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "notice",
+    "lang": "zh-Hant",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "notice",
+    "contentSwitchRetained": true
+  },
+  {
+    "module": "biz",
+    "lang": "en",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "biz",
+    "lang": "ms",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "biz",
+    "lang": "zh-Hans",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "biz",
+    "lang": "zh-Hant",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "biz",
+    "contentSwitchRetained": true
+  },
+  {
+    "module": "scenario",
+    "lang": "en",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "scenario",
+    "lang": "ms",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "scenario",
+    "lang": "zh-Hans",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "scenario",
+    "lang": "zh-Hant",
+    "retained": true,
+    "badgeVisible": true,
+    "saveEnabled": true
+  },
+  {
+    "module": "scenario",
+    "contentSwitchRetained": true
+  },
+  {
+    "module": "feedback",
+    "lang": "en",
+    "retained": true,
+    "badgeVisible": true
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "retained": true,
+    "badgeVisible": true
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "retained": true,
+    "badgeVisible": true
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "retained": true,
+    "badgeVisible": true
+  },
+  {
+    "validation": {
+      "error": "true",
+      "errorText": "结束日期不能早于开始日期。",
+      "focus": "notice-impactEndAt"
+    }
+  },
+  {
+    "deleteCancelled": true
+  },
+  {
+    "module": "notice",
+    "saved": "公告已保存，网站重新载入后将显示更新内容。"
+  },
+  {
+    "module": "biz",
+    "saved": "商家资料已保存，网站重新载入后将显示更新内容。"
+  },
+  {
+    "module": "scenario",
+    "saved": "施工情境已保存，时段与通行说明已更新。"
+  }
+]

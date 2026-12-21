@@ -1,0 +1,3201 @@
+[
+  {
+    "stationId": "S09",
+    "score": 79.7,
+    "distanceFromReference": 133.0,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2923407,
+            5.3330127
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547666",
+          "toNodeId": "1314547594",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 34.9,
+      "wayNames": [
+        "OSM unclassified"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2923407,
+            5.3330127
+          ],
+          [
+            100.2923723,
+            5.3329536
+          ],
+          [
+            100.2924027,
+            5.3328968
+          ],
+          [
+            100.2925581,
+            5.3329812
+          ],
+          [
+            100.2932284,
+            5.3334478
+          ],
+          [
+            100.2933033,
+            5.3334945
+          ],
+          [
+            100.2932693,
+            5.3335442
+          ],
+          [
+            100.2932547,
+            5.3335681
+          ],
+          [
+            100.2932207,
+            5.3336229
+          ],
+          [
+            100.2931561,
+            5.3337355
+          ],
+          [
+            100.2931518,
+            5.3337799
+          ],
+          [
+            100.293119,
+            5.3338687
+          ],
+          [
+            100.2925372,
+            5.3335246
+          ],
+          [
+            100.2922436,
+            5.3332482
+          ],
+          [
+            100.2922173,
+            5.3332315
+          ],
+          [
+            100.2919641,
+            5.3331359
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "260755886",
+          "fromNodeId": "1314547666",
+          "toNodeId": "11240156726",
+          "direction": 1
+        },
+        {
+          "wayId": "260755886",
+          "fromNodeId": "11240156726",
+          "toNodeId": "1314547698",
+          "direction": 1
+        },
+        {
+          "wayId": "573035364",
+          "fromNodeId": "1314547698",
+          "toNodeId": "5808375918",
+          "direction": 1
+        },
+        {
+          "wayId": "573035364",
+          "fromNodeId": "5808375918",
+          "toNodeId": "14094399463",
+          "direction": 1
+        },
+        {
+          "wayId": "573035364",
+          "fromNodeId": "14094399463",
+          "toNodeId": "1314547361",
+          "direction": 1
+        },
+        {
+          "wayId": "260756266",
+          "fromNodeId": "1314547361",
+          "toNodeId": "9555685508",
+          "direction": -1
+        },
+        {
+          "wayId": "260756266",
+          "fromNodeId": "9555685508",
+          "toNodeId": "9555685509",
+          "direction": -1
+        },
+        {
+          "wayId": "260756266",
+          "fromNodeId": "9555685509",
+          "toNodeId": "1314547459",
+          "direction": -1
+        },
+        {
+          "wayId": "260756265",
+          "fromNodeId": "1314547459",
+          "toNodeId": "1314547718",
+          "direction": -1
+        },
+        {
+          "wayId": "260756265",
+          "fromNodeId": "1314547718",
+          "toNodeId": "9555685510",
+          "direction": -1
+        },
+        {
+          "wayId": "260756265",
+          "fromNodeId": "9555685510",
+          "toNodeId": "1314547732",
+          "direction": -1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "1314547732",
+          "toNodeId": "5721498811",
+          "direction": -1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "5721498811",
+          "toNodeId": "5721498812",
+          "direction": -1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "5721498812",
+          "toNodeId": "9555685507",
+          "direction": -1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "9555685507",
+          "toNodeId": "5721498814",
+          "direction": -1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "5721498814",
+          "toNodeId": "1314547594",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 364.9,
+      "wayNames": [
+        "OSM unclassified",
+        "Jalan Kampung Relau",
+        "Lorong Relau 2",
+        "OSM service"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2923407,
+            5.3330127
+          ],
+          [
+            100.2923723,
+            5.3329536
+          ],
+          [
+            100.2923261,
+            5.3329318
+          ],
+          [
+            100.2922237,
+            5.3328834
+          ],
+          [
+            100.2921342,
+            5.3328328
+          ],
+          [
+            100.292056,
+            5.3327853
+          ],
+          [
+            100.2918322,
+            5.33265
+          ],
+          [
+            100.2917936,
+            5.3326281
+          ],
+          [
+            100.2917496,
+            5.332607
+          ],
+          [
+            100.2916942,
+            5.3325957
+          ],
+          [
+            100.2916009,
+            5.3325896
+          ],
+          [
+            100.2914112,
+            5.332607
+          ],
+          [
+            100.2911851,
+            5.3326382
+          ],
+          [
+            100.2911995,
+            5.3327462
+          ],
+          [
+            100.2912714,
+            5.3327331
+          ],
+          [
+            100.2914203,
+            5.3327137
+          ],
+          [
+            100.2915722,
+            5.3327186
+          ],
+          [
+            100.2917344,
+            5.3327681
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "260755886",
+          "fromNodeId": "1314547666",
+          "toNodeId": "11240156726",
+          "direction": 1
+        },
+        {
+          "wayId": "1213182911",
+          "fromNodeId": "11240156726",
+          "toNodeId": "11240156725",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156725",
+          "toNodeId": "11240156720",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156720",
+          "toNodeId": "11240156719",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156719",
+          "toNodeId": "11240156718",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156718",
+          "toNodeId": "11240156717",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156717",
+          "toNodeId": "11240156716",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156716",
+          "toNodeId": "11240156715",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156715",
+          "toNodeId": "11240156714",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156714",
+          "toNodeId": "11240156713",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156713",
+          "toNodeId": "11240156712",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156712",
+          "toNodeId": "11234719848",
+          "direction": 1
+        },
+        {
+          "wayId": "613982381",
+          "fromNodeId": "11234719848",
+          "toNodeId": "5808384819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5808384819",
+          "toNodeId": "1314547336",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547336",
+          "toNodeId": "1314547729",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547729",
+          "toNodeId": "6189742504",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "6189742504",
+          "toNodeId": "9555685505",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685505",
+          "toNodeId": "1314547594",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 259.9,
+      "wayNames": [
+        "OSM unclassified",
+        "OSM footway"
+      ]
+    },
+    "dedicatedFootMetres": 154.3,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2921253,
+            5.3328939
+          ],
+          [
+            100.2921102,
+            5.3329265
+          ],
+          [
+            100.2922703,
+            5.3330001
+          ],
+          [
+            100.2922854,
+            5.3329675
+          ],
+          [
+            100.2921253,
+            5.3328939
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 84.3,
+    "distanceFromReference": 44.7,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.291305,
+            5.3329669
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498817",
+          "toNodeId": "5721498816",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 60.2,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.2908016,
+            5.3332779
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.2913734,
+            5.3331917
+          ],
+          [
+            100.2914049,
+            5.3331965
+          ],
+          [
+            100.2918814,
+            5.3333623
+          ],
+          [
+            100.2919641,
+            5.3331359
+          ],
+          [
+            100.2912939,
+            5.3328899
+          ],
+          [
+            100.291305,
+            5.3329669
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "264708261",
+          "fromNodeId": "5721498817",
+          "toNodeId": "2703619210",
+          "direction": 1
+        },
+        {
+          "wayId": "116648547",
+          "fromNodeId": "2703619210",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "1314547705",
+          "toNodeId": "9555685497",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685497",
+          "toNodeId": "9555685496",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685496",
+          "toNodeId": "2663185377",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "2663185377",
+          "toNodeId": "5721498814",
+          "direction": 1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "5721498814",
+          "toNodeId": "5721498815",
+          "direction": -1
+        },
+        {
+          "wayId": "116648532",
+          "fromNodeId": "5721498815",
+          "toNodeId": "5721498816",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 264.0,
+      "wayNames": [
+        "OSM service",
+        "Jalan Rumbia",
+        "OSM unclassified"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.2908016,
+            5.3332779
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.291305,
+            5.3329669
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "264708261",
+          "fromNodeId": "5721498817",
+          "toNodeId": "2703619210",
+          "direction": 1
+        },
+        {
+          "wayId": "116648547",
+          "fromNodeId": "2703619210",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "116648532",
+          "fromNodeId": "1314547705",
+          "toNodeId": "5721498816",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 111.6,
+      "wayNames": [
+        "OSM service",
+        "Jalan Rumbia",
+        "OSM unclassified"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2911896,
+            5.3330027
+          ],
+          [
+            100.2911841,
+            5.3329672
+          ],
+          [
+            100.2908835,
+            5.333013
+          ],
+          [
+            100.290889,
+            5.3330485
+          ],
+          [
+            100.2911896,
+            5.3330027
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 91.1,
+    "distanceFromReference": 63.1,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5643773804",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 30.6,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5721498721",
+          "direction": 1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "5721498721",
+          "toNodeId": "1736005921",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005921",
+          "toNodeId": "1736005925",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "5643773804",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 186.2,
+      "wayNames": [
+        "OSM service",
+        "Lintang Mahsuri",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5721498721",
+          "direction": 1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "5721498721",
+          "toNodeId": "1736005921",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005921",
+          "toNodeId": "1736005925",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "5643773804",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 186.2,
+      "wayNames": [
+        "OSM service",
+        "Lintang Mahsuri",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2909214,
+            5.3318461
+          ],
+          [
+            100.2908858,
+            5.3318521
+          ],
+          [
+            100.2909115,
+            5.3320041
+          ],
+          [
+            100.2909471,
+            5.3319981
+          ],
+          [
+            100.2909214,
+            5.3318461
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 91.1,
+    "distanceFromReference": 63.1,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5643773804",
+          "toNodeId": "5721498722",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 30.6,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "5643773804",
+          "toNodeId": "1736005925",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "1736005921",
+          "direction": 1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "1736005921",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498722",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 186.2,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "Lintang Mahsuri",
+        "OSM service"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "5643773804",
+          "toNodeId": "1736005925",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "1736005921",
+          "direction": 1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "1736005921",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498722",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 186.2,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "Lintang Mahsuri",
+        "OSM service"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2909115,
+            5.3320041
+          ],
+          [
+            100.2909471,
+            5.3319981
+          ],
+          [
+            100.2909214,
+            5.3318461
+          ],
+          [
+            100.2908858,
+            5.3318521
+          ],
+          [
+            100.2909115,
+            5.3320041
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 92.9,
+    "distanceFromReference": 44.7,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291305,
+            5.3329669
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498816",
+          "toNodeId": "5721498817",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 60.2,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291305,
+            5.3329669
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.2913734,
+            5.3331917
+          ],
+          [
+            100.2914049,
+            5.3331965
+          ],
+          [
+            100.2918814,
+            5.3333623
+          ],
+          [
+            100.2919641,
+            5.3331359
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ],
+          [
+            100.2917344,
+            5.3327681
+          ],
+          [
+            100.2915722,
+            5.3327186
+          ],
+          [
+            100.2914203,
+            5.3327137
+          ],
+          [
+            100.2912714,
+            5.3327331
+          ],
+          [
+            100.2911995,
+            5.3327462
+          ],
+          [
+            100.2907353,
+            5.332824
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "116648532",
+          "fromNodeId": "5721498816",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "1314547705",
+          "toNodeId": "9555685497",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685497",
+          "toNodeId": "9555685496",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685496",
+          "toNodeId": "2663185377",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "2663185377",
+          "toNodeId": "5721498814",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "5721498814",
+          "toNodeId": "1314547594",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547594",
+          "toNodeId": "9555685505",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685505",
+          "toNodeId": "6189742504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "6189742504",
+          "toNodeId": "1314547729",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547729",
+          "toNodeId": "1314547336",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547336",
+          "toNodeId": "5808384819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5808384819",
+          "toNodeId": "2703619209",
+          "direction": 1
+        },
+        {
+          "wayId": "264708261",
+          "fromNodeId": "2703619209",
+          "toNodeId": "5721498817",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 321.5,
+      "wayNames": [
+        "OSM unclassified",
+        "Jalan Rumbia",
+        "OSM service"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291305,
+            5.3329669
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.2908016,
+            5.3332779
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "116648532",
+          "fromNodeId": "5721498816",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "116648547",
+          "fromNodeId": "1314547705",
+          "toNodeId": "2703619210",
+          "direction": -1
+        },
+        {
+          "wayId": "264708261",
+          "fromNodeId": "2703619210",
+          "toNodeId": "5721498817",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 111.6,
+      "wayNames": [
+        "OSM unclassified",
+        "Jalan Rumbia",
+        "OSM service"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2908835,
+            5.333013
+          ],
+          [
+            100.290889,
+            5.3330485
+          ],
+          [
+            100.2911896,
+            5.3330027
+          ],
+          [
+            100.2911841,
+            5.3329672
+          ],
+          [
+            100.2908835,
+            5.333013
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 114.0,
+    "distanceFromReference": 48.8,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2901213,
+            5.3331473
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498820",
+          "toNodeId": "5721498817",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 72.5,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2901213,
+            5.3331473
+          ],
+          [
+            100.2900137,
+            5.3331527
+          ],
+          [
+            100.2899558,
+            5.3334088
+          ],
+          [
+            100.2908016,
+            5.3332779
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.2913734,
+            5.3331917
+          ],
+          [
+            100.2914049,
+            5.3331965
+          ],
+          [
+            100.2918814,
+            5.3333623
+          ],
+          [
+            100.2919641,
+            5.3331359
+          ],
+          [
+            100.2912939,
+            5.3328899
+          ],
+          [
+            100.291305,
+            5.3329669
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498820",
+          "toNodeId": "1314547461",
+          "direction": 1
+        },
+        {
+          "wayId": "116648531",
+          "fromNodeId": "1314547461",
+          "toNodeId": "1314547404",
+          "direction": 1
+        },
+        {
+          "wayId": "116648547",
+          "fromNodeId": "1314547404",
+          "toNodeId": "2703619210",
+          "direction": 1
+        },
+        {
+          "wayId": "116648547",
+          "fromNodeId": "2703619210",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "1314547705",
+          "toNodeId": "9555685497",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685497",
+          "toNodeId": "9555685496",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685496",
+          "toNodeId": "2663185377",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "2663185377",
+          "toNodeId": "5721498814",
+          "direction": 1
+        },
+        {
+          "wayId": "661141194",
+          "fromNodeId": "5721498814",
+          "toNodeId": "5721498815",
+          "direction": -1
+        },
+        {
+          "wayId": "116648532",
+          "fromNodeId": "5721498815",
+          "toNodeId": "5721498816",
+          "direction": 1
+        },
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498816",
+          "toNodeId": "5721498817",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 434.5,
+      "wayNames": [
+        "OSM unclassified",
+        "Solok Kampung Relau 1",
+        "Jalan Rumbia",
+        "OSM service"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2901213,
+            5.3331473
+          ],
+          [
+            100.2901653,
+            5.3329338
+          ],
+          [
+            100.2901779,
+            5.3329152
+          ],
+          [
+            100.2902029,
+            5.3329019
+          ],
+          [
+            100.290719,
+            5.3328269
+          ],
+          [
+            100.2907353,
+            5.332824
+          ],
+          [
+            100.2907681,
+            5.3330488
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498820",
+          "toNodeId": "5721498819",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498819",
+          "toNodeId": "9555685504",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685504",
+          "toNodeId": "2663185379",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2663185379",
+          "toNodeId": "7310311291",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "7310311291",
+          "toNodeId": "2703619209",
+          "direction": -1
+        },
+        {
+          "wayId": "264708261",
+          "fromNodeId": "2703619209",
+          "toNodeId": "5721498817",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 114.8,
+      "wayNames": [
+        "OSM unclassified",
+        "OSM service"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2906285,
+            5.3330882
+          ],
+          [
+            100.2906231,
+            5.3330527
+          ],
+          [
+            100.2902609,
+            5.3331079
+          ],
+          [
+            100.2902663,
+            5.3331434
+          ],
+          [
+            100.2906285,
+            5.3330882
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 115.7,
+    "distanceFromReference": 48.8,
+    "closedWayName": "unnamed service road",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.2901213,
+            5.3331473
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498817",
+          "toNodeId": "5721498820",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 72.5,
+      "wayNames": [
+        "OSM service"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.291305,
+            5.3329669
+          ],
+          [
+            100.2913378,
+            5.333195
+          ],
+          [
+            100.2913734,
+            5.3331917
+          ],
+          [
+            100.2914049,
+            5.3331965
+          ],
+          [
+            100.2918814,
+            5.3333623
+          ],
+          [
+            100.2919641,
+            5.3331359
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ],
+          [
+            100.2917344,
+            5.3327681
+          ],
+          [
+            100.2915722,
+            5.3327186
+          ],
+          [
+            100.2914203,
+            5.3327137
+          ],
+          [
+            100.2912714,
+            5.3327331
+          ],
+          [
+            100.2911995,
+            5.3327462
+          ],
+          [
+            100.2907353,
+            5.332824
+          ],
+          [
+            100.290719,
+            5.3328269
+          ],
+          [
+            100.2902029,
+            5.3329019
+          ],
+          [
+            100.2901779,
+            5.3329152
+          ],
+          [
+            100.2901653,
+            5.3329338
+          ],
+          [
+            100.2901213,
+            5.3331473
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289779",
+          "fromNodeId": "5721498817",
+          "toNodeId": "5721498816",
+          "direction": -1
+        },
+        {
+          "wayId": "116648532",
+          "fromNodeId": "5721498816",
+          "toNodeId": "1314547705",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "1314547705",
+          "toNodeId": "9555685497",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685497",
+          "toNodeId": "9555685496",
+          "direction": 1
+        },
+        {
+          "wayId": "675775780",
+          "fromNodeId": "9555685496",
+          "toNodeId": "2663185377",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "2663185377",
+          "toNodeId": "5721498814",
+          "direction": 1
+        },
+        {
+          "wayId": "260755885",
+          "fromNodeId": "5721498814",
+          "toNodeId": "1314547594",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547594",
+          "toNodeId": "9555685505",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685505",
+          "toNodeId": "6189742504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "6189742504",
+          "toNodeId": "1314547729",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547729",
+          "toNodeId": "1314547336",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547336",
+          "toNodeId": "5808384819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5808384819",
+          "toNodeId": "2703619209",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2703619209",
+          "toNodeId": "7310311291",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "7310311291",
+          "toNodeId": "2663185379",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2663185379",
+          "toNodeId": "9555685504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685504",
+          "toNodeId": "5721498819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498819",
+          "toNodeId": "5721498820",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 446.0,
+      "wayNames": [
+        "OSM service",
+        "OSM unclassified",
+        "Jalan Rumbia"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2907681,
+            5.3330488
+          ],
+          [
+            100.2907353,
+            5.332824
+          ],
+          [
+            100.290719,
+            5.3328269
+          ],
+          [
+            100.2902029,
+            5.3329019
+          ],
+          [
+            100.2901779,
+            5.3329152
+          ],
+          [
+            100.2901653,
+            5.3329338
+          ],
+          [
+            100.2901213,
+            5.3331473
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "264708261",
+          "fromNodeId": "5721498817",
+          "toNodeId": "2703619209",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2703619209",
+          "toNodeId": "7310311291",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "7310311291",
+          "toNodeId": "2663185379",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2663185379",
+          "toNodeId": "9555685504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685504",
+          "toNodeId": "5721498819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498819",
+          "toNodeId": "5721498820",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 114.8,
+      "wayNames": [
+        "OSM service",
+        "OSM unclassified"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2902609,
+            5.3331079
+          ],
+          [
+            100.2902663,
+            5.3331434
+          ],
+          [
+            100.2906285,
+            5.3330882
+          ],
+          [
+            100.2906231,
+            5.3330527
+          ],
+          [
+            100.2902609,
+            5.3331079
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 125.1,
+    "distanceFromReference": 140.6,
+    "closedWayName": "Jalan Kampung Relau",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2924027,
+            5.3328968
+          ],
+          [
+            100.2921444,
+            5.3327587
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "345187276",
+          "fromNodeId": "1314547698",
+          "toNodeId": "1314547544",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 32.5,
+      "wayNames": [
+        "Jalan Kampung Relau"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2924027,
+            5.3328968
+          ],
+          [
+            100.2923723,
+            5.3329536
+          ],
+          [
+            100.2923407,
+            5.3330127
+          ],
+          [
+            100.2920549,
+            5.3328813
+          ],
+          [
+            100.2917344,
+            5.3327681
+          ],
+          [
+            100.2915722,
+            5.3327186
+          ],
+          [
+            100.2914203,
+            5.3327137
+          ],
+          [
+            100.2912714,
+            5.3327331
+          ],
+          [
+            100.2911995,
+            5.3327462
+          ],
+          [
+            100.2907353,
+            5.332824
+          ],
+          [
+            100.290719,
+            5.3328269
+          ],
+          [
+            100.2902029,
+            5.3329019
+          ],
+          [
+            100.2901779,
+            5.3329152
+          ],
+          [
+            100.2901653,
+            5.3329338
+          ],
+          [
+            100.2901213,
+            5.3331473
+          ],
+          [
+            100.2900137,
+            5.3331527
+          ],
+          [
+            100.2900648,
+            5.3329269
+          ],
+          [
+            100.2900695,
+            5.3328477
+          ],
+          [
+            100.2900641,
+            5.3327684
+          ],
+          [
+            100.2906941,
+            5.3326713
+          ],
+          [
+            100.2911795,
+            5.3325956
+          ],
+          [
+            100.2915727,
+            5.332537
+          ],
+          [
+            100.2917449,
+            5.3325697
+          ],
+          [
+            100.2918117,
+            5.3325941
+          ],
+          [
+            100.2918962,
+            5.3326333
+          ],
+          [
+            100.2919698,
+            5.3326722
+          ],
+          [
+            100.2920168,
+            5.3326967
+          ],
+          [
+            100.2921444,
+            5.3327587
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "260755886",
+          "fromNodeId": "1314547698",
+          "toNodeId": "11240156726",
+          "direction": -1
+        },
+        {
+          "wayId": "260755886",
+          "fromNodeId": "11240156726",
+          "toNodeId": "1314547666",
+          "direction": -1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547666",
+          "toNodeId": "1314547594",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547594",
+          "toNodeId": "9555685505",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685505",
+          "toNodeId": "6189742504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "6189742504",
+          "toNodeId": "1314547729",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547729",
+          "toNodeId": "1314547336",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "1314547336",
+          "toNodeId": "5808384819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5808384819",
+          "toNodeId": "2703619209",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2703619209",
+          "toNodeId": "7310311291",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "7310311291",
+          "toNodeId": "2663185379",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "2663185379",
+          "toNodeId": "9555685504",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "9555685504",
+          "toNodeId": "5721498819",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498819",
+          "toNodeId": "5721498820",
+          "direction": 1
+        },
+        {
+          "wayId": "116648549",
+          "fromNodeId": "5721498820",
+          "toNodeId": "1314547461",
+          "direction": 1
+        },
+        {
+          "wayId": "116648531",
+          "fromNodeId": "1314547461",
+          "toNodeId": "6027628656",
+          "direction": -1
+        },
+        {
+          "wayId": "116648531",
+          "fromNodeId": "6027628656",
+          "toNodeId": "5808383122",
+          "direction": -1
+        },
+        {
+          "wayId": "116648531",
+          "fromNodeId": "5808383122",
+          "toNodeId": "1314547669",
+          "direction": -1
+        },
+        {
+          "wayId": "571873090",
+          "fromNodeId": "1314547669",
+          "toNodeId": "7310311290",
+          "direction": 1
+        },
+        {
+          "wayId": "571873090",
+          "fromNodeId": "7310311290",
+          "toNodeId": "5808384820",
+          "direction": 1
+        },
+        {
+          "wayId": "571873090",
+          "fromNodeId": "5808384820",
+          "toNodeId": "1314547363",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "1314547363",
+          "toNodeId": "5698903984",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903984",
+          "toNodeId": "5698903985",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903985",
+          "toNodeId": "5698903986",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903986",
+          "toNodeId": "1314547457",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "1314547457",
+          "toNodeId": "5698903987",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903987",
+          "toNodeId": "1314547544",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 582.4,
+      "wayNames": [
+        "OSM unclassified",
+        "Solok Kampung Relau 1",
+        "Jalan Tun Dr Awang",
+        "Jalan Kampung Relau"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2924027,
+            5.3328968
+          ],
+          [
+            100.2923723,
+            5.3329536
+          ],
+          [
+            100.2923261,
+            5.3329318
+          ],
+          [
+            100.2922237,
+            5.3328834
+          ],
+          [
+            100.2921342,
+            5.3328328
+          ],
+          [
+            100.292056,
+            5.3327853
+          ],
+          [
+            100.2918322,
+            5.33265
+          ],
+          [
+            100.2917936,
+            5.3326281
+          ],
+          [
+            100.2917496,
+            5.332607
+          ],
+          [
+            100.2916942,
+            5.3325957
+          ],
+          [
+            100.2916009,
+            5.3325896
+          ],
+          [
+            100.2914112,
+            5.332607
+          ],
+          [
+            100.2911851,
+            5.3326382
+          ],
+          [
+            100.2911795,
+            5.3325956
+          ],
+          [
+            100.2915727,
+            5.332537
+          ],
+          [
+            100.2917449,
+            5.3325697
+          ],
+          [
+            100.2918117,
+            5.3325941
+          ],
+          [
+            100.2918962,
+            5.3326333
+          ],
+          [
+            100.2919698,
+            5.3326722
+          ],
+          [
+            100.2920168,
+            5.3326967
+          ],
+          [
+            100.2921444,
+            5.3327587
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "260755886",
+          "fromNodeId": "1314547698",
+          "toNodeId": "11240156726",
+          "direction": -1
+        },
+        {
+          "wayId": "1213182911",
+          "fromNodeId": "11240156726",
+          "toNodeId": "11240156725",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156725",
+          "toNodeId": "11240156720",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156720",
+          "toNodeId": "11240156719",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156719",
+          "toNodeId": "11240156718",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156718",
+          "toNodeId": "11240156717",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156717",
+          "toNodeId": "11240156716",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156716",
+          "toNodeId": "11240156715",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156715",
+          "toNodeId": "11240156714",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156714",
+          "toNodeId": "11240156713",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156713",
+          "toNodeId": "11240156712",
+          "direction": 1
+        },
+        {
+          "wayId": "1212622924",
+          "fromNodeId": "11240156712",
+          "toNodeId": "11234719848",
+          "direction": 1
+        },
+        {
+          "wayId": "613982381",
+          "fromNodeId": "11234719848",
+          "toNodeId": "5808384820",
+          "direction": -1
+        },
+        {
+          "wayId": "571873090",
+          "fromNodeId": "5808384820",
+          "toNodeId": "1314547363",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "1314547363",
+          "toNodeId": "5698903984",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903984",
+          "toNodeId": "5698903985",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903985",
+          "toNodeId": "5698903986",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903986",
+          "toNodeId": "1314547457",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "1314547457",
+          "toNodeId": "5698903987",
+          "direction": 1
+        },
+        {
+          "wayId": "116648523",
+          "fromNodeId": "5698903987",
+          "toNodeId": "1314547544",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 266.7,
+      "wayNames": [
+        "OSM unclassified",
+        "OSM footway",
+        "Jalan Tun Dr Awang",
+        "Jalan Kampung Relau"
+      ]
+    },
+    "dedicatedFootMetres": 147.0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2922098,
+            5.3327733
+          ],
+          [
+            100.2921927,
+            5.3328049
+          ],
+          [
+            100.2923373,
+            5.3328822
+          ],
+          [
+            100.2923544,
+            5.3328506
+          ],
+          [
+            100.2922098,
+            5.3327733
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 139.2,
+    "distanceFromReference": 111.4,
+    "closedWayName": "Lintang Mahsuri",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "575895930",
+          "fromNodeId": "5721498721",
+          "toNodeId": "1736005921",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 31.3,
+      "wayNames": [
+        "Lintang Mahsuri"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498722",
+          "direction": -1
+        },
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5643773804",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "5643773804",
+          "toNodeId": "1736005925",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "1736005921",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 185.6,
+      "wayNames": [
+        "OSM service",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498722",
+          "direction": -1
+        },
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5643773804",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "5643773804",
+          "toNodeId": "1736005925",
+          "direction": 1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "1736005921",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 185.6,
+      "wayNames": [
+        "OSM service",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.291613,
+            5.3317344
+          ],
+          [
+            100.2915773,
+            5.3317396
+          ],
+          [
+            100.2916005,
+            5.3318951
+          ],
+          [
+            100.2916362,
+            5.3318899
+          ],
+          [
+            100.291613,
+            5.3317344
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 139.2,
+    "distanceFromReference": 111.4,
+    "closedWayName": "Lintang Mahsuri",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "575895930",
+          "fromNodeId": "1736005921",
+          "toNodeId": "5721498721",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 31.3,
+      "wayNames": [
+        "Lintang Mahsuri"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005921",
+          "toNodeId": "1736005925",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "5643773804",
+          "direction": -1
+        },
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5643773804",
+          "toNodeId": "5721498722",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5721498721",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 185.6,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "OSM service"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2910818,
+            5.3317585
+          ],
+          [
+            100.2908935,
+            5.3317894
+          ],
+          [
+            100.2909394,
+            5.3320608
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005921",
+          "toNodeId": "1736005925",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005925",
+          "toNodeId": "5643773804",
+          "direction": -1
+        },
+        {
+          "wayId": "591199915",
+          "fromNodeId": "5643773804",
+          "toNodeId": "5721498722",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498722",
+          "toNodeId": "5721498721",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 185.6,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "OSM service"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2916005,
+            5.3318951
+          ],
+          [
+            100.2916362,
+            5.3318899
+          ],
+          [
+            100.291613,
+            5.3317344
+          ],
+          [
+            100.2915773,
+            5.3317396
+          ],
+          [
+            100.2916005,
+            5.3318951
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 158.5,
+    "distanceFromReference": 131.3,
+    "closedWayName": "Lebuh Mahsuri",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2921436,
+            5.3315845
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005921",
+          "toNodeId": "1736005915",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 62.6,
+      "wayNames": [
+        "Lebuh Mahsuri"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2924324,
+            5.3318282
+          ],
+          [
+            100.2924306,
+            5.3318169
+          ],
+          [
+            100.2923878,
+            5.3315445
+          ],
+          [
+            100.2921436,
+            5.3315845
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "575895930",
+          "fromNodeId": "1736005921",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498020",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "5721498020",
+          "toNodeId": "9556005430",
+          "direction": -1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "9556005430",
+          "toNodeId": "1736005913",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005913",
+          "toNodeId": "1736005915",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 181.0,
+      "wayNames": [
+        "Lintang Mahsuri",
+        "OSM service",
+        "OSM residential",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2915861,
+            5.3316759
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2924324,
+            5.3318282
+          ],
+          [
+            100.2924306,
+            5.3318169
+          ],
+          [
+            100.2923878,
+            5.3315445
+          ],
+          [
+            100.2921436,
+            5.3315845
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "575895930",
+          "fromNodeId": "1736005921",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498721",
+          "toNodeId": "5721498020",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "5721498020",
+          "toNodeId": "9556005430",
+          "direction": -1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "9556005430",
+          "toNodeId": "1736005913",
+          "direction": -1
+        },
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005913",
+          "toNodeId": "1736005915",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 181.0,
+      "wayNames": [
+        "Lintang Mahsuri",
+        "OSM service",
+        "OSM residential",
+        "Lebuh Mahsuri"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2920239,
+            5.3316223
+          ],
+          [
+            100.292018,
+            5.3315869
+          ],
+          [
+            100.2917058,
+            5.3316381
+          ],
+          [
+            100.2917117,
+            5.3316735
+          ],
+          [
+            100.2920239,
+            5.3316223
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "stationId": "S09",
+    "score": 158.5,
+    "distanceFromReference": 131.3,
+    "closedWayName": "Lebuh Mahsuri",
+    "closedSegment": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2921436,
+            5.3315845
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005915",
+          "toNodeId": "1736005921",
+          "direction": -1
+        }
+      ],
+      "lengthMetres": 62.6,
+      "wayNames": [
+        "Lebuh Mahsuri"
+      ]
+    },
+    "detour": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2921436,
+            5.3315845
+          ],
+          [
+            100.2923878,
+            5.3315445
+          ],
+          [
+            100.2924306,
+            5.3318169
+          ],
+          [
+            100.2924324,
+            5.3318282
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005915",
+          "toNodeId": "1736005913",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "1736005913",
+          "toNodeId": "9556005430",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "9556005430",
+          "toNodeId": "5721498020",
+          "direction": 1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498020",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "5721498721",
+          "toNodeId": "1736005921",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 181.0,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "OSM residential",
+        "OSM service",
+        "Lintang Mahsuri"
+      ]
+    },
+    "pedestrian": {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2921436,
+            5.3315845
+          ],
+          [
+            100.2923878,
+            5.3315445
+          ],
+          [
+            100.2924306,
+            5.3318169
+          ],
+          [
+            100.2924324,
+            5.3318282
+          ],
+          [
+            100.2916274,
+            5.3319536
+          ],
+          [
+            100.2915861,
+            5.3316759
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "wayId": "161625853",
+          "fromNodeId": "1736005915",
+          "toNodeId": "1736005913",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "1736005913",
+          "toNodeId": "9556005430",
+          "direction": 1
+        },
+        {
+          "wayId": "161625862",
+          "fromNodeId": "9556005430",
+          "toNodeId": "5721498020",
+          "direction": 1
+        },
+        {
+          "wayId": "602289767",
+          "fromNodeId": "5721498020",
+          "toNodeId": "5721498721",
+          "direction": -1
+        },
+        {
+          "wayId": "575895930",
+          "fromNodeId": "5721498721",
+          "toNodeId": "1736005921",
+          "direction": 1
+        }
+      ],
+      "lengthMetres": 181.0,
+      "wayNames": [
+        "Lebuh Mahsuri",
+        "OSM residential",
+        "OSM service",
+        "Lintang Mahsuri"
+      ]
+    },
+    "dedicatedFootMetres": 0,
+    "hoarding": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            100.2917058,
+            5.3316381
+          ],
+          [
+            100.2917117,
+            5.3316735
+          ],
+          [
+            100.2920239,
+            5.3316223
+          ],
+          [
+            100.292018,
+            5.3315869
+          ],
+          [
+            100.2917058,
+            5.3316381
+          ]
+        ]
+      ]
+    }
+  }
+]

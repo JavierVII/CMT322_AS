@@ -1,0 +1,354 @@
+{
+  "menu": [
+    {
+      "account": "Sign in",
+      "focus": "menu-locale",
+      "lang": "en",
+      "links": [
+        {
+          "source": "demo",
+          "text": "Home"
+        },
+        {
+          "source": "demo",
+          "text": "Announcements"
+        },
+        {
+          "source": "demo",
+          "text": "Impact Map"
+        },
+        {
+          "source": "demo",
+          "text": "Business Directory"
+        },
+        {
+          "source": "demo",
+          "text": "Submit Feedback"
+        },
+        {
+          "source": "demo",
+          "text": "Track Status"
+        }
+      ],
+      "open": true,
+      "overflow": false,
+      "panel": {
+        "bottom": 556.546875,
+        "height": 544.546875,
+        "left": 24,
+        "right": 351,
+        "top": 12,
+        "width": 327,
+        "x": 24,
+        "y": 12
+      },
+      "width": 375
+    },
+    {
+      "account": "Log masuk",
+      "focus": "menu-locale",
+      "lang": "ms",
+      "links": [
+        {
+          "source": "demo",
+          "text": "Utama"
+        },
+        {
+          "source": "demo",
+          "text": "Pengumuman"
+        },
+        {
+          "source": "demo",
+          "text": "Peta Kesan"
+        },
+        {
+          "source": "demo",
+          "text": "Direktori Perniagaan"
+        },
+        {
+          "source": "demo",
+          "text": "Hantar Maklum Balas"
+        },
+        {
+          "source": "demo",
+          "text": "Semak Status"
+        }
+      ],
+      "open": true,
+      "overflow": false,
+      "panel": {
+        "bottom": 556.546875,
+        "height": 544.546875,
+        "left": 24,
+        "right": 351,
+        "top": 12,
+        "width": 327,
+        "x": 24,
+        "y": 12
+      },
+      "width": 375
+    },
+    {
+      "account": "登录",
+      "focus": "menu-locale",
+      "lang": "zh-Hans",
+      "links": [
+        {
+          "source": "demo",
+          "text": "首页"
+        },
+        {
+          "source": "demo",
+          "text": "公告板"
+        },
+        {
+          "source": "demo",
+          "text": "施工影响地图"
+        },
+        {
+          "source": "demo",
+          "text": "商家目录"
+        },
+        {
+          "source": "demo",
+          "text": "提交反馈"
+        },
+        {
+          "source": "demo",
+          "text": "跟踪状态"
+        }
+      ],
+      "open": true,
+      "overflow": false,
+      "panel": {
+        "bottom": 556.546875,
+        "height": 544.546875,
+        "left": 24,
+        "right": 351,
+        "top": 12,
+        "width": 327,
+        "x": 24,
+        "y": 12
+      },
+      "width": 375
+    },
+    {
+      "account": "登入",
+      "focus": "menu-locale",
+      "lang": "zh-Hant",
+      "links": [
+        {
+          "source": "demo",
+          "text": "首頁"
+        },
+        {
+          "source": "demo",
+          "text": "公告板"
+        },
+        {
+          "source": "demo",
+          "text": "施工影響地圖"
+        },
+        {
+          "source": "demo",
+          "text": "商家目錄"
+        },
+        {
+          "source": "demo",
+          "text": "提交回饋"
+        },
+        {
+          "source": "demo",
+          "text": "追蹤狀態"
+        }
+      ],
+      "open": true,
+      "overflow": false,
+      "panel": {
+        "bottom": 556.546875,
+        "height": 544.546875,
+        "left": 24,
+        "right": 351,
+        "top": 12,
+        "width": 327,
+        "x": 24,
+        "y": 12
+      },
+      "width": 375
+    },
+    {
+      "account": "Sign in",
+      "focus": "menu-locale",
+      "lang": "en",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 468,
+      "width": 768
+    },
+    {
+      "account": "Log masuk",
+      "focus": "menu-locale",
+      "lang": "ms",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 468,
+      "width": 768
+    },
+    {
+      "account": "登录",
+      "focus": "menu-locale",
+      "lang": "zh-Hans",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 468,
+      "width": 768
+    },
+    {
+      "account": "登入",
+      "focus": "menu-locale",
+      "lang": "zh-Hant",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 468,
+      "width": 768
+    },
+    {
+      "account": "Sign in",
+      "focus": "menu-locale",
+      "lang": "en",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 484,
+      "width": 1280
+    },
+    {
+      "account": "Log masuk",
+      "focus": "menu-locale",
+      "lang": "ms",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 484,
+      "width": 1280
+    },
+    {
+      "account": "登录",
+      "focus": "menu-locale",
+      "lang": "zh-Hans",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 484,
+      "width": 1280
+    },
+    {
+      "account": "登入",
+      "focus": "menu-locale",
+      "lang": "zh-Hant",
+      "navLinks": 6,
+      "open": true,
+      "overflow": false,
+      "panelRight": 484,
+      "width": 1280
+    }
+  ],
+  "pages": [
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "announcements"
+    },
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "map"
+    },
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "directory"
+    },
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "feedback"
+    },
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "track"
+    },
+    {
+      "allOfficial": true,
+      "focusClose": true,
+      "mainInert": true,
+      "open": true,
+      "overflow": false,
+      "page": "project"
+    }
+  ],
+  "keyboard": {
+    "wrapLast": "track.html?source=official",
+    "wrapFirst": "brand ",
+    "resizedOpen": {
+      "open": true,
+      "panelBottom": 562.984375,
+      "panelRight": 352.25,
+      "viewport": 375
+    }
+  },
+  "home": [
+    {
+      "banner": 1,
+      "duplicate": 0,
+      "href": "map.html?source=demo&view=schematic",
+      "lang": "en",
+      "mapLinks": 1,
+      "title": "See the whole line in context"
+    },
+    {
+      "banner": 1,
+      "duplicate": 0,
+      "href": "map.html?source=demo&view=schematic",
+      "lang": "ms",
+      "mapLinks": 1,
+      "title": "Kenali keseluruhan laluan"
+    },
+    {
+      "banner": 1,
+      "duplicate": 0,
+      "href": "map.html?source=demo&view=schematic",
+      "lang": "zh-Hans",
+      "mapLinks": 1,
+      "title": "从全线看见槟城"
+    },
+    {
+      "banner": 1,
+      "duplicate": 0,
+      "href": "map.html?source=demo&view=schematic",
+      "lang": "zh-Hant",
+      "mapLinks": 1,
+      "title": "從全線看見檳城"
+    }
+  ]
+}

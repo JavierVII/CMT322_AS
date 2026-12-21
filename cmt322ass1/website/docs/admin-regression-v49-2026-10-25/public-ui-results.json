@@ -1,0 +1,1086 @@
+{
+  "announcement": [
+    {
+      "step": "empty-form",
+      "focus": "notice-title-en",
+      "invalid": 6
+    },
+    {
+      "step": "draft-locale",
+      "lang": "en",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "ms",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hans",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hant",
+      "preserved": true
+    },
+    {
+      "step": "created",
+      "id": "AN-f62b342c-5ed3-44b4-80b1-444d21dc6785",
+      "focus": "BODY"
+    },
+    {
+      "step": "home-poster",
+      "lang": "en",
+      "visible": false,
+      "measurementNote": "Initial innerText probe did not measure image posters; superseded by restored-poster-image checks of loaded SVG image, localized alt text and 3+3 slide counts."
+    },
+    {
+      "step": "home-poster",
+      "lang": "ms",
+      "visible": false,
+      "measurementNote": "Initial innerText probe did not measure image posters; superseded by restored-poster-image checks of loaded SVG image, localized alt text and 3+3 slide counts."
+    },
+    {
+      "step": "home-poster",
+      "lang": "zh-Hans",
+      "visible": false,
+      "measurementNote": "Initial innerText probe did not measure image posters; superseded by restored-poster-image checks of loaded SVG image, localized alt text and 3+3 slide counts."
+    },
+    {
+      "step": "home-poster",
+      "lang": "zh-Hant",
+      "visible": false,
+      "measurementNote": "Initial innerText probe did not measure image posters; superseded by restored-poster-image checks of loaded SVG image, localized alt text and 3+3 slide counts."
+    },
+    {
+      "step": "public-detail",
+      "lang": "en",
+      "title": true,
+      "body": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "ms",
+      "title": true,
+      "body": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "zh-Hans",
+      "title": true,
+      "body": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "zh-Hant",
+      "title": true,
+      "body": true
+    },
+    {
+      "step": "edit-public",
+      "title": true,
+      "time": true
+    },
+    {
+      "step": "deleted-old-link",
+      "unavailable": true
+    },
+    {
+      "step": "restored-poster-image",
+      "lang": "en",
+      "alt": "Admin regression notice 1025-B · updated · KOMTAR · 2026-10-26 – 2026-11-02 · 09:00–17:30. Read announcement",
+      "exists": true,
+      "loaded": true,
+      "originalImages": 3,
+      "posters": 3
+    },
+    {
+      "step": "restored-poster-image",
+      "lang": "ms",
+      "alt": "Notis ujian pentadbir 1025-B · KOMTAR · 2026-10-26 – 2026-11-02 · 09:00–17:30. Baca pengumuman",
+      "exists": true,
+      "loaded": true,
+      "originalImages": 3,
+      "posters": 3
+    },
+    {
+      "step": "restored-poster-image",
+      "lang": "zh-Hans",
+      "alt": "后台回归测试公告 1025-B · KOMTAR · 2026-10-26 – 2026-11-02 · 09:00–17:30. 阅读公告",
+      "exists": true,
+      "loaded": true,
+      "originalImages": 3,
+      "posters": 3
+    },
+    {
+      "step": "restored-poster-image",
+      "lang": "zh-Hant",
+      "alt": "後台回歸測試公告 1025-B · KOMTAR · 2026-10-26 – 2026-11-02 · 09:00–17:30. 閱讀公告",
+      "exists": true,
+      "loaded": true,
+      "originalImages": 3,
+      "posters": 3
+    },
+    {
+      "step": "deleted-home-postdeploy",
+      "originalImages": 3,
+      "posterAbsent": true,
+      "posters": 3
+    },
+    {
+      "step": "restored-home-final",
+      "newRetained": true,
+      "oldReportRetained": true,
+      "originalImages": 3,
+      "posters": 3
+    }
+  ],
+  "business": [
+    {
+      "step": "empty-form",
+      "focus": "biz-name-en"
+    },
+    {
+      "step": "draft-locale",
+      "lang": "en",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "ms",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hans",
+      "preserved": true
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hant",
+      "preserved": true
+    },
+    {
+      "step": "created",
+      "id": "BU-66f35ebc-6803-413c-9ce3-9612f38717c2"
+    },
+    {
+      "step": "public-detail",
+      "lang": "en",
+      "title": true,
+      "access": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "ms",
+      "title": true,
+      "access": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "zh-Hans",
+      "title": true,
+      "access": true
+    },
+    {
+      "step": "public-detail",
+      "lang": "zh-Hant",
+      "title": true,
+      "access": true
+    },
+    {
+      "step": "edit-public",
+      "time": true,
+      "closed": true
+    },
+    {
+      "step": "deleted-old-link",
+      "unavailable": false,
+      "measurementNote": "English-only text probe while page locale was Traditional Chinese; superseded by deleted-old-link-final with visible localized removal notice and closed dialog."
+    },
+    {
+      "step": "restored-map",
+      "selectedBusinessPreserved": true,
+      "unavailable": false
+    },
+    {
+      "step": "deleted-map-postdeploy",
+      "linkAbsent": true,
+      "noDataFallback": true,
+      "selectionCleared": true
+    },
+    {
+      "step": "retained-list-final",
+      "oldReportRetained": true,
+      "newRetained": true,
+      "publishedCount": 10
+    },
+    {
+      "step": "deleted-old-link-final",
+      "dialogOpen": false,
+      "notice": "商家目錄\n\n查找沿線商家，了解營業安排並查看到店路線。\n\n這家商家已不在目錄中，請瀏覽目前的商家。\n\n商家與接入點\n全部\n餐飲\n零售\n服務\n按關聯車站篩選\n全部車站\nA01 · PSR-A\nS02 · Permatang Damar Laut\nS03 · Penang International Airport\nS04 · Sungai Tiram\nS05 · FIZ South\nS06 · FIZ North\nS07 · Jalan Tengah\nS08 · SPICE\nS09 · Bukit Jambul\nS1"
+    },
+    {
+      "step": "restored-detail-final",
+      "id": "BU-66f35ebc-6803-413c-9ce3-9612f38717c2",
+      "title": "後台回歸測試商家 1025-B",
+      "open": true
+    },
+    {
+      "step": "search-locale",
+      "matches": 1,
+      "search": "BU-66f35ebc-6803-413c-9ce3-9612f38717c2",
+      "selectedLocale": "ms"
+    },
+    {
+      "step": "deleted-filter-final",
+      "selected": true,
+      "testRecordAbsent": true
+    }
+  ],
+  "scenarios": [
+    {
+      "station": "S07",
+      "step": "published-locale",
+      "lang": "en",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S07",
+      "step": "published-locale",
+      "lang": "ms",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S07",
+      "step": "published-locale",
+      "lang": "zh-Hans",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S07",
+      "step": "published-locale",
+      "lang": "zh-Hant",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S07",
+      "step": "restore-saved",
+      "success": true
+    },
+    {
+      "station": "S07",
+      "step": "public-restored",
+      "noTestMarker": true
+    },
+    {
+      "station": "S08",
+      "step": "published",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S08",
+      "step": "restore-saved",
+      "success": true
+    },
+    {
+      "station": "S08",
+      "step": "public-restored",
+      "noTestMarker": true
+    },
+    {
+      "station": "S09",
+      "step": "published",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S09",
+      "step": "restore-saved",
+      "success": true
+    },
+    {
+      "station": "S09",
+      "step": "public-restored",
+      "noTestMarker": true
+    },
+    {
+      "station": "S19",
+      "step": "published",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S19",
+      "step": "restore-saved",
+      "success": true
+    },
+    {
+      "station": "S19",
+      "step": "public-restored",
+      "noTestMarker": true
+    },
+    {
+      "station": "S20",
+      "step": "published",
+      "hours": true,
+      "map": true,
+      "text": true
+    },
+    {
+      "station": "S20",
+      "step": "restore-saved",
+      "success": true
+    },
+    {
+      "station": "S20",
+      "step": "public-restored",
+      "hoursRestored": true,
+      "noTestMarker": true
+    },
+    {
+      "station": "S20",
+      "step": "postdeploy-final-public",
+      "businessLinked": true,
+      "hoursRestored": true,
+      "map": true,
+      "noTestMarker": true,
+      "selectedBusiness": true
+    }
+  ],
+  "feedback": [
+    {
+      "step": "draft-locale",
+      "lang": "en",
+      "category": "enquiry",
+      "station": "S20",
+      "title": "Admin regression workflow 1025-B"
+    },
+    {
+      "step": "draft-locale",
+      "lang": "ms",
+      "category": "enquiry",
+      "station": "S20",
+      "title": "Admin regression workflow 1025-B"
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hans",
+      "category": "enquiry",
+      "station": "S20",
+      "title": "Admin regression workflow 1025-B"
+    },
+    {
+      "step": "draft-locale",
+      "lang": "zh-Hant",
+      "category": "enquiry",
+      "station": "S20",
+      "title": "Admin regression workflow 1025-B"
+    },
+    {
+      "step": "created",
+      "id": "FB-20261025-2793B1C9",
+      "status": "Submitted",
+      "urlContainsKey": false
+    },
+    {
+      "step": "admin-draft-locale",
+      "lang": "en",
+      "note": true,
+      "reply": true,
+      "state": "In Review"
+    },
+    {
+      "step": "admin-draft-locale",
+      "lang": "ms",
+      "note": true,
+      "reply": true,
+      "state": "In Review"
+    },
+    {
+      "step": "admin-draft-locale",
+      "lang": "zh-Hans",
+      "note": true,
+      "reply": true,
+      "state": "In Review"
+    },
+    {
+      "step": "admin-draft-locale",
+      "lang": "zh-Hant",
+      "note": true,
+      "reply": true,
+      "state": "In Review"
+    },
+    {
+      "step": "public-in-review",
+      "internalHidden": true,
+      "reply": true,
+      "status": "審核中",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-2793B1C9"
+    },
+    {
+      "step": "public-in-progress",
+      "internalHidden": true,
+      "reply": true,
+      "status": "處理中"
+    },
+    {
+      "step": "admin-resolved",
+      "saveAbsent": true
+    },
+    {
+      "step": "resolved-public-locale",
+      "lang": "en",
+      "internalHidden": true,
+      "replyCount": 3,
+      "status": "Resolved",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-2793B1C9"
+    },
+    {
+      "step": "resolved-public-locale",
+      "lang": "ms",
+      "internalHidden": true,
+      "replyCount": 3,
+      "status": "Selesai",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-2793B1C9"
+    },
+    {
+      "step": "resolved-public-locale",
+      "lang": "zh-Hans",
+      "internalHidden": true,
+      "replyCount": 3,
+      "status": "已办结",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-2793B1C9"
+    },
+    {
+      "step": "resolved-public-locale",
+      "lang": "zh-Hant",
+      "internalHidden": true,
+      "replyCount": 3,
+      "status": "已辦結",
+      "url": "https://mutialine-hub.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261025-2793B1C9"
+    },
+    {
+      "step": "postdeploy-internal-only",
+      "id": "FB-20261025-9913096F",
+      "focus": "admin-save-success",
+      "success": "已儲存，使用者追蹤頁已同步此次更新。"
+    },
+    {
+      "step": "internal-only-public",
+      "id": "FB-20261025-9913096F",
+      "status": "Submitted",
+      "events": 1,
+      "internalHidden": true
+    }
+  ],
+  "layout": [
+    {
+      "module": "scenarios",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Works scenario management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "map",
+      "lang": "en",
+      "active": "top-locale-en",
+      "heading": "Impact Map",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "scenarios",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan senario kerja",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "map",
+      "lang": "ms",
+      "active": "top-locale-ms",
+      "heading": "Peta Kesan",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "scenarios",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "施工情境管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "map",
+      "lang": "zh-Hans",
+      "active": "top-locale-zh-Hans",
+      "heading": "施工影响地图",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "scenarios",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "施工情境管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "map",
+      "lang": "zh-Hant",
+      "active": "top-locale-zh-Hant",
+      "heading": "施工影響地圖",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "map-layer",
+      "layer": "hoarding",
+      "off": true
+    },
+    {
+      "module": "map-layer",
+      "layer": "detour",
+      "off": true
+    },
+    {
+      "module": "map-layer",
+      "layer": "pedestrian",
+      "off": true
+    },
+    {
+      "module": "announcements",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Announcement management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcements",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan pengumuman",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcements",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "公告管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcements",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "公告管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Business management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan perniagaan",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "商家管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "商家管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form",
+      "lang": "en",
+      "active": "main",
+      "heading": "提交回饋",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form",
+      "lang": "ms",
+      "active": "top-locale-ms",
+      "heading": "Hantar maklum balas",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form",
+      "lang": "zh-Hans",
+      "active": "top-locale-zh-Hans",
+      "heading": "提交反馈",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form",
+      "lang": "zh-Hant",
+      "active": "top-locale-zh-Hant",
+      "heading": "提交回饋",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-admin",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Feedback workspace",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "track",
+      "lang": "en",
+      "active": "top-locale-en",
+      "heading": "Track feedback",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-admin",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Ruang kerja maklum balas",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "track",
+      "lang": "ms",
+      "active": "top-locale-ms",
+      "heading": "Semak maklum balas",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-admin",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "反馈工作台",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "track",
+      "lang": "zh-Hans",
+      "active": "top-locale-zh-Hans",
+      "heading": "查询反馈进度",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-admin",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "回饋工作台",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "track",
+      "lang": "zh-Hant",
+      "active": "top-locale-zh-Hant",
+      "heading": "查詢回饋進度",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-admin-desktop",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Feedback workspace",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "feedback-admin-desktop",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Ruang kerja maklum balas",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "feedback-admin-desktop",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "反馈工作台",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "feedback-admin-desktop",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "回饋工作台",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "announcements-desktop",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Announcement management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "announcements-desktop",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan pengumuman",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "announcements-desktop",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "公告管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "announcements-desktop",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "公告管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "businesses-desktop",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Business management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "business-public-dialog",
+      "lang": "en",
+      "active": "dialog-locale",
+      "heading": "Business directory",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses-desktop",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan perniagaan",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "business-public-dialog",
+      "lang": "ms",
+      "active": "dialog-locale",
+      "heading": "Direktori perniagaan",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses-desktop",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "商家管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "business-public-dialog",
+      "lang": "zh-Hans",
+      "active": "dialog-locale",
+      "heading": "商家目录",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "businesses-desktop",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "商家管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "business-public-dialog",
+      "lang": "zh-Hant",
+      "active": "dialog-locale",
+      "heading": "商家目錄",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "scenarios-desktop",
+      "lang": "en",
+      "active": "admin-locale-en",
+      "heading": "Works scenario management",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "scenarios-desktop",
+      "lang": "ms",
+      "active": "admin-locale-ms",
+      "heading": "Pengurusan senario kerja",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "scenarios-desktop",
+      "lang": "zh-Hans",
+      "active": "admin-locale-zh-Hans",
+      "heading": "施工情境管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "scenarios-desktop",
+      "lang": "zh-Hant",
+      "active": "admin-locale-zh-Hant",
+      "heading": "施工情境管理",
+      "overflow": false,
+      "saveCount": 1,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "module": "announcement-public-dialog",
+      "lang": "en",
+      "active": "dialog-locale",
+      "heading": "Announcements",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcement-public-dialog",
+      "lang": "ms",
+      "active": "dialog-locale",
+      "heading": "Pengumuman",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcement-public-dialog",
+      "lang": "zh-Hans",
+      "active": "dialog-locale",
+      "heading": "公告板",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "announcement-public-dialog",
+      "lang": "zh-Hant",
+      "active": "dialog-locale",
+      "heading": "公告板",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form-locale-final",
+      "lang": "en",
+      "active": "top-locale-en",
+      "heading": "Submit feedback",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form-locale-final",
+      "lang": "ms",
+      "active": "top-locale-ms",
+      "heading": "Hantar maklum balas",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form-locale-final",
+      "lang": "zh-Hans",
+      "active": "top-locale-zh-Hans",
+      "heading": "提交反馈",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    },
+    {
+      "module": "feedback-form-locale-final",
+      "lang": "zh-Hant",
+      "active": "top-locale-zh-Hant",
+      "heading": "提交回饋",
+      "overflow": false,
+      "saveCount": 0,
+      "scrollWidth": 360,
+      "width": 375
+    }
+  ],
+  "issues": [
+    {
+      "issue": "Save result loses keyboard focus",
+      "postDeployScenarioFocus": "scenario-save-success",
+      "postDeployModules": [
+        "notice-save-success",
+        "biz-save-success",
+        "scenario-save-success",
+        "admin-save-success"
+      ],
+      "resultFocus": {
+        "announcements": "notice-save-success",
+        "businesses": "biz-save-success",
+        "scenarios": "scenario-save-success",
+        "feedback": "admin-save-success"
+      }
+    }
+  ]
+}

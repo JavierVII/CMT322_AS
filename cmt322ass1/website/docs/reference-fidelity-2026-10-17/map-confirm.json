@@ -1,0 +1,146 @@
+[
+  {
+    "clipped": [],
+    "lang": "en",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 16,
+    "selected": "Z04 · Waterfront Walk",
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "lang": "ms",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 16,
+    "selected": "Z04 · Laluan Tepi Air",
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hans",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 16,
+    "selected": "Z04 · 滨水步行区",
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hant",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 16,
+    "selected": "Z04 · 濱水步行區",
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "lang": "en",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · Waterfront Walk",
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "lang": "ms",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · Laluan Tepi Air",
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hans",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · 滨水步行区",
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hant",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · 濱水步行區",
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "lang": "en",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · Waterfront Walk",
+    "width": 1024
+  },
+  {
+    "clipped": [],
+    "lang": "ms",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · Laluan Tepi Air",
+    "width": 1024
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hans",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · 滨水步行区",
+    "width": 1024
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hant",
+    "mobileDiagram": true,
+    "overflow": false,
+    "renderedBusinessText": 23.414634146341463,
+    "selected": "Z04 · 濱水步行區",
+    "width": 1024
+  },
+  {
+    "clipped": [],
+    "lang": "en",
+    "mobileDiagram": false,
+    "overflow": false,
+    "renderedBusinessText": 16.6125,
+    "selected": "Z04 · Waterfront Walk",
+    "width": 1440
+  },
+  {
+    "clipped": [],
+    "lang": "ms",
+    "mobileDiagram": false,
+    "overflow": false,
+    "renderedBusinessText": 16.6125,
+    "selected": "Z04 · Laluan Tepi Air",
+    "width": 1440
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hans",
+    "mobileDiagram": false,
+    "overflow": false,
+    "renderedBusinessText": 16.6125,
+    "selected": "Z04 · 滨水步行区",
+    "width": 1440
+  },
+  {
+    "clipped": [],
+    "lang": "zh-Hant",
+    "mobileDiagram": false,
+    "overflow": false,
+    "renderedBusinessText": 16.6125,
+    "selected": "Z04 · 濱水步行區",
+    "width": 1440
+  }
+]

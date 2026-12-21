@@ -1,0 +1,134 @@
+[
+  {
+    "category": "food",
+    "count": "Places: 1",
+    "language": "en",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "count": "1 tempat",
+    "language": "ms",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "count": "1 个场所",
+    "language": "zh-Hans",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "count": "1 個場所",
+    "language": "zh-Hant",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "category": "food",
+    "count": "Places: 1",
+    "language": "en",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "category": "food",
+    "count": "1 tempat",
+    "language": "ms",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "category": "food",
+    "count": "1 个场所",
+    "language": "zh-Hans",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "category": "food",
+    "count": "1 個場所",
+    "language": "zh-Hant",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "category": "food",
+    "count": "Places: 1",
+    "language": "en",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "count": "1 tempat",
+    "language": "ms",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "count": "1 个场所",
+    "language": "zh-Hans",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "food",
+    "count": "1 個場所",
+    "language": "zh-Hant",
+    "minButtonHeight": 48,
+    "names": [],
+    "overflow": false,
+    "selectHeight": 52,
+    "station": "S07",
+    "width": 375
+  }
+]

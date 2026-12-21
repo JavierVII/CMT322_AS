@@ -1,0 +1,527 @@
+[
+  {
+    "check": "S07 street → satellite S20 → street",
+    "station": "S20",
+    "visibleMap": "Cheong Fatt Tze / Kimberley Street / Carnarvon Street with DB07/DB08",
+    "scale": "30 m",
+    "pass": true
+  },
+  {
+    "check": "map-credit",
+    "credit": "Route geometry: © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "en",
+    "station": "S20"
+  },
+  {
+    "check": "map-credit",
+    "credit": "Geometri laluan: © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "ms",
+    "station": "S20"
+  },
+  {
+    "check": "map-credit",
+    "credit": "路线几何： © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "zh-Hans",
+    "station": "S20"
+  },
+  {
+    "check": "map-credit",
+    "credit": "路線幾何： © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "zh-Hant",
+    "station": "S20"
+  },
+  {
+    "check": "official-empty-recovery",
+    "focus": "impact-location-filter",
+    "links": [
+      "announcements.html?source=official&announcement=TA01571",
+      "announcements.html?source=official&announcement=TA01469",
+      "announcements.html?source=official&announcement=TA01403",
+      "announcements.html?source=official&announcement=TA01395",
+      "announcements.html?source=official&announcement=TA01391",
+      "announcements.html?source=official&announcement=TA01387",
+      "announcements.html?source=official&announcement=EIA-SEG2-ACCESS"
+    ],
+    "value": "all"
+  },
+  {
+    "check": "mobile-menu",
+    "expanded": "true",
+    "lang": "en",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu",
+    "expanded": "true",
+    "lang": "ms",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu",
+    "expanded": "true",
+    "lang": "zh-Hans",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu",
+    "expanded": "true",
+    "lang": "zh-Hant",
+    "links": [
+      "index.html?source=demo",
+      "index.html?source=demo",
+      "announcements.html?source=demo",
+      "map.html?source=demo",
+      "directory.html?source=demo",
+      "feedback.html?source=demo",
+      "track.html?source=demo",
+      "feedback.html?source=demo"
+    ],
+    "overflow": false
+  },
+  {
+    "check": "mobile-menu-escape",
+    "expanded": "false",
+    "focus": "menu-toggle"
+  },
+  {
+    "category": "food",
+    "check": "directory-filter-expanded",
+    "lang": "en",
+    "open": false,
+    "overflow": false,
+    "rows": 1,
+    "station": "S07"
+  },
+  {
+    "category": "food",
+    "check": "directory-filter-expanded",
+    "lang": "ms",
+    "open": false,
+    "overflow": false,
+    "rows": 1,
+    "station": "S07"
+  },
+  {
+    "category": "food",
+    "check": "directory-filter-expanded",
+    "lang": "zh-Hans",
+    "open": false,
+    "overflow": false,
+    "rows": 1,
+    "station": "S07"
+  },
+  {
+    "category": "food",
+    "check": "directory-filter-expanded",
+    "lang": "zh-Hant",
+    "open": false,
+    "overflow": false,
+    "rows": 1,
+    "station": "S07"
+  },
+  {
+    "alerts": [
+      "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。"
+    ],
+    "check": "track-invalid-id",
+    "invalid": "true"
+  },
+  {
+    "alerts": [
+      "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。提交新回饋"
+    ],
+    "check": "track-missing-id",
+    "text": "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。提交新回饋"
+  },
+  {
+    "check": "historical-track",
+    "complete": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "overflow": false,
+    "pending": 3
+  },
+  {
+    "check": "historical-track",
+    "complete": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "overflow": false,
+    "pending": 2
+  },
+  {
+    "check": "historical-track",
+    "complete": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "overflow": false,
+    "pending": 1
+  },
+  {
+    "check": "historical-track",
+    "complete": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "overflow": false,
+    "pending": 0
+  },
+  {
+    "check": "directory-open-preserved",
+    "lang": "en",
+    "open": true,
+    "station": "S07"
+  },
+  {
+    "check": "directory-open-preserved",
+    "lang": "ms",
+    "open": true,
+    "station": "S07"
+  },
+  {
+    "check": "directory-open-preserved",
+    "lang": "zh-Hans",
+    "open": true,
+    "station": "S07"
+  },
+  {
+    "check": "directory-open-preserved",
+    "lang": "zh-Hant",
+    "open": true,
+    "station": "S07"
+  },
+  {
+    "check": "five-scenario-layer-links",
+    "detour": false,
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "station": "S07",
+    "title": "Jalan Tengah · Mayang Pasir 通行安排",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S07&impacts=1&scenario=DEMO-S07&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-layer-links",
+    "detour": false,
+    "links": [
+      "announcements.html?source=demo&announcement=DA02",
+      "feedback.html?source=demo&station=S08",
+      "directory.html?source=demo&station=S08",
+      "directory.html?source=demo&business=DB03",
+      "directory.html?source=demo&business=DB04"
+    ],
+    "station": "S08",
+    "title": "SPICE · Persiaran Mahsuri 通行安排",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S08&impacts=1&scenario=DEMO-S08&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-layer-links",
+    "detour": false,
+    "links": [
+      "announcements.html?source=demo&announcement=DA03",
+      "feedback.html?source=demo&station=S09",
+      "directory.html?source=demo&station=S09",
+      "directory.html?source=demo&business=DB05"
+    ],
+    "station": "S09",
+    "title": "Bukit Jambul · Relau 路網連接",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S09&impacts=1&scenario=DEMO-S09&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-layer-links",
+    "detour": false,
+    "links": [
+      "announcements.html?source=demo&announcement=DA04",
+      "feedback.html?source=demo&station=S19",
+      "directory.html?source=demo&station=S19",
+      "directory.html?source=demo&business=DB06"
+    ],
+    "station": "S19",
+    "title": "Macallum · 過往通行安排",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S19&impacts=1&scenario=DEMO-S19&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-layer-links",
+    "detour": false,
+    "links": [
+      "announcements.html?source=demo&announcement=DA05",
+      "feedback.html?source=demo&station=S20",
+      "directory.html?source=demo&station=S20",
+      "directory.html?source=demo&business=DB07",
+      "directory.html?source=demo&business=DB08"
+    ],
+    "station": "S20",
+    "title": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "url": "http://localhost:3220/map.html?source=demo&view=streets&station=S20&impacts=1&scenario=DEMO-S20&hoarding=1&detour=0&pedestrian=1"
+  },
+  {
+    "check": "map-layer-locale",
+    "lang": "en",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": false,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "station": "S20"
+  },
+  {
+    "check": "map-layer-locale",
+    "lang": "ms",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": false,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "station": "S20"
+  },
+  {
+    "check": "map-layer-locale",
+    "lang": "zh-Hans",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": false,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "station": "S20"
+  },
+  {
+    "check": "map-layer-locale",
+    "lang": "zh-Hant",
+    "layers": [
+      {
+        "checked": true,
+        "layer": "hoarding"
+      },
+      {
+        "checked": false,
+        "layer": "detour"
+      },
+      {
+        "checked": true,
+        "layer": "pedestrian"
+      }
+    ],
+    "station": "S20"
+  },
+  {
+    "check": "project-map-links",
+    "lang": "en",
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S03&view=streets",
+        "text": "Explore this area on the map"
+      },
+      {
+        "href": "map.html?source=demo&station=S05&view=streets",
+        "text": "Explore this area on the map"
+      },
+      {
+        "href": "map.html?source=demo&station=S13&view=streets",
+        "text": "Explore this area on the map"
+      },
+      {
+        "href": "map.html?source=demo&station=S20&view=streets",
+        "text": "Explore this area on the map"
+      },
+      {
+        "href": "map.html?source=demo&station=S31&view=streets",
+        "text": "Explore this area on the map"
+      }
+    ]
+  },
+  {
+    "check": "project-map-links",
+    "lang": "ms",
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S03&view=streets",
+        "text": "Terokai kawasan ini pada peta"
+      },
+      {
+        "href": "map.html?source=demo&station=S05&view=streets",
+        "text": "Terokai kawasan ini pada peta"
+      },
+      {
+        "href": "map.html?source=demo&station=S13&view=streets",
+        "text": "Terokai kawasan ini pada peta"
+      },
+      {
+        "href": "map.html?source=demo&station=S20&view=streets",
+        "text": "Terokai kawasan ini pada peta"
+      },
+      {
+        "href": "map.html?source=demo&station=S31&view=streets",
+        "text": "Terokai kawasan ini pada peta"
+      }
+    ]
+  },
+  {
+    "check": "project-map-links",
+    "lang": "zh-Hans",
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S03&view=streets",
+        "text": "在地图探索此区域"
+      },
+      {
+        "href": "map.html?source=demo&station=S05&view=streets",
+        "text": "在地图探索此区域"
+      },
+      {
+        "href": "map.html?source=demo&station=S13&view=streets",
+        "text": "在地图探索此区域"
+      },
+      {
+        "href": "map.html?source=demo&station=S20&view=streets",
+        "text": "在地图探索此区域"
+      },
+      {
+        "href": "map.html?source=demo&station=S31&view=streets",
+        "text": "在地图探索此区域"
+      }
+    ]
+  },
+  {
+    "check": "project-map-links",
+    "lang": "zh-Hant",
+    "links": [
+      {
+        "href": "map.html?source=demo&station=S03&view=streets",
+        "text": "在地圖探索此區域"
+      },
+      {
+        "href": "map.html?source=demo&station=S05&view=streets",
+        "text": "在地圖探索此區域"
+      },
+      {
+        "href": "map.html?source=demo&station=S13&view=streets",
+        "text": "在地圖探索此區域"
+      },
+      {
+        "href": "map.html?source=demo&station=S20&view=streets",
+        "text": "在地圖探索此區域"
+      },
+      {
+        "href": "map.html?source=demo&station=S31&view=streets",
+        "text": "在地圖探索此區域"
+      }
+    ]
+  },
+  {
+    "check": "home-carousel",
+    "lang": "en",
+    "paused": "false",
+    "projectLinks": [
+      "project.html?source=demo"
+    ],
+    "selected": "2"
+  },
+  {
+    "check": "home-carousel",
+    "lang": "ms",
+    "paused": "false",
+    "projectLinks": [
+      "project.html?source=demo"
+    ],
+    "selected": "2"
+  },
+  {
+    "check": "home-carousel",
+    "lang": "zh-Hans",
+    "paused": "false",
+    "projectLinks": [
+      "project.html?source=demo"
+    ],
+    "selected": "2"
+  },
+  {
+    "check": "home-carousel",
+    "lang": "zh-Hant",
+    "paused": "false",
+    "projectLinks": [
+      "project.html?source=demo"
+    ],
+    "selected": "2"
+  },
+  {
+    "check": "home-carousel-paused",
+    "lang": "en",
+    "paused": "true",
+    "selected": "0"
+  },
+  {
+    "check": "home-carousel-paused",
+    "lang": "ms",
+    "paused": "true",
+    "selected": "0"
+  },
+  {
+    "check": "home-carousel-paused",
+    "lang": "zh-Hans",
+    "paused": "true",
+    "selected": "0"
+  },
+  {
+    "check": "home-carousel-paused",
+    "lang": "zh-Hant",
+    "paused": "true",
+    "selected": "0"
+  }
+]

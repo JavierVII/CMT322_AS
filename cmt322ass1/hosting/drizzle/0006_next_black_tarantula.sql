@@ -1,0 +1,1 @@
+ALTER TABLE `account_sessions` ADD `last_activity_at` integer DEFAULT 0 NOT NULL;

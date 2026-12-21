@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-10-18T15:54:23.607Z",
+  "version": 25,
+  "origin": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/",
+  "assets": [
+    {
+      "path": "assets/js/feedback.js",
+      "status": 200,
+      "sha256": "2a130af3d33ae9fceb9028f65f454b523f4a54e506b6ba3b5e02052429df9eda",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/feedback-strings.js",
+      "status": 200,
+      "sha256": "60a36e8c5c7c74327badbeda0f5edb2d41b30bbde111bd602953ec76b8a1589b",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/feedback-store.js",
+      "status": 200,
+      "sha256": "f65bf3bfe0ba57d33e002f82dab19d0a300fa5d2c98a6df80b12824ab1e4b1be",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/track.js",
+      "status": 200,
+      "sha256": "a086e6912a50adb07924365edf95c1286f3245f6d55a8f814ecd77438e197ce4",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/feedback-submit.css",
+      "status": 200,
+      "sha256": "1d5648a21447bf72be0371628e2dff1999e2a51828de8d6974821a0d4d376499",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/feedback.css",
+      "status": 200,
+      "sha256": "ada03a2cdf329fa77327aa2884037f9e2f47737d6ffdb766ca0777aa1167daa5",
+      "matchesLocal": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "project",
+      "status": 200
+    },
+    {
+      "path": "announcements",
+      "status": 200
+    },
+    {
+      "path": "map",
+      "status": 200
+    },
+    {
+      "path": "directory",
+      "status": 200
+    },
+    {
+      "path": "feedback",
+      "status": 200
+    },
+    {
+      "path": "track",
+      "status": 200
+    }
+  ],
+  "feedbackHtml": {
+    "status": 200,
+    "appSourceMatches": true,
+    "cdnScriptAppended": true
+  },
+  "passed": true
+}

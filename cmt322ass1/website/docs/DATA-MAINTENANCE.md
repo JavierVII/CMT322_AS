@@ -1,141 +1,154 @@
 # MutiaLine Hub 组件与数据维护
 
-开发基准为 `assignment1/PRD-MutiaLine-Hub-V1.1.md`。网站采用 HTML、CSS 和原生 JavaScript 模块，共六页。下列分工为四名组员的认领建议；正式提交前填写真实姓名。
+现行基准为 [PRD V1.3](../../PRD-MutiaLine-Hub-V1.3.md)（2026-10-18）及用户最新本站工程介绍子页指令。现为六主页面加project.html内容子页、五功能、四语；主导航仍六项。V1.3恢复真实地图上的完整课程示例，默认source=demo、view=streets；官方资料作为source=official参考。旧Z区独立展示、本地SVG唯一地图和新反馈v1已被替代。原始Word、V1.1、V1.2及旧验收记录用于历史追溯，不作为当前实现约束。
 
-## 组件入口
+## 维护入口
 
-| 文件 | 维护内容 |
+| 文件 | 现行职责 |
 | --- | --- |
-| `index.html`、`announcements.html`、`map.html`、`directory.html`、`feedback.html`、`track.html` | 六页语义入口及对应模块加载 |
-| `assets/css/styles.css` | 公共排版、颜色、按钮、焦点、弹窗和响应式样式 |
-| `assets/js/common.js` | 六页导航、演示提示、页脚、手机菜单、语言选择器和共用详情弹窗 |
-| `assets/js/i18n.js` | 四语切换、内容取值、语言保存与马来西亚日期显示 |
-| `assets/js/common-strings.js`、`info-strings.js`、`map-strings.js`、`feedback-strings.js` | 固定界面文本；每个键均有四语值 |
-| `assets/js/data.js` | 五个区域、六条公告、八家商家、四条预置反馈及其四语内容 |
-| `assets/js/home.js`、`announcements.js`、`directory.js`、`map.js` | 首页、筛选、详情、深链接及交互示意图 |
-| `assets/js/feedback-store.js` | 表单数据校验、编号、结构校验、单条记录存取及错误分类 |
-| `assets/js/feedback.js`、`track.js` | 提交表单与反馈跟踪界面 |
-| `server.mjs`、`package.json` | 本地静态服务与运行命令；实际地址以 README 为准 |
+| 六个主HTML及project.html | 首页、公告、地图、目录、反馈、查询的语义入口，以及工程介绍内容子页；主导航仍六项 |
+| assets/js/common.js | 公共导航、菜单、语言入口、页脚和原生详情弹窗 |
+| assets/js/i18n.js 与 *-strings.js | 四语取值、状态保持、日期格式化和界面文字 |
+| assets/js/data.js | 官方参考公告、派生资料和真实商业地点；不以demo字段填补未知官方事实 |
+| assets/js/official-impact-geometries.js | 官方几何与核查状态；本轮空FeatureCollection，不与作者课程图形合并 |
+| assets/js/demo-road-network.js | 归档OSM生成的roadScenarios、连续路径、模拟封闭、虚构接入点及溯源 |
+| assets/data/course-road-network.geojson | 可下载派生路网/课程几何，保留OSM署名和ODbL说明 |
+| assets/js/demo-impact-data.js | 5课程情境、6公告、8虚构店、GeoJSON与内部来源性质 |
+| assets/js/route-data.js | 真实地图背景的官方22项站点目录、暂定性质和附近地点来源 |
+| assets/js/route-geography.js | 参考坐标、路线几何、版本和精度说明；S17坐标为空 |
+| assets/js/route-page.js、route-diagram.js、route-geographic.js | 统一地图控制、本地线路示意、在线街道/卫星地形 |
+| assets/js/construction-impact.js、impact-strings.js | 施工资料开关、类型/选站筛选、来源详情及四语说明 |
+| assets/js/home.js、announcements.js、directory.js | 已收录资料展示、筛选、来源和详情/站点深链接 |
+| assets/js/locations.js | 新反馈站点目录与历史区域名称分离 |
+| assets/js/legacy-data.js | 原Z区与历史反馈样例，只读兼容；不作为新的公开地理/施工数据 |
+| assets/js/feedback-store.js、feedback.js、track.js | v2写入、v1兼容读取、校验、编号、查询和四状态 |
+| assets/css/styles.css、route-explorer.css 等 | 现行视觉与响应式；保留品牌和官网组件方向 |
+| server.mjs、Dockerfile、compose.yaml、nginx.conf | 本地同源服务、容器及运行资产打包 |
 
-页面共享同一组数据和显示函数。新增内容时先修改共享模块，再由页面读取，避免首页、列表、地图分别维护不同记录。
+map.html 当前加载 route-page.js。旧 map.js、map-impact.js、map-three.js、map-neighbourhood.js 及旧CSS文件存在，不代表仍应挂载；不能因看到历史文件就恢复Z区地图。
 
 ## 四人维护边界
 
-| 建议负责人 | 主要范围 | 协作约定 |
+| 建议负责人 | 范围 | 共同约定 |
 | --- | --- | --- |
-| 成员 1：公共模块与集成 | 导航、样式、语言模块、共享数据契约、本地服务和 README | 统筹跨页改动；审核稳定 ID、分类、语言键和公共弹窗接口 |
-| 成员 2：首页与公告 | `home.js`、`announcements.js`、信息页面翻译与公告内容 | 首页与公告页共用 `announcements`；首页按发布时间取最新三条 |
-| 成员 3：地图与商家 | `map.js`、`directory.js`、区域几何、商家入口和地图翻译 | 同时检查区域、路径与商家关联；保留键盘及文字列表入口 |
-| 成员 4：反馈闭环 | `feedback-store.js`、`feedback.js`、`track.js`、反馈翻译 | 保持保存成功后才跳转；反馈原文、错误分类和四状态模型统一 |
+| 成员1 | 公共模块、共享契约、样式、集成及README | 统一ID、分类、翻译键和来源口径 |
+| 成员2 | 首页及公告 | 课程/官方分别共享公告，示例日期明确作者设计，官方未知发布日期在后 |
+| 成员3 | 真实地图、施工资料及目录 | 课程情境/三图层/入口完整可用；官方几何单独核查，未知不当作无影响 |
+| 成员4 | 提交、存储及跟踪 | 新v2写入成功才跳转，旧v1只读保留原区域，不模拟受理 |
 
-共同修改 `common.js`、`i18n.js`、`data.js` 或 `styles.css` 前，先明确本次维护人。各页负责人提出所需字段和翻译，由公共模块维护人合并。代码合并后执行受影响功能的验收操作，并把实际环境和结果写入验收记录。
+角色不对应虚构姓名，正式提交前填真实分工。共同文件先明确当次维护人；修改完成后记录实际检查范围，不沿用旧测试计数。
 
-## 稳定数据与关联
+## 两种资料性质与数据契约
 
-`data.js` 导出 `zones`、`announcements`、`businesses`、`sampleFeedback` 和 `historyStrings`。
+课程状态统一相对于 demoAsOf=2026-10-26 的固定虚构快照；这不是系统当前日期、核查日期或政府日程。所有课程记录/Feature带相同 asOf；完整示例时窗含起止日期及每日08:00–18:00，不能只显示每日时间而省略示例日期。
 
-| 集合 | 固定 ID | 内容与关联 |
-| --- | --- | --- |
-| 区域 | `Z01`–`Z05` | 名称、状态、影响时段、预计完成、车辆及行人说明、SVG 几何 |
-| 公告 | `ANN01`–`ANN06` | 四语标题、摘要、正文、出入说明；`zoneIds` 引用现有区域 |
-| 商家 | `B01`–`B08` | 名称、类别、施工期间经营状态、四语时间及位置和出入说明；`zoneId` 引用区域 |
-| 预置反馈 | 下表四个编号 | 固定样例、原文及样例译文；`zoneId` 引用区域；当前状态由最后一条 `history` 推导 |
+资料模式source为demo或official，URL使用?source=demo|official；默认demo。地图view默认streets，另有schematic/satellite。scenario=DEMO-Sxx选相应站点；其他站仍可选，无情境不替换用户选站。公告、目录及地图关联链接保持对应资料模式，不能只改标签而混用集合。
 
-| 区域 | 示例名称 | 关联商家 |
-| --- | --- | --- |
-| `Z01` | Esplanade Edge | `B01` Kopi Corner、`B02` Paper & Pages |
-| `Z02` | Market Street | `B03` Pasar Pantry、`B04` Daily Goods |
-| `Z03` | Kampung Baru Link | `B05` Kampung Repair Studio |
-| `Z04` | Waterfront Walk | `B06` Bay Snacks、`B07` Seaside Cycle Care |
-| `Z05` | Community Crossing | `B08` Community Copy House |
-
-| 预置反馈编号 | 最后状态 |
+| 集合 | 现行要求 |
 | --- | --- |
-| `FB-20261012-A1B2C3D4` | `Submitted` |
-| `FB-20261012-B2C3D4E5` | `In Review` |
-| `FB-20261012-C3D4E5F6` | `In Progress` |
-| `FB-20261012-D4E5F6A7` | `Resolved` |
+| demoAsOf | 2026-10-26固定虚构快照，状态以此为准，禁止按真实系统日推断工程进展 |
+| demoScenarios | DEMO-S07/S08/S09/S19/S20，关联S07/S08/S09/S19/S20；status为planned/inProgress/completed，示例起止/预计完成和四语车辆/行人/影响完整 |
+| demoAnnouncements | 6条，roadClosure/progressUpdate/officialStatement各2；声明类也是课程模拟，日期非政府日程 |
+| demoBusinesses | 8虚构店，food/retail/service三类、营业/停业两状态，完整示例营业时间与入口/通行 |
+| demoGeoJSON | 15个情境图形：每情境hoarding Polygon、detour LineString、pedestrian LineString |
+| demoBusinessGeoJSON | 8个入口Point，properties.type为entrance；入口必须为对应OSM步行路径节点并保存entranceReference，不能用无关点冒充联动 |
+| demoDataNotice | en/ms/zh-Hans/zh-Hant数据性质元信息保留；公共通用性质由共享页脚四语说明，不再要求模式附近、记录徽标或demo详情重复渲染 |
+| 官方参考 | data.js已有公告/商业地点与来源；未知日期/营业/入口为null/unverified，配准失败的官方几何不造 |
+| 官方站点背景 | route-data.js的22站；参考坐标独立维护，S17为空 |
 
-ID 是链接、筛选与查询的内部依据，不随语言变化。改名通常只需更新四语显示字段；删除或更改 ID 时，必须同时检查公告、商家、反馈和网址深链接的引用。
+全部课程数据仍标sourceType:'demo'、example:true。车辆/行人路线必须由已归档OSM连续node/way子段生成，记录原节点顺序、分段、方向、连接、模式相关通行标签与源哈希；不再使用站位偏移/旋转折线，也不把断开路网用直线补连。模拟封闭范围依真实道路选择的子段设计，尺寸属于作者假设；入口为所选步行线上的虚构接入点。OpenStreetMap来源只证明路网参考，不证明现场可通行、真实商家入口或政府管制。生成契约如下；字段存在不代表独立核对已经通过。
 
-固定枚举如下：
+assets/js/demo-road-network.js导出roadScenarios[stationId]，包含：
 
-- 公告类别：`roadClosure`、`progressUpdate`、`officialStatement`。
-- 区域状态：`planned`、`inProgress`、`completed`。
-- 商家类别：`food`、`retail`、`service`。
-- 商家经营状态：`operatingDuringWorks`、`temporarilyClosed`。
-- 反馈类别：`complaint`、`enquiry`、`suggestion`。
-- 反馈历史顺序：`Submitted` → `In Review` → `In Progress` → `Resolved`。
+- source:{provider,url,license,retrievedOn,snapshot,sha256,bbox}；源SHA-256对应归档.osm，不能以生成日期代替OSM对象版本。
+- detour/pedestrian/closedSegment各含geometry:LineString、steps:[{wayId,fromNodeId,toNodeId,direction}]、lengthMetres、wayNames。方向与相邻节点对应原way顺序；查验连接时同时核对steps和坐标。
+- closedWayName为模拟封闭所在路段名称。hoarding为模拟Polygon，hoardingDesign为widthMetres:4、startFraction:0.22、endFraction:0.78、measured:false；4米是设计参数，不是道路宽度测量。
+- entrances以DBxx索引，值含nodeId/wayId/coordinates/kind:fictional-premise-network-access-point。来源节点真实，店铺及入口语义虚构；不再要求首店在终点、次店倒数第二点。
+- ways、nodes、localContext、notes保留来源背景与限制。步行路线可能借用未独立绘制人行道的道路走廊，不可据此宣称独立无障碍步道。
 
-所有现有地点、施工安排、路线、商家与处理记录均为课程虚构示例。修改样例时保留界面的演示提示和 `sourceType: 'sample'`。如果后续使用真实资料，先核实并登记来源、日期和用途，再重新审核每条事实及其适用时间。
+scenario.roadNetwork引用对应对象，scenario.geometry使用三层几何；geometryProvenance.kind为osm-network-course-scenario、osmGeometryUsed:true，realWorksVerified/navigationSuitable仍false。商家以entranceReference保存入口依据。衍生数据可从assets/data/course-road-network.geojson下载；保持ODbL与© OpenStreetMap contributors署名。
 
-## 四语文字与时间
+情境geometry包含hoarding/detour/pedestrian，商家entrance/geometry为Point。三个开关真实控制各图层，选站/情境标记保留；文字替代与局部SVG同步显示状态、日期和入口。至少一条步行线确实连接虚构店入口。不得以“尚未核实”替代作者已经设计的完整演示字段；未知规则只应用于声称现实事实的官方参考。
 
-内容字段采用 `{ en, ms, 'zh-Hans', 'zh-Hant' }`。`data.js` 内部的 `l()` 按英语、马来语、简体中文、繁体中文的顺序创建该对象。所有必填译文同时维护；马来语由组员审核语义与用词。专有商家名可以保持原名。
+商家店铺及入口的设计性质由全站（含工程子页）页脚短提醒与默认折叠详情统一说明，正文和demo详情不重复示例标签或通用声明；不把课程前缀加到名称/按钮，不能拿真实商业地点编造闭店/入口。官方参考与demo业务实体使用不同ID，模式切换清理另一模式覆盖物。新反馈只带station预选位置，不擅自填写用户标题/描述。
 
-固定界面文字写入对应 `*-strings.js` 的四语字典。新增键时补齐四语；修改枚举后，同时检查使用该枚举拼接的翻译键。语言切换通过 `setLocale()` 及 `onLocaleChange()` 更新当前页，保留筛选、地图图层及选区、表单、弹窗记录和查询结果。
+## 真实路网来源与检查边界
 
-预置反馈的 `title`、`description` 保存英语样例原文，另有 `titleTranslations`、`descriptionTranslations` 展示四语样例。用户新增反馈的自由文本保持输入原文。历史说明位于 `historyStrings[语言][noteKey]`，四个键为 `history.submitted`、`history.review`、`history.progress`、`history.resolved`；办结说明应明确结果。
+五份原始 .osm 与 Sxx-network.json 位于 road-network-2026-10-18/sources/。download-manifest.json记录实际bbox、采集时间、HTTP状态、文件大小及SHA-256；network文件保留node/way/relation、原坐标、标签、版本和OSM对象修改时间。采集日期、对象修改日期、课程虚构快照必须分开。
 
-底层日期使用 ISO 时间。样例数据使用明确的 `+08:00` 偏移；新反馈由存储模块保存为 `Date.toISOString()` 的 UTC 字符串。页面统一通过 `formatDate()` 按 `Asia/Kuala_Lumpur` 显示，编号日期也使用该时区。不要把界面格式化后的日期字符串存回数据。
+源文件中的所选way完整节点不等于整个路网或relation成员完整。data-quality.json记录关系缺失成员；仅平面相交不能连接，需共享node ID并结合bridge/tunnel/layer。单行、车辆/步行禁行、私人、barrier及可用转向限制应按模式处理；缺失标签或不完整关系不能解释成已核实许可。
 
-## SVG 地图维护
+建筑核查应说明实际使用的way/relation覆盖和组装限制。无相交只能表述为未与已取得、有效的建筑几何相交，不能称现场无障碍或全城市建筑都检查过。不得通过画圆滑曲线/任意补点掩盖不连通；若换路线要从原始连续节点重新生成，并保持图层与入口来源一致。
 
-地图画布为 `viewBox="0 0 900 540"`。每个区域包含：
+署名使用© OpenStreetMap contributors及copyright链接；原始和派生路网保留ODbL-1.0说明。研究下载为离线建图输入，不把OSM编辑API变成生产网页每次访问的路由服务。详细采集和限制见 [路网来源说明](road-network-2026-10-18/README.md)。
 
-- `svg.x`、`svg.y`：编号标记中心。
-- `svg.hoarding`：SVG polygon 的 `points` 字符串。
-- `svg.detour`：车辆绕行 path 的 `d` 字符串。
-- `svg.pedestrian`：临时行人通道 path 的 `d` 字符串。
+## 官方资料及配准维护
 
-商家 `entrance: { x, y }` 为入口坐标。当前 Z01 步行路径明确经过 B01 入口 `(75, 210)`，地图中相同位置有入口标示。修改这处联系时，同时更新路径、商家坐标、地图入口图形及四语出入说明。
+官方资料的类别、原文、日期、stationIds和来源逐字段核查。只有明确关系才归站；仅有道路/地标则保留未关联文字入口。官方时间窗过期不证明道路已恢复；规划评估不证明正在封道，未知发布日期不能由文件目录猜测。四语摘要以原文为准。
 
-区域标记必须始终保留。三个图层分别控制围挡、车辆绕行和行人通道；改图形后检查开关与语言切换是否保留当前显示状态。每个区域还须可从文字列表选择，详情提供同等信息。已完成及计划中区域的历史或计划线路应在说明中写清适用阶段。
+六份官方交通PDF继续独立研究。可绘制官方几何需保留原页图像、图纸修订、坐标基准、控制点和独立检查点、转换脚本/方法、误差与限制；只有局部示意箭头或无法定位时保留文字，不用demo几何“填洞”。来源相关站点棕点仅表示关联，不是封路现场点。
 
-SVG 属于网站交互功能，后续装饰图片不能代替这张地图。图形不按真实地理比例，不应添加实时导航、定位或未经核实的官方路线表述。
+上一轮六份PDF直连下载均403，未找到可视核验的本地原页，未获得有效控制点；采纳官方施工几何为0。officialImpactFeatures为空FeatureCollection；六条核查状态为source-image-unavailable、geometryAccepted:false。这不证明官方图不存在或现实没有影响。逐份阻碍与后续依据见 [REVIEW.md](traffic-diagrams-2026-10-18/REVIEW.md)，不得将待核控制对象写成已测控制点。
 
-## 浏览器存储与隐私
+底层19个PEGIS旧站位、2个EIA表点与S17空值不变。岛内虚线是参考站位连接；跨海实线来自EIA物理78页/印刷76页、修订2025-09-04图件，较晚2025-12-19工程细图未可靠配准，不称最新定稿，不补连旧S19间隙。默认街道和卫星地形均不能提升上层资料精度。
 
-语言设置只使用 `mutialine.locale.v1`。每条新增反馈使用 `mutialine.feedback.v1.<ID>`，包含 `schemaVersion: 1`。固定样例由模块只读提供，提交的新记录通过存储模块写入。
+MapLibre/OpenFreeMap/EOX/Mapzen署名与许可保持。在线失败可回本地线路与课程局部示意；核心demo数据和业务本地可用。键盘、手机、减少动态效果、资料模式、选站、图层、筛选及四语状态共同验收。
 
-保持同一个 localhost 协议、主机和端口；浏览器、端口或协议改变都会改变存储范围。清除站点数据和结束私密浏览可能导致记录不可用。按单条记录维护存储，避免把所有反馈读出后重写一个数组。
+当前路网出处与修订在 [真实路网资料目录](road-network-2026-10-18/)。上一轮 [课程草图设计](traffic-diagrams-2026-10-18/DEMO-DESIGN.md) 保留历史，其站位偏移规则已被用户替代；官方六PDF不可配准的研究结果仍按对应来源记录。旧 [V1.2整合记录](integrated-impact-2026-10-18/) 只作历史，不恢复其“只允许官方信息”的限制。
 
-新增反馈仅含实际提交时的 `Submitted` 历史，`expectedReplyAt` 为 `null`；Part A 无自动状态推进或人工管理按钮。保存失败时保留输入并报错；损坏记录须明确提示读取失败并原样保留。
+## 四语与时间
 
-可选邮箱只保存在本浏览器记录中，跟踪结果不展示邮箱，也不发送通知。网址只传区域、公告或反馈 ID。用户标题、描述和查询输入必须作为普通文本处理；新增界面继续使用公共转义函数或 `textContent`，避免把用户文本直接交给 `innerHTML`。
+固定译文采用en、ms、zh-Hans、zh-Hant对象。所有已定义界面、未知值、历史说明、来源性质、错误和空结果均补四语；马来语仍需团队母语审核。切换语言保留筛选、地图视图/选站、展开项、表单、弹窗记录和查询结果；用户原文不翻译。
 
-## 后续本地图片接入
+反馈时间由存储模块写Date.toISOString()；页面按Asia/Kuala_Lumpur显示，编号日期也按马来西亚时区。课程日期使用明确设计的date-only值，固定虚构快照及日期性质在共用页脚说明；官方来源只有日期时保存YYYY-MM-DD、不制造时分，完全没给时保留null。格式化字符串不能反写成数据日期。
 
-装饰图片由组员后续提供，可在网站内创建 `assets/images/` 并放入实际文件。先确认图片文件可用，再增加页面引用；文件名建议使用简短英文与小写扩展名，便于不同系统打开。
+## 反馈v2及历史兼容
 
-推荐接入位置为首页介绍区的装饰视觉，以及商家卡片的可选封面。当前页面由排版及功能图形提供完整内容；新增图片应保持文字内容、导航和功能入口可用。
+语言键仍为mutialine.locale.v1。每条新反馈写mutialine.feedback.v2.<ID>，schemaVersion:2，使用locationId和创建时的四语locationNameSnapshot；正文、类别、编号等其余规则保持。新反馈history只有Submitted，expectedReplyAt:null；不计时自动推进、分派或发送通知。
 
-接入步骤：
+旧mutialine.feedback.v1.<ID>按原schema及Z01–Z05校验，显示原区域名和历史区域含义，只读、不批量改写、不映射真实车站。四条预置记录仍展示Submitted、In Review、In Progress、Resolved；其参考记录性质在共用页脚说明，并非对真实站点的投诉或真实机构办理结果。
 
-1. 登记图片标题、作者或发布者、原始链接、许可、获取日期及页面用途；团队拍摄的图片也记录拍摄者。
-2. 把最终图片放入本地资源目录，使用相对路径引用，确保静态服务运行时无外网依赖。
-3. 对信息性图片提供四语替代文字；纯装饰图片设置 `alt=""`。有用信息同时在页面文字中表达。
-4. 设置图片宽高或固定比例，限制移动端宽度，检查 375px、768px、1280px 布局和加载失败时的可读性。
-5. 重新执行受影响页面的导航、语言、键盘和离线检查，记录实际结果。
+查询先检查固定样例，再读取v2/v1；相同ID双版本占用返回corrupt，不静默选一个。编号生成避开双版本及样例。保存失败保留输入、不跳转；坏数据原样保留并说明读取失败。用户自由文本、标题及URL参数作为普通文本处理，使用esc/textContent；不以innerHTML执行用户文字。
 
-正式报告截图、模型图和本人演示视频由组员另行制作；开发检查截图可以辅助记录缺陷。
+同源规则仍适用：localhost、公网、127.0.0.1、不同端口/协议、不同浏览器的记录不自动共享。邮箱只在本地保存，不在查询结果显示也不发邮件；URL不携带邮箱或描述。清除站点数据和私密会话结束可能删除本地记录。
 
-## 修改后的检查范围
+## 资源与检查
 
-每次改动后按影响范围执行 PRD 第 12 章，并在验收记录中写实际操作、浏览器版本、日期及结果：
+沿用现有品牌、字体和官网视觉，图片存assets/images并维护SOURCES.md；地图资料、校方Word和研究PDF不放进公网运行资产。图像存在及来源合法不证明公告现况、商业营业或工程精度。
 
-- 改共享数据：核对数量、枚举、四语非空、关联 ID、影响时段与历史顺序，检查首页公告排序和所有深链接。
-- 改翻译或公共布局：检查六页四语、标题、HTML `lang`、菜单、弹窗内切换及焦点恢复；检查已输入内容与选中状态保留。
-- 改地图或商家：依次选择五区，切换三个图层，检查入口对应关系、手机上下布局及键盘操作。
-- 改反馈：检查字符边界、必填与同意项、邮箱、成功保存后的自动查询、刷新和同源重开查询；区分未找到、存储拒绝与记录损坏。
-- 改资源或样式：在三种规定宽度检查四语长文本、触控区域、焦点和弹窗；静态服务运行时检查主要功能的离线可用性。
+- 改数据：分别检查课程数量/完整字段/内部demo标识和页脚性质说明与官方来源/日期/stationIds/null语义；检查地图与公告共享内容、首页排序和商业地点链接。
+- 改地图：逐点检查OSM节点来源、连续way方向、车辆/步行适用标签和模拟封闭关系，禁止穿楼及跨空缺连线；同时检查默认demo/街道、五情境/三开关/步行接入口、22站与S17无假点、三视图和四语状态及失败回退。
+- 改反馈：检查v2写入/地点快照、旧v1原义、重复ID冲突、存储拒绝/损坏、新反馈只Submitted与成功跳转顺序。
+- 改公共UI：在375/768/1280px及四语检查相关页面、键盘焦点、弹窗、长文本和状态保留。
+- 改资源：分别检查本地功能断网可用与在线视图联网加载；旧阻止外站的浏览器脚本不能验证卫星图通过。
 
-本文件提供维护规则。验收结论以实际检查记录为准，未执行项目应标明未验证。
+前轮修复见 [服务细节修订](service-polish-2026-10-18/CHANGE-SCOPE.md)；前轮页脚集中见 [范围记录](footer-notices-2026-10-18/CHANGE-SCOPE.md)；前轮精简页脚见 [范围记录](footer-compact-2026-10-18/CHANGE-SCOPE.md)；当前范围见 [本站工程子页修订](project-introduction-2026-10-18/CHANGE-SCOPE.md)，实际验证/发布另记当前目录；[真实路网验收记录](road-network-2026-10-18/ACCEPTANCE.md)仅说明路网当轮结果。旧2026-10-16维护规则中的Community Road、B01步道及五区SVG均为历史示例，相关历史研究目录保留供追溯，不作为现行数据来源。不得把旧报告、旧截图或本文件里的操作要求写成实际已通过的检查。
 
-## 2026-10-16 展示层维护补充
+## 服务细节、文案及契约维护（2026-10-18）
 
-公共样式位于 styles.css，首页/公告/商家位于 info.css，表单/查询位于 feedback.css，地图位于独立 map.css。颜色与字阶在公共样式统一维护；帮助和错误文字不再使用小于16px的字号。公告采用纵向列表，商家采用目录行，避免重新套入统一多列卡片。
+- 商家详情车辆/行人摘要直接取关联scenario的vehicleAccess/pedestrianAccess，保持四语和来源一致；不能复制另造道路文本。官方地点未知时继续说明未核实。
+- 深链接打开商家弹窗前展开对应目录项，关闭返回可见焦点；地图指南/来源的open状态和summary稳定标识在语言重绘后保持。缩放辅助名称须准确翻译为放大/缩小，不复用定位车站/查看全线。
+- 图层label有效点击高度至少44px；所识别小字的实际前景/背景组合达到4.5:1。修改后做针对性布局与交互核查，不借此宣布整站认证。
+- 公共界面去掉CMT322/Part A/课程年份及反复课程说明，模式改为服务信息/官方资料；通用作者情境、虚构商家与日期、真实路网限制和反馈性质集中全站（含工程子页）页脚短提醒与默认折叠详情，正文及demo详情不重复示例标签。官方具体来源/日期/未知精度及必要同意、本地保存回执保留。内部sourceType、example、asOf、geometryProvenance、数据ID及许可证不随文案重命名；真实来源与作者情境仍隔离。
+- 反馈回执必须说明仅本浏览器、未送机构，新记录只有Submitted。职责解释不是受理事件，不增加角色字段、后台或登录。现行接口以 [FEEDBACK-CONTRACT.md](FEEDBACK-CONTRACT.md)为准；新v2、旧v1只读规则保持。
+- 语言选择保存到既有键；切语保留当前表单/筛选/展开项/查询。该要求不承诺所有状态刷新或跨页持久化，不新增草稿键、不将用户正文放进URL。
 
-地图新增 Community Road、Market Lane、Market Street 标签；Community Road 支路通向 B01 步道起点。调整标签时需截图复核其与道路、绕行线、区域标记的遮挡关系。道路名属于与文字说明一致的专名，不改成未经核实的真实导航。
+当前验收与历史索引见 [ACCEPTANCE.md](ACCEPTANCE.md)。原始Word和旧记录保持，正式报告、模型与演示材料不在本轮修改范围内。
 
-最新验收使用 docs/redesign-2026-10-16/。历史 review-2026-10-16/ 保留改版前的缺陷证据。浏览器脚本支持 MUTIALINE_QA_DIR 指定相对于测试模块的证据目录，防止覆盖历史记录。
+## 页脚资料说明维护（2026-10-18，当前）
+
+用户明确要求通用性质说明集中页脚，正文优先服务内容。全站（含工程子页）页脚使用同一组四语文本，默认常驻一条简短真实性/导航/本地反馈提醒；完整服务资料、地图说明及反馈说明放在默认折叠的“资料与使用说明”，包含五情境/八商家/2026-10-26固定快照、OSM路网与现场未核查边界、本地反馈及预置参考记录性质。图片来源链接位于资料展开区；地图原始出处和路网依据继续分别默认折叠。此前三段常驻要求已被用户最新指令取代；同页切换四语、资料模式或地图选站保持各展开值和有效焦点，不新增刷新/跨页持久化；许可证、官方原始证据与具体未知不删。不要在后续维护时重新把通用“示例数据”徽标或声明加回卡片、地图图层和demo详情。
+
+source=demo|official、sourceType、example、asOf及几何溯源等内部契约继续保持；中性公共名称不改变数据事实。当前实际测试与部署另记footer-compact-2026-10-18/，前轮记录在footer-notices-2026-10-18/保留，本节不预写成功结果。
+
+## 精简页脚与列表页头维护（2026-10-18，当前）
+
+维护时保持一条常驻短提醒与默认折叠详情的层级，不再把完整三段资料声明默认铺开。详情区应可键盘展开且四语含义一致；检查同页语言/模式切换保留展开状态。公告和商家目录页移除用途不清的鼠标形纯图标跳列表入口及其专属多余间距，正常滚动、筛选和详情行为保持；不误删首页有效服务导航。必要同意/保存回执继续真实简短，新反馈仅Submitted，无登录或后台。范围与实际验证分别记录于footer-compact-2026-10-18/。
+
+## 本站工程介绍子页维护（2026-10-18，当前）
+
+首页工程区只保留“了解工程”单一主操作，使用统一内部链接构造进入project.html，携带有效source=demo|official并沿用同源语言。子页使用自主整理四语工程内容及共同页头/精简页脚，提供返回首页、地图和公告入口，主导航仍只有原六项；不可把工程介绍误计为第六业务功能。原恰好六物理页面限制由用户本次授权覆盖，现为六主页面加一个内容子页。
+
+官方原始来源、日期及限制保存在子页页脚展开区，不用官方外链替代主阅读入口。不编造当前施工进展、确定开通日、最终工程线位或政府背书；规划/历史资料不改写为已发生事实。增加或更新内容时同步四语并核对出处；未提供的时间和状态保留未知。
+
+部署和本地服务的HTML打包、路由、资源检查及页面清单必须覆盖project.html，不能仍只复制原六HTML；保留原六页回归和子页四语/内部链接/展开来源检查。实际验证和部署另记project-introduction-2026-10-18/，不由文件存在推定已通过；旧验收只证明旧范围。几何、数据ID及反馈schema不改，无登录后台，新反馈仍仅Submitted。

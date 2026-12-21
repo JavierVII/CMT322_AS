@@ -1,0 +1,8 @@
+# Package only the six public pages and runtime assets.
+**
+!Dockerfile
+!nginx.conf
+!*.html
+!assets/
+!assets/**
+assets/**/*.md

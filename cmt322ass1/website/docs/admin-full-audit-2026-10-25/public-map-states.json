@@ -1,0 +1,618 @@
+[
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S07"
+    ],
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "overflow": false,
+    "selectedScenario": "Jalan Tengah · Mayang Pasir access",
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S07"
+    ],
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "overflow": false,
+    "selectedScenario": "Jalan Tengah · akses Mayang Pasir",
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S07"
+    ],
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "overflow": false,
+    "selectedScenario": "Jalan Tengah · Mayang Pasir 通行安排",
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S07"
+    ],
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "overflow": false,
+    "selectedScenario": "Jalan Tengah · Mayang Pasir 通行安排",
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB03",
+      "directory.html?source=demo&business=DB04"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S08"
+    ],
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA02"
+    ],
+    "overflow": false,
+    "selectedScenario": "SPICE · Persiaran Mahsuri access",
+    "station": "S08",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB03",
+      "directory.html?source=demo&business=DB04"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S08"
+    ],
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA02"
+    ],
+    "overflow": false,
+    "selectedScenario": "SPICE · akses Persiaran Mahsuri",
+    "station": "S08",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB03",
+      "directory.html?source=demo&business=DB04"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S08"
+    ],
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA02"
+    ],
+    "overflow": false,
+    "selectedScenario": "SPICE · Persiaran Mahsuri 通行安排",
+    "station": "S08",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB03",
+      "directory.html?source=demo&business=DB04"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S08"
+    ],
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA02"
+    ],
+    "overflow": false,
+    "selectedScenario": "SPICE · Persiaran Mahsuri 通行安排",
+    "station": "S08",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB05"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S09"
+    ],
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA03"
+    ],
+    "overflow": false,
+    "selectedScenario": "Bukit Jambul · Relau network connection",
+    "station": "S09",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB05"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S09"
+    ],
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA03"
+    ],
+    "overflow": false,
+    "selectedScenario": "Bukit Jambul · sambungan rangkaian Relau",
+    "station": "S09",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB05"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S09"
+    ],
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA03"
+    ],
+    "overflow": false,
+    "selectedScenario": "Bukit Jambul · Relau 路网连接",
+    "station": "S09",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB05"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S09"
+    ],
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA03"
+    ],
+    "overflow": false,
+    "selectedScenario": "Bukit Jambul · Relau 路網連接",
+    "station": "S09",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB06"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S19"
+    ],
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA04"
+    ],
+    "overflow": false,
+    "selectedScenario": "Macallum · previous access arrangement",
+    "station": "S19",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB06"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S19"
+    ],
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA04"
+    ],
+    "overflow": false,
+    "selectedScenario": "Macallum · aturan akses terdahulu",
+    "station": "S19",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB06"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S19"
+    ],
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA04"
+    ],
+    "overflow": false,
+    "selectedScenario": "Macallum · 过往通行安排",
+    "station": "S19",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB06"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S19"
+    ],
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA04"
+    ],
+    "overflow": false,
+    "selectedScenario": "Macallum · 過往通行安排",
+    "station": "S19",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB07",
+      "directory.html?source=demo&business=DB08"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S20"
+    ],
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA05"
+    ],
+    "overflow": false,
+    "selectedScenario": "KOMTAR · Cheong Fatt Tze access",
+    "station": "S20",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB07",
+      "directory.html?source=demo&business=DB08"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S20"
+    ],
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA05"
+    ],
+    "overflow": false,
+    "selectedScenario": "KOMTAR · akses Cheong Fatt Tze",
+    "station": "S20",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB07",
+      "directory.html?source=demo&business=DB08"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S20"
+    ],
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA05"
+    ],
+    "overflow": false,
+    "selectedScenario": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "station": "S20",
+    "width": 375
+  },
+  {
+    "businessLinks": [
+      "directory.html?source=demo&business=DB07",
+      "directory.html?source=demo&business=DB08"
+    ],
+    "feedback": [
+      "feedback.html?source=demo&station=S20"
+    ],
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        false
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "noticeLinks": [
+      "announcements.html?source=demo&announcement=DA05"
+    ],
+    "overflow": false,
+    "selectedScenario": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "station": "S20",
+    "width": 375
+  }
+]

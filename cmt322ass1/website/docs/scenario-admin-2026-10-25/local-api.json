@@ -1,0 +1,56 @@
+{
+  "origin": "http://localhost:3222",
+  "scenarios": [
+    {
+      "id": "DEMO-S07",
+      "version": 1,
+      "status": "planned",
+      "period": [
+        "2026-10-19",
+        "2026-12-01"
+      ],
+      "daily": "09:00–17:00"
+    },
+    {
+      "id": "DEMO-S08",
+      "version": 1,
+      "status": "inProgress",
+      "period": [
+        "2026-11-09",
+        "2026-12-01"
+      ],
+      "daily": "09:00–17:00"
+    },
+    {
+      "id": "DEMO-S09",
+      "version": 1,
+      "status": "planned",
+      "period": [
+        "2026-10-19",
+        "2026-12-01"
+      ],
+      "daily": "09:00–17:00"
+    },
+    {
+      "id": "DEMO-S19",
+      "version": 1,
+      "status": "planned",
+      "period": [
+        "2026-10-01",
+        "2026-12-01"
+      ],
+      "daily": "09:00–17:00"
+    },
+    {
+      "id": "DEMO-S20",
+      "version": 1,
+      "status": "inProgress",
+      "period": [
+        "2026-11-02",
+        "2026-12-01"
+      ],
+      "daily": "09:00–17:00"
+    }
+  ],
+  "geometryExact": true
+}

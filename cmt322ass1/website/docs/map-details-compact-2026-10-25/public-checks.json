@@ -1,0 +1,70 @@
+[
+  {
+    "feedback": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "en",
+    "notices": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeSelected shop",
+    "sharedNotes": 1,
+    "width": 375
+  },
+  {
+    "feedback": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "ms",
+    "notices": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeKedai dipilih",
+    "sharedNotes": 1,
+    "width": 375
+  },
+  {
+    "feedback": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hans",
+    "notices": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所选商家",
+    "sharedNotes": 1,
+    "width": 375
+  },
+  {
+    "feedback": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hant",
+    "notices": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所選商家",
+    "sharedNotes": 1,
+    "width": 375
+  }
+]

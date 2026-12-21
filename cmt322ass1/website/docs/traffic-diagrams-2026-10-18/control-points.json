@@ -1,0 +1,151 @@
+{
+  "checkedOn": "2026-10-18",
+  "policy": "No image coordinates, control points or geographic geometry are inferred from source prose.",
+  "records": [
+    {
+      "noticeId": "TA01571",
+      "source": "https://www.mymrt.com.my/wp-content/uploads/2026/04/TA01571-FINAL.pdf",
+      "locationText": "Jalan Sultan Azlan Shah · JPJ Batu Uban – Sunny Point",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "JPJ Batu Uban 图中所指起点",
+        "Sunny Point 图中具体交叉口",
+        "两端之外至少两个独立可辨认道路交叉口"
+      ],
+      "limitation": "原文为两方向车道改道。JPJ Batu Uban 是场所而非经纬度点，须确认图中起点是机关边界、出入口还是道路断面；Sunny Point 的具体路口及改道所在侧亦须看图。即使取得 OSM 道路中心线，也不能代替车道改道线。"
+    },
+    {
+      "noticeId": "TA01469",
+      "source": "https://www.mymrt.com.my/wp-content/uploads/2026/03/TA01469-FINAL.pdf",
+      "locationText": "Jalan Tun Dr Awang · Persiaran Bukit Jambul",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "Persiaran Bukit Jambul 信号路口",
+        "SJK(C) Min Sin 旁图中标明的道路节点",
+        "施工线实际两端"
+      ],
+      "limitation": "原文涉及 Min Sin 学校附近、指向 Persiaran Bukit Jambul 的道路分支；标题和正文的方向性描述不足以确定拐弯前后哪条车道及末端。学校质心不是道路控制点。"
+    },
+    {
+      "noticeId": "TA01403",
+      "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2025/11/TA01403-FINAL.pdf",
+      "locationText": "Jalan Sultan Azlan Shah · Sunny Point – USM",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "Sunny Point 路口",
+        "USM 运动场旁道路上图示端点",
+        "Batu Uban 军营前图示端点"
+      ],
+      "limitation": "原文分别提到 Sunny Point 路口、USM 运动场及 Batu Uban 军营前最左车道。尚不能确定附图是否把它们画成一个连续路段，运动场和军营均为大范围地标。不能用两处地标质心连线当封闭车道。"
+    },
+    {
+      "noticeId": "TA01395",
+      "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2025/11/TA01395-FINAL.pdf",
+      "locationText": "Jalan Sultan Azlan Shah · Gelugor",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "Jalan Ismail Nagore 实际交叉口",
+        "Kuarters Lot 3390 图中道路边界",
+        "SK-88 对应道路断面"
+      ],
+      "limitation": "原文包含 Jalan Ismail Nagore 至 Kuarters Lot 3390 的双向左车道，以及 SK-88 附近往 KOMTAR 的中间车道，至少存在不同车道/路段关系。Lot 3390 尚需地籍或清晰原图确认，不能将整个 Gelugor 范围设为施工区。"
+    },
+    {
+      "noticeId": "TA01391",
+      "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2025/11/TA01391-FINAL.pdf",
+      "locationText": "Jalan Sultan Azlan Shah · Jalan Tengah Apartment – Snake Temple",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "Jalan Tengah 与主路连接匝道",
+        "公寓旁实际施工端点",
+        "Snake Temple 旁实际施工端点"
+      ],
+      "limitation": "原文涉及双向左车道及 Jalan Tengah 往 KOMTAR 的匝道。公寓和蛇庙位置只能帮助识别背景，不能自动作为交通管制起终点；主路与匝道必须在附图中分别辨认。"
+    },
+    {
+      "noticeId": "TA01387",
+      "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2025/11/TA01387-FINAL.pdf",
+      "locationText": "Jalan Tengah · Persiaran Mahsuri – Jalan Mayang Pasir",
+      "knownMapPages": [
+        2,
+        4
+      ],
+      "verificationStatus": "source-image-unavailable",
+      "sourceTextPreviouslyRead": true,
+      "sourceImageVisuallyInspected": false,
+      "mapType": "unverified",
+      "crs": "unverified",
+      "scale": "unverified",
+      "downloadStatus": 403,
+      "acceptedGeometry": null,
+      "controlPoints": [],
+      "candidateControlObjects": [
+        "Persiaran Mahsuri 信号路口",
+        "Jalan Mayang Pasir 信号路口",
+        "两所学校前内部道路接点",
+        "匝道实际出入口"
+      ],
+      "limitation": "原文同时包含两方向左车道、两所学校前内部道路及 Jalan Mayang Pasir 匝道。这不是可由单一主路中心线表达的范围；需分清内部路网和匝道，不能画一整条通行绕路线冒充原安排。"
+    }
+  ]
+}

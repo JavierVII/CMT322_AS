@@ -1,0 +1,154 @@
+{
+  "map": [
+    {
+      "lang": "en",
+      "layers": [
+        {
+          "name": "hoarding",
+          "on": true
+        },
+        {
+          "name": "detour",
+          "on": true
+        },
+        {
+          "name": "pedestrian",
+          "on": true
+        }
+      ],
+      "links": [
+        "directory.html?source=demo&business=DB01",
+        "directory.html?source=demo&business=DB02",
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA06",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "road": "Route reference: closure on Lintang Mayang Pasir 5; amber diversion via unnamed road connector → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3. See the routes on the map.",
+      "station": "S07",
+      "text": "A partial closure of Lintang Mayang Pasir 5 is shown, with a diversion via Jalan Mayang Pasir 2, Persiaran Mahsuri and Jalan Mayang Pasir 3. The walking route connects two shop access points. See the routes on the map.",
+      "width": 375
+    },
+    {
+      "lang": "ms",
+      "layers": [
+        {
+          "name": "hoarding",
+          "on": true
+        },
+        {
+          "name": "detour",
+          "on": true
+        },
+        {
+          "name": "pedestrian",
+          "on": true
+        }
+      ],
+      "links": [
+        "directory.html?source=demo&business=DB01",
+        "directory.html?source=demo&business=DB02",
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA06",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "road": "Rujukan laluan: penutupan di Lintang Mayang Pasir 5; lencongan ambar melalui penyambung jalan tanpa nama → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3. Lihat laluan pada peta.",
+      "station": "S07",
+      "text": "Penutupan sebahagian Lintang Mayang Pasir 5 ditunjukkan, dengan lencongan melalui Jalan Mayang Pasir 2, Persiaran Mahsuri dan Jalan Mayang Pasir 3. Laluan berjalan menghubungkan dua titik akses kedai. Lihat laluan pada peta.",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hans",
+      "layers": [
+        {
+          "name": "hoarding",
+          "on": true
+        },
+        {
+          "name": "detour",
+          "on": true
+        },
+        {
+          "name": "pedestrian",
+          "on": true
+        }
+      ],
+      "links": [
+        "directory.html?source=demo&business=DB01",
+        "directory.html?source=demo&business=DB02",
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA06",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "road": "路线参考：封闭路段为Lintang Mayang Pasir 5；橙色绕行路线经未命名道路连接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。 可在地图查看路线。",
+      "station": "S07",
+      "text": "Lintang Mayang Pasir 5 局部封闭，车辆绕行经 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路线连接两处商家接入点。 可在地图查看路线。",
+      "width": 375
+    },
+    {
+      "lang": "zh-Hant",
+      "layers": [
+        {
+          "name": "hoarding",
+          "on": true
+        },
+        {
+          "name": "detour",
+          "on": true
+        },
+        {
+          "name": "pedestrian",
+          "on": true
+        }
+      ],
+      "links": [
+        "directory.html?source=demo&business=DB01",
+        "directory.html?source=demo&business=DB02",
+        "announcements.html?source=demo&announcement=DA01",
+        "announcements.html?source=demo&announcement=DA06",
+        "feedback.html?source=demo&station=S07"
+      ],
+      "overflow": false,
+      "road": "路線參考：封閉路段為Lintang Mayang Pasir 5；橙色繞行路線經未命名道路連接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。 可在地圖查看路線。",
+      "station": "S07",
+      "text": "Lintang Mayang Pasir 5 局部封閉，車輛繞行經 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路線連接兩處商家接入點。 可在地圖查看路線。",
+      "width": 375
+    }
+  ],
+  "directory": [
+    {
+      "feedback": "feedback.html?source=demo&station=S07",
+      "lang": "en",
+      "map": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "overflow": false,
+      "text": "Road accessRoute reference: closure on Lintang Mayang Pasir 5; amber diversion via unnamed road connector → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3. See the routes on the map.Walking accessThe teal route follows unnamed road connector → Jalan Mayang Pasir 2 → mapped cycleway segment → mapped footway → Jalan Mayang Pasir 3. It combines mapped footways and road corridors; a separate pavement is not established along every section.",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S07",
+      "lang": "ms",
+      "map": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "overflow": false,
+      "text": "Akses jalan rayaRujukan laluan: penutupan di Lintang Mayang Pasir 5; lencongan ambar melalui penyambung jalan tanpa nama → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3. Lihat laluan pada peta.Akses pejalan kakiLaluan hijau kebiruan mengikuti penyambung jalan tanpa nama → Jalan Mayang Pasir 2 → segmen laluan basikal yang dipetakan → laluan pejalan kaki yang dipetakan → Jalan Mayang Pasir 3. Ia menggabungkan laluan pejalan kaki dan koridor jalan; kaki lima berasingan belum dipastikan di setiap segmen.",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S07",
+      "lang": "zh-Hans",
+      "map": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "overflow": false,
+      "text": "车辆通行路线参考：封闭路段为Lintang Mayang Pasir 5；橙色绕行路线经未命名道路连接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。 可在地图查看路线。行人通行青色路线沿未命名道路连接段 → Jalan Mayang Pasir 2 → 已映射自行车路径段 → 已映射人行路径 → Jalan Mayang Pasir 3。路线结合已映射步道与道路走廊，未确认各段均有独立人行道。",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S07",
+      "lang": "zh-Hant",
+      "map": "map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+      "overflow": false,
+      "text": "車輛通行路線參考：封閉路段為Lintang Mayang Pasir 5；橙色繞行路線經未命名道路連接段 → Jalan Mayang Pasir 2 → Persiaran Mahsuri → Jalan Mayang Pasir 3。 可在地圖查看路線。行人通行青色路線沿未命名道路連接段 → Jalan Mayang Pasir 2 → 已映射自行車路徑段 → 已映射人行路徑 → Jalan Mayang Pasir 3。路線結合已映射步道與道路走廊，未確認各段均有獨立人行道。",
+      "width": 375
+    }
+  ]
+}

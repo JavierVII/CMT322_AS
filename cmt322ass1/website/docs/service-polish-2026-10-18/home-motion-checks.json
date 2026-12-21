@@ -1,0 +1,210 @@
+[
+  {
+    "width": 375,
+    "lang": "en",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "Construction updates\nfor your community",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "en",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 375,
+    "lang": "ms",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "Maklumat pembinaan\nuntuk komuniti anda",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "ms",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 375,
+    "lang": "zh-Hans",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "了解身边的\n施工变化",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "zh-Hans",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 375,
+    "lang": "zh-Hant",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "了解身邊的\n施工變化",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "lang": "zh-Hant",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 1280,
+    "lang": "en",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "Construction updates\nfor your community",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "lang": "en",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 1280,
+    "lang": "ms",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "Maklumat pembinaan\nuntuk komuniti anda",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "lang": "ms",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 1280,
+    "lang": "zh-Hans",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "了解身边的\n施工变化",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "lang": "zh-Hans",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  },
+  {
+    "width": 1280,
+    "lang": "zh-Hant",
+    "action": "pause",
+    "overflow": false,
+    "paused": "true",
+    "text": [
+      {
+        "opacity": "1",
+        "text": "MutiaLine Hub",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "text": "了解身邊的\n施工變化",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "lang": "zh-Hant",
+    "action": "manual-slide",
+    "opacity": "1",
+    "selected": "true"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "at": "2026-10-25T04:26:00.777Z",
+  "counts": {
+    "announcements": 6,
+    "businesses": 8,
+    "scenarios": 5
+  },
+  "geometryExact": true,
+  "records": [
+    {
+      "id": "DEMO-S07",
+      "version": 4,
+      "description": {
+        "en": "A partial closure of Lintang Mayang Pasir 5 is shown, with a diversion via Jalan Mayang Pasir 2, Persiaran Mahsuri and Jalan Mayang Pasir 3. The walking route connects two shop access points.",
+        "ms": "Penutupan sebahagian Lintang Mayang Pasir 5 ditunjukkan, dengan lencongan melalui Jalan Mayang Pasir 2, Persiaran Mahsuri dan Jalan Mayang Pasir 3. Laluan berjalan menghubungkan dua titik akses kedai.",
+        "zh-Hans": "Lintang Mayang Pasir 5 局部封闭，车辆绕行经 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路线连接两处商家接入点。",
+        "zh-Hant": "Lintang Mayang Pasir 5 局部封閉，車輛繞行經 Jalan Mayang Pasir 2、Persiaran Mahsuri 和 Jalan Mayang Pasir 3。步行路線連接兩處商家接入點。"
+      },
+      "seedDescription": true
+    },
+    {
+      "id": "DEMO-S08",
+      "version": 2,
+      "description": {
+        "en": "A short closure is planned on Persiaran Mahsuri. The diversion follows connecting service roads and Jalan Mahsuri; the walking route includes mapped footways. Check each listed business for its opening arrangements.",
+        "ms": "Penutupan pendek dirancang di Persiaran Mahsuri. Lencongan mengikuti jalan perkhidmatan bersambung dan Jalan Mahsuri; laluan berjalan merangkumi laluan pejalan kaki yang dipetakan. Semak aturan operasi setiap perniagaan tersenarai.",
+        "zh-Hans": "Persiaran Mahsuri 计划局部封闭，车辆经相连服务道路和 Jalan Mahsuri 绕行；步行路线包含已映射人行路径。各商家的营业安排可在目录中查看。",
+        "zh-Hant": "Persiaran Mahsuri 計劃局部封閉，車輛經相連服務道路和 Jalan Mahsuri 繞行；步行路線包含已映射人行路徑。各商家的營業安排可在目錄中查看。"
+      },
+      "seedDescription": true
+    },
+    {
+      "id": "DEMO-S09",
+      "version": 2,
+      "description": {
+        "en": "A short unnamed road section is closed in this arrangement. Vehicles use Jalan Kampung Relau, Lorong Relau 2 and connecting access roads. The walking route takes a shorter connection to the repair shop access point.",
+        "ms": "Satu bahagian jalan pendek tanpa nama ditutup dalam aturan ini. Kenderaan menggunakan Jalan Kampung Relau, Lorong Relau 2 dan jalan akses bersambung. Laluan berjalan menyediakan sambungan lebih pendek ke titik akses kedai pembaikan.",
+        "zh-Hans": "本安排封闭一小段未命名道路，车辆经 Jalan Kampung Relau、Lorong Relau 2 及相连接入道路绕行。步行路线通过较短连接到达维修商家接入点。",
+        "zh-Hant": "本安排封閉一小段未命名道路，車輛經 Jalan Kampung Relau、Lorong Relau 2 及相連接入道路繞行。步行路線通過較短連接到達維修商家接入點。"
+      },
+      "seedDescription": true
+    },
+    {
+      "id": "DEMO-S19",
+      "version": 2,
+      "description": {
+        "en": "This archived arrangement retains the closure and diversion via Lintang Macallum 1 and connecting service roads for reference. The walking route follows road corridors; no separate pavement is represented.",
+        "ms": "Aturan terdahulu ini mengekalkan penutupan dan lencongan melalui Lintang Macallum 1 serta jalan perkhidmatan bersambung sebagai rujukan. Laluan berjalan mengikuti koridor jalan; tiada kaki lima berasingan ditunjukkan.",
+        "zh-Hans": "此过往安排保留封闭路段及经 Lintang Macallum 1、相连服务道路的绕行路线供查阅。步行路线沿道路走廊，不表示设有独立人行道。",
+        "zh-Hant": "此過往安排保留封閉路段及經 Lintang Macallum 1、相連服務道路的繞行路線供查閱。步行路線沿道路走廊，不表示設有獨立人行道。"
+      },
+      "seedDescription": true
+    },
+    {
+      "id": "DEMO-S20",
+      "version": 2,
+      "description": {
+        "en": "A partial closure is planned on Jalan Cheong Fatt Tze. Vehicles are routed via Jalan Pintal Tali, Jalan Doktor Lim Chwee Leong and Lebuh Carnarvon. Mapped footways connect the two shop access points shown.",
+        "ms": "Penutupan sebahagian dirancang di Jalan Cheong Fatt Tze. Laluan kenderaan melalui Jalan Pintal Tali, Jalan Doktor Lim Chwee Leong dan Lebuh Carnarvon. Laluan pejalan kaki yang dipetakan menghubungkan dua titik akses kedai yang ditunjukkan.",
+        "zh-Hans": "Jalan Cheong Fatt Tze 计划局部封闭，车辆经 Jalan Pintal Tali、Jalan Doktor Lim Chwee Leong 和 Lebuh Carnarvon 绕行。已映射人行路径连接图中的两处商家接入点。",
+        "zh-Hant": "Jalan Cheong Fatt Tze 計劃局部封閉，車輛經 Jalan Pintal Tali、Jalan Doktor Lim Chwee Leong 和 Lebuh Carnarvon 繞行。已映射人行路徑連接圖中的兩處商家接入點。"
+      },
+      "seedDescription": true
+    }
+  ]
+}

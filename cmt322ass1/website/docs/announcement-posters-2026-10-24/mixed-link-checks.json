@@ -1,0 +1,23 @@
+[
+  {
+    "id": "DA01",
+    "station": "S07",
+    "dialogOpened": true
+  },
+  {
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&notice=DA02",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "title": "Persiaran Mahsuri 绕行计划",
+    "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA02"
+  },
+  {
+    "links": [
+      "map.html?source=demo&station=S09&scenario=DEMO-S09&notice=DA03",
+      "feedback.html?source=demo&station=S09"
+    ],
+    "title": "Relau 步行连接进展",
+    "url": "http://localhost:3220/announcements.html?source=demo&announcement=DA03"
+  }
+]

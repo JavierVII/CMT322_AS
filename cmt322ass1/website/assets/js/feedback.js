@@ -1,21 +1,45 @@
-import { initLayout, t, content, esc, onLocaleChange } from './common.js';
-import { zones, sampleFeedback } from './data.js';
-import { createFeedbackStore, validateFeedback, codePointLength, CATEGORIES } from './feedback-store.js';
+import { initLayout, content, esc, onLocaleChange, revealReference, locale } from './common.js';
+import { locations } from './locations.js';
+import { validateFeedback, codePointLength, CATEGORIES } from './feedback-store.js';
+import { getDataSource, withDataSource } from './navigation-context.js';
+import { createSubmission, submitFeedback, saveReceipt, submissionUncertain, receiptTrackingLink } from './feedback-api.js';
+import { remoteText as t, remoteError } from './remote-feedback-strings.js';
+import {readAccountSession} from './account-nav.js';
+import {loginURL} from './auth-api.js';
+import {a} from './account-strings.js';
 
 initLayout('feedback');
 const main = document.querySelector('#main');
-const store = createFeedbackStore({ samples: sampleFeedback, zoneIds: zones.map(zone => zone.id) });
+const locationIds = locations.map(location => location.id);
+const params = new URLSearchParams(window.location.search);
+const source = getDataSource(window.location.search);
+const requestedLocation = params.get('station') ?? params.get('location');
 const state = {
-  values: { category: '', title: '', description: '', zoneId: '', email: '', consent: false },
-  errors: {}, failure: null, busy: false,
+  values: { category: '', title: '', description: '', locationId: locationIds.includes(requestedLocation) ? requestedLocation : '', email: '', consent: false },
+  errors: {}, failure: null, busy: false, attempt: null, uncertain: false, receipt: null, copyMessage: '', showKey: false,
+  disclosures: { next: true, local: false },
+  authBlocked: false,
 };
-const fieldOrder = ['category', 'title', 'description', 'zoneId', 'email', 'consent'];
+let draftUserId = null;
+window.addEventListener('mutialine:session-session',event=>{
+  const userId=event.detail.authenticated?event.detail.user?.id:null;
+  if(userId&&(!draftUserId||draftUserId===userId)){draftUserId=userId;if(state.authBlocked){state.authBlocked=false;render();}}
+});
+window.addEventListener('mutialine:session-ended',()=>{
+  if(!draftUserId||state.receipt)return;
+  readInput();state.authBlocked=true;render();
+});
+const fieldOrder = ['locationId', 'category', 'title', 'description', 'email', 'consent'];
 const e = value => esc(String(value));
+const selectChevron = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m6 9 6 6 6-6"/></svg>';
 
 function readInput() {
   const form = document.querySelector('#feedback-form');
   if (!form) return;
   for (const field of fieldOrder) state.values[field] = field === 'consent' ? form.elements[field].checked : form.elements[field].value;
+  document.querySelectorAll('[data-feedback-disclosure]').forEach(details => {
+    state.disclosures[details.dataset.feedbackDisclosure] = details.open;
+  });
 }
 
 function errorFor(field) {
@@ -28,89 +52,121 @@ function inputAttributes(field, help = '') {
 }
 
 function render() {
+  if (state.receipt) return renderReceipt();
+  if(state.authBlocked){main.innerHTML=`<div class="container feedback-page"><section class="feedback-surface"><h1>${e(t('fb.heading'))}</h1><p role="alert">${e(a('feedbackSessionPaused'))}</p><a class="button" href="${e(loginURL())}" target="_blank" rel="noopener noreferrer">${e(a('login'))}</a></section></div>`;return;}
   const v = state.values;
-  main.innerHTML = `<div class="container feedback-page">
-    <header class="page-heading">
-      
+  main.innerHTML = `<div class="container feedback-page feedback-submit-page"><div class="feedback-surface">
+    <header class="feedback-heading">
       <h1>${e(t('fb.heading'))}</h1><p class="lead">${e(t('fb.intro'))}</p>
     </header>
     <div class="feedback-layout">
-      <section class="panel feedback-main" aria-labelledby="feedback-form-title">
-        <h2 id="feedback-form-title">${e(t('fb.formTitle'))}</h2><p class="muted">${e(t('fb.required'))}</p>
+      <section class="feedback-main feedback-form-section" aria-labelledby="feedback-form-title">
+        <div class="feedback-section-heading"><h2 id="feedback-form-title">${e(t('fb.formTitle'))}</h2><p class="muted">${e(t('fb.required'))}</p></div>
         ${Object.keys(state.errors).length ? `<p class="notice notice-warning" role="alert">${e(t('fb.errorSummary'))}</p>` : ''}
-        ${state.failure ? `<p class="notice notice-warning" id="submit-error" role="alert" tabindex="-1">${e(t(`fb.error.${state.failure}`))}</p>` : ''}
+        ${state.failure ? `<div class="notice notice-warning" id="submit-error" role="alert" tabindex="-1"><p>${e(remoteError(state.failure))}</p>${state.uncertain ? `<p>${e(t('retryNote'))}</p>` : ''}</div>` : ''}
         <form id="feedback-form" novalidate>
+          <fieldset class="feedback-fields" ${state.busy || state.uncertain ? 'disabled' : ''}>
+          <div class="feedback-context-fields">
+          <div class="field"><label for="locationId">${e(t('fb.location'))}</label>
+            <div class="feedback-select-wrap"><select id="locationId" name="locationId" required ${inputAttributes('locationId', 'location-help')}>
+              <option value="">${e(t('fb.chooseLocation'))}</option>
+              ${locations.map(location => `<option value="${e(location.id)}" ${v.locationId === location.id ? 'selected' : ''}>${e(location.id)} · ${e(content(location.name))}${location.provisional ? ` · ${e(t('fb.provisional'))}` : ''}</option>`).join('')}
+            </select>${selectChevron}</div><p class="muted field-help" id="location-help">${e(t(v.locationId === 'S17' ? 'fb.locationPending' : 'fb.locationHelp'))}</p>${errorFor('locationId')}
+          </div>
           <div class="field"><label for="category">${e(t('fb.category'))}</label>
-            <select id="category" name="category" required ${inputAttributes('category')}>
+            <div class="feedback-select-wrap"><select id="category" name="category" required ${inputAttributes('category')}>
               <option value="">${e(t('fb.chooseCategory'))}</option>
               ${CATEGORIES.map(category => `<option value="${category}" ${v.category === category ? 'selected' : ''}>${e(t(`fb.category.${category}`))}</option>`).join('')}
-            </select>${errorFor('category')}
+            </select>${selectChevron}</div>${errorFor('category')}
           </div>
+          </div>
+          <div class="feedback-writing-fields">
           <div class="field"><label for="title">${e(t('fb.title'))}</label>
             <input id="title" name="title" type="text" required value="${e(v.title)}" ${inputAttributes('title', 'title-help')}>
             <p class="muted field-help" id="title-help">${e(t('fb.titleHelp'))}</p>${errorFor('title')}
           </div>
           <div class="field"><label for="description">${e(t('fb.description'))}</label>
-            <textarea id="description" name="description" rows="7" required ${inputAttributes('description', 'description-help description-count')}>${e(v.description)}</textarea>
-            <p class="muted field-help" id="description-help">${e(t('fb.descriptionHelp'))}</p>
-            <p class="character-count muted" id="description-count">${e(t('fb.count', { count: codePointLength(v.description.trim()) }))}</p>${errorFor('description')}
+            <textarea id="description" name="description" rows="6" required ${inputAttributes('description', 'description-help description-count')}>${e(v.description)}</textarea>
+            <div class="feedback-description-help"><p class="muted field-help" id="description-help">${e(t('fb.descriptionHelp'))}</p>
+            <p class="character-count muted" id="description-count">${e(t('fb.count', { count: codePointLength(v.description.trim()) }))}</p></div>${errorFor('description')}
           </div>
-          <div class="field"><label for="zoneId">${e(t('fb.zone'))}</label>
-            <select id="zoneId" name="zoneId" required ${inputAttributes('zoneId')}>
-              <option value="">${e(t('fb.chooseZone'))}</option>
-              ${zones.map(zone => `<option value="${e(zone.id)}" ${v.zoneId === zone.id ? 'selected' : ''}>${e(zone.id)} · ${e(content(zone.name))}</option>`).join('')}
-            </select>${errorFor('zoneId')}
           </div>
-          <div class="field"><label for="email">${e(t('fb.email'))}</label>
+          <div class="field feedback-email-field"><label for="email">${e(t('fb.email'))}</label>
             <input id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" value="${e(v.email)}" ${inputAttributes('email', 'email-help')}>
             <p class="muted field-help" id="email-help">${e(t('fb.emailHelp'))}</p>${errorFor('email')}
           </div>
-          <div class="notice notice-warning consent-notice">
+          <div class="notice consent-notice">
             <h3 id="demo-title">${e(t('fb.demoTitle'))}</h3><p id="demo-terms">${e(t('fb.demoText'))}</p>
             <div class="consent-row"><input id="consent" name="consent" type="checkbox" required ${v.consent ? 'checked' : ''} ${inputAttributes('consent', 'demo-terms')}><label for="consent">${e(t('fb.consent'))}</label></div>
             ${errorFor('consent')}
           </div>
-          <button class="button feedback-submit" type="submit" ${state.busy ? 'disabled aria-busy="true"' : ''}>${e(t(state.busy ? 'fb.submitting' : 'fb.submit'))}</button>
+          </fieldset>
+          <div class="feedback-form-actions"><button class="button feedback-submit" type="submit" ${state.busy ? 'disabled aria-busy="true"' : ''}><span>${e(t(state.busy ? 'fb.submitting' : state.uncertain ? 'retry' : 'fb.submit'))}</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+          <p class="feedback-crosslink">${e(t('fb.already'))} <a href="${e(withDataSource('track.html', source))}">${e(t('fb.trackLink'))}</a></p></div>
         </form>
-        <p class="feedback-crosslink">${e(t('fb.already'))} <a href="track.html">${e(t('fb.trackLink'))}</a></p>
       </section>
-      <aside class="feedback-sidebar">
-        <section class="panel"><h2>${e(t('fb.sideTitle'))}</h2>
-          <ol class="feedback-steps"><li>${e(t('fb.step1'))}</li><li>${e(t('fb.step2'))}</li><li>${e(t('fb.step3'))}</li></ol>
-        </section>
-        <section class="feedback-local-note"><h2>${e(t('fb.localTitle'))}</h2><p>${e(t('fb.localText'))}</p><p class="muted">${e(t('fb.statusNote'))}</p></section>
+      <aside class="feedback-sidebar" data-reveal>
+        <details class="feedback-disclosure" data-feedback-disclosure="next" ${state.disclosures.next ? 'open' : ''}>
+          <summary id="feedback-next-summary"><span>${e(t('fb.sideTitle'))}</span><span class="disclosure-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <div class="disclosure-content"><ol class="feedback-steps"><li>${e(t('fb.step1'))}</li><li>${e(t('fb.step2'))}</li><li>${e(t('fb.step3'))}</li></ol></div>
+        </details>
+        <details class="feedback-disclosure" data-feedback-disclosure="local" ${state.disclosures.local ? 'open' : ''}>
+          <summary id="feedback-local-summary"><span>${e(t('fb.localTitle'))}</span><span class="disclosure-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <div class="disclosure-content"><p>${e(t('fb.localText'))}</p><p class="muted">${e(t('fb.statusNote'))}</p></div>
+        </details>
       </aside>
     </div>
-  </div>`;
+  </div></div>`;
+  document.querySelectorAll('[data-feedback-disclosure]').forEach(details => details.addEventListener('toggle', () => {
+    state.disclosures[details.dataset.feedbackDisclosure] = details.open;
+  }));
+  revealReference(main);
   const form = document.querySelector('#feedback-form');
   form.addEventListener('input', () => {
     readInput();
     document.querySelector('#description-count').textContent = t('fb.count', { count: codePointLength(state.values.description.trim()) });
+    document.querySelector('#location-help').textContent = t(state.values.locationId === 'S17' ? 'fb.locationPending' : 'fb.locationHelp');
   });
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
     if (state.busy) return;
     readInput();
+    // Recheck immediately before submitting. A previous passive expiry check
+    // may already have cleared cookies; never silently downgrade this draft.
+    const fresh=await readAccountSession({refresh:true});
+    if(state.busy)return;
+    if(state.authBlocked||(draftUserId&&(!fresh.authenticated||fresh.user?.id!==draftUserId))){state.authBlocked=true;render();return;}
     state.failure = null;
-    const checked = validateFeedback(state.values, zones.map(zone => zone.id));
+    const checked = validateFeedback(state.values, locationIds);
     state.errors = checked.errors;
     if (!checked.valid) {
       render();
       document.getElementById(fieldOrder.find(field => state.errors[field])).focus();
       return;
     }
+    const payloadChanged = state.attempt && Object.entries(checked.values).some(([key, value]) => state.attempt[key] !== value);
+    if (!state.attempt || (!state.uncertain && payloadChanged)) {
+      try { state.attempt = createSubmission(checked.values, source, locale()); }
+      catch { state.failure = 'crypto'; render(); document.querySelector('#submit-error')?.focus(); return; }
+    }
     state.busy = true;
-    const button = form.querySelector('[type="submit"]');
-    button.disabled = true;
-    button.setAttribute('aria-busy', 'true');
-    button.textContent = t('fb.submitting');
-    const result = store.submit(state.values);
+    render();
+    const result = await submitFeedback(state.attempt);
     if (result.ok) {
-      window.location.assign(`track.html?id=${encodeURIComponent(result.id)}`);
+      state.busy = false;
+      const { queryToken } = state.attempt;
+      const saved = saveReceipt(result.id, queryToken, source);
+      state.receipt = { id: result.id, queryToken, saved };
+      state.attempt = null;
+      state.uncertain = false;
+      if (saved) window.location.assign(withDataSource('track.html', source, { id: result.id }));
+      else { render(); document.querySelector('#receipt-title')?.focus(); }
       return;
     }
     state.busy = false;
     state.failure = result.error;
+    state.uncertain = submissionUncertain(state.uncertain, result);
+    if (result.error === 'validation') state.errors = Object.fromEntries(Object.entries(result.errors ?? {}).filter(([key]) => fieldOrder.includes(key)));
     render();
     document.querySelector('#submit-error')?.focus();
   });
@@ -124,9 +180,43 @@ onLocaleChange(() => {
   const selectionEnd = active?.selectionEnd;
   readInput();
   render();
-  if (fieldOrder.includes(activeId)) {
+  if (fieldOrder.includes(activeId) || ['feedback-next-summary', 'feedback-local-summary'].includes(activeId)) {
     const replacement = document.getElementById(activeId);
     replacement.focus({ preventScroll: true });
     if (typeof selectionStart === 'number' && replacement.type !== 'email') replacement.setSelectionRange?.(selectionStart, selectionEnd);
+  }
+});
+
+function renderReceipt() {
+  const receipt = state.receipt;
+  main.innerHTML = `<div class="container feedback-page feedback-submit-page"><div class="feedback-surface"><header class="feedback-heading"><h1 id="receipt-title" tabindex="-1">${e(t('saved'))}</h1><p class="lead">${e(t('savedText'))}</p></header><section class="feedback-receipt" aria-labelledby="receipt-details-title"><h2 id="receipt-details-title">${e(t('receipt'))}</h2>${receipt.saved ? '' : `<p class="notice notice-warning">${e(t('storageNotice'))}</p>`}<div class="field"><label for="receipt-id">${e(t('tr.id'))}</label><input id="receipt-id" readonly value="${e(receipt.id)}"></div><div class="field"><label for="receipt-key">${e(t('key'))}</label><div class="receipt-key-row"><input id="receipt-key" type="${state.showKey ? 'text' : 'password'}" readonly value="${e(receipt.queryToken)}" spellcheck="false" autocomplete="off"><button type="button" id="receipt-reveal" class="button button-secondary" aria-pressed="${state.showKey}">${e(t(state.showKey ? 'hide' : 'show'))}</button></div></div><p>${e(t('privacy'))}</p>${receipt.saved ? '' : `<p id="receipt-manual-help">${e(t('manualTrack'))}</p>`}<div class="feedback-form-actions"><button type="button" id="receipt-copy" class="button">${e(t('copy'))}</button>${receipt.saved ? '' : `<button type="button" id="receipt-copy-key" class="button button-secondary">${e(t('copyKey'))}</button>`}<a class="text-link" href="${e(receiptTrackingLink(receipt, source))}" ${receipt.saved ? '' : 'target="_blank" rel="noopener noreferrer" aria-describedby="receipt-manual-help"'}>${e(t('openTrack'))}</a></div><p id="receipt-copy-status" role="status">${e(state.copyMessage ? t(state.copyMessage) : '')}</p></section></div></div>`;
+  document.querySelector('#receipt-reveal').addEventListener('click', () => { state.showKey = !state.showKey; render(); document.querySelector('#receipt-reveal').focus(); });
+  document.querySelector('#receipt-copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(`${receipt.id}\n${receipt.queryToken}`); state.copyMessage = 'copied'; }
+    catch { state.copyMessage = 'copyFallback'; state.showKey = true; }
+    render();
+    document.querySelector(state.copyMessage === 'copyFallback' ? '#receipt-key' : '#receipt-copy').focus();
+    if (state.copyMessage === 'copyFallback') document.querySelector('#receipt-key').select();
+  });
+  document.querySelector('#receipt-copy-key')?.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(receipt.queryToken); state.copyMessage = 'keyCopied'; }
+    catch { state.copyMessage = 'copyFallback'; state.showKey = true; }
+    render();
+    document.querySelector(state.copyMessage === 'copyFallback' ? '#receipt-key' : '#receipt-copy-key').focus();
+    if (state.copyMessage === 'copyFallback') document.querySelector('#receipt-key').select();
+  });
+}
+
+// A cached back-navigation must not keep a previously submitted form disabled.
+window.addEventListener('beforeunload', event => {
+  if (state.busy || state.uncertain) { event.preventDefault(); event.returnValue = ''; }
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted && state.receipt) { render(); return; }
+  if (event.persisted && state.busy) {
+    readInput();
+    state.busy = false;
+    state.uncertain = Boolean(state.attempt);
+    render();
   }
 });

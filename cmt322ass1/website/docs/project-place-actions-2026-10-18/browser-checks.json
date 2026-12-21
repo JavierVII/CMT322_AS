@@ -1,0 +1,165 @@
+{
+  "locales": [
+    {
+      "lang": "en",
+      "lineSelectPresent": true,
+      "links": [
+        {
+          "href": "map.html?source=demo&station=S03&view=schematic",
+          "id": "project-place-map-S03",
+          "text": "Explore this area on the map"
+        },
+        {
+          "href": "map.html?source=demo&station=S05&view=schematic",
+          "id": "project-place-map-S05",
+          "text": "Explore this area on the map"
+        },
+        {
+          "href": "map.html?source=demo&station=S13&view=schematic",
+          "id": "project-place-map-S13",
+          "text": "Explore this area on the map"
+        },
+        {
+          "href": "map.html?source=demo&station=S20&view=schematic",
+          "id": "project-place-map-S20",
+          "text": "Explore this area on the map"
+        },
+        {
+          "href": "map.html?source=demo&station=S31&view=schematic",
+          "id": "project-place-map-S31",
+          "text": "Explore this area on the map"
+        }
+      ],
+      "placeButtons": 0
+    },
+    {
+      "lang": "ms",
+      "lineSelectPresent": true,
+      "links": [
+        {
+          "href": "map.html?source=demo&station=S03&view=schematic",
+          "id": "project-place-map-S03",
+          "text": "Terokai kawasan ini pada peta"
+        },
+        {
+          "href": "map.html?source=demo&station=S05&view=schematic",
+          "id": "project-place-map-S05",
+          "text": "Terokai kawasan ini pada peta"
+        },
+        {
+          "href": "map.html?source=demo&station=S13&view=schematic",
+          "id": "project-place-map-S13",
+          "text": "Terokai kawasan ini pada peta"
+        },
+        {
+          "href": "map.html?source=demo&station=S20&view=schematic",
+          "id": "project-place-map-S20",
+          "text": "Terokai kawasan ini pada peta"
+        },
+        {
+          "href": "map.html?source=demo&station=S31&view=schematic",
+          "id": "project-place-map-S31",
+          "text": "Terokai kawasan ini pada peta"
+        }
+      ],
+      "placeButtons": 0
+    },
+    {
+      "lang": "zh-Hans",
+      "lineSelectPresent": true,
+      "links": [
+        {
+          "href": "map.html?source=demo&station=S03&view=schematic",
+          "id": "project-place-map-S03",
+          "text": "在地图探索此区域"
+        },
+        {
+          "href": "map.html?source=demo&station=S05&view=schematic",
+          "id": "project-place-map-S05",
+          "text": "在地图探索此区域"
+        },
+        {
+          "href": "map.html?source=demo&station=S13&view=schematic",
+          "id": "project-place-map-S13",
+          "text": "在地图探索此区域"
+        },
+        {
+          "href": "map.html?source=demo&station=S20&view=schematic",
+          "id": "project-place-map-S20",
+          "text": "在地图探索此区域"
+        },
+        {
+          "href": "map.html?source=demo&station=S31&view=schematic",
+          "id": "project-place-map-S31",
+          "text": "在地图探索此区域"
+        }
+      ],
+      "placeButtons": 0
+    },
+    {
+      "lang": "zh-Hant",
+      "lineSelectPresent": true,
+      "links": [
+        {
+          "href": "map.html?source=demo&station=S03&view=schematic",
+          "id": "project-place-map-S03",
+          "text": "在地圖探索此區域"
+        },
+        {
+          "href": "map.html?source=demo&station=S05&view=schematic",
+          "id": "project-place-map-S05",
+          "text": "在地圖探索此區域"
+        },
+        {
+          "href": "map.html?source=demo&station=S13&view=schematic",
+          "id": "project-place-map-S13",
+          "text": "在地圖探索此區域"
+        },
+        {
+          "href": "map.html?source=demo&station=S20&view=schematic",
+          "id": "project-place-map-S20",
+          "text": "在地圖探索此區域"
+        },
+        {
+          "href": "map.html?source=demo&station=S31&view=schematic",
+          "id": "project-place-map-S31",
+          "text": "在地圖探索此區域"
+        }
+      ],
+      "placeButtons": 0
+    }
+  ],
+  "maps": [
+    {
+      "expected": "S03",
+      "source": "demo",
+      "selected": "S03",
+      "lang": "zh-Hant"
+    },
+    {
+      "lang": "zh-Hant",
+      "selected": "S05",
+      "source": "demo"
+    },
+    {
+      "lang": "zh-Hant",
+      "selected": "S13",
+      "source": "demo"
+    },
+    {
+      "lang": "zh-Hant",
+      "selected": "S20",
+      "source": "demo"
+    },
+    {
+      "lang": "zh-Hant",
+      "selected": "S31",
+      "source": "demo"
+    },
+    {
+      "lang": "zh-Hant",
+      "selected": "S31",
+      "source": "official"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-10-19T01:37:07.230Z",
+  "version": 27,
+  "origin": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/",
+  "assets": [
+    {
+      "path": "assets/js/route-page.js",
+      "status": 200,
+      "sha256": "99f32ee743441a18fad98939ada3904297585d6c1dd5e84d741323d4878ba323",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/course-panel.js",
+      "status": 200,
+      "sha256": "7a7fd3cdbf3f960c1d46b05df08491370e348685643de45214497576bb9c95e9",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/map-controls.css",
+      "status": 200,
+      "sha256": "5ce67ce0681aa04315c48c568d69484f8365f593442bd4a9aa3eb4bf34f2659b",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/route-geography.js",
+      "status": 200,
+      "sha256": "3057835f4f2c5009db0d20500e1946d5a9491ff4f25a137b59175085089eccf0",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/demo-road-network.js",
+      "status": 200,
+      "sha256": "d44e995a1d0bd9087cfd11c3f8b2c020bc565d03c4a1b973c9df7e4bd7ccab60",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/impact-overlay.js",
+      "status": 200,
+      "sha256": "8c7bd6bdec22d50bbd4aa1a94dd2b22531a2c8222a87c4b6d36a98f46bb28182",
+      "matchesLocal": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "project",
+      "status": 200
+    },
+    {
+      "path": "announcements",
+      "status": 200
+    },
+    {
+      "path": "map",
+      "status": 200
+    },
+    {
+      "path": "directory",
+      "status": 200
+    },
+    {
+      "path": "feedback",
+      "status": 200
+    },
+    {
+      "path": "track",
+      "status": 200
+    }
+  ],
+  "mapHtml": {
+    "status": 200,
+    "appSourceMatches": true,
+    "cdnScriptAppended": true
+  },
+  "passed": true
+}

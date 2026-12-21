@@ -3,20 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0f6e56">
-  <meta name="description" content="MutiaLine Hub — a CMT322 course demonstration of community construction information and browser-local feedback.">
+  <meta name="theme-color" content="#255a70">
+  <meta name="description" content="Explore the planned Mutiara Line, its line diagram, street map and access arrangements. Reference routes are not live navigation guidance.">
   <title>MutiaLine Hub</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="stylesheet" href="assets/css/map.css">
-  
-  <script type="module" src="assets/js/map.js"></script>
+  <link rel="stylesheet" href="assets/vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/css/route-explorer.css">
+  <link rel="stylesheet" href="assets/css/map-controls.css">
+
+  <script type="module" src="assets/js/route-page.js"></script>
 </head>
 <body id="top" data-page="map">
   <header id="site-header" class="site-header"></header>
-  <aside id="demo-banner" class="demo-banner"></aside>
   <div id="locale-warning" class="locale-warning" role="status" hidden></div>
-  <main id="main" tabindex="-1"><noscript><div class="container"><h1>MutiaLine Hub</h1><p>Please enable JavaScript to use this local course demonstration.</p><p>请启用 JavaScript 以使用本地课程演示。</p></div></noscript></main>
+  <main id="main" tabindex="-1"><noscript><div class="container"><h1>MutiaLine Hub</h1><p lang="en">Enable JavaScript to view maps, use filters and save feedback in this browser.</p><p lang="ms">Aktifkan JavaScript untuk melihat peta, menggunakan penapis dan menyimpan maklum balas dalam pelayar ini.</p><p lang="zh-Hans">请启用 JavaScript，以查看地图、筛选信息并在本浏览器保存反馈。</p><p lang="zh-Hant">請啟用 JavaScript，以查看地圖、篩選資訊並在本瀏覽器保存回饋。</p></div></noscript></main>
   <footer id="site-footer" class="site-footer"></footer>
   <dialog id="detail-dialog" aria-labelledby="dialog-title"></dialog>
 </body>

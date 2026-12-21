@@ -1,0 +1,228 @@
+{
+  "responsive": [
+    {
+      "detour": true,
+      "guide": "A Diversion startB Rejoin pointSome walking and vehicle sections share a mapped road corridor. Visual separation does not establish a separate pavement or a safe crossing.",
+      "hoarding": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 1280
+    },
+    {
+      "detour": true,
+      "guide": "A Mula lenconganB Titik sambungan semulaSesetengah segmen berjalan dan kenderaan berkongsi koridor jalan yang dipetakan. Pemisahan visual tidak mengesahkan kaki lima berasingan atau lintasan selamat.",
+      "hoarding": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 1280
+    },
+    {
+      "detour": true,
+      "guide": "A 绕行起点B 接回点部分步行与车辆路线共用已映射的道路走廊。视觉错开不表示存在独立人行道或安全过街设施。",
+      "hoarding": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 1280
+    },
+    {
+      "detour": true,
+      "guide": "A 繞行起點B 接回點部分步行與車輛路線共用已映射的道路走廊。視覺錯開不表示存在獨立人行道或安全過街設施。",
+      "hoarding": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 1280
+    },
+    {
+      "detour": true,
+      "guide": "A Diversion startB Rejoin pointSome walking and vehicle sections share a mapped road corridor. Visual separation does not establish a separate pavement or a safe crossing.",
+      "hoarding": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 768
+    },
+    {
+      "detour": true,
+      "guide": "A Mula lenconganB Titik sambungan semulaSesetengah segmen berjalan dan kenderaan berkongsi koridor jalan yang dipetakan. Pemisahan visual tidak mengesahkan kaki lima berasingan atau lintasan selamat.",
+      "hoarding": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 768
+    },
+    {
+      "detour": true,
+      "guide": "A 绕行起点B 接回点部分步行与车辆路线共用已映射的道路走廊。视觉错开不表示存在独立人行道或安全过街设施。",
+      "hoarding": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 768
+    },
+    {
+      "detour": true,
+      "guide": "A 繞行起點B 接回點部分步行與車輛路線共用已映射的道路走廊。視覺錯開不表示存在獨立人行道或安全過街設施。",
+      "hoarding": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 768
+    },
+    {
+      "detour": true,
+      "guide": "A Diversion startB Rejoin pointSome walking and vehicle sections share a mapped road corridor. Visual separation does not establish a separate pavement or a safe crossing.",
+      "hoarding": false,
+      "language": "en",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 375
+    },
+    {
+      "detour": true,
+      "guide": "A Mula lenconganB Titik sambungan semulaSesetengah segmen berjalan dan kenderaan berkongsi koridor jalan yang dipetakan. Pemisahan visual tidak mengesahkan kaki lima berasingan atau lintasan selamat.",
+      "hoarding": false,
+      "language": "ms",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 375
+    },
+    {
+      "detour": true,
+      "guide": "A 绕行起点B 接回点部分步行与车辆路线共用已映射的道路走廊。视觉错开不表示存在独立人行道或安全过街设施。",
+      "hoarding": false,
+      "language": "zh-Hans",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 375
+    },
+    {
+      "detour": true,
+      "guide": "A 繞行起點B 接回點部分步行與車輛路線共用已映射的道路走廊。視覺錯開不表示存在獨立人行道或安全過街設施。",
+      "hoarding": false,
+      "language": "zh-Hant",
+      "missing": false,
+      "overflow": false,
+      "pedestrian": true,
+      "station": "S20",
+      "width": 375
+    }
+  ],
+  "localSketch": [
+    {
+      "buildings": 3,
+      "detour": 1,
+      "endpointLabels": [
+        "A",
+        "B"
+      ],
+      "entrances": 2,
+      "hoarding": 1,
+      "overflow": false,
+      "pedestrian": 1,
+      "roads": 65,
+      "station": "S07"
+    },
+    {
+      "buildings": 24,
+      "detour": 1,
+      "endpointLabels": [
+        "A",
+        "B"
+      ],
+      "entrances": 2,
+      "hoarding": 1,
+      "overflow": false,
+      "pedestrian": 1,
+      "roads": 92,
+      "station": "S08"
+    },
+    {
+      "buildings": 14,
+      "detour": 1,
+      "endpointLabels": [
+        "A",
+        "B"
+      ],
+      "entrances": 1,
+      "hoarding": 1,
+      "overflow": false,
+      "pedestrian": 1,
+      "roads": 40,
+      "station": "S09"
+    },
+    {
+      "buildings": 11,
+      "detour": 1,
+      "endpointLabels": [
+        "A",
+        "B"
+      ],
+      "entrances": 1,
+      "hoarding": 1,
+      "overflow": false,
+      "pedestrian": 1,
+      "roads": 19,
+      "station": "S19"
+    },
+    {
+      "buildings": 71,
+      "detour": 1,
+      "endpointLabels": [
+        "A",
+        "B"
+      ],
+      "entrances": 2,
+      "hoarding": 1,
+      "overflow": false,
+      "pedestrian": 1,
+      "roads": 60,
+      "station": "S20"
+    }
+  ],
+  "sourceDisclosure": [
+    {
+      "open": true,
+      "stage": "layer",
+      "station": "S08"
+    },
+    {
+      "open": true,
+      "stage": "locale",
+      "station": "S08"
+    }
+  ],
+  "layerHideObserved": {
+    "hoarding": 1,
+    "detour": 0,
+    "pedestrian": 0,
+    "entrances": 0,
+    "endpoints": 0
+  },
+  "entryRoundTrip": "DB07 → directory dialog → S20 / DEMO-S20 / DB07"
+}

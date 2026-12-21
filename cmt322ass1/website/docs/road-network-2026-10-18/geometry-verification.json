@@ -1,0 +1,428 @@
+{
+  "date": "2026-10-18",
+  "method": "Independent raw XML parse, adjacency and restriction checks, EPSG:32647 Shapely geometry audit; no selection/export function imported or executed.",
+  "implementation": "independent_verify.py",
+  "interiorToleranceMetres": 0.02,
+  "minimumReportedIntersectionMetres": 0.01,
+  "routesSha256": "d89310a1f4bfce99579a37d69663df71174b69e45d56f2b3116ef3d3d89933a8",
+  "scenarios": {
+    "S07": {
+      "stationId": "S07",
+      "sourceSha256": "470854d273fe615c27e593871cde1f26761dc7a62be855195bfff789784281ab",
+      "sourceHashMatches": true,
+      "rawCounts": {
+        "nodes": 2823,
+        "ways": 598,
+        "relations": 76
+      },
+      "obstaclesChecked": {
+        "building": 144,
+        "water": 1,
+        "multipolygonRelations": 0
+      },
+      "incompleteObstacleObjects": [],
+      "invalidObstaclePolygonsRepairedForAudit": [],
+      "incompleteObstacleReview": [],
+      "routes": {
+        "detour": {
+          "stepCount": 28,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 577.01,
+          "exportedLengthMetres": 578.4,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [
+            "10843326",
+            "17038587"
+          ],
+          "issues": [],
+          "warnings": []
+        },
+        "pedestrian": {
+          "stepCount": 26,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 572.36,
+          "exportedLengthMetres": 573.8,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "closedSegment": {
+          "stepCount": 2,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 180.58,
+          "exportedLengthMetres": 181.8,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": null,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        }
+      },
+      "entrances": {
+        "DB01": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        },
+        "DB02": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        }
+      },
+      "failures": [],
+      "warnings": [],
+      "status": "pass-with-limitations"
+    },
+    "S08": {
+      "stationId": "S08",
+      "sourceSha256": "1b61b4e6c6b9ded634725e20e20598d79060bb245a0a6d88caa932e7ab1a6eb6",
+      "sourceHashMatches": true,
+      "rawCounts": {
+        "nodes": 6531,
+        "ways": 864,
+        "relations": 115
+      },
+      "obstaclesChecked": {
+        "building": 219,
+        "water": 2,
+        "multipolygonRelations": 9
+      },
+      "incompleteObstacleObjects": [
+        "relation/15518768"
+      ],
+      "invalidObstaclePolygonsRepairedForAudit": [],
+      "incompleteObstacleReview": [
+        {
+          "object": "relation/15518768",
+          "missingMembers": [
+            {
+              "type": "way",
+              "ref": "1148366663",
+              "role": "inner"
+            }
+          ],
+          "outerEnvelopeComplete": true,
+          "distanceToRoutesMetres": {
+            "detour": 415.21,
+            "pedestrian": 441.59
+          },
+          "distanceToHoardingMetres": 452.87
+        }
+      ],
+      "routes": {
+        "detour": {
+          "stepCount": 26,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 457.56,
+          "exportedLengthMetres": 458.5,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "pedestrian": {
+          "stepCount": 16,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 409.2,
+          "exportedLengthMetres": 410.2,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "closedSegment": {
+          "stepCount": 1,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 63.23,
+          "exportedLengthMetres": 63.7,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": null,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        }
+      },
+      "entrances": {
+        "DB03": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        },
+        "DB04": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        }
+      },
+      "failures": [],
+      "warnings": [],
+      "status": "pass-with-limitations"
+    },
+    "S09": {
+      "stationId": "S09",
+      "sourceSha256": "d4005c2a322655086b8fefd053bd63035627d7e2c1590fc28a8066a3dded5d8f",
+      "sourceHashMatches": true,
+      "rawCounts": {
+        "nodes": 3641,
+        "ways": 540,
+        "relations": 72
+      },
+      "obstaclesChecked": {
+        "building": 140,
+        "water": 1,
+        "multipolygonRelations": 12
+      },
+      "incompleteObstacleObjects": [],
+      "invalidObstaclePolygonsRepairedForAudit": [],
+      "incompleteObstacleReview": [],
+      "routes": {
+        "detour": {
+          "stepCount": 16,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 363.84,
+          "exportedLengthMetres": 364.9,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "pedestrian": {
+          "stepCount": 18,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 259.54,
+          "exportedLengthMetres": 259.9,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "closedSegment": {
+          "stepCount": 1,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 34.85,
+          "exportedLengthMetres": 34.9,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": null,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        }
+      },
+      "entrances": {
+        "DB05": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        }
+      },
+      "failures": [],
+      "warnings": [],
+      "status": "pass-with-limitations"
+    },
+    "S19": {
+      "stationId": "S19",
+      "sourceSha256": "a5f767baaae75dc9fad11be718dc29d63b19699156e5938d9627d7c3a11eda2b",
+      "sourceHashMatches": true,
+      "rawCounts": {
+        "nodes": 6240,
+        "ways": 1284,
+        "relations": 81
+      },
+      "obstaclesChecked": {
+        "building": 776,
+        "water": 4,
+        "multipolygonRelations": 4
+      },
+      "incompleteObstacleObjects": [],
+      "invalidObstaclePolygonsRepairedForAudit": [],
+      "incompleteObstacleReview": [],
+      "routes": {
+        "detour": {
+          "stepCount": 16,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 284.07,
+          "exportedLengthMetres": 285.0,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "pedestrian": {
+          "stepCount": 10,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 224.36,
+          "exportedLengthMetres": 225.0,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "closedSegment": {
+          "stepCount": 2,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 143.38,
+          "exportedLengthMetres": 143.7,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": null,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        }
+      },
+      "entrances": {
+        "DB06": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        }
+      },
+      "failures": [],
+      "warnings": [],
+      "status": "pass-with-limitations"
+    },
+    "S20": {
+      "stationId": "S20",
+      "sourceSha256": "5139d57af1a04d34dfe99a7470f788b8412d78085867849982a1292de97ef804",
+      "sourceHashMatches": true,
+      "rawCounts": {
+        "nodes": 7270,
+        "ways": 1598,
+        "relations": 81
+      },
+      "obstaclesChecked": {
+        "building": 996,
+        "water": 1,
+        "multipolygonRelations": 1
+      },
+      "incompleteObstacleObjects": [
+        "relation/13284837"
+      ],
+      "invalidObstaclePolygonsRepairedForAudit": [],
+      "incompleteObstacleReview": [
+        {
+          "object": "relation/13284837",
+          "missingMembers": [
+            {
+              "type": "way",
+              "ref": "988994884",
+              "role": "inner"
+            }
+          ],
+          "outerEnvelopeComplete": true,
+          "distanceToRoutesMetres": {
+            "detour": 627.65,
+            "pedestrian": 630.51
+          },
+          "distanceToHoardingMetres": 708.92
+        }
+      ],
+      "routes": {
+        "detour": {
+          "stepCount": 32,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 452.82,
+          "exportedLengthMetres": 454.3,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "pedestrian": {
+          "stepCount": 28,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 437.18,
+          "exportedLengthMetres": 438.6,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": 0.0,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        },
+        "closedSegment": {
+          "stepCount": 2,
+          "coordinatesMatchRaw": true,
+          "lengthMetresIndependentUTM": 70.39,
+          "exportedLengthMetres": 70.7,
+          "buildingOrWaterIntersections": [],
+          "hoardingInteriorMetres": null,
+          "levelTaggedWays": [],
+          "relevantTurnRestrictionIds": [],
+          "issues": [],
+          "warnings": []
+        }
+      },
+      "entrances": {
+        "DB07": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        },
+        "DB08": {
+          "rawNodeExists": true,
+          "coordinatesMatchRaw": true,
+          "nodeIsOnReferencedWay": true,
+          "nodeIsOnWalkingRoute": true,
+          "distanceToWalkingMetres": 0.0,
+          "insideHoarding": false
+        }
+      },
+      "failures": [],
+      "warnings": [],
+      "status": "pass-with-limitations"
+    }
+  },
+  "limitations": [
+    "Checks establish consistency with downloaded OSM data, not survey accuracy, live access or legal navigation suitability.",
+    "OSM may omit buildings, barriers, sidewalks or restrictions. Incomplete obstacles are disclosed; no imaginary closure is added.",
+    "Road-centreline pedestrian sections are course walking corridors, not proof of a separate sidewalk or step-free access.",
+    "Two-dimensional obstacle screening is conservative. Any bridge/tunnel/layer-tagged segment requires level-aware review if an overlap is detected.",
+    "The synthetic hoarding and fictional shops remain course scenarios; matching a network node does not identify a real shop entrance."
+  ],
+  "passed": true
+}

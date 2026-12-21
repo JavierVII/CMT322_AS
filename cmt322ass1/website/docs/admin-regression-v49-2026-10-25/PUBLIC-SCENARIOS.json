@@ -1,0 +1,302 @@
+{
+  "recordedAt": "2026-10-25T10:48:29.136Z",
+  "status": "completed_by_root_public_ui",
+  "executor": "root thread, through CUA normal webpage UI",
+  "origin": "https://mutialine-hub.hanbowen9698397.chatgpt.site",
+  "browser": "Codex in-app browser",
+  "viewportWidthsReported": [
+    375,
+    1280
+  ],
+  "viewportCombinationCountFinalized": true,
+  "evidenceFiles": [
+    "public-ui-results.json",
+    "public-scenario-originals.json"
+  ],
+  "scenarios": [
+    {
+      "id": "DEMO-S07",
+      "station": "S07",
+      "descriptionLanguagesChanged": [
+        "en",
+        "ms",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "fieldsChanged": [
+        "description",
+        "status",
+        "dailyEnd"
+      ],
+      "originalStatus": "inProgress",
+      "originalDailyEnd": "18:00",
+      "publicDescriptionVerified": true,
+      "publicHoursVerified": true,
+      "publicMapVerified": true,
+      "restoreSaveConfirmed": true,
+      "publicTestMarkerAbsentAfterRestore": true,
+      "originalMetadataRestored": true,
+      "restorationEvidence": "Root-thread normal-UI execution report plus restore-saved/public-restored entries; originals captured from visible form.",
+      "evidence": [
+        {
+          "station": "S07",
+          "step": "published-locale",
+          "lang": "en",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S07",
+          "step": "published-locale",
+          "lang": "ms",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S07",
+          "step": "published-locale",
+          "lang": "zh-Hans",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S07",
+          "step": "published-locale",
+          "lang": "zh-Hant",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S07",
+          "step": "restore-saved",
+          "success": true
+        },
+        {
+          "station": "S07",
+          "step": "public-restored",
+          "noTestMarker": true
+        }
+      ]
+    },
+    {
+      "id": "DEMO-S08",
+      "station": "S08",
+      "descriptionLanguagesChanged": [
+        "en"
+      ],
+      "fieldsChanged": [
+        "description",
+        "status",
+        "dailyEnd"
+      ],
+      "originalStatus": "planned",
+      "originalDailyEnd": "18:00",
+      "publicDescriptionVerified": true,
+      "publicHoursVerified": true,
+      "publicMapVerified": true,
+      "restoreSaveConfirmed": true,
+      "publicTestMarkerAbsentAfterRestore": true,
+      "originalMetadataRestored": true,
+      "restorationEvidence": "Root-thread normal-UI execution report plus restore-saved/public-restored entries; originals captured from visible form.",
+      "evidence": [
+        {
+          "station": "S08",
+          "step": "published",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S08",
+          "step": "restore-saved",
+          "success": true
+        },
+        {
+          "station": "S08",
+          "step": "public-restored",
+          "noTestMarker": true
+        }
+      ]
+    },
+    {
+      "id": "DEMO-S09",
+      "station": "S09",
+      "descriptionLanguagesChanged": [
+        "en"
+      ],
+      "fieldsChanged": [
+        "description",
+        "status",
+        "dailyEnd"
+      ],
+      "originalStatus": "inProgress",
+      "originalDailyEnd": "18:00",
+      "publicDescriptionVerified": true,
+      "publicHoursVerified": true,
+      "publicMapVerified": true,
+      "restoreSaveConfirmed": true,
+      "publicTestMarkerAbsentAfterRestore": true,
+      "originalMetadataRestored": true,
+      "restorationEvidence": "Root-thread normal-UI execution report plus restore-saved/public-restored entries; originals captured from visible form.",
+      "evidence": [
+        {
+          "station": "S09",
+          "step": "published",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S09",
+          "step": "restore-saved",
+          "success": true
+        },
+        {
+          "station": "S09",
+          "step": "public-restored",
+          "noTestMarker": true
+        }
+      ]
+    },
+    {
+      "id": "DEMO-S19",
+      "station": "S19",
+      "descriptionLanguagesChanged": [
+        "en"
+      ],
+      "fieldsChanged": [
+        "description",
+        "status",
+        "dailyEnd"
+      ],
+      "originalStatus": "completed",
+      "originalDailyEnd": "18:00",
+      "publicDescriptionVerified": true,
+      "publicHoursVerified": true,
+      "publicMapVerified": true,
+      "restoreSaveConfirmed": true,
+      "publicTestMarkerAbsentAfterRestore": true,
+      "originalMetadataRestored": true,
+      "restorationEvidence": "Root-thread normal-UI execution report plus restore-saved/public-restored entries; originals captured from visible form.",
+      "evidence": [
+        {
+          "station": "S19",
+          "step": "published",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S19",
+          "step": "restore-saved",
+          "success": true
+        },
+        {
+          "station": "S19",
+          "step": "public-restored",
+          "noTestMarker": true
+        }
+      ]
+    },
+    {
+      "id": "DEMO-S20",
+      "station": "S20",
+      "descriptionLanguagesChanged": [
+        "en"
+      ],
+      "fieldsChanged": [
+        "description",
+        "status",
+        "dailyEnd"
+      ],
+      "originalStatus": "planned",
+      "originalDailyEnd": "18:00",
+      "publicDescriptionVerified": true,
+      "publicHoursVerified": true,
+      "publicMapVerified": true,
+      "restoreSaveConfirmed": true,
+      "publicTestMarkerAbsentAfterRestore": true,
+      "originalMetadataRestored": true,
+      "restorationEvidence": "Root-thread normal-UI execution report plus restore-saved/public-restored entries; originals captured from visible form.",
+      "evidence": [
+        {
+          "station": "S20",
+          "step": "published",
+          "hours": true,
+          "map": true,
+          "text": true
+        },
+        {
+          "station": "S20",
+          "step": "restore-saved",
+          "success": true
+        },
+        {
+          "station": "S20",
+          "step": "public-restored",
+          "hoursRestored": true,
+          "noTestMarker": true
+        }
+      ]
+    }
+  ],
+  "postDeploymentS20FocusCheck": {
+    "field": "dailyEnd",
+    "temporaryValue": "17:50",
+    "restoredValue": "18:00",
+    "restored": true,
+    "focusedResult": "scenario-save-success",
+    "source": "Root-thread execution report and public-ui-results.json issues[Save result loses keyboard focus]",
+    "finalInventoryRecheckPending": false
+  },
+  "geometry": {
+    "edited": false,
+    "uiFieldsRemainReadOnly": true,
+    "publicMapObserved": true,
+    "publicByteHashCompared": false,
+    "localHashEvidence": "scenario-http-results.json is a separate local fixture check"
+  },
+  "originalMetadataRestorationReported": true,
+  "publicChangesThroughApi": false,
+  "previousSubagentBlock": {
+    "resolvedBy": "Root-thread execution; this subagent still has no browser connection",
+    "createdTabsBySubagent": [],
+    "publicWritesBySubagent": 0
+  },
+  "notVerified": [
+    "Standalone Chrome/Edge/Firefox",
+    "Physical mobile device and soft keyboard",
+    "Real OAuth login or SMTP registration/recovery flow",
+    "Live injected timeout/conflict/identity-change faults",
+    "Public geometry byte hash comparison"
+  ],
+  "finalization": "Root completed final administrator and fresh public-map checks. Five scenario metadata edits were restored; S20 retained 08:00–18:00, no test marker and working business linkage.",
+  "layoutEvidence": {
+    "observations": 56,
+    "distinctModuleLanguageWidthCombinations": 52,
+    "repeatObservations": 4,
+    "horizontalOverflowCount": 0,
+    "layerToggleChecks": 3,
+    "source": "public-ui-results.json layout"
+  },
+  "postDeploymentS20FinalState": {
+    "dailyEnd": "18:00",
+    "status": "planned",
+    "source": "Root final visible administrator-form check"
+  },
+  "postDeploymentS20PublicEvidence": [
+    {
+      "station": "S20",
+      "step": "postdeploy-final-public",
+      "businessLinked": true,
+      "hoursRestored": true,
+      "map": true,
+      "noTestMarker": true,
+      "selectedBusiness": true
+    }
+  ]
+}

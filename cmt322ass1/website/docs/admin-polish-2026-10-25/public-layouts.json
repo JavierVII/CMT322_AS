@@ -1,0 +1,358 @@
+[
+  {
+    "module": "feedback",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "announcements",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "announcements",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "announcements.html?source=demo&announcement=DA01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "businesses",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "directory.html?source=demo&business=DB01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1&entrances=1&pedestrian=1&business=DB01"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "businesses",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "directory.html?source=demo&business=DB01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1&entrances=1&pedestrian=1&business=DB01"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "directory.html?source=demo&business=DB01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1&entrances=1&pedestrian=1&business=DB01"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "directory.html?source=demo&business=DB01",
+      "map.html?source=demo&view=streets&station=S07&impacts=1&entrances=1&pedestrian=1&business=DB01"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "scenarios",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "scenarios",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 375
+  },
+  {
+    "module": "scenarios",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "scenarios",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "scenarios",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "links": [
+      "map.html?source=demo&view=streets&station=S07&scenario=DEMO-S07&impacts=1&hoarding=1&detour=1&pedestrian=1"
+    ],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "businesses",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "businesses",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "businesses",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "announcements",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "announcements",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "announcements",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "feedback",
+    "lang": "en",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "feedback",
+    "lang": "ms",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hans",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  },
+  {
+    "module": "feedback",
+    "lang": "zh-Hant",
+    "detail": "block",
+    "duplicates": [],
+    "overflow": false,
+    "savePosition": "sticky",
+    "width": 1280
+  }
+]

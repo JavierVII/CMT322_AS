@@ -1,0 +1,878 @@
+{
+  "viewportLanguageStates": [
+    {
+      "groups": [
+        "Local residents",
+        "Commuters & visitors",
+        "Businesses & customers"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Check construction notices"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Share a neighbourhood concern"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "View access routes"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Read travel notices"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Find shops & entrances"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Report an access issue"
+        }
+      ],
+      "locale": "en",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "groups": [
+        "Penduduk setempat",
+        "Pengulang-alik & pelawat",
+        "Peniaga & pelanggan"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Semak notis pembinaan"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Kongsi masalah kejiranan"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "Lihat laluan akses"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Baca notis perjalanan"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Cari kedai & pintu masuk"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Laporkan masalah akses"
+        }
+      ],
+      "locale": "ms",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤与到访",
+        "沿线商家与顾客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身边的问题"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地图"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "阅读出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家与入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反馈出入问题"
+        }
+      ],
+      "locale": "zh-Hans",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤與到訪",
+        "沿線商家與顧客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身邊的問題"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地圖"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "閱讀出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家與入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "回饋出入問題"
+        }
+      ],
+      "locale": "zh-Hant",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "groups": [
+        "Local residents",
+        "Commuters & visitors",
+        "Businesses & customers"
+      ],
+      "links": [
+        {
+          "height": 66,
+          "href": "announcements.html?source=demo",
+          "text": "Check construction notices"
+        },
+        {
+          "height": 92,
+          "href": "feedback.html?source=demo",
+          "text": "Share a neighbourhood concern"
+        },
+        {
+          "height": 66,
+          "href": "map.html?source=demo",
+          "text": "View access routes"
+        },
+        {
+          "height": 66,
+          "href": "announcements.html?source=demo",
+          "text": "Read travel notices"
+        },
+        {
+          "height": 66,
+          "href": "directory.html?source=demo",
+          "text": "Find shops & entrances"
+        },
+        {
+          "height": 66,
+          "href": "feedback.html?source=demo",
+          "text": "Report an access issue"
+        }
+      ],
+      "locale": "en",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "groups": [
+        "Penduduk setempat",
+        "Pengulang-alik & pelawat",
+        "Peniaga & pelanggan"
+      ],
+      "links": [
+        {
+          "height": 66,
+          "href": "announcements.html?source=demo",
+          "text": "Semak notis pembinaan"
+        },
+        {
+          "height": 66,
+          "href": "feedback.html?source=demo",
+          "text": "Kongsi masalah kejiranan"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "Lihat laluan akses"
+        },
+        {
+          "height": 66,
+          "href": "announcements.html?source=demo",
+          "text": "Baca notis perjalanan"
+        },
+        {
+          "height": 66,
+          "href": "directory.html?source=demo",
+          "text": "Cari kedai & pintu masuk"
+        },
+        {
+          "height": 66,
+          "href": "feedback.html?source=demo",
+          "text": "Laporkan masalah akses"
+        }
+      ],
+      "locale": "ms",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤与到访",
+        "沿线商家与顾客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身边的问题"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地图"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "阅读出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家与入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反馈出入问题"
+        }
+      ],
+      "locale": "zh-Hans",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤與到訪",
+        "沿線商家與顧客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身邊的問題"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地圖"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "閱讀出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家與入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "回饋出入問題"
+        }
+      ],
+      "locale": "zh-Hant",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "groups": [
+        "Local residents",
+        "Commuters & visitors",
+        "Businesses & customers"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Check construction notices"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Share a neighbourhood concern"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "View access routes"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Read travel notices"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Find shops & entrances"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Report an access issue"
+        }
+      ],
+      "locale": "en",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 580
+    },
+    {
+      "groups": [
+        "Penduduk setempat",
+        "Pengulang-alik & pelawat",
+        "Peniaga & pelanggan"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Semak notis pembinaan"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Kongsi masalah kejiranan"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "Lihat laluan akses"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Baca notis perjalanan"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Cari kedai & pintu masuk"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Laporkan masalah akses"
+        }
+      ],
+      "locale": "ms",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 580
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤与到访",
+        "沿线商家与顾客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身边的问题"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地图"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "阅读出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家与入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反馈出入问题"
+        }
+      ],
+      "locale": "zh-Hans",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 580
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤與到訪",
+        "沿線商家與顧客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身邊的問題"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地圖"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "閱讀出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家與入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "回饋出入問題"
+        }
+      ],
+      "locale": "zh-Hant",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 580
+    },
+    {
+      "groups": [
+        "Local residents",
+        "Commuters & visitors",
+        "Businesses & customers"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Check construction notices"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Share a neighbourhood concern"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "View access routes"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Read travel notices"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Find shops & entrances"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Report an access issue"
+        }
+      ],
+      "locale": "en",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "groups": [
+        "Penduduk setempat",
+        "Pengulang-alik & pelawat",
+        "Peniaga & pelanggan"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Semak notis pembinaan"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Kongsi masalah kejiranan"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "Lihat laluan akses"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "Baca notis perjalanan"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "Cari kedai & pintu masuk"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "Laporkan masalah akses"
+        }
+      ],
+      "locale": "ms",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤与到访",
+        "沿线商家与顾客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身边的问题"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地图"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "阅读出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家与入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反馈出入问题"
+        }
+      ],
+      "locale": "zh-Hans",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "groups": [
+        "附近居民",
+        "通勤與到訪",
+        "沿線商家與顧客"
+      ],
+      "links": [
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "查看施工公告"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "反映身邊的問題"
+        },
+        {
+          "height": 44,
+          "href": "map.html?source=demo",
+          "text": "查看通行地圖"
+        },
+        {
+          "height": 44,
+          "href": "announcements.html?source=demo",
+          "text": "閱讀出行公告"
+        },
+        {
+          "height": 44,
+          "href": "directory.html?source=demo",
+          "text": "查找商家與入口"
+        },
+        {
+          "height": 44,
+          "href": "feedback.html?source=demo",
+          "text": "回饋出入問題"
+        }
+      ],
+      "locale": "zh-Hant",
+      "missing": false,
+      "order": [
+        "home-section reference-panorama home-project-intro",
+        "home-section home-services reference-reveal reference-reveal-pending",
+        "area-overview home-section home-map-feature"
+      ],
+      "overflow": false,
+      "width": 375
+    }
+  ],
+  "sourceSwitch": {
+    "links": [
+      {
+        "href": "announcements.html?source=official",
+        "id": "service-residentsNotices"
+      },
+      {
+        "href": "feedback.html?source=official",
+        "id": "service-residentsFeedback"
+      },
+      {
+        "href": "map.html?source=official",
+        "id": "service-travellersMap"
+      },
+      {
+        "href": "announcements.html?source=official",
+        "id": "service-travellersNotices"
+      },
+      {
+        "href": "directory.html?source=official",
+        "id": "service-businessesDirectory"
+      },
+      {
+        "href": "feedback.html?source=official",
+        "id": "service-businessesFeedback"
+      }
+    ],
+    "url": "http://localhost:3220/?source=official#community-services"
+  },
+  "flows": [
+    {
+      "dialog": true,
+      "flow": "demo-dialog-language",
+      "language": "en",
+      "link": [
+        {
+          "href": "feedback.html?source=demo&station=S20",
+          "label": "Report an access issue here · S20 · KOMTAR",
+          "text": "Report an access issue here"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "dialog": true,
+      "flow": "demo-dialog-language",
+      "language": "ms",
+      "link": [
+        {
+          "href": "feedback.html?source=demo&station=S20",
+          "label": "Laporkan masalah akses di sini · S20 · KOMTAR",
+          "text": "Laporkan masalah akses di sini"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "dialog": true,
+      "flow": "demo-dialog-language",
+      "language": "zh-Hans",
+      "link": [
+        {
+          "href": "feedback.html?source=demo&station=S20",
+          "label": "反馈此处出入问题 · S20 · KOMTAR",
+          "text": "反馈此处出入问题"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "dialog": true,
+      "flow": "demo-dialog-language",
+      "language": "zh-Hant",
+      "link": [
+        {
+          "href": "feedback.html?source=demo&station=S20",
+          "label": "反映此處出入問題 · S20 · KOMTAR",
+          "text": "反映此處出入問題"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "description": "",
+      "flow": "demo-feedback-preselection",
+      "station": "S20",
+      "title": "",
+      "url": "http://localhost:3220/feedback.html?source=demo&station=S20"
+    },
+    {
+      "dialog": true,
+      "feedback": "feedback.html?source=official&station=S08",
+      "flow": "official-dialog-keyboard",
+      "focusedElement": {
+        "tag": "BUTTON",
+        "text": "Close details"
+      }
+    },
+    {
+      "description": "",
+      "flow": "official-feedback-preselection",
+      "station": "S08",
+      "title": "",
+      "url": "http://localhost:3220/feedback.html?source=official&station=S08"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{"checkedAt":"2026-12-04T15:05:05.759Z","phase":"started","role":"admin","timing":{"idleExpiresAt":1796398503000,"expiresAt":1797001503000,"serverNow":1796396704000,"idleTimeoutSeconds":1800},"cookies":[{"name":"__Host-ml-access","httpOnly":true,"secure":true,"sameSite":true,"cleared":false},{"name":"__Host-ml-refresh","httpOnly":true,"secure":true,"sameSite":true,"cleared":false},{"name":"__Host-ml-session","httpOnly":true,"secure":true,"sameSite":true,"cleared":false},{"name":"__cf_bm","httpOnly":true,"secure":true,"sameSite":false,"cleared":false}]}
+{"checkedAt":"2026-12-04T15:10:14.720Z","phase":"passive-check","elapsedSeconds":309,"deadlineUnchanged":true}
+{"checkedAt":"2026-12-04T15:14:32.075Z","phase":"network-retry","path":"/api/auth/session","attempt":1}
+{"checkedAt":"2026-12-04T15:15:36.775Z","phase":"passive-check","elapsedSeconds":631,"deadlineUnchanged":true}
+{"checkedAt":"2026-12-04T15:20:46.092Z","phase":"passive-check","elapsedSeconds":941,"deadlineUnchanged":true}
+{"checkedAt":"2026-12-04T15:25:03.514Z","phase":"network-retry","path":"/api/auth/session","attempt":1}
+{"checkedAt":"2026-12-04T15:26:08.236Z","phase":"passive-check","elapsedSeconds":1263,"deadlineUnchanged":true}
+{"checkedAt":"2026-12-04T15:30:25.439Z","phase":"network-retry","path":"/api/auth/session","attempt":1}
+{"checkedAt":"2026-12-04T15:31:30.045Z","phase":"passive-check","elapsedSeconds":1585,"deadlineUnchanged":true}
+{"checkedAt":"2026-12-04T15:35:05.042Z","phase":"expired-confirmed","sessionExpired":true,"authenticated":false}
+{"checkedAt":"2026-12-04T15:35:06.372Z","phase":"passed","elapsedSeconds":1802,"expired":true,"cookieClear":[{"name":"__Host-ml-access","httpOnly":true,"secure":true,"sameSite":true,"cleared":true},{"name":"__Host-ml-refresh","httpOnly":true,"secure":true,"sameSite":true,"cleared":true},{"name":"__Host-ml-session","httpOnly":true,"secure":true,"sameSite":true,"cleared":true},{"name":"__cf_bm","httpOnly":true,"secure":true,"sameSite":false,"cleared":false}],"account":401,"admin":401,"activity":401,"authenticatedSubmit":401,"submitError":"sessionExpired"}

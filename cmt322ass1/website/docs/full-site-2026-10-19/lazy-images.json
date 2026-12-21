@@ -1,0 +1,174 @@
+[
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/community-1.png",
+        "width": 398
+      },
+      {
+        "complete": true,
+        "src": "assets/images/community-2.png",
+        "width": 398
+      },
+      {
+        "complete": true,
+        "src": "assets/images/community-3.png",
+        "width": 398
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-transit.jpg",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-line.png",
+        "width": 400
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-transit.jpg",
+        "width": 1920
+      }
+    ],
+    "page": "home",
+    "pending": 0,
+    "width": 375
+  },
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/community-1.png",
+        "width": 1400
+      },
+      {
+        "complete": true,
+        "src": "assets/images/community-2.png",
+        "width": 1400
+      },
+      {
+        "complete": true,
+        "src": "assets/images/community-3.png",
+        "width": 1400
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-transit.jpg",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-line.png",
+        "width": 400
+      },
+      {
+        "complete": true,
+        "src": "assets/images/ref-home-transit.jpg",
+        "width": 1920
+      }
+    ],
+    "page": "home",
+    "pending": 0,
+    "width": 1280
+  },
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/ref-penang-panorama.jpg",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-airport.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-fiz.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-usm-campus.png",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-george-town.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-penang-sentral.jpg",
+        "width": 1920
+      }
+    ],
+    "page": "project",
+    "pending": 0,
+    "width": 375
+  },
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/ref-penang-panorama.jpg",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-airport.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-fiz.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-usm-campus.png",
+        "width": 1920
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-george-town.jpg",
+        "width": 1024
+      },
+      {
+        "complete": true,
+        "src": "assets/images/project-penang-sentral.jpg",
+        "width": 1920
+      }
+    ],
+    "page": "project",
+    "pending": 0,
+    "width": 1280
+  },
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/ref-business-illustration.png",
+        "width": 1024
+      }
+    ],
+    "page": "directory",
+    "pending": 0,
+    "width": 375
+  },
+  {
+    "images": [
+      {
+        "complete": true,
+        "src": "assets/images/ref-business-illustration.png",
+        "width": 1024
+      }
+    ],
+    "page": "directory",
+    "pending": 0,
+    "width": 1280
+  }
+]

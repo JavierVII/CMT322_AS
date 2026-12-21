@@ -1,0 +1,225 @@
+[
+  {
+    "case": "demo submission",
+    "completed": 1,
+    "description": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶",
+    "pending": 3,
+    "record": "回饋編號\nFB-20261018-2A39A1BC\n類別\n建議\n關聯車站\nS07 · Jalan Tengah 查看車站\n提交時間\n2026年10月18日 23:50\n預計答覆\n待評估",
+    "status": "已提交",
+    "title": "QA · 表单联动检查",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-2A39A1BC"
+  },
+  {
+    "case": "saved record reload and locale",
+    "completed": 1,
+    "lang": "en",
+    "pending": 3,
+    "status": "Submitted",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-2A39A1BC"
+  },
+  {
+    "case": "saved record reload and locale",
+    "completed": 1,
+    "lang": "ms",
+    "pending": 3,
+    "status": "Dihantar",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-2A39A1BC"
+  },
+  {
+    "case": "saved record reload and locale",
+    "completed": 1,
+    "lang": "zh-Hans",
+    "pending": 3,
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-2A39A1BC"
+  },
+  {
+    "case": "saved record reload and locale",
+    "completed": 1,
+    "lang": "zh-Hant",
+    "pending": 3,
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=demo&id=FB-20261018-2A39A1BC"
+  },
+  {
+    "case": "map entry official S31",
+    "category": "",
+    "description": "",
+    "station": "S31",
+    "title": "",
+    "url": "http://localhost:3220/feedback.html?source=official&station=S31"
+  },
+  {
+    "case": "official-mode submission",
+    "completed": 1,
+    "meta": "回饋編號\nFB-20261018-3E3F6F5A\n類別\n諮詢\n關聯車站\nS31 · Penang Sentral 查看車站\n提交時間\n2026年10月18日 23:50\n預計答覆\n待評估",
+    "pending": 3,
+    "status": "已提交",
+    "url": "http://localhost:3220/track.html?source=official&id=FB-20261018-3E3F6F5A"
+  },
+  {
+    "case": "back from tracking",
+    "disabled": false,
+    "url": "http://localhost:3220/feedback.html?source=official&station=S31"
+  },
+  {
+    "case": "S17 remains selectable with qualification",
+    "help": "S17 站址座標尚未核實，可按站名關聯回饋。",
+    "station": "S17"
+  },
+  {
+    "case": "invalid station not selected",
+    "station": ""
+  },
+  {
+    "case": "empty submission follows field order",
+    "focus": "locationId",
+    "invalid": [
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "locationId"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "category"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "title"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "description"
+      },
+      {
+        "border": "rgb(50, 50, 50)",
+        "id": "consent"
+      }
+    ],
+    "order": [
+      "locationId",
+      "category",
+      "title",
+      "description",
+      "email",
+      "consent"
+    ],
+    "url": "http://localhost:3220/feedback.html?source=demo"
+  },
+  {
+    "case": "localized validation",
+    "description": "Too short",
+    "email": "<redacted>",
+    "errors": [
+      "Enter a description of 20–2,000 characters after trimming spaces.",
+      "Enter a valid email address of no more than 254 characters, or leave it blank.",
+      "Please confirm that you understand how your feedback is saved."
+    ],
+    "invalid": [
+      "description",
+      "email",
+      "consent"
+    ],
+    "lang": "en",
+    "station": "S03",
+    "title": "Short description validation"
+  },
+  {
+    "case": "localized validation",
+    "description": "Too short",
+    "email": "<redacted>",
+    "errors": [
+      "Masukkan penerangan sepanjang 20–2,000 aksara selepas ruang di awal dan akhir dibuang.",
+      "Masukkan alamat e-mel yang sah, maksimum 254 aksara, atau biarkan kosong.",
+      "Sila sahkan bahawa anda memahami cara maklum balas disimpan."
+    ],
+    "invalid": [
+      "description",
+      "email",
+      "consent"
+    ],
+    "lang": "ms",
+    "station": "S03",
+    "title": "Short description validation"
+  },
+  {
+    "case": "localized validation",
+    "description": "Too short",
+    "email": "<redacted>",
+    "errors": [
+      "去除首尾空白后，描述须为 20–2,000 个字符。",
+      "请输入有效邮箱，最多 254 个字符；也可留空。",
+      "请确认已了解反馈的保存方式。"
+    ],
+    "invalid": [
+      "description",
+      "email",
+      "consent"
+    ],
+    "lang": "zh-Hans",
+    "station": "S03",
+    "title": "Short description validation"
+  },
+  {
+    "case": "localized validation",
+    "description": "Too short",
+    "email": "<redacted>",
+    "errors": [
+      "去除首尾空白後，描述須為 20–2,000 個字元。",
+      "請輸入有效電子郵件，最多 254 個字元；也可留空。",
+      "請確認已了解回饋的儲存方式。"
+    ],
+    "invalid": [
+      "description",
+      "email",
+      "consent"
+    ],
+    "lang": "zh-Hant",
+    "station": "S03",
+    "title": "Short description validation"
+  },
+  {
+    "case": "final error styling",
+    "errors": [
+      {
+        "color": "rgb(165, 41, 37)",
+        "id": "locationId-error"
+      },
+      {
+        "color": "rgb(165, 41, 37)",
+        "id": "category-error"
+      },
+      {
+        "color": "rgb(165, 41, 37)",
+        "id": "title-error"
+      },
+      {
+        "color": "rgb(165, 41, 37)",
+        "id": "description-error"
+      },
+      {
+        "color": "rgb(165, 41, 37)",
+        "id": "consent-error"
+      }
+    ],
+    "focus": "locationId",
+    "invalid": [
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "locationId"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "category"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "title"
+      },
+      {
+        "border": "rgb(165, 41, 37)",
+        "id": "description"
+      }
+    ]
+  }
+]

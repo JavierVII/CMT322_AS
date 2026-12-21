@@ -1,50 +1,141 @@
-import { initLayout, t, content, esc, formatDate, onLocaleChange } from './common.js';
-import { announcements, zones } from './data.js';
+import { initLayout, t, content, esc, onLocaleChange, locale, revealReference } from './common.js';
+import { communityAnnouncements, loadCommunityAnnouncements, onCommunityAnnouncements, announcementLoadMessage } from './announcement-data.js';
+import { renderAnnouncementPoster } from './announcement-poster.js';
+import {initialSource,setSourceURL} from './source-controls.js';
+import { mountHomeMotion, homeMotionText } from './home-motion.js';
+import { projectHomeText } from './project-home.js';
+import { homeServiceText } from './home-service-strings.js';
 
+// The homepage is the community service entry; source references live in the footer.
+const source='demo';
+if(initialSource()==='official')setSourceURL(source);
 initLayout('home');
 const main = document.getElementById('main');
-const latest = [...announcements].sort((a, b) => new Date(b.publishAt) - new Date(a.publishAt) || a.id.localeCompare(b.id)).slice(0, 3);
-const features = [
-  ['announcements', 'announcements.html', 'info.featureAnnouncements'],
-  ['map', 'map.html', 'info.featureMap'],
-  ['directory', 'directory.html', 'info.featureDirectory'],
-  ['feedback', 'feedback.html', 'info.featureFeedback'],
-  ['track', 'track.html', 'info.featureTrack']
-];
-function icon(name) {
-  const paths = {
-    announcements: '<path d="M5 5h14v16H5zM8 2v6m8-6v6M8 11h8M8 15h5"/>',
-    map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',
-    directory: '<path d="M4 10v11h16V10M3 10l2-7h14l2 7M3 10c0 3 5 3 5 0 0 3 5 3 5 0 0 3 8 3 8 0M9 21v-7h6v7"/>',
-    feedback: '<path d="M4 4h16v12H9l-5 5zM8 8h8M8 12h5"/>',
-    track: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/>'
+const pageLink=href=>`${href}?source=${source}`;
+const arrow = '<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 16h21M17 7l9 9-9 9"/></svg>';
+const serviceIcons={
+  residents:'<path d="m4 13 12-9 12 9M7 11v17h18V11M13 28v-9h6v9"/>',
+  travellers:'<rect x="7" y="4" width="18" height="21" rx="5"/><path d="M7 15h18M13 8h6M11 29l2-4m6 0 2 4M11 20h2m6 0h2"/>',
+  businesses:'<path d="M5 13h22l-3-8H8l-3 8Zm2 5v10h18V18M12 28v-9h8v9M5 13v2a3.7 3.7 0 0 0 7.4 0 3.6 3.6 0 0 0 7.2 0 3.7 3.7 0 0 0 7.4 0v-2"/>'
+};
+let disposeMotion = () => {};
+const heroState = { active: 0, paused: null };
+let projectExpanded=false;
+let projectPinned=false;
+
+function mountProjectCard() {
+  const card=main.querySelector('.home-project-card');
+  const toggle=card.querySelector('#project-reveal-toggle');
+  const details=card.querySelector('#project-details');
+  let lastPointer='';
+  const setExpanded=open=>{
+    projectExpanded=open;
+    card.classList.toggle('is-open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+    details.inert=!open;
+    details.setAttribute('aria-hidden',String(!open));
   };
-  return `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${paths[name]}</svg>`;
+  setExpanded(projectExpanded);
+  card.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse')setExpanded(true);});
+  card.addEventListener('pointerleave',event=>{
+    if(event.pointerType!=='mouse')return;
+    const keyboardFocus=card.contains(document.activeElement)&&document.activeElement.matches(':focus-visible');
+    setExpanded(projectPinned||keyboardFocus);
+  });
+  toggle.addEventListener('pointerdown',event=>{lastPointer=event.pointerType;});
+  toggle.addEventListener('click',event=>{
+    if(event.detail>0&&lastPointer==='mouse'){setExpanded(true);return;}
+    const open=!projectExpanded;
+    projectPinned=open&&(event.detail===0||lastPointer!=='mouse');
+    setExpanded(open);
+  });
+  card.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))setExpanded(true);});
+  card.addEventListener('focusout',event=>{
+    if(!card.contains(event.relatedTarget)&&!projectPinned&&!card.matches(':hover'))setExpanded(false);
+  });
+  card.addEventListener('keydown',event=>{
+    if(event.key!=='Escape'||!projectExpanded)return;
+    event.preventDefault();projectPinned=false;
+    toggle.focus({preventScroll:true});setExpanded(false);
+  });
 }
+
 function render() {
+  const focus=document.activeElement?.id;
+  const activeId=main.querySelector('[data-hero-slide].is-active')?.id;
+  disposeMotion();
+  const latest=[...communityAnnouncements()].sort((a,b)=>new Date(b.publishAt)-new Date(a.publishAt)||a.id.localeCompare(b.id)).slice(0,3);
+  const words = homeMotionText(locale());
+  const project = projectHomeText(locale());
+  const services = homeServiceText(locale());
+  const heroSlides = [
+    ...[1,2,3].map(number => ({ id: `community-${number}`, kind: 'community', number, label: words.communityPhoto(number) })),
+    ...latest.map(item => ({ id: `announcement-${item.id}`, kind: 'announcement', item, label: content(item.title) }))
+  ];
+  if(activeId){
+    const next=heroSlides.findIndex(slide=>`hero-${slide.id}`===activeId);
+    heroState.active=next<0?0:next;
+    if(next<0)heroState.remaining=5000;
+  }
+  const posterSource=(item,mobile,index)=>`data:image/svg+xml;charset=utf-8,${encodeURIComponent(renderAnnouncementPoster(item,locale(),mobile,index,latest.length).svg)}`;
   main.innerHTML = `
-    <section class="home-intro" aria-labelledby="hero-title">
-      <div class="container">
-        <div>
-          <p class="page-context">${esc(t('info.community'))}</p>
-          <h1 id="hero-title">${esc(t('info.heroTitle')).replaceAll('\n', '<br>')}</h1>
-          <p class="lead">${esc(t('info.heroText'))}</p>
-          <div class="hero-actions"><a class="button" href="map.html">${esc(t('info.exploreMap'))}</a><a class="button button-secondary" href="feedback.html">${esc(t('info.submitFeedback'))}</a></div>
+    <section class="home-intro" id="latest-title" aria-labelledby="hero-title">
+      <div class="container home-hero-frame">
+        <div class="hero-photography" role="group" aria-label="${esc(words.slideshow)}">
+          ${heroSlides.map((slide, index) => {
+            const state = `id="hero-${slide.id}" data-hero-slide data-hero-kind="${slide.kind}" aria-hidden="${index !== heroState.active}" ${index === heroState.active ? '' : 'inert'}`;
+            const activeClass = index === heroState.active ? 'is-active' : '';
+            if (slide.kind === 'community') return `<div class="hero-slide hero-community-slide ${activeClass}" ${state}><picture><source media="(max-width: 767px)" srcset="assets/images/community-${slide.number}-mobile.png"><img src="assets/images/community-${slide.number}.png" alt="" width="1400" height="825" ${index === 0 ? 'fetchpriority="high"' : 'loading="eager"'}></picture></div>`;
+            const item = slide.item;
+            return `<a class="hero-slide hero-poster-link ${activeClass}" ${state} href="announcements.html?source=${source}&amp;announcement=${encodeURIComponent(item.id)}"><picture><source media="(max-width: 767px)" srcset="${esc(posterSource(item,true,index-3))}"><img src="${esc(posterSource(item,false,index-3))}" alt="${esc(`${content(item.title)} · ${content(item.locationText)} · ${content(item.sourceWindow)}. ${t('info.viewAnnouncement')}`)}" width="1400" height="825" loading="eager"></picture></a>`;
+          }).join('')}
         </div>
-        <section class="area-overview" aria-labelledby="area-title"><h2 id="area-title">${esc(t('info.areaOverview'))}</h2><ul>${zones.map(zone => `<li><a href="map.html?zone=${encodeURIComponent(zone.id)}"><span class="area-code">${esc(zone.id)}</span><span class="area-name">${esc(content(zone.name))}</span><span class="badge status-${esc(zone.status)}">${esc(t('status.' + zone.status))}</span></a></li>`).join('')}</ul></section>
+        <div class="hero-copy">
+          <div class="hero-title-mask"><h1 id="hero-title" class="hero-brand-title">MutiaLine Hub</h1></div>
+          <div class="hero-statement-mask"><p class="hero-statement">${words.headline.map(line=>`<span class="hero-line">${esc(line)}</span>`).join('')}</p></div>
+          <div class="hero-controls" aria-label="${esc(words.controls)}">
+            <div class="hero-dots">${heroSlides.map((slide, index) => `<button type="button" class="hero-dot" id="hero-dot-${slide.id}" data-hero-dot="${index}" aria-label="${esc(`${words.photo(index + 1)}: ${slide.label}`)}" aria-controls="hero-${slide.id}" aria-pressed="${index === heroState.active}"><span></span></button>`).join('')}</div>
+            <button type="button" class="hero-pause" id="hero-playback" data-hero-pause aria-label="${esc(words.pause)}"><svg data-pause-icon viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 4h3v12H5zM12 4h3v12h-3z"/></svg><svg data-play-icon viewBox="0 0 20 20" aria-hidden="true" fill="currentColor" hidden><path d="m6 3 11 7-11 7z"/></svg></button>
+            <span class="sr-only" data-hero-status aria-live="polite" aria-atomic="true"></span>
+            <a class="hero-all-notices" id="hero-all-notices" href="${pageLink('announcements.html')}">${esc(t('info.viewAll'))}${arrow}</a>
+          </div>
+        </div>
       </div>
     </section>
+    <div class="container" id="announcement-load-message">${announcementLoadMessage(locale(),{showEmpty:true})}</div>
     <div class="container home-content">
-      <section class="home-section" aria-labelledby="latest-title">
-        <div class="section-heading"><h2 id="latest-title">${esc(t('info.latestTitle'))}</h2><a class="text-link" href="announcements.html">${esc(t('info.viewAll'))}</a></div>
-        <div class="announcement-list">${latest.map(item => {
-          const places = item.zoneIds.map(id => content(zones.find(zone => zone.id === id)?.name) || id).join(' · ');
-          return `<article class="announcement-card"><div class="card-body"><div class="card-meta"><span class="badge badge-${esc(item.category)}">${esc(t(`category.${item.category}`))}</span><span class="sample-tag">${esc(t('common.sample'))}</span><time datetime="${esc(item.publishAt)}">${esc(t('info.published'))} ${esc(formatDate(item.publishAt, false))}</time></div><h3 class="card-title">${esc(content(item.title))}</h3><p class="card-place">${esc(places)}</p><p>${esc(content(item.summary))}</p><p class="announcement-period">${esc(t('info.impactPeriod'))}: <time datetime="${esc(item.impactStartAt)}">${esc(formatDate(item.impactStartAt))}</time> – <time datetime="${esc(item.impactEndAt)}">${esc(formatDate(item.impactEndAt))}</time></p></div><div class="card-footer"><a class="text-link" href="announcements.html?announcement=${encodeURIComponent(item.id)}">${esc(t('info.viewAnnouncement'))}<span class="sr-only">: ${esc(content(item.title))}</span></a></div></article>`;
-        }).join('')}</div>
+      <div class="home-section home-community-grid">
+      <section class="home-project-card ${projectExpanded?'is-open':''}" aria-labelledby="project-title">
+        <img class="home-project-image" src="assets/images/ref-penang-panorama.jpg" alt="" loading="lazy" width="1920" height="1080">
+        <button type="button" class="project-card-toggle" id="project-reveal-toggle" aria-label="${esc(project.title)}" aria-expanded="${projectExpanded}" aria-controls="project-details"></button>
+        <div class="project-card-copy"><h2 id="project-title">${esc(project.title)}</h2><div class="project-card-details" id="project-details" aria-hidden="${!projectExpanded}" ${projectExpanded?'':'inert'}><div class="project-card-details-inner"><p>${esc(project.introduction)}</p><a id="home-project-link" class="text-link" href="${pageLink('project.html')}">${esc(project.information)}${arrow}</a></div></div></div>
       </section>
-      <section class="home-section" aria-labelledby="explore-title"><div class="section-heading"><h2 id="explore-title">${esc(t('info.exploreTitle'))}</h2></div><div class="feature-grid">${features.map(([key, href, description]) => `<a class="feature-card" href="${href}"><span class="feature-icon">${icon(key)}</span><h3>${esc(t(`nav.${key}`))}</h3><p>${esc(t(description))}</p></a>`).join('')}</div></section>
-      <section class="feedback-callout" aria-labelledby="feedback-title"><div><h2 id="feedback-title">${esc(t('info.feedbackTitle'))}</h2><p>${esc(t('info.feedbackText'))}</p></div><div class="callout-actions"><a class="button" href="feedback.html">${esc(t('info.submitFeedback'))}</a><a class="text-link" href="track.html">${esc(t('info.trackFeedback'))}</a></div></section>
+      <section class="home-services" id="community-services" aria-labelledby="services-title">
+        <h2 id="services-title">${esc(services.title)}</h2>
+        <div class="home-service-grid">${[
+          ['residents', [['residentsNotices', 'announcements.html'], ['residentsFeedback', 'feedback.html']]],
+          ['travellers', [['travellersMap', 'map.html'], ['travellersNotices', 'announcements.html']]],
+          ['businesses', [['businessesDirectory', 'directory.html'], ['businessesFeedback', 'feedback.html']]]
+        ].map(([group, links]) => `<section class="home-service-group" aria-labelledby="service-${group}"><span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${serviceIcons[group]}</svg></span><div class="home-service-copy"><h3 id="service-${group}">${esc(services[group])}</h3><p>${esc(services[`${group}Text`])}</p><ul class="home-service-links">${links.map(([label, href]) => `<li><a class="text-link" id="service-${label}" href="${pageLink(href)}"><span>${esc(services[label])}</span>${arrow}</a></li>`).join('')}</ul></div></section>`).join('')}</div>
+      </section>
+      </div>
+      <section class="area-overview home-section home-map-feature" aria-labelledby="area-title">
+        <div class="home-map-window" data-reveal><img class="home-map-image" src="assets/images/ref-home-transit.jpg" width="1920" height="1081" loading="lazy" alt=""><div class="home-map-overlay"><h2 id="area-title">${esc(project.mapTitle)}</h2><p>${esc(project.mapIntroduction)}</p><a class="home-map-link" href="map.html?source=${source}&amp;view=schematic"><span>${esc(project.mapAction)}</span><span class="home-map-arrow">${arrow}</span></a></div></div>
+      </section>
     </div>`;
+  disposeMotion = mountHomeMotion(main, locale(), heroState);
+  mountProjectCard();
+  revealReference(main);
+  if(focus){
+    const restored=document.getElementById(focus)||(focus.startsWith('hero-')?document.getElementById('hero-dot-community-1'):null);
+    restored?.focus({preventScroll:true});
+  }
 }
 render();
 onLocaleChange(render);
+main.addEventListener('click',event=>{if(event.target.closest('[data-announcement-retry]'))loadCommunityAnnouncements({retry:true});});
+onCommunityAnnouncements(({status})=>{
+  if(status==='loading')document.getElementById('announcement-load-message').innerHTML=announcementLoadMessage(locale(),{showEmpty:true});
+  else render();
+});
+loadCommunityAnnouncements();

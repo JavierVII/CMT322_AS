@@ -1,0 +1,278 @@
+[
+  {
+    "canvas": true,
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 375
+  },
+  {
+    "canvas": true,
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 375
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 375
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 375
+  },
+  {
+    "canvas": true,
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 768
+  },
+  {
+    "canvas": true,
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 768
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 768
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 768
+  },
+  {
+    "canvas": true,
+    "lang": "en",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 1280
+  },
+  {
+    "canvas": true,
+    "lang": "ms",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 1280
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hans",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 1280
+  },
+  {
+    "canvas": true,
+    "lang": "zh-Hant",
+    "layers": [
+      [
+        "hoarding",
+        true
+      ],
+      [
+        "detour",
+        true
+      ],
+      [
+        "pedestrian",
+        true
+      ]
+    ],
+    "overflow": false,
+    "station": "S19",
+    "status": "ready",
+    "view": "streets",
+    "width": 1280
+  }
+]

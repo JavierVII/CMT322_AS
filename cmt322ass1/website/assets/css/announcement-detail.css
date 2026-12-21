@@ -1,0 +1,68 @@
+/* Announcement dialogs share the merchant dialog's visual hierarchy. */
+body[data-page="announcements"] #detail-dialog { width: min(880px, calc(100% - 32px)); max-height: calc(100dvh - 48px); background: #fff; }
+body[data-page="announcements"] #detail-dialog .dialog-toolbar { padding: 12px 32px; background: #f5f8f9; }
+body[data-page="announcements"] #detail-dialog .dialog-close { color: #254653; background: #fff; }
+body[data-page="announcements"] #detail-dialog .dialog-content { padding: 24px 32px 0; }
+body[data-page="announcements"] #dialog-title { margin: 0; color: #254653; font-size: 32px; line-height: 1.25; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin: 12px 0 24px; color: #526873; font-size: 14px; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-meta .badge { font-size: 13px; }
+body[data-page="announcements"] #detail-dialog .announcement-publication { margin-left: auto; }
+body[data-page="announcements"] #detail-dialog .announcement-evidence { margin: -8px 0 20px; color: #526873; font-size: 15px; line-height: 1.65; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-period { padding: 20px 0 16px; border-block: 1px solid #d9e2e6; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-period h3 { margin: 0 0 12px; color: #254653; font-size: 18px; line-height: 1.4; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-dates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; margin: 0; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-dates dt { color: #526873; font-size: 14px; line-height: 1.5; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-dates dd { margin: 4px 0 0; color: #254653; font-size: 17px; font-weight: 700; line-height: 1.5; }
+body[data-page="announcements"] #detail-dialog .announcement-timezone { margin: 12px 0 0; color: #526873; font-size: 13px; line-height: 1.5; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-impact { margin-top: 24px; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-impact h3 { margin: 0 0 8px; color: #0071a1; font-size: 23px; line-height: 1.3; }
+body[data-page="announcements"] #detail-dialog .announcement-impact-place { margin: 0 0 8px; color: #254653; font-size: 18px; font-weight: 700; line-height: 1.5; }
+body[data-page="announcements"] #detail-dialog .announcement-impact-body p { max-width: 68ch; margin: 0 0 12px; color: #254653; font-size: 16px; line-height: 1.65; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-actions { display: grid; gap: 12px; margin: 20px 0 0; }
+body[data-page="announcements"] #detail-dialog .announcement-action-row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+body[data-page="announcements"] #detail-dialog .announcement-action-row .button { min-height: 48px; max-width: 100%; padding: 12px 20px; font-size: 16px; text-align: center; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-map svg { flex: 0 0 22px; width: 22px; height: 22px; transition: transform 180ms var(--ease); }
+body[data-page="announcements"] #detail-dialog .announcement-detail-map:hover svg { transform: translateX(3px); }
+body[data-page="announcements"] #detail-dialog .announcement-detail-access { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 32px; margin-top: 28px; padding-top: 24px; border-top: 1px solid #d9e2e6; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-access section:last-child { grid-column: 1 / -1; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-access h3,
+body[data-page="announcements"] #detail-dialog .announcement-role-guide h3 { margin: 0 0 8px; color: #254653; font-size: 18px; line-height: 1.4; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-access p { margin: 0 0 8px; color: #526873; font-size: 15px; line-height: 1.7; }
+body[data-page="announcements"] #detail-dialog .announcement-detail-access p:last-child { margin: 0; }
+body[data-page="announcements"] #detail-dialog .announcement-role-guide { margin-top: 24px; padding-top: 24px; border-top: 1px solid #d9e2e6; }
+body[data-page="announcements"] #detail-dialog .announcement-role-guide .info-dl { margin: 12px 0 0; }
+body[data-page="announcements"] #detail-dialog .announcement-role-guide .info-dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 24px; padding: 8px 0; border: 0; }
+body[data-page="announcements"] #detail-dialog .announcement-role-guide dt { color: #254653; font-size: 15px; font-weight: 700; line-height: 1.65; }
+body[data-page="announcements"] #detail-dialog .announcement-role-guide dd { margin: 0; color: #526873; font-size: 15px; line-height: 1.65; }
+body[data-page="announcements"] #detail-dialog .detail-source-note { margin-top: 24px; }
+body[data-page="announcements"] #detail-dialog .detail-source-note p,
+body[data-page="announcements"] #detail-dialog .detail-source-note li { color: #526873; font-size: 15px; line-height: 1.65; }
+body[data-page="announcements"] #detail-dialog .dialog-footer { display: flex; justify-content: flex-end; margin: 24px 32px 0; padding: 16px 0 24px; border-top: 1px solid #d9e2e6; }
+body[data-page="announcements"] #detail-dialog .dialog-footer .button { min-height: 44px; padding: 8px 20px; border-color: #cbd8de; color: #526873; font-size: 15px; }
+
+@media (max-width: 580px) {
+  body[data-page="announcements"] #detail-dialog { width: calc(100% - 24px); max-height: calc(100dvh - 24px); border-radius: 24px; }
+  body[data-page="announcements"] #detail-dialog .dialog-toolbar { gap: 8px; padding: 12px 20px; }
+  body[data-page="announcements"] #detail-dialog .locale-label { min-width: 0; gap: 8px; }
+  body[data-page="announcements"] #detail-dialog .locale-label select { width: 148px; }
+  body[data-page="announcements"] #detail-dialog .dialog-close { flex: 0 0 44px; }
+  body[data-page="announcements"] #detail-dialog .dialog-content { padding: 20px 20px 0; }
+  body[data-page="announcements"] #dialog-title { font-size: 27px; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-meta { margin-bottom: 20px; }
+  body[data-page="announcements"] #detail-dialog .announcement-publication { flex-basis: 100%; margin-left: 0; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-period { padding-top: 16px; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-dates { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-dates > div:last-child { grid-column: 1 / -1; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-dates dd { font-size: 16px; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-impact { margin-top: 20px; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-impact h3 { font-size: 21px; }
+  body[data-page="announcements"] #detail-dialog .announcement-action-row { flex-direction: column; }
+  body[data-page="announcements"] #detail-dialog .announcement-action-row + .announcement-action-row { padding-top: 12px; border-top: 1px solid #d9e2e6; }
+  body[data-page="announcements"] #detail-dialog .announcement-detail-access { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 24px; padding-top: 20px; }
+  body[data-page="announcements"] #detail-dialog .announcement-role-guide .info-dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  body[data-page="announcements"] #detail-dialog .dialog-footer { margin: 20px 20px 0; padding-bottom: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="announcements"] #detail-dialog .announcement-detail-map svg { transition: none; }
+}

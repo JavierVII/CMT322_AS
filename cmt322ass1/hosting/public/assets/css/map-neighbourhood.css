@@ -1,0 +1,67 @@
+/* Local decorative CSS 3D geometry; no camera, animation or business state here. */
+.map-neighbourhood,.neighbourhood-zone { position: absolute; inset: 0; transform-style: preserve-3d; }
+.map-neighbourhood,.map-neighbourhood * { pointer-events: none; }
+.nh-plane,.nh-cuboid,.nh-face,.nh-building,.nh-pitched-roof,.nh-roof-plane,.nh-roof-gable,.nh-canopy,.nh-tree { position: absolute; }
+.nh-plane { display: block; }
+.nh-cuboid { width: var(--nh-width); height: var(--nh-depth); transform-style: preserve-3d; --nh-top: #f2e6ce; --nh-front: #dfcdb0; --nh-side: #ecddc2; }
+.nh-face { display: block; backface-visibility: visible; }
+.nh-top { inset: 0; transform: translateZ(var(--nh-height)); background: var(--nh-top); }
+.nh-front,.nh-back { left: 0; width: var(--nh-width); height: var(--nh-height); transform-origin: 0 0; transform: translateZ(var(--nh-height)) rotateX(-90deg); background: var(--nh-front); }
+.nh-front { top: 100%; }
+.nh-back { top: 0; background: var(--nh-side); }
+.nh-left,.nh-right { top: 0; width: var(--nh-depth); height: var(--nh-height); transform-origin: 0 0; transform: translateZ(var(--nh-height)) rotateY(-90deg) rotateZ(90deg); background: var(--nh-side); }
+.nh-left { left: 0; }
+.nh-right { left: 100%; background: var(--nh-front); }
+.nh-foundation { --nh-top: #e2dfce; --nh-front: #b9bba9; --nh-side: #cbd0c0; }
+.nh-pavement { background: #faf3df; border: 1px solid #c9c9b7; }
+.nh-road { background: #6d8c98; }
+.nh-lane-dash { background: #f5f0d7; }
+.nh-crossing-stripe { background: #fff9e9; }
+.nh-water { background: #72b8c9; }
+.nh-water-ripple { background: #b8e1e7; }
+.nh-quay { background: #d4ceb9; border-left: 2px solid #eee7d4; border-right: 2px solid #a9b9b5; }
+.nh-green { background: #b1c99a; border: 2px solid #cad7ac; border-radius: 7px; }
+.nh-garden-path { background: #ece2c6; }
+.nh-pier { --nh-top: #bd9570; --nh-front: #967354; --nh-side: #ac8868; }
+.nh-pier .nh-top { background: repeating-linear-gradient(90deg,#bd9570 0 7px,#a78361 7px 8px); }
+.nh-pier-post { --nh-top: #8e7053; --nh-front: #735b45; --nh-side: #9b7c5c; }
+.nh-building,.nh-tree { width: 0; height: 0; transform-style: preserve-3d; }
+.nh-footprint { background: #d5cdb6; border: 1px solid #c4bea9; }
+.neighbourhood-zone.is-selected .nh-footprint { background: #f4e4a1; border-color: #b38b1f; }
+.nh-building-body { --nh-top: #efe3c9; --nh-front: #ead7b8; --nh-side: #f4e7cd; }
+.nh-building-body > .nh-front,.nh-building-body > .nh-right { border-bottom: 3px solid #c3af91; }
+.nh-home:nth-child(2n) .nh-building-body { --nh-front: #d8d9c7; --nh-side: #e5e8d5; }
+.nh-window { position: absolute; display: block; width: 10px; height: 13px; background: #b9dce5; border: 1px solid #7b9da5; box-shadow: 0 2px 0 #cbbda4; }
+.nh-window::before { content: ''; position: absolute; left: 4px; top: 0; width: 1px; height: 100%; background: #e8f2eb; }
+.nh-window::after { content: ''; position: absolute; left: 0; top: 6px; width: 100%; height: 1px; background: #e8f2eb; }
+.nh-door { position: absolute; display: block; width: 12px; height: 23px; bottom: 0; background: #6f8d94; border: 2px solid #d3c0a2; }
+.nh-door::after { content: ''; position: absolute; right: 1px; top: 10px; width: 2px; height: 4px; background: #eddbad; }
+.nh-flat-roof { --nh-top: #b7a48e; --nh-front: #947b65; --nh-side: #a88d75; }
+.nh-flat-roof .nh-top { box-shadow: inset 0 0 0 3px #cbbba5; }
+.nh-roof-service { --nh-top: #e0dacc; --nh-front: #b1b3ab; --nh-side: #cbd0c6; }
+.nh-pitched-roof { inset: 0; transform-style: preserve-3d; }
+.nh-roof-plane { width: var(--roof-width); height: var(--roof-length); transform-origin: 0 0; backface-visibility: visible; background-color: #a9694b; background-image: repeating-linear-gradient(90deg,transparent 0 8px,#754b3b59 8px 9px); }
+.nh-roof-south { background-color: #bd7c55; }
+.nh-roof-gable { background: #e5c9a2; clip-path: polygon(0 0,100% 0,50% 100%); transform-origin: 0 0; }
+.nh-shop .nh-building-body { --nh-front: #f3e0bb; --nh-side: #f5e8d0; }
+.nh-shop-window { position: absolute; display: block; bottom: 3px; width: calc(50% - 13px); height: 20px; background: #b4d8df; border: 2px solid #f8edcf; }
+.nh-shop-window-left { left: 4px; }
+.nh-shop-window-right { right: 4px; }
+.nh-shop-sign { position: absolute; display: block; left: 3px; right: 3px; height: 9px; background: #0071a1; color: #fff9e4; text-align: center; font-family: inherit; font-weight: 700; font-size: 7px; line-height: 9px; letter-spacing: .6px; }
+.neighbourhood-zone.is-selected .nh-shop-sign { background: #ffea63; color: #315563; }
+.nh-sign-post { --nh-top: #608a9c; --nh-front: #52798b; --nh-side: #7d9eaa; }
+.nh-roof-business-code { position: absolute; display: block; left: 0; top: 0; width: 48px; height: 26px; transform-origin: 50% 0; background: #0071a1; border: 1px solid #fff2ce; color: #fff; text-align: center; font-family: inherit; font-size: 18px; font-weight: 700; line-height: 24px; }
+.neighbourhood-zone.is-selected .nh-roof-business-code { background: #ffea63; border-color: #c19a2d; color: #315563; }
+.neighbourhood-zone.is-selected .nh-shop .nh-building-body > .nh-front { border-bottom-color: #c69e2d; }
+.nh-canopy { width: var(--canopy-width); height: 15px; transform-style: preserve-3d; --awning: #b76c50; }
+.awning-terracotta { --awning: #b76c50; }
+.awning-blue { --awning: #457d94; }
+.awning-ochre { --awning: #c49b46; }
+.awning-teal { --awning: #628b7f; }
+.nh-canopy-top { position: absolute; inset: 0; display: block; transform-origin: 0 0; transform: translateZ(54px) rotateX(-16deg); background: repeating-linear-gradient(90deg,var(--awning) 0 7px,#f9ebce 7px 13px); }
+.nh-canopy-edge { position: absolute; display: block; top: 14.4px; width: 100%; height: 5px; transform-origin: 0 0; transform: translateZ(50px) rotateX(-90deg); background: var(--awning); }
+.nh-canopy-post { --nh-top: #839183; --nh-front: #728376; --nh-side: #a4b0a1; }
+.nh-tree-trunk { --nh-top: #967653; --nh-front: #7f6245; --nh-side: #a98c67; }
+.nh-tree-crown { --nh-top: #8daf77; --nh-front: #597e5a; --nh-side: #729764; }
+.nh-tree-crown-upper { --nh-top: #a4bd85; --nh-front: #729662; --nh-side: #8daa73; }
+.nh-bench { --nh-top: #b78a5b; --nh-front: #8b6846; --nh-side: #a67f54; }

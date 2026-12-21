@@ -1,0 +1,2135 @@
+TAP version 13
+# Subtest: opening a feedback record restores its source across URL, map, feedback and account navigation in both directions
+ok 1 - opening a feedback record restores its source across URL, map, feedback and account navigation in both directions
+  ---
+  duration_ms: 9.5678
+  type: 'test'
+  ...
+# Subtest: four languages, tab changes, profile drafts and closing detail preserve the last confirmed record context
+ok 2 - four languages, tab changes, profile drafts and closing detail preserve the last confirmed record context
+  ---
+  duration_ms: 3.5013
+  type: 'test'
+  ...
+# Subtest: failed or superseded detail loads cannot overwrite the context of the latest successful record
+ok 3 - failed or superseded detail loads cannot overwrite the context of the latest successful record
+  ---
+  duration_ms: 3.4149
+  type: 'test'
+  ...
+# Subtest: onboarding keeps same-account drafts across all four locales and visibility checks
+ok 4 - onboarding keeps same-account drafts across all four locales and visibility checks
+  ---
+  duration_ms: 8.3281
+  type: 'test'
+  ...
+# Subtest: signed-in recovery verification survives mailbox returns and all four locale changes
+ok 5 - signed-in recovery verification survives mailbox returns and all four locale changes
+  ---
+  duration_ms: 7.2031
+  type: 'test'
+  ...
+# Subtest: signed-in recovery drafts are cleared when the account changes or session is rejected
+ok 6 - signed-in recovery drafts are cleared when the account changes or session is rejected
+  ---
+  duration_ms: 8.0409
+  type: 'test'
+  ...
+# Subtest: onboarding rejects a draft from A when another tab changes the cookie to B, then reloads B
+ok 7 - onboarding rejects a draft from A when another tab changes the cookie to B, then reloads B
+  ---
+  duration_ms: 2.0197
+  type: 'test'
+  ...
+# Subtest: onboarding clears old profile and secrets on anonymous visibility, 401 and 403
+ok 8 - onboarding clears old profile and secrets on anonymous visibility, 401 and 403
+  ---
+  duration_ms: 3.8543
+  type: 'test'
+  ...
+# Subtest: account preserves drafts and claim inputs for same identity across four locales and session checks
+ok 9 - account preserves drafts and claim inputs for same identity across four locales and session checks
+  ---
+  duration_ms: 2.9837
+  type: 'test'
+  ...
+# Subtest: account profile and claim writes bind to draft owner, reject cross-tab B and clear A inputs
+ok 10 - account profile and claim writes bind to draft owner, reject cross-tab B and clear A inputs
+  ---
+  duration_ms: 5.0537
+  type: 'test'
+  ...
+# Subtest: account purges private DOM and forms on 401/403 without displaying a saved result
+ok 11 - account purges private DOM and forms on 401/403 without displaying a saved result
+  ---
+  duration_ms: 2.4902
+  type: 'test'
+  ...
+# Subtest: visible-session check disables account mutation until identity is known
+ok 12 - visible-session check disables account mutation until identity is known
+  ---
+  duration_ms: 1.541
+  type: 'test'
+  ...
+# Subtest: late profile response cannot restore old private UI after pagehide
+ok 13 - late profile response cannot restore old private UI after pagehide
+  ---
+  duration_ms: 3.2206
+  type: 'test'
+  ...
+# Subtest: same-account saves and claims still work, sending the internally bound user ID
+ok 14 - same-account saves and claims still work, sending the internally bound user ID
+  ---
+  duration_ms: 3.4827
+  type: 'test'
+  ...
+# Subtest: account-change guidance is defined in all four supported languages
+ok 15 - account-change guidance is defined in all four supported languages
+  ---
+  duration_ms: 2.1948
+  type: 'test'
+  ...
+# Subtest: configuration fails closed and former platform identity cannot authorize users
+ok 16 - configuration fails closed and former platform identity cannot authorize users
+  ---
+  duration_ms: 47.5449
+  type: 'test'
+  ...
+# Subtest: registration delegates credentials and creates no application user until provider verifies the OTP
+ok 17 - registration delegates credentials and creates no application user until provider verifies the OTP
+  ---
+  duration_ms: 13.1699
+  type: 'test'
+  ...
+# Subtest: signup validates passwords and fields, and refuses disabled provider email confirmation
+ok 18 - signup validates passwords and fields, and refuses disabled provider email confirmation
+  ---
+  duration_ms: 6.1897
+  type: 'test'
+  ...
+# Subtest: recovery OTP cannot be redeemed as signup, including for approved administrators
+ok 19 - recovery OTP cannot be redeemed as signup, including for approved administrators
+  ---
+  duration_ms: 7.0273
+  type: 'test'
+  ...
+# Subtest: signup OTP cannot authorize password recovery and still completes registration normally
+ok 20 - signup OTP cannot authorize password recovery and still completes registration normally
+  ---
+  duration_ms: 5.8283
+  type: 'test'
+  ...
+# Subtest: login is provider-verified, guards all return paths, and never stores provider tokens in D1
+ok 21 - login is provider-verified, guards all return paths, and never stores provider tokens in D1
+  ---
+  duration_ms: 3.9182
+  type: 'test'
+  ...
+# Subtest: safe return targets preserve only valid account tabs and still reject external destinations
+ok 22 - safe return targets preserve only valid account tabs and still reject external destinations
+  ---
+  duration_ms: 0.4839
+  type: 'test'
+  ...
+# Subtest: stakeholder self-classification and provider metadata never grant administration
+ok 23 - stakeholder self-classification and provider metadata never grant administration
+  ---
+  duration_ms: 15.557
+  type: 'test'
+  ...
+# Subtest: anonymous and account-owned feedback remain isolated with public projections
+ok 24 - anonymous and account-owned feedback remain isolated with public projections
+  ---
+  duration_ms: 12.9969
+  type: 'test'
+  ...
+# Subtest: feedback idempotency freezes first-write ownership across login/logout/switches
+ok 25 - feedback idempotency freezes first-write ownership across login/logout/switches
+  ---
+  duration_ms: 17.8185
+  type: 'test'
+  ...
+# Subtest: claim requires the private key, is atomic, and never links records by email
+ok 26 - claim requires the private key, is atomic, and never links records by email
+  ---
+  duration_ms: 12.4986
+  type: 'test'
+  ...
+# Subtest: profile and claim writes reject a missing or changed draft owner before mutation
+ok 27 - profile and claim writes reject a missing or changed draft owner before mutation
+  ---
+  duration_ms: 20.2036
+  type: 'test'
+  ...
+# Subtest: logout revokes a copied app cookie even when provider logout fails
+ok 28 - logout revokes a copied app cookie even when provider logout fails
+  ---
+  duration_ms: 6.6863
+  type: 'test'
+  ...
+# Subtest: password changes require a fresh recovery OTP and revoke all app sessions
+ok 29 - password changes require a fresh recovery OTP and revoke all app sessions
+  ---
+  duration_ms: 5.1876
+  type: 'test'
+  ...
+# Subtest: expired recovery authorization cannot update passwords
+ok 30 - expired recovery authorization cannot update passwords
+  ---
+  duration_ms: 1.5591
+  type: 'test'
+  ...
+# Subtest: recovery OTP grants only reset/logout/status capability, including for approved administrators
+ok 31 - recovery OTP grants only reset/logout/status capability, including for approved administrators
+  ---
+  duration_ms: 24.761
+  type: 'test'
+  ...
+# Subtest: expired recovery state is deleted, clears cookies, and never becomes an anonymous or normal session
+ok 32 - expired recovery state is deleted, clears cookies, and never becomes an anonymous or normal session
+  ---
+  duration_ms: 7.7483
+  type: 'test'
+  ...
+# Subtest: email verification obeys disabled email capability for signup and recovery alike
+ok 33 - email verification obeys disabled email capability for signup and recovery alike
+  ---
+  duration_ms: 1.5253
+  type: 'test'
+  ...
+# Subtest: Google delegates PKCE, uses a fixed callback, consumes flow, and rejects forged redirects
+ok 34 - Google delegates PKCE, uses a fixed callback, consumes flow, and rejects forged redirects
+  ---
+  duration_ms: 4.1224
+  type: 'test'
+  ...
+# Subtest: Google cancellation and missing provider configuration fail without creating sessions
+ok 35 - Google cancellation and missing provider configuration fail without creating sessions
+  ---
+  duration_ms: 1.9903
+  type: 'test'
+  ...
+# Subtest: Google cancellation and exchange errors preserve sanitized task targets for retry
+ok 36 - Google cancellation and exchange errors preserve sanitized task targets for retry
+  ---
+  duration_ms: 8.8273
+  type: 'test'
+  ...
+# Subtest: expired access tokens refresh through provider and invalid refresh clears authentication
+ok 37 - expired access tokens refresh through provider and invalid refresh clears authentication
+  ---
+  duration_ms: 3.5883
+  type: 'test'
+  ...
+# Subtest: provider outage never silently downgrades signed-in feedback to anonymous
+ok 38 - provider outage never silently downgrades signed-in feedback to anonymous
+  ---
+  duration_ms: 6.1082
+  type: 'test'
+  ...
+# Subtest: auth/profile/claim writes require same origin and expose no provider errors
+ok 39 - auth/profile/claim writes require same origin and expose no provider errors
+  ---
+  duration_ms: 11.4944
+  type: 'test'
+  ...
+# Subtest: OTP/mail attempts are limited and generic recovery does not enumerate accounts
+ok 40 - OTP/mail attempts are limited and generic recovery does not enumerate accounts
+  ---
+  duration_ms: 16.3977
+  type: 'test'
+  ...
+# Subtest: failed account profile persistence never reports login success
+ok 41 - failed account profile persistence never reports login success
+  ---
+  duration_ms: 2.3593
+  type: 'test'
+  ...
+# Subtest: actual Supabase SDK preserves PKCE across BFF requests without persisting session objects
+ok 42 - actual Supabase SDK preserves PKCE across BFF requests without persisting session objects
+  ---
+  duration_ms: 83.8435
+  type: 'test'
+  ...
+# Subtest: actual Supabase SDK preserves explicit signup and recovery OTP verification purposes
+ok 43 - actual Supabase SDK preserves explicit signup and recovery OTP verification purposes
+  ---
+  duration_ms: 2.6857
+  type: 'test'
+  ...
+# Subtest: anonymous session is safe and every protected endpoint rejects missing or unauthorized identity
+ok 44 - anonymous session is safe and every protected endpoint rejects missing or unauthorized identity
+  ---
+  duration_ms: 33.5478
+  type: 'test'
+  ...
+# Subtest: all public/admin writes enforce origin, JSON header, custom header and bounded body
+ok 45 - all public/admin writes enforce origin, JSON header, custom header and bounded body
+  ---
+  duration_ms: 30.0521
+  type: 'test'
+  ...
+# Subtest: server validates fields and refuses client-specified status or fake station snapshots
+ok 46 - server validates fields and refuses client-specified status or fake station snapshots
+  ---
+  duration_ms: 7.9612
+  type: 'test'
+  ...
+# Subtest: creation is server-timed Submitted only and stores hashed secret without public sensitive fields
+ok 47 - creation is server-timed Submitted only and stores hashed secret without public sensitive fields
+  ---
+  duration_ms: 7.0834
+  type: 'test'
+  ...
+# Subtest: public lookup uses a secret with generic errors and never accepts query-token URL transport
+ok 48 - public lookup uses a secret with generic errors and never accepts query-token URL transport
+  ---
+  duration_ms: 10.148
+  type: 'test'
+  ...
+# Subtest: lost-response submission retry returns one record, while changed payload or credential conflicts
+ok 49 - lost-response submission retry returns one record, while changed payload or credential conflicts
+  ---
+  duration_ms: 11.857
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate public submits do not create multiple feedback records
+ok 50 - concurrent duplicate public submits do not create multiple feedback records
+  ---
+  duration_ms: 3.3069
+  type: 'test'
+  ...
+# Subtest: private notes/assignment and admin identity never enter public history or responses
+ok 51 - private notes/assignment and admin identity never enter public history or responses
+  ---
+  duration_ms: 14.0123
+  type: 'test'
+  ...
+# Subtest: admin-only state progression is audited, cannot skip initial review, and needs a resolution reply
+ok 52 - admin-only state progression is audited, cannot skip initial review, and needs a resolution reply
+  ---
+  duration_ms: 19.8933
+  type: 'test'
+  ...
+# Subtest: reviewed consultation can resolve directly without inventing an In Progress event
+ok 53 - reviewed consultation can resolve directly without inventing an In Progress event
+  ---
+  duration_ms: 13.2085
+  type: 'test'
+  ...
+# Subtest: stale version cannot overwrite and simultaneous updates produce exactly one transition and audit
+ok 54 - stale version cannot overwrite and simultaneous updates produce exactly one transition and audit
+  ---
+  duration_ms: 9.527
+  type: 'test'
+  ...
+# Subtest: admin action retry is idempotent including concurrent same-action requests
+ok 55 - admin action retry is idempotent including concurrent same-action requests
+  ---
+  duration_ms: 8.8413
+  type: 'test'
+  ...
+# Subtest: feedback actions require the original draft owner before writes or idempotent replay
+ok 56 - feedback actions require the original draft owner before writes or idempotent replay
+  ---
+  duration_ms: 16.603
+  type: 'test'
+  ...
+# Subtest: database transaction rolls back both creation and state updates when audit insert fails
+ok 57 - database transaction rolls back both creation and state updates when audit insert fails
+  ---
+  duration_ms: 8.2304
+  type: 'test'
+  ...
+# Subtest: list combines source, station, status and literal search with pagination and scoped counts
+ok 58 - list combines source, station, status and literal search with pagination and scoped counts
+  ---
+  duration_ms: 65.7976
+  type: 'test'
+  ...
+# Subtest: public submit/lookup rate limits use hashed expiring counters and do not store raw IP
+ok 59 - public submit/lookup rate limits use hashed expiring counters and do not store raw IP
+  ---
+  duration_ms: 105.7035
+  type: 'test'
+  ...
+# Subtest: unsupported methods and missing infrastructure never expose records or success
+ok 60 - unsupported methods and missing infrastructure never expose records or success
+  ---
+  duration_ms: 2.2641
+  type: 'test'
+  ...
+# Subtest: admin login round trip preserves the selected workspace and record without private query fields
+ok 61 - admin login round trip preserves the selected workspace and record without private query fields
+  ---
+  duration_ms: 1.5235
+  type: 'test'
+  ...
+# Subtest: workspace context cannot create an external return target or an arbitrary admin section
+ok 62 - workspace context cannot create an external return target or an arbitrary admin section
+  ---
+  duration_ms: 0.2986
+  type: 'test'
+  ...
+# Subtest: announcement editor keeps all content languages and independent editing language
+ok 63 - announcement editor keeps all content languages and independent editing language
+  ---
+  duration_ms: 14.3044
+  type: 'test'
+  ...
+# Subtest: unchanged announcements do not create a request
+ok 64 - unchanged announcements do not create a request
+  ---
+  duration_ms: 2.7502
+  type: 'test'
+  ...
+# Subtest: ambiguous save freezes the exact request through a later rate limit and retry
+ok 65 - ambiguous save freezes the exact request through a later rate limit and retry
+  ---
+  duration_ms: 3.1415
+  type: 'test'
+  ...
+# Subtest: version conflict preserves draft and loading latest binds the next save to that version
+ok 66 - version conflict preserves draft and loading latest binds the next save to that version
+  ---
+  duration_ms: 3.307
+  type: 'test'
+  ...
+# Subtest: server field errors point at the relevant content-language field
+ok 67 - server field errors point at the relevant content-language field
+  ---
+  duration_ms: 3.4938
+  type: 'test'
+  ...
+# Subtest: cleared or changed sessions cannot restore an in-flight announcement draft
+ok 68 - cleared or changed sessions cannot restore an in-flight announcement draft
+  ---
+  duration_ms: 10.5582
+  type: 'test'
+  ...
+# Subtest: all announcement labels have four nonempty translations
+ok 69 - all announcement labels have four nonempty translations
+  ---
+  duration_ms: 12.765
+  type: 'test'
+  ...
+# Subtest: feedback retries freeze payload including administrator identity
+ok 70 - feedback retries freeze payload including administrator identity
+  ---
+  duration_ms: 18.0734
+  type: 'test'
+  ...
+# Subtest: feedback sessionChanged purges old private data instead of preserving a conflict draft
+ok 71 - feedback sessionChanged purges old private data instead of preserving a conflict draft
+  ---
+  duration_ms: 6.1016
+  type: 'test'
+  ...
+# Subtest: same admin visibility check preserves drafts, changed identity clears them
+ok 72 - same admin visibility check preserves drafts, changed identity clears them
+  ---
+  duration_ms: 8.0558
+  type: 'test'
+  ...
+# Subtest: editing a saved announcement clears both the success state and the visible message
+ok 73 - editing a saved announcement clears both the success state and the visible message
+  ---
+  duration_ms: 2.9566
+  type: 'test'
+  ...
+# Subtest: editing a saved feedback action removes its stale visible success message
+ok 74 - editing a saved feedback action removes its stale visible success message
+  ---
+  duration_ms: 14.1953
+  type: 'test'
+  ...
+# Subtest: new announcement starts with blank multilingual text and protects every language draft on cancel
+ok 75 - new announcement starts with blank multilingual text and protects every language draft on cancel
+  ---
+  duration_ms: 3.2349
+  type: 'test'
+  ...
+# Subtest: uncertain create keeps operation, path, UUID and payload through retries, then selects its server ID
+ok 76 - uncertain create keeps operation, path, UUID and payload through retries, then selects its server ID
+  ---
+  duration_ms: 3.928
+  type: 'test'
+  ...
+# Subtest: delete uses an inline confirmation and switches the saved selection to read-only Deleted
+ok 77 - delete uses an inline confirmation and switches the saved selection to read-only Deleted
+  ---
+  duration_ms: 4.8717
+  type: 'test'
+  ...
+# Subtest: restore preserves the exact frozen request and uses the returned visibility rather than the requested action
+ok 78 - restore preserves the exact frozen request and uses the returned visibility rather than the requested action
+  ---
+  duration_ms: 2.7736
+  type: 'test'
+  ...
+# Subtest: successful restore returns to Published and keeps a conflict draft for explicit later saving
+ok 79 - successful restore returns to Published and keeps a conflict draft for explicit later saving
+  ---
+  duration_ms: 2.0607
+  type: 'test'
+  ...
+# Subtest: empty visibility filters and AN UUID deep links have valid selection behaviour
+ok 80 - empty visibility filters and AN UUID deep links have valid selection behaviour
+  ---
+  duration_ms: 2.3473
+  type: 'test'
+  ...
+# Subtest: lost access clears an uncertain lifecycle request and never leaves it retryable as another user
+ok 81 - lost access clears an uncertain lifecycle request and never leaves it retryable as another user
+  ---
+  duration_ms: 2.8784
+  type: 'test'
+  ...
+# Subtest: a create action conflict loads its deterministic server ID for comparison without republishing
+ok 82 - a create action conflict loads its deterministic server ID for comparison without republishing
+  ---
+  duration_ms: 3.356
+  type: 'test'
+  ...
+# Subtest: business creation has blank four-language fields and keeps all drafts across both language controls
+ok 83 - business creation has blank four-language fields and keeps all drafts across both language controls
+  ---
+  duration_ms: 6.4823
+  type: 'test'
+  ...
+# Subtest: business request contains only editable fields and saved entrance, with all four languages
+ok 84 - business request contains only editable fields and saved entrance, with all four languages
+  ---
+  duration_ms: 7.8719
+  type: 'test'
+  ...
+# Subtest: ambiguous business creation freezes operation, path, payload and identity through retries
+ok 85 - ambiguous business creation freezes operation, path, payload and identity through retries
+  ---
+  duration_ms: 9.9657
+  type: 'test'
+  ...
+# Subtest: business deletion is confirmed inline, then restore returns to the current server state
+ok 86 - business deletion is confirmed inline, then restore returns to the current server state
+  ---
+  duration_ms: 10.2685
+  type: 'test'
+  ...
+# Subtest: business lifecycle retry uses the latest returned visibility and keeps the original identity
+ok 87 - business lifecycle retry uses the latest returned visibility and keeps the original identity
+  ---
+  duration_ms: 3.852
+  type: 'test'
+  ...
+# Subtest: business version conflict keeps all draft fields and reload uses the latest version
+ok 88 - business version conflict keeps all draft fields and reload uses the latest version
+  ---
+  duration_ms: 4.9403
+  type: 'test'
+  ...
+# Subtest: business validation directs focus to the appropriate translation and accepts only fixed entrances
+ok 89 - business validation directs focus to the appropriate translation and accepts only fixed entrances
+  ---
+  duration_ms: 4.286
+  type: 'test'
+  ...
+# Subtest: business session change purges pending lifecycle and old private drafts
+ok 90 - business session change purges pending lifecycle and old private drafts
+  ---
+  duration_ms: 3.8698
+  type: 'test'
+  ...
+# Subtest: business labels and fixed entrance labels have complete four-language coverage
+ok 91 - business labels and fixed entrance labels have complete four-language coverage
+  ---
+  duration_ms: 4.9025
+  type: 'test'
+  ...
+# Subtest: admin business module keeps login context, protects new drafts and clears them on identity change
+ok 92 - admin business module keeps login context, protects new drafts and clears them on identity change
+  ---
+  duration_ms: 13.3706
+  type: 'test'
+  ...
+# Subtest: switching away invalidates in-flight detail GETs for both content modules
+ok 93 - switching away invalidates in-flight detail GETs for both content modules
+  ---
+  duration_ms: 24.9274
+  type: 'test'
+  ...
+# Subtest: older lists cannot overwrite confirmed mutations or newly typed drafts in either content module
+ok 94 - older lists cannot overwrite confirmed mutations or newly typed drafts in either content module
+  ---
+  duration_ms: 15.1319
+  type: 'test'
+  ...
+# Subtest: unknown content operations cannot hide their retry by returning to the mobile list
+ok 95 - unknown content operations cannot hide their retry by returning to the mobile list
+  ---
+  duration_ms: 7.81
+  type: 'test'
+  ...
+# Subtest: scenario editor exposes only five fixed records and editable schedule/access fields
+ok 96 - scenario editor exposes only five fixed records and editable schedule/access fields
+  ---
+  duration_ms: 7.6545
+  type: 'test'
+  ...
+# Subtest: scenario editing preserves every translation independently of interface language
+ok 97 - scenario editing preserves every translation independently of interface language
+  ---
+  duration_ms: 5.6063
+  type: 'test'
+  ...
+# Subtest: scenario validation rejects invalid calendar dates and reversed times without guessing state
+ok 98 - scenario validation rejects invalid calendar dates and reversed times without guessing state
+  ---
+  duration_ms: 26.7315
+  type: 'test'
+  ...
+# Subtest: scenario unknown results freeze the exact save through later validation/rate errors
+ok 99 - scenario unknown results freeze the exact save through later validation/rate errors
+  ---
+  duration_ms: 3.2366
+  type: 'test'
+  ...
+# Subtest: scenario version conflict retains dates and translations for explicit comparison
+ok 100 - scenario version conflict retains dates and translations for explicit comparison
+  ---
+  duration_ms: 9.7375
+  type: 'test'
+  ...
+# Subtest: scenario identity changes clear frozen requests and prevent late responses restoring private state
+ok 101 - scenario identity changes clear frozen requests and prevent late responses restoring private state
+  ---
+  duration_ms: 13.5244
+  type: 'test'
+  ...
+# Subtest: scenario server errors select their language and all labels are translated
+ok 102 - scenario server errors select their language and all labels are translated
+  ---
+  duration_ms: 5.0204
+  type: 'test'
+  ...
+# Subtest: scenario collections reject missing or duplicate fixed records
+ok 103 - scenario collections reject missing or duplicate fixed records
+  ---
+  duration_ms: 8.4557
+  type: 'test'
+  ...
+# Subtest: scenario module preserves login context, protects drafts, and invalidates late detail loads
+ok 104 - scenario module preserves login context, protects drafts, and invalidates late detail loads
+  ---
+  duration_ms: 9.5642
+  type: 'test'
+  ...
+# Subtest: older scenario list refreshes cannot overwrite a confirmed save or newer unsaved draft
+ok 105 - older scenario list refreshes cannot overwrite a confirmed save or newer unsaved draft
+  ---
+  duration_ms: 3.7305
+  type: 'test'
+  ...
+# Subtest: leaving feedback invalidates its pending detail and resumes the selected record only on return
+ok 106 - leaving feedback invalidates its pending detail and resumes the selected record only on return
+  ---
+  duration_ms: 11.601
+  type: 'test'
+  ...
+# Subtest: a feedback refresh begun before switching modules cannot run its delayed detail reload
+ok 107 - a feedback refresh begun before switching modules cannot run its delayed detail reload
+  ---
+  duration_ms: 17.2316
+  type: 'test'
+  ...
+# Subtest: a feedback refresh does not overwrite text entered while its list request was running
+ok 108 - a feedback refresh does not overwrite text entered while its list request was running
+  ---
+  duration_ms: 20.086
+  type: 'test'
+  ...
+# Subtest: an unknown feedback save keeps its mobile retry visible instead of returning to a filtered queue
+ok 109 - an unknown feedback save keeps its mobile retry visible instead of returning to a filtered queue
+  ---
+  duration_ms: 16.0996
+  type: 'test'
+  ...
+# Subtest: clearing administrator identity also removes private feedback search text
+ok 110 - clearing administrator identity also removes private feedback search text
+  ---
+  duration_ms: 12.4822
+  type: 'test'
+  ...
+# Subtest: announcement editor rejects year zero before sending any mutation
+ok 111 - announcement editor rejects year zero before sending any mutation
+  ---
+  duration_ms: 6.2853
+  type: 'test'
+  ...
+# Subtest: both language controls preserve content-list reading position and open history/compare sections
+ok 112 - both language controls preserve content-list reading position and open history/compare sections
+  ---
+  duration_ms: 18.7716
+  type: 'test'
+  ...
+# Subtest: feedback length validation focuses the field that actually exceeds the limit
+ok 113 - feedback length validation focuses the field that actually exceeds the limit
+  ---
+  duration_ms: 10.1117
+  type: 'test'
+  ...
+# Subtest: content relocation and completion cannot alter feedback ownership, saved location or Submitted status
+ok 114 - content relocation and completion cannot alter feedback ownership, saved location or Submitted status
+  ---
+  duration_ms: 84.3548
+  type: 'test'
+  ...
+# Subtest: administrator feedback processing produces the same private-safe public and owner timeline after content changes
+ok 115 - administrator feedback processing produces the same private-safe public and owner timeline after content changes
+  ---
+  duration_ms: 21.2266
+  type: 'test'
+  ...
+# Subtest: empty community lists do not remove frozen map scenarios or prevent a new anonymous feedback closure
+ok 116 - empty community lists do not remove frozen map scenarios or prevent a new anonymous feedback closure
+  ---
+  duration_ms: 72.7823
+  type: 'test'
+  ...
+# Subtest: simultaneous mutations with the same action UUID remain isolated across all four modules and retry once
+ok 117 - simultaneous mutations with the same action UUID remain isolated across all four modules and retry once
+  ---
+  duration_ms: 26.698
+  type: 'test'
+  ...
+# Subtest: revoking administration or switching accounts rejects prepared cross-module writes and old-action replays
+ok 118 - revoking administration or switching accounts rejects prepared cross-module writes and old-action replays
+  ---
+  duration_ms: 32.3051
+  type: 'test'
+  ...
+# Subtest: a failed audit rolls back only its attempted module and same-payload retry preserves all other records
+ok 119 - a failed audit rolls back only its attempted module and same-payload retry preserves all other records
+  ---
+  duration_ms: 30.0167
+  type: 'test'
+  ...
+# Subtest: the published cross-sea line exactly preserves the reviewed digitization and provenance
+ok 120 - the published cross-sea line exactly preserves the reviewed digitization and provenance
+  ---
+  duration_ms: 5.7134
+  type: 'test'
+  ...
+# Subtest: the calibration retains separate fit and check ticks and does not claim survey accuracy
+ok 121 - the calibration retains separate fit and check ticks and does not claim survey accuracy
+  ---
+  duration_ms: 2.2113
+  type: 'test'
+  ...
+# Subtest: public list contains all six seed notices, while only verified administrators may read or write the workspace
+ok 122 - public list contains all six seed notices, while only verified administrators may read or write the workspace
+  ---
+  duration_ms: 43.6684
+  type: 'test'
+  ...
+# Subtest: an authorized edit changes all four languages and public fields without leaking identity or audit data
+ok 123 - an authorized edit changes all four languages and public fields without leaking identity or audit data
+  ---
+  duration_ms: 17.0421
+  type: 'test'
+  ...
+# Subtest: changing a station uses its saved scenario, location and geometry and never accepts invented geographic input
+ok 124 - changing a station uses its saved scenario, location and geometry and never accepts invented geographic input
+  ---
+  duration_ms: 41.7967
+  type: 'test'
+  ...
+# Subtest: values require exact categories, five stations, calendar dates, ordered daily times and controlled fields
+ok 125 - values require exact categories, five stations, calendar dates, ordered daily times and controlled fields
+  ---
+  duration_ms: 41.7795
+  type: 'test'
+  ...
+# Subtest: every localized field is required, bounded by Unicode code points and rejects unsupported locales and controls
+ok 126 - every localized field is required, bounded by Unicode code points and rejects unsupported locales and controls
+  ---
+  duration_ms: 106.08
+  type: 'test'
+  ...
+# Subtest: same action retries are idempotent, changed payloads conflict, and stale versions cannot replace a later edit
+ok 127 - same action retries are idempotent, changed payloads conflict, and stale versions cannot replace a later edit
+  ---
+  duration_ms: 16.7411
+  type: 'test'
+  ...
+# Subtest: concurrent distinct edits admit only one expected version, with exactly one matching audit
+ok 128 - concurrent distinct edits admit only one expected version, with exactly one matching audit
+  ---
+  duration_ms: 5.8358
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate actions return the single saved update
+ok 129 - concurrent duplicate actions return the single saved update
+  ---
+  duration_ms: 5.5663
+  type: 'test'
+  ...
+# Subtest: audit storage failure rolls back both the first override and an existing revision
+ok 130 - audit storage failure rolls back both the first override and an existing revision
+  ---
+  duration_ms: 12.1915
+  type: 'test'
+  ...
+# Subtest: identity-bound drafts and action ownership prevent edits after switching administrator accounts
+ok 131 - identity-bound drafts and action ownership prevent edits after switching administrator accounts
+  ---
+  duration_ms: 12.7236
+  type: 'test'
+  ...
+# Subtest: password recovery sessions cannot read or edit announcements until a normal login is established
+ok 132 - password recovery sessions cannot read or edit announcements until a normal login is established
+  ---
+  duration_ms: 4.9986
+  type: 'test'
+  ...
+# Subtest: editing enforces CSRF, media type, safe request size and the existing smaller body limit elsewhere
+ok 133 - editing enforces CSRF, media type, safe request size and the existing smaller body limit elsewhere
+  ---
+  duration_ms: 14.6061
+  type: 'test'
+  ...
+# Subtest: wrong methods and identities are rejected; unchanged saves do not create audit revisions
+ok 134 - wrong methods and identities are rejected; unchanged saves do not create audit revisions
+  ---
+  duration_ms: 11.4322
+  type: 'test'
+  ...
+# Subtest: creation makes a server-assigned community ID, four-language content and selected saved map context
+ok 135 - creation makes a server-assigned community ID, four-language content and selected saved map context
+  ---
+  duration_ms: 17.6426
+  type: 'test'
+  ...
+# Subtest: creation is idempotent across concurrency and later deletion; another actor or changed content cannot reuse its identity
+ok 136 - creation is idempotent across concurrency and later deletion; another actor or changed content cannot reuse its identity
+  ---
+  duration_ms: 20.2675
+  type: 'test'
+  ...
+# Subtest: all new operations enforce admin identity, CSRF and exact payload fields
+ok 137 - all new operations enforce admin identity, CSRF and exact payload fields
+  ---
+  duration_ms: 16.7846
+  type: 'test'
+  ...
+# Subtest: deleting a bundled seed creates a tombstone and restoring keeps the original ID, dates and exact content
+ok 138 - deleting a bundled seed creates a tombstone and restoring keeps the original ID, dates and exact content
+  ---
+  duration_ms: 24.0747
+  type: 'test'
+  ...
+# Subtest: new announcements remain editable through archive and restore without changing their publication date
+ok 139 - new announcements remain editable through archive and restore without changing their publication date
+  ---
+  duration_ms: 10.9641
+  type: 'test'
+  ...
+# Subtest: deleting every community announcement yields a successful empty public list and recoverable administrator records
+ok 140 - deleting every community announcement yields a successful empty public list and recoverable administrator records
+  ---
+  duration_ms: 15.2864
+  type: 'test'
+  ...
+# Subtest: create, delete and restore roll back completely when their audit cannot be persisted
+ok 141 - create, delete and restore roll back completely when their audit cannot be persisted
+  ---
+  duration_ms: 5.4068
+  type: 'test'
+  ...
+# Subtest: concurrent edit versus delete has one winner, and duplicate lifecycle actions produce one revision
+ok 142 - concurrent edit versus delete has one winner, and duplicate lifecycle actions produce one revision
+  ---
+  duration_ms: 12.4254
+  type: 'test'
+  ...
+# Subtest: current stored revisions and legacy edit action hashes remain readable and replayable after the lifecycle extension
+ok 143 - current stored revisions and legacy edit action hashes remain readable and replayable after the lifecycle extension
+  ---
+  duration_ms: 14.2162
+  type: 'test'
+  ...
+# Subtest: public seeds preserve the eight entries, four-language brands and trusted source evidence
+ok 144 - public seeds preserve the eight entries, four-language brands and trusted source evidence
+  ---
+  duration_ms: 25.5787
+  type: 'test'
+  ...
+# Subtest: all administration endpoints require an active verified administrator and ignore spoofed identity headers
+ok 145 - all administration endpoints require an active verified administrator and ignore spoofed identity headers
+  ---
+  duration_ms: 23.0446
+  type: 'test'
+  ...
+# Subtest: four-language edit updates public fields and audit without leaking private metadata
+ok 146 - four-language edit updates public fields and audit without leaking private metadata
+  ---
+  duration_ms: 5.6872
+  type: 'test'
+  ...
+# Subtest: entry selection derives exact saved points, station association and OSM proof without coordinate input
+ok 147 - entry selection derives exact saved points, station association and OSM proof without coordinate input
+  ---
+  duration_ms: 31.5267
+  type: 'test'
+  ...
+# Subtest: controlled fields require exact supported choices and all four languages with Unicode length limits
+ok 148 - controlled fields require exact supported choices and all four languages with Unicode length limits
+  ---
+  duration_ms: 81.9901
+  type: 'test'
+  ...
+# Subtest: writes enforce same-origin headers, bounded bodies and exact mutation envelopes
+ok 149 - writes enforce same-origin headers, bounded bodies and exact mutation envelopes
+  ---
+  duration_ms: 8.5608
+  type: 'test'
+  ...
+# Subtest: account changes and missing expected identity reject every mutation before writing
+ok 150 - account changes and missing expected identity reject every mutation before writing
+  ---
+  duration_ms: 12.6519
+  type: 'test'
+  ...
+# Subtest: new business IDs derive from action identity with no eight-record ceiling
+ok 151 - new business IDs derive from action identity with no eight-record ceiling
+  ---
+  duration_ms: 7.4841
+  type: 'test'
+  ...
+# Subtest: create action reuse with changed values or actor cannot overwrite or duplicate a business
+ok 152 - create action reuse with changed values or actor cannot overwrite or duplicate a business
+  ---
+  duration_ms: 6.7964
+  type: 'test'
+  ...
+# Subtest: concurrent identical creates and edits commit exactly once and divergent writes conflict
+ok 153 - concurrent identical creates and edits commit exactly once and divergent writes conflict
+  ---
+  duration_ms: 16.0037
+  type: 'test'
+  ...
+# Subtest: soft deleting a seed creates a tombstone and restoring preserves exact content and entrance
+ok 154 - soft deleting a seed creates a tombstone and restoring preserves exact content and entrance
+  ---
+  duration_ms: 10.7015
+  type: 'test'
+  ...
+# Subtest: deleted original businesses do not remove or move the immutable saved entrance registry
+ok 155 - deleted original businesses do not remove or move the immutable saved entrance registry
+  ---
+  duration_ms: 9.7115
+  type: 'test'
+  ...
+# Subtest: zero active businesses is a successful empty response and recovery retains IDs
+ok 156 - zero active businesses is a successful empty response and recovery retains IDs
+  ---
+  duration_ms: 13.707
+  type: 'test'
+  ...
+# Subtest: new business lifecycle retries return current state without replaying historical effects
+ok 157 - new business lifecycle retries return current state without replaying historical effects
+  ---
+  duration_ms: 13.1326
+  type: 'test'
+  ...
+# Subtest: concurrent delete and edit versions cannot silently overwrite each other and repeated lifecycle is idempotent
+ok 158 - concurrent delete and edit versions cannot silently overwrite each other and repeated lifecycle is idempotent
+  ---
+  duration_ms: 9.1869
+  type: 'test'
+  ...
+# Subtest: audit failures roll back create, seed delete, later edit and restore atomically
+ok 159 - audit failures roll back create, seed delete, later edit and restore atomically
+  ---
+  duration_ms: 12.36
+  type: 'test'
+  ...
+# Subtest: password recovery sessions cannot read or write the business API as anonymous or administrator
+ok 160 - password recovery sessions cannot read or write the business API as anonymous or administrator
+  ---
+  duration_ms: 3.3289
+  type: 'test'
+  ...
+# Subtest: failed or unavailable database requests never masquerade as static success
+ok 161 - failed or unavailable database requests never masquerade as static success
+  ---
+  duration_ms: 1.3669
+  type: 'test'
+  ...
+# Subtest: active catalogue contains 22 official station references, seven sourced notices and eight real places
+ok 162 - active catalogue contains 22 official station references, seven sourced notices and eight real places
+  ---
+  duration_ms: 1.5106
+  type: 'test'
+  ...
+# Subtest: every active association resolves to a real station, with no legacy Z area or fabricated station match
+ok 163 - every active association resolves to a real station, with no legacy Z area or fabricated station match
+  ---
+  duration_ms: 1.0116
+  type: 'test'
+  ...
+# Subtest: official notice citations and real-place citations are explicit, dated for verification and distinct from samples
+ok 164 - official notice citations and real-place citations are explicit, dated for verification and distinct from samples
+  ---
+  duration_ms: 1.0472
+  type: 'test'
+  ...
+# Subtest: current source batch keeps unknown geometry, entrances and live operating conditions unverified
+ok 165 - current source batch keeps unknown geometry, entrances and live operating conditions unverified
+  ---
+  duration_ms: 0.4057
+  type: 'test'
+  ...
+# Subtest: dated road notices and undated EIA planning assessment remain different kinds of evidence
+ok 166 - dated road notices and undated EIA planning assessment remain different kinds of evidence
+  ---
+  duration_ms: 0.3562
+  type: 'test'
+  ...
+# Subtest: map impacts and announcements share source facts without gaining an invented geometry or status
+ok 167 - map impacts and announcements share source facts without gaining an invented geometry or status
+  ---
+  duration_ms: 0.2747
+  type: 'test'
+  ...
+# Subtest: all supplied narrative fields support four languages, while unverified guidance stays null
+ok 168 - all supplied narrative fields support four languages, while unverified guidance stays null
+  ---
+  duration_ms: 0.2929
+  type: 'test'
+  ...
+# Subtest: four historical feedback examples retain original Z locations and cannot be mistaken for active station records
+ok 169 - four historical feedback examples retain original Z locations and cannot be mistaken for active station records
+  ---
+  duration_ms: 0.5265
+  type: 'test'
+  ...
+# Subtest: primary text, actions, notices and muted text meet the 4.5:1 contrast target
+ok 170 - primary text, actions, notices and muted text meet the 4.5:1 contrast target
+  ---
+  duration_ms: 1.193
+  type: 'test'
+  ...
+# Subtest: course dataset contains five scenarios, six notices, eight businesses and explicit demo provenance
+ok 171 - course dataset contains five scenarios, six notices, eight businesses and explicit demo provenance
+  ---
+  duration_ms: 2.8319
+  type: 'test'
+  ...
+# Subtest: the fixed fictional snapshot agrees with planned, in-progress and completed scenario windows
+ok 172 - the fixed fictional snapshot agrees with planned, in-progress and completed scenario windows
+  ---
+  duration_ms: 1.3943
+  type: 'test'
+  ...
+# Subtest: course announcements retain three categories and consistent scenario references without official-source claims
+ok 173 - course announcements retain three categories and consistent scenario references without official-source claims
+  ---
+  duration_ms: 0.631
+  type: 'test'
+  ...
+# Subtest: each scenario uses saved OSM paths and distinguishes designed closures from verified road geometry
+ok 174 - each scenario uses saved OSM paths and distinguishes designed closures from verified road geometry
+  ---
+  duration_ms: 0.6474
+  type: 'test'
+  ...
+# Subtest: all fictional business access points connect to saved walking nodes without claiming surveyed doors
+ok 175 - all fictional business access points connect to saved walking nodes without claiming surveyed doors
+  ---
+  duration_ms: 0.6367
+  type: 'test'
+  ...
+# Subtest: course examples remain separate from official datasets and never reuse legacy identities or change historical feedback
+ok 176 - course examples remain separate from official datasets and never reuse legacy identities or change historical feedback
+  ---
+  duration_ms: 0.5709
+  type: 'test'
+  ...
+# Subtest: station lookup finds only the five new course scenarios and never maps retired areas or unlocated S17
+ok 177 - station lookup finds only the five new course scenarios and never maps retired areas or unlocated S17
+  ---
+  duration_ms: 0.708
+  type: 'test'
+  ...
+# Subtest: default demo overlays contain exactly one station scenario and its linked entrances
+ok 178 - default demo overlays contain exactly one station scenario and its linked entrances
+  ---
+  duration_ms: 1.2131
+  type: 'test'
+  ...
+# Subtest: layer switches hide their geometry independently and pedestrian off also hides dependent entrances
+ok 179 - layer switches hide their geometry independently and pedestrian off also hides dependent entrances
+  ---
+  duration_ms: 0.2579
+  type: 'test'
+  ...
+# Subtest: hidden, all-disabled and unsupported-station states return empty collections without fallback geography
+ok 180 - hidden, all-disabled and unsupported-station states return empty collections without fallback geography
+  ---
+  duration_ms: 0.3691
+  type: 'test'
+  ...
+# Subtest: official mode cannot borrow demonstration geometry when no official geometry has passed review
+ok 181 - official mode cannot borrow demonstration geometry when no official geometry has passed review
+  ---
+  duration_ms: 0.2511
+  type: 'test'
+  ...
+# Subtest: repeated filtering leaves original demo and official feature collections unchanged
+ok 182 - repeated filtering leaves original demo and official feature collections unchanged
+  ---
+  duration_ms: 0.8752
+  type: 'test'
+  ...
+# Subtest: course-mode guidance, empty state and directory wording are supplied in every supported language
+ok 183 - course-mode guidance, empty state and directory wording are supplied in every supported language
+  ---
+  duration_ms: 0.4021
+  type: 'test'
+  ...
+# Subtest: only the supported official query selects official data; missing and invalid source use demo
+ok 184 - only the supported official query selects official data; missing and invalid source use demo
+  ---
+  duration_ms: 0.6291
+  type: 'test'
+  ...
+# Subtest: navigation retains either source alongside feedback and map identifiers
+ok 185 - navigation retains either source alongside feedback and map identifiers
+  ---
+  duration_ms: 0.5172
+  type: 'test'
+  ...
+# Subtest: URL construction excludes content and identity and encodes allowed values safely
+ok 186 - URL construction excludes content and identity and encodes allowed values safely
+  ---
+  duration_ms: 0.7737
+  type: 'test'
+  ...
+# Subtest: official navigation does not turn locally submitted feedback into an official record or advance its status
+ok 187 - official navigation does not turn locally submitted feedback into an official record or advance its status
+  ---
+  duration_ms: 18.0831
+  type: 'test'
+  ...
+# Subtest: removed notice deep link waits for verification, clears obsolete parameters and never draws its old overlay
+ok 188 - removed notice deep link waits for verification, clears obsolete parameters and never draws its old overlay
+  ---
+  duration_ms: 13.302
+  type: 'test'
+  ...
+# Subtest: new notice deep link follows its server station, then live deletion removes its related link and overlay
+ok 189 - new notice deep link follows its server station, then live deletion removes its related link and overlay
+  ---
+  duration_ms: 6.2219
+  type: 'test'
+  ...
+# Subtest: empty announcements leave five standalone scenarios available; failure does not falsely remove a pending link
+ok 190 - empty announcements leave five standalone scenarios available; failure does not falsely remove a pending link
+  ---
+  duration_ms: 7.8027
+  type: 'test'
+  ...
+# Subtest: manual station changes discard the old notice association before a delayed response
+ok 191 - manual station changes discard the old notice association before a delayed response
+  ---
+  duration_ms: 4.5718
+  type: 'test'
+  ...
+# Subtest: four-language map renders retain a pending notice deep link and its verified overlay
+ok 192 - four-language map renders retain a pending notice deep link and its verified overlay
+  ---
+  duration_ms: 4.6909
+  type: 'test'
+  ...
+# Subtest: an unavailable detail deep link clears only its announcement parameter after a confirmed empty snapshot
+ok 193 - an unavailable detail deep link clears only its announcement parameter after a confirmed empty snapshot
+  ---
+  duration_ms: 3.0855
+  type: 'test'
+  ...
+# Subtest: deleting an open announcement closes its stale details, preserves filters and removes public links
+ok 194 - deleting an open announcement closes its stale details, preserves filters and removes public links
+  ---
+  duration_ms: 2.7541
+  type: 'test'
+  ...
+# Subtest: one public snapshot is shared by concurrent callers and language renders without refetching
+ok 195 - one public snapshot is shared by concurrent callers and language renders without refetching
+  ---
+  duration_ms: 31.0265
+  type: 'test'
+  ...
+# Subtest: public failure never masquerades as a successful static fallback; explicit retry can recover
+ok 196 - public failure never masquerades as a successful static fallback; explicit retry can recover
+  ---
+  duration_ms: 9.2188
+  type: 'test'
+  ...
+# Subtest: a failed refresh preserves the last successful version with an error state
+ok 197 - a failed refresh preserves the last successful version with an error state
+  ---
+  duration_ms: 15.6336
+  type: 'test'
+  ...
+# Subtest: documented static preview retains all six bundled notices without requiring an API
+ok 198 - documented static preview retains all six bundled notices without requiring an API
+  ---
+  duration_ms: 0.2074
+  type: 'test'
+  ...
+# Subtest: public snapshot rejects missing translations, duplicate IDs and inconsistent station associations
+ok 199 - public snapshot rejects missing translations, duplicate IDs and inconsistent station associations
+  ---
+  duration_ms: 21.2817
+  type: 'test'
+  ...
+# Subtest: new announcement UUIDs and any active count including zero are accepted; malformed IDs are not
+ok 200 - new announcement UUIDs and any active count including zero are accepted; malformed IDs are not
+  ---
+  duration_ms: 7.2032
+  type: 'test'
+  ...
+# Subtest: deleting every announcement produces a successful empty snapshot, not an error or bundled revival
+ok 201 - deleting every announcement produces a successful empty snapshot, not an error or bundled revival
+  ---
+  duration_ms: 7.8124
+  type: 'test'
+  ...
+# Subtest: a change received during an old GET queues one fresh GET so deletion cannot be lost
+ok 202 - a change received during an old GET queues one fresh GET so deletion cannot be lost
+  ---
+  duration_ms: 7.3714
+  type: 'test'
+  ...
+# Subtest: a superseded empty GET never publishes a terminal snapshot that would invalidate a restored deep link
+ok 203 - a superseded empty GET never publishes a terminal snapshot that would invalidate a restored deep link
+  ---
+  duration_ms: 4.5992
+  type: 'test'
+  ...
+# Subtest: publish broadcasts and foreground restoration refresh public data without a language-change listener
+ok 204 - publish broadcasts and foreground restoration refresh public data without a language-change listener
+  ---
+  duration_ms: 0.4805
+  type: 'test'
+  ...
+# Subtest: moving an announcement follows current stationIds and the existing target road network
+ok 205 - moving an announcement follows current stationIds and the existing target road network
+  ---
+  duration_ms: 16.4606
+  type: 'test'
+  ...
+# Subtest: all six notices render in four languages at both sizes using saved OSM geometry
+ok 206 - all six notices render in four languages at both sizes using saved OSM geometry
+  ---
+  duration_ms: 70.2335
+  type: 'test'
+  ...
+# Subtest: runtime poster uses edited headings and schedule without static SVG regeneration
+ok 207 - runtime poster uses edited headings and schedule without static SVG regeneration
+  ---
+  duration_ms: 10.7114
+  type: 'test'
+  ...
+# Subtest: long, unbroken and malicious titles stay bounded, escaped and encodable without breaking homepage
+ok 208 - long, unbroken and malicious titles stay bounded, escaped and encodable without breaking homepage
+  ---
+  duration_ms: 85.3829
+  type: 'test'
+  ...
+# Subtest: homepage inserts fresh poster images after its original three photos and preserves slide identity across four locales
+ok 209 - homepage inserts fresh poster images after its original three photos and preserves slide identity across four locales
+  ---
+  duration_ms: 84.7432
+  type: 'test'
+  ...
+# Subtest: business contract accepts active zero/new records and rejects invented locations or incomplete translations
+ok 210 - business contract accepts active zero/new records and rejects invented locations or incomplete translations
+  ---
+  duration_ms: 2.7341
+  type: 'test'
+  ...
+# Subtest: business store shares requests, preserves updated snapshots on failure, and distinguishes a confirmed empty list
+ok 211 - business store shares requests, preserves updated snapshots on failure, and distinguishes a confirmed empty list
+  ---
+  duration_ms: 24.9945
+  type: 'test'
+  ...
+# Subtest: failed first fetch cannot revive bundled shops; static preview alone serves original eight
+ok 212 - failed first fetch cannot revive bundled shops; static preview alone serves original eight
+  ---
+  duration_ms: 0.7693
+  type: 'test'
+  ...
+# Subtest: coincident business entrances retain independent IDs, short labels and localized names without moving coordinates
+ok 213 - coincident business entrances retain independent IDs, short labels and localized names without moving coordinates
+  ---
+  duration_ms: 1.3266
+  type: 'test'
+  ...
+# Subtest: business update broadcasts and foreground restoration refresh once and dispose their listeners
+ok 214 - business update broadcasts and foreground restoration refresh once and dispose their listeners
+  ---
+  duration_ms: 0.4055
+  type: 'test'
+  ...
+# Subtest: directory deep link waits for API, re-renders changed entrance/details in four languages and closes on deletion
+ok 215 - directory deep link waits for API, re-renders changed entrance/details in four languages and closes on deletion
+  ---
+  duration_ms: 8.5587
+  type: 'test'
+  ...
+# Subtest: directory deleted deep link clears only its business parameter after a confirmed empty response
+ok 216 - directory deleted deep link clears only its business parameter after a confirmed empty response
+  ---
+  duration_ms: 1.5675
+  type: 'test'
+  ...
+# Subtest: map retains a pending new deep link, follows entrance changes including same-station changes, and keeps layers on deletion
+ok 217 - map retains a pending new deep link, follows entrance changes including same-station changes, and keeps layers on deletion
+  ---
+  duration_ms: 8.8661
+  type: 'test'
+  ...
+# Subtest: manual station choices supersede delayed business responses and official deep links stay isolated
+ok 218 - manual station choices supersede delayed business responses and official deep links stay isolated
+  ---
+  duration_ms: 7.708
+  type: 'test'
+  ...
+# Subtest: four-language map renders preserve pending and selected business deep links and layer choices
+ok 219 - four-language map renders preserve pending and selected business deep links and layer choices
+  ---
+  duration_ms: 9.4204
+  type: 'test'
+  ...
+# Subtest: superseded empty response never clears a restored business deep link in the real map and directory controllers
+ok 220 - superseded empty response never clears a restored business deep link in the real map and directory controllers
+  ---
+  duration_ms: 7.7386
+  type: 'test'
+  ...
+# Subtest: real feedback and tracking controllers preserve demo, station and drafts through four-language switches
+ok 221 - real feedback and tracking controllers preserve demo, station and drafts through four-language switches
+  ---
+  duration_ms: 24.6541
+  type: 'test'
+  ...
+# Subtest: real feedback and tracking controllers preserve official, station and drafts through four-language switches
+ok 222 - real feedback and tracking controllers preserve official, station and drafts through four-language switches
+  ---
+  duration_ms: 15.9922
+  type: 'test'
+  ...
+# Subtest: uncertain submission and later rate limiting preserve one request and credentials across language changes
+ok 223 - uncertain submission and later rate limiting preserve one request and credentials across language changes
+  ---
+  duration_ms: 7.4071
+  type: 'test'
+  ...
+# Subtest: blocked receipt storage keeps credentials visible locally and allows manual tracking without putting secrets in links
+ok 224 - blocked receipt storage keeps credentials visible locally and allows manual tracking without putting secrets in links
+  ---
+  duration_ms: 6.8393
+  type: 'test'
+  ...
+# Subtest: tracking only changes progress after a confirmed administrator update and restores the record source in all languages
+ok 225 - tracking only changes progress after a confirmed administrator update and restores the record source in all languages
+  ---
+  duration_ms: 8.1718
+  type: 'test'
+  ...
+# Subtest: a superseded lookup cannot replace the latest record, private receipt or source context
+ok 226 - a superseded lookup cannot replace the latest record, private receipt or source context
+  ---
+  duration_ms: 5.0371
+  type: 'test'
+  ...
+# Subtest: scenario contract requires exactly five unique known scenarios and unchanged spatial evidence
+ok 227 - scenario contract requires exactly five unique known scenarios and unchanged spatial evidence
+  ---
+  duration_ms: 74.9535
+  type: 'test'
+  ...
+# Subtest: scenario store shares concurrent and locale reads, rejects empty responses and keeps last good data with a stale warning
+ok 228 - scenario store shares concurrent and locale reads, rejects empty responses and keeps last good data with a stale warning
+  ---
+  duration_ms: 54.0052
+  type: 'test'
+  ...
+# Subtest: fixed geometry remains available without metadata; updated or completed status never changes any saved path
+ok 229 - fixed geometry remains available without metadata; updated or completed status never changes any saved path
+  ---
+  duration_ms: 6.0853
+  type: 'test'
+  ...
+# Subtest: course details and choices use current four-language metadata, escape text and preserve independent related records
+ok 230 - course details and choices use current four-language metadata, escape text and preserve independent related records
+  ---
+  duration_ms: 12.1769
+  type: 'test'
+  ...
+# Subtest: compact station services retain notices, directory and feedback in four languages: active demo work area
+ok 231 - compact station services retain notices, directory and feedback in four languages: active demo work area
+  ---
+  duration_ms: 26.0069
+  type: 'test'
+  ...
+# Subtest: compact station services retain notices, directory and feedback in four languages: demo work area with construction hidden
+ok 232 - compact station services retain notices, directory and feedback in four languages: demo work area with construction hidden
+  ---
+  duration_ms: 12.0011
+  type: 'test'
+  ...
+# Subtest: compact station services retain notices, directory and feedback in four languages: demo station without a work scenario
+ok 233 - compact station services retain notices, directory and feedback in four languages: demo station without a work scenario
+  ---
+  duration_ms: 4.1801
+  type: 'test'
+  ...
+# Subtest: compact station services retain notices, directory and feedback in four languages: official reference station
+ok 234 - compact station services retain notices, directory and feedback in four languages: official reference station
+  ---
+  duration_ms: 3.9234
+  type: 'test'
+  ...
+# Subtest: identical current-language business access notes are shown once without losing shop links, status or selection
+ok 235 - identical current-language business access notes are shown once without losing shop links, status or selection
+  ---
+  duration_ms: 12.9585
+  type: 'test'
+  ...
+# Subtest: access-note grouping is language-specific and requires exact text; distinct and single-shop notes remain complete
+ok 236 - access-note grouping is language-specific and requires exact text; distinct and single-shop notes remain complete
+  ---
+  duration_ms: 30.0568
+  type: 'test'
+  ...
+# Subtest: map updates scenario metadata without clearing business/notice links, station or layer choices
+ok 237 - map updates scenario metadata without clearing business/notice links, station or layer choices
+  ---
+  duration_ms: 16.0526
+  type: 'test'
+  ...
+# Subtest: open business detail refreshes scenario vehicle/walking context without rewriting shop data or closing its dialog
+ok 238 - open business detail refreshes scenario vehicle/walking context without rewriting shop data or closing its dialog
+  ---
+  duration_ms: 8.2673
+  type: 'test'
+  ...
+# Subtest: change during old scenario GET publishes only the fresh revision to an open map and business detail
+ok 239 - change during old scenario GET publishes only the fresh revision to an open map and business detail
+  ---
+  duration_ms: 21.8103
+  type: 'test'
+  ...
+# Subtest: scenario broadcasts and foreground restore refresh the store but never request in a static preview
+ok 240 - scenario broadcasts and foreground restore refresh the store but never request in a static preview
+  ---
+  duration_ms: 0.3611
+  type: 'test'
+  ...
+# Subtest: an aborted scenario request exposes a recoverable error without inventing initial metadata
+ok 241 - an aborted scenario request exposes a recoverable error without inventing initial metadata
+  ---
+  duration_ms: 10.228
+  type: 'test'
+  ...
+# Subtest: service directory loads scenario context while an independent official deep link ignores those updates
+ok 242 - service directory loads scenario context while an independent official deep link ignores those updates
+  ---
+  duration_ms: 6.79
+  type: 'test'
+  ...
+# Subtest: submission credentials use independent secure bytes and immutable request identity
+ok 243 - submission credentials use independent secure bytes and immutable request identity
+  ---
+  duration_ms: 1.9735
+  type: 'test'
+  ...
+# Subtest: ambiguous network retry sends exactly the same credentials and payload
+ok 244 - ambiguous network retry sends exactly the same credentials and payload
+  ---
+  duration_ms: 19.4291
+  type: 'test'
+  ...
+# Subtest: transport distinguishes definitive validation and uncertain server responses
+ok 245 - transport distinguishes definitive validation and uncertain server responses
+  ---
+  duration_ms: 0.791
+  type: 'test'
+  ...
+# Subtest: lost-response then rate-limited retry stays locked to the original submission until confirmed
+ok 246 - lost-response then rate-limited retry stays locked to the original submission until confirmed
+  ---
+  duration_ms: 0.7512
+  type: 'test'
+  ...
+# Subtest: storage failure tracking link includes ID and source but never the private credential
+ok 247 - storage failure tracking link includes ID and source but never the private credential
+  ---
+  duration_ms: 0.504
+  type: 'test'
+  ...
+# Subtest: server feedback restores source for cross-device receipt and map links without reinterpreting legacy records
+ok 248 - server feedback restores source for cross-device receipt and map links without reinterpreting legacy records
+  ---
+  duration_ms: 0.3152
+  type: 'test'
+  ...
+# Subtest: only a confirmed server success is accepted
+ok 249 - only a confirmed server success is accepted
+  ---
+  duration_ms: 0.6541
+  type: 'test'
+  ...
+# Subtest: receipt stores only credentials, reports storage failures and rejects invalid tokens
+ok 250 - receipt stores only credentials, reports storage failures and rejects invalid tokens
+  ---
+  duration_ms: 0.306
+  type: 'test'
+  ...
+# Subtest: resolved consultation never marks an omitted work stage as completed
+ok 251 - resolved consultation never marks an omitted work stage as completed
+  ---
+  duration_ms: 0.2356
+  type: 'test'
+  ...
+# Subtest: new feedback has one actual stage and three pending stages
+ok 252 - new feedback has one actual stage and three pending stages
+  ---
+  duration_ms: 0.2557
+  type: 'test'
+  ...
+# Subtest: remote feedback UI has the same complete keys in all four languages
+ok 253 - remote feedback UI has the same complete keys in all four languages
+  ---
+  duration_ms: 0.2227
+  type: 'test'
+  ...
+# Subtest: published road networks exactly match selections and the independently audited raw snapshots
+ok 254 - published road networks exactly match selections and the independently audited raw snapshots
+  ---
+  duration_ms: 2.8408
+  type: 'test'
+  ...
+# Subtest: all route vertices reconstruct from adjacent raw way nodes and honor recorded access and one-way rules
+ok 255 - all route vertices reconstruct from adjacent raw way nodes and honor recorded access and one-way rules
+  ---
+  duration_ms: 2.288
+  type: 'test'
+  ...
+# Subtest: detours and walking routes rejoin the closure endpoints without using a closed edge
+ok 256 - detours and walking routes rejoin the closure endpoints without using a closed edge
+  ---
+  duration_ms: 0.221
+  type: 'test'
+  ...
+# Subtest: every fictional shop access point is a raw node on both its referenced way and the walking chain
+ok 257 - every fictional shop access point is a raw node on both its referenced way and the walking chain
+  ---
+  duration_ms: 0.2878
+  type: 'test'
+  ...
+# Subtest: bound independent spatial audit finds no downloaded building/water or designed-hoarding crossings
+ok 258 - bound independent spatial audit finds no downloaded building/water or designed-hoarding crossings
+  ---
+  duration_ms: 0.1741
+  type: 'test'
+  ...
+# Subtest: raw topology checks reject synthetic jumps, reversed one-way travel and private access
+ok 259 - raw topology checks reject synthetic jumps, reversed one-way travel and private access
+  ---
+  duration_ms: 0.3228
+  type: 'test'
+  ...
+# Subtest: turn checks reject node-via and way-via forbidden turns and preserve same-way straight continuation
+ok 260 - turn checks reject node-via and way-via forbidden turns and preserve same-way straight continuation
+  ---
+  duration_ms: 0.2076
+  type: 'test'
+  ...
+# Subtest: place deep link starts at S03 and is not replaced by whole-line or overlay fitting
+ok 261 - place deep link starts at S03 and is not replaced by whole-line or overlay fitting
+  ---
+  duration_ms: 4.4047
+  type: 'test'
+  ...
+# Subtest: place deep link starts at S05 and is not replaced by whole-line or overlay fitting
+ok 262 - place deep link starts at S05 and is not replaced by whole-line or overlay fitting
+  ---
+  duration_ms: 1.0431
+  type: 'test'
+  ...
+# Subtest: place deep link starts at S13 and is not replaced by whole-line or overlay fitting
+ok 263 - place deep link starts at S13 and is not replaced by whole-line or overlay fitting
+  ---
+  duration_ms: 0.5854
+  type: 'test'
+  ...
+# Subtest: place deep link starts at S20 and is not replaced by whole-line or overlay fitting
+ok 264 - place deep link starts at S20 and is not replaced by whole-line or overlay fitting
+  ---
+  duration_ms: 0.4784
+  type: 'test'
+  ...
+# Subtest: place deep link starts at S31 and is not replaced by whole-line or overlay fitting
+ok 265 - place deep link starts at S31 and is not replaced by whole-line or overlay fitting
+  ---
+  duration_ms: 0.4568
+  type: 'test'
+  ...
+# Subtest: a station deep link keeps an existing camera when the view is remounted
+ok 266 - a station deep link keeps an existing camera when the view is remounted
+  ---
+  duration_ms: 2.3219
+  type: 'test'
+  ...
+# Subtest: returning to streets after selecting S20 in satellite fits the current overlay instead of the S07 camera
+ok 267 - returning to streets after selecting S20 in satellite fits the current overlay instead of the S07 camera
+  ---
+  duration_ms: 1.8987
+  type: 'test'
+  ...
+# Subtest: changing official to demo invalidates a same-station camera
+ok 268 - changing official to demo invalidates a same-station camera
+  ---
+  duration_ms: 0.5756
+  type: 'test'
+  ...
+# Subtest: changing demo to official invalidates a same-station camera
+ok 269 - changing demo to official invalidates a same-station camera
+  ---
+  duration_ms: 0.391
+  type: 'test'
+  ...
+# Subtest: same-station demo language remount preserves the user's camera
+ok 270 - same-station demo language remount preserves the user's camera
+  ---
+  duration_ms: 2.0449
+  type: 'test'
+  ...
+# Subtest: same-station official language remount preserves the user's camera
+ok 271 - same-station official language remount preserves the user's camera
+  ---
+  duration_ms: 0.7891
+  type: 'test'
+  ...
+# Subtest: an outdated station camera falls back to the full line for S17 without inventing a point
+ok 272 - an outdated station camera falls back to the full line for S17 without inventing a point
+  ---
+  duration_ms: 0.5282
+  type: 'test'
+  ...
+# Subtest: a station change while a restored camera is loading invalidates that cache on load
+ok 273 - a station change while a restored camera is loading invalidates that cache on load
+  ---
+  duration_ms: 0.5052
+  type: 'test'
+  ...
+# Subtest: an invalidated camera cannot override a known station deep link even when an overlay exists
+ok 274 - an invalidated camera cannot override a known station deep link even when an overlay exists
+  ---
+  duration_ms: 0.3949
+  type: 'test'
+  ...
+# Subtest: cancelling before load cannot cache an old camera under a newer pending station
+ok 275 - cancelling before load cannot cache an old camera under a newer pending station
+  ---
+  duration_ms: 0.673
+  type: 'test'
+  ...
+# Subtest: an unlocated station deep link keeps the full-line fallback without inventing a point
+ok 276 - an unlocated station deep link keeps the full-line fallback without inventing a point
+  ---
+  duration_ms: 0.4212
+  type: 'test'
+  ...
+# Subtest: a newer station choice during tile loading supersedes the deep-link camera
+ok 277 - a newer station choice during tile loading supersedes the deep-link camera
+  ---
+  duration_ms: 0.4305
+  type: 'test'
+  ...
+# Subtest: a station chosen while the library or map is loading becomes the initial selected filter
+ok 278 - a station chosen while the library or map is loading becomes the initial selected filter
+  ---
+  duration_ms: 1.4403
+  type: 'test'
+  ...
+# Subtest: information toggled during loading is preserved and can be cleared without moving station positions
+ok 279 - information toggled during loading is preserved and can be cleared without moving station positions
+  ---
+  duration_ms: 0.8458
+  type: 'test'
+  ...
+# Subtest: errors after the 20-second deadline cannot replace the recoverable error state with loading
+ok 280 - errors after the 20-second deadline cannot replace the recoverable error state with loading
+  ---
+  duration_ms: 1.7719
+  type: 'test'
+  ...
+# Subtest: a late successful load after timeout restores ready when no tile error was reported
+ok 281 - a late successful load after timeout restores ready when no tile error was reported
+  ---
+  duration_ms: 0.6205
+  type: 'test'
+  ...
+# Subtest: disposing an unready map prevents queued load/error callbacks from writing the old interface
+ok 282 - disposing an unready map prevents queued load/error callbacks from writing the old interface
+  ---
+  duration_ms: 0.3395
+  type: 'test'
+  ...
+# Subtest: disposing before the local library finishes loading prevents map construction altogether
+ok 283 - disposing before the local library finishes loading prevents map construction altogether
+  ---
+  duration_ms: 2.4074
+  type: 'test'
+  ...
+# Subtest: loading adds one construction source and independently filtered polygon, path and entrance layers
+ok 284 - loading adds one construction source and independently filtered polygon, path and entrance layers
+  ---
+  duration_ms: 0.6436
+  type: 'test'
+  ...
+# Subtest: the latest overlay chosen before load becomes the initial source and fitting target
+ok 285 - the latest overlay chosen before load becomes the initial source and fitting target
+  ---
+  duration_ms: 0.435
+  type: 'test'
+  ...
+# Subtest: setOverlay updates only construction data for layer toggles, station changes, hidden and official states
+ok 286 - setOverlay updates only construction data for layer toggles, station changes, hidden and official states
+  ---
+  duration_ms: 0.9113
+  type: 'test'
+  ...
+# Subtest: A/B endpoints follow the active detour and disappear with its layer, hidden examples and official mode
+ok 287 - A/B endpoints follow the active detour and disappear with its layer, hidden examples and official mode
+  ---
+  duration_ms: 0.7116
+  type: 'test'
+  ...
+# Subtest: container resize reaches the map and disconnects on disposal, including queued callbacks
+ok 288 - container resize reaches the map and disconnects on disposal, including queued callbacks
+  ---
+  duration_ms: 0.5779
+  type: 'test'
+  ...
+# Subtest: street and satellite overlay fitting includes every polygon, path and entrance coordinate with view-specific pitch
+    # Subtest: streets
+    ok 1 - streets
+      ---
+      duration_ms: 0.5467
+      type: 'test'
+      ...
+    # Subtest: satellite
+    ok 2 - satellite
+      ---
+      duration_ms: 0.454
+      type: 'test'
+      ...
+    1..2
+ok 289 - street and satellite overlay fitting includes every polygon, path and entrance coordinate with view-specific pitch
+  ---
+  duration_ms: 1.3453
+  type: 'test'
+  ...
+# Subtest: rendered entrance and impact clicks return their feature metadata to the shared selection callback
+ok 290 - rendered entrance and impact clicks return their feature metadata to the shared selection callback
+  ---
+  duration_ms: 0.6506
+  type: 'test'
+  ...
+# Subtest: disposing a ready map makes stale controller calls and queued click/load callbacks inert
+ok 291 - disposing a ready map makes stale controller calls and queued click/load callbacks inert
+  ---
+  duration_ms: 0.615
+  type: 'test'
+  ...
+# Subtest: selected business at a shared entrance is focused exactly, uses a short label and receives click priority
+ok 292 - selected business at a shared entrance is focused exactly, uses a short label and receives click priority
+  ---
+  duration_ms: 0.5368
+  type: 'test'
+  ...
+# Subtest: business focus queued before tiles load uses the latest exact entrance and deletion falls back to existing scenario
+ok 293 - business focus queued before tiles load uses the latest exact entrance and deletion falls back to existing scenario
+  ---
+  duration_ms: 0.624
+  type: 'test'
+  ...
+# Subtest: manual station choice during loading cancels a previously queued business focus
+ok 294 - manual station choice during loading cancels a previously queued business focus
+  ---
+  duration_ms: 0.4265
+  type: 'test'
+  ...
+# Subtest: old satellite map links fall back to streets without losing source, station or layer context in any language
+ok 295 - old satellite map links fall back to streets without losing source, station or layer context in any language
+  ---
+  duration_ms: 20.373
+  type: 'test'
+  ...
+# Subtest: the official catalogue lists 22 unique planned stations: 20 regular and 2 provisional
+ok 296 - the official catalogue lists 22 unique planned stations: 20 regular and 2 provisional
+  ---
+  duration_ms: 0.6781
+  type: 'test'
+  ...
+# Subtest: Macallum S19 is the three-way junction; KOMTAR does not connect directly to the mainland branch
+ok 297 - Macallum S19 is the three-way junction; KOMTAR does not connect directly to the mainland branch
+  ---
+  duration_ms: 0.4551
+  type: 'test'
+  ...
+# Subtest: geographic records match the catalogue, with 21 distinct positions and S17 deliberately unlocated
+ok 298 - geographic records match the catalogue, with 21 distinct positions and S17 deliberately unlocated
+  ---
+  duration_ms: 0.3762
+  type: 'test'
+  ...
+# Subtest: every geographic reference retains its source and uncertainty instead of claiming current survey accuracy
+ok 299 - every geographic reference retains its source and uncertainty instead of claiming current survey accuracy
+  ---
+  duration_ms: 0.6612
+  type: 'test'
+  ...
+# Subtest: mainland decimal positions agree with the recorded EIA DMS values without adding precision claims
+ok 300 - mainland decimal positions agree with the recorded EIA DMS values without adding precision claims
+  ---
+  duration_ms: 0.4055
+  type: 'test'
+  ...
+# Subtest: GeoJSON keeps earlier station joins separate from the dated EIA map digitization
+ok 301 - GeoJSON keeps earlier station joins separate from the dated EIA map digitization
+  ---
+  duration_ms: 0.4767
+  type: 'test'
+  ...
+# Subtest: geographic connections preserve the S19 branch and disclose the unresolved S17 gap
+ok 302 - geographic connections preserve the S19 branch and disclose the unresolved S17 gap
+  ---
+  duration_ms: 0.2019
+  type: 'test'
+  ...
+# Subtest: all map interface languages have the same complete nonempty keys, including offline recovery guidance
+ok 303 - all map interface languages have the same complete nonempty keys, including offline recovery guidance
+  ---
+  duration_ms: 0.3108
+  type: 'test'
+  ...
+# Subtest: public scenarios expose exactly five baseline records with fixed geography and editable seed metadata
+ok 304 - public scenarios expose exactly five baseline records with fixed geography and editable seed metadata
+  ---
+  duration_ms: 43.1623
+  type: 'test'
+  ...
+# Subtest: editing dates, status and all four text languages updates derived aliases and audit exactly once
+ok 305 - editing dates, status and all four text languages updates derived aliases and audit exactly once
+  ---
+  duration_ms: 18.6679
+  type: 'test'
+  ...
+# Subtest: all five scenarios retain exact title, station, three layers, road steps and provenance after edits
+ok 306 - all five scenarios retain exact title, station, three layers, road steps and provenance after edits
+  ---
+  duration_ms: 28.3347
+  type: 'test'
+  ...
+# Subtest: only dates, hours, explicit status and controlled text can be submitted; no coordinates or title edits
+ok 307 - only dates, hours, explicit status and controlled text can be submitted; no coordinates or title edits
+  ---
+  duration_ms: 32.7824
+  type: 'test'
+  ...
+# Subtest: calendar and time validation rejects invalid and reversed ranges without inferring status from the current day
+ok 308 - calendar and time validation rejects invalid and reversed ranges without inferring status from the current day
+  ---
+  duration_ms: 26.3107
+  type: 'test'
+  ...
+# Subtest: every language is required and code-point limits, text normalization and locale schema apply
+ok 309 - every language is required and code-point limits, text normalization and locale schema apply
+  ---
+  duration_ms: 64.2512
+  type: 'test'
+  ...
+# Subtest: administrator endpoints reject anonymous, normal, revoked and disabled accounts or spoofed platform identity
+ok 310 - administrator endpoints reject anonymous, normal, revoked and disabled accounts or spoofed platform identity
+  ---
+  duration_ms: 4.1492
+  type: 'test'
+  ...
+# Subtest: identity is bound before edits and idempotent replay, including another authorized administrator
+ok 311 - identity is bound before edits and idempotent replay, including another authorized administrator
+  ---
+  duration_ms: 5.3125
+  type: 'test'
+  ...
+# Subtest: CSRF, exact envelopes, body limits and unsupported add/delete routes fail without writes
+ok 312 - CSRF, exact envelopes, body limits and unsupported add/delete routes fail without writes
+  ---
+  duration_ms: 7.2536
+  type: 'test'
+  ...
+# Subtest: unchanged saves do not create history and failed infrastructure does not silently return bundled success
+ok 313 - unchanged saves do not create history and failed infrastructure does not silently return bundled success
+  ---
+  duration_ms: 2.5798
+  type: 'test'
+  ...
+# Subtest: same action is idempotent, payload conflicts cannot overwrite and an older retry returns the latest record
+ok 314 - same action is idempotent, payload conflicts cannot overwrite and an older retry returns the latest record
+  ---
+  duration_ms: 9.1878
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate actions commit one revision, while distinct expected-version edits have one winner
+ok 315 - concurrent duplicate actions commit one revision, while distinct expected-version edits have one winner
+  ---
+  duration_ms: 7.5308
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back both the initial override and a later edit
+ok 316 - audit failure rolls back both the initial override and a later edit
+  ---
+  duration_ms: 6.4177
+  type: 'test'
+  ...
+# Subtest: recovery sessions cannot access scenario data or write as ordinary or administrator sessions
+ok 317 - recovery sessions cannot access scenario data or write as ordinary or administrator sessions
+  ---
+  duration_ms: 2.2365
+  type: 'test'
+  ...
+# Subtest: scenario metadata edits do not rewrite independently edited announcements or businesses
+ok 318 - scenario metadata edits do not rewrite independently edited announcements or businesses
+  ---
+  duration_ms: 15.6877
+  type: 'test'
+  ...
+# Subtest: source status separates planning, expired windows and unknown current conditions without implying an active closure
+ok 319 - source status separates planning, expired windows and unknown current conditions without implying an active closure
+  ---
+  duration_ms: 0.597
+  type: 'test'
+  ...
+# Subtest: construction controls, source states and uncertainty messages have all four translations
+ok 320 - construction controls, source states and uncertainty messages have all four translations
+  ---
+  duration_ms: 0.7145
+  type: 'test'
+  ...
+# Subtest: role annotations require a recorded sample event, never a local receipt or future stage
+ok 321 - role annotations require a recorded sample event, never a local receipt or future stage
+  ---
+  duration_ms: 0.6565
+  type: 'test'
+  ...
+# Subtest: all role and receipt explanations have four-language coverage
+ok 322 - all role and receipt explanations have four-language coverage
+  ---
+  duration_ms: 0.7082
+  type: 'test'
+  ...
+# Subtest: Unicode code points and trimmed 19/20/2000/2001 boundaries
+ok 323 - Unicode code points and trimmed 19/20/2000/2001 boundaries
+  ---
+  duration_ms: 1.8483
+  type: 'test'
+  ...
+# Subtest: required fields, stable enums, consent and email length/format are validated independently
+ok 324 - required fields, stable enums, consent and email length/format are validated independently
+  ---
+  duration_ms: 0.8193
+  type: 'test'
+  ...
+# Subtest: email domain boundaries reject malformed input without storing a record
+ok 325 - email domain boundaries reject malformed input without storing a record
+  ---
+  duration_ms: 0.5597
+  type: 'test'
+  ...
+# Subtest: ID normalization and valid calendar dates include correct leap year behavior
+ok 326 - ID normalization and valid calendar dates include correct leap year behavior
+  ---
+  duration_ms: 0.2556
+  type: 'test'
+  ...
+# Subtest: successful save uses Kuala Lumpur day, four random bytes and one independent schema-v2 key with a four-language location snapshot
+ok 327 - successful save uses Kuala Lumpur day, four random bytes and one independent schema-v2 key with a four-language location snapshot
+  ---
+  duration_ms: 15.5291
+  type: 'test'
+  ...
+# Subtest: new saves do not mutate input or fabricate translations
+ok 328 - new saves do not mutate input or fabricate translations
+  ---
+  duration_ms: 0.4879
+  type: 'test'
+  ...
+# Subtest: invalid form cannot write storage or consume random numbers
+ok 329 - invalid form cannot write storage or consume random numbers
+  ---
+  duration_ms: 0.1507
+  type: 'test'
+  ...
+# Subtest: all four historical demonstration IDs resolve to exactly their respective history states
+ok 330 - all four historical demonstration IDs resolve to exactly their respective history states
+  ---
+  duration_ms: 0.3045
+  type: 'test'
+  ...
+# Subtest: empty, malformed, invalid-date and unknown IDs stay distinct and never return unrelated samples
+ok 331 - empty, malformed, invalid-date and unknown IDs stay distinct and never return unrelated samples
+  ---
+  duration_ms: 0.1623
+  type: 'test'
+  ...
+# Subtest: persistence works across store instances and does not touch unrelated keys
+ok 332 - persistence works across store instances and does not touch unrelated keys
+  ---
+  duration_ms: 0.8322
+  type: 'test'
+  ...
+# Subtest: storage read refusal is not reported as missing; samples still work
+ok 333 - storage read refusal is not reported as missing; samples still work
+  ---
+  duration_ms: 0.3866
+  type: 'test'
+  ...
+# Subtest: storage property getter refusal is caught rather than crashing
+ok 334 - storage property getter refusal is caught rather than crashing
+  ---
+  duration_ms: 0.288
+  type: 'test'
+  ...
+# Subtest: write rejection returns failure and preserves input and existing storage
+ok 335 - write rejection returns failure and preserves input and existing storage
+  ---
+  duration_ms: 0.3258
+  type: 'test'
+  ...
+# Subtest: malformed JSON and unsupported schema are corrupt and remain stored
+ok 336 - malformed JSON and unsupported schema are corrupt and remain stored
+  ---
+  duration_ms: 0.1515
+  type: 'test'
+  ...
+# Subtest: strict schema checks IDs, Unicode limits, locations, snapshots, ISO dates, consent, status order and notes
+ok 337 - strict schema checks IDs, Unicode limits, locations, snapshots, ISO dates, consent, status order and notes
+  ---
+  duration_ms: 1.0338
+  type: 'test'
+  ...
+# Subtest: collision checks include reserved sample IDs and bad local data, then retry without overwriting
+ok 338 - collision checks include reserved sample IDs and bad local data, then retry without overwriting
+  ---
+  duration_ms: 0.2475
+  type: 'test'
+  ...
+# Subtest: after exactly five occupied candidates, collision returns failure with no write
+ok 339 - after exactly five occupied candidates, collision returns failure with no write
+  ---
+  duration_ms: 0.1928
+  type: 'test'
+  ...
+# Subtest: unavailable or throwing secure random generator fails without storage writes
+ok 340 - unavailable or throwing secure random generator fails without storage writes
+  ---
+  duration_ms: 0.8937
+  type: 'test'
+  ...
+# Subtest: invalid clock fails without creating a record
+ok 341 - invalid clock fails without creating a record
+  ---
+  duration_ms: 0.1405
+  type: 'test'
+  ...
+# Subtest: history status is derived from an ordered contiguous sequence with no duplicate or future stage gap
+ok 342 - history status is derived from an ordered contiguous sequence with no duplicate or future stage gap
+  ---
+  duration_ms: 0.4538
+  type: 'test'
+  ...
+# Subtest: sample history and multilingual notes are ordered, contiguous and self-consistent
+ok 343 - sample history and multilingual notes are ordered, contiguous and self-consistent
+  ---
+  duration_ms: 0.3394
+  type: 'test'
+  ...
+# Subtest: two successful saves have separate keys and preserve the first record
+ok 344 - two successful saves have separate keys and preserve the first record
+  ---
+  duration_ms: 0.5616
+  type: 'test'
+  ...
+# Subtest: all feedback and tracking messages have nonempty strings in all four languages
+ok 345 - all feedback and tracking messages have nonempty strings in all four languages
+  ---
+  duration_ms: 0.3364
+  type: 'test'
+  ...
+# Subtest: v1 feedback remains readable without migration, renaming, or any storage write
+ok 346 - v1 feedback remains readable without migration, renaming, or any storage write
+  ---
+  duration_ms: 0.2741
+  type: 'test'
+  ...
+# Subtest: v1 validation does not accept station IDs or rewrite corrupt historical records
+ok 347 - v1 validation does not accept station IDs or rewrite corrupt historical records
+  ---
+  duration_ms: 0.1372
+  type: 'test'
+  ...
+# Subtest: new feedback accepts all 22 station references including unlocated S17, but rejects legacy zones
+ok 348 - new feedback accepts all 22 station references including unlocated S17, but rejects legacy zones
+  ---
+  duration_ms: 2.3494
+  type: 'test'
+  ...
+# Subtest: new IDs avoid occupied keys in both schema versions, including corrupted records
+ok 349 - new IDs avoid occupied keys in both schema versions, including corrupted records
+  ---
+  duration_ms: 0.2234
+  type: 'test'
+  ...
+# Subtest: conflicting records with one ID across versions are reported without choosing or overwriting either
+ok 350 - conflicting records with one ID across versions are reported without choosing or overwriting either
+  ---
+  duration_ms: 0.1988
+  type: 'test'
+  ...
+# Subtest: schema must match its key prefix and a refusal reading the legacy prefix is not notFound
+ok 351 - schema must match its key prefix and a refusal reading the legacy prefix is not notFound
+  ---
+  duration_ms: 0.4908
+  type: 'test'
+  ...
+# Subtest: a saved name snapshot remains independent of later catalogue wording changes
+ok 352 - a saved name snapshot remains independent of later catalogue wording changes
+  ---
+  duration_ms: 0.5096
+  type: 'test'
+  ...
+1..352
+# tests 354
+# suites 0
+# pass 354
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 755.7845

@@ -1,0 +1,452 @@
+[
+  {
+    "path": "index.html",
+    "sha256": "1c510372032adc8f626fd817b28e9d66aafe7516ba9457483274f0f3fdb08b3f",
+    "bytes": 1291
+  },
+  {
+    "path": "announcements.html",
+    "sha256": "54e4ade5b85481172f30e2fa4c26dd15c1e17b07dbdb6041d64e999d73cb2588",
+    "bytes": 1246
+  },
+  {
+    "path": "map.html",
+    "sha256": "67ec33ac220c148340f15f8a0275b344034d51f5ffbdce3e22b5f4cb3e622c4c",
+    "bytes": 1297
+  },
+  {
+    "path": "directory.html",
+    "sha256": "318a5e9fd7b634760bc96282e8b4374d5e3fa1f6725ee1f1d8c6269229fddc75",
+    "bytes": 1238
+  },
+  {
+    "path": "feedback.html",
+    "sha256": "b649ff64009bdafb2dc3bfd2b7e0aa620669578e8b2b5c08577652d737c3fedf",
+    "bytes": 1169
+  },
+  {
+    "path": "track.html",
+    "sha256": "f247a3a4a205d80f3f4f4e936747eb0aaccd8e12127365022026b96c11a9563d",
+    "bytes": 1163
+  },
+  {
+    "path": "assets/brand-logo-light.svg",
+    "sha256": "68bdd9a6d66e408bd52ddf9637a58a9e626f63afd951c9779ee5ad3e9f9c857e",
+    "bytes": 7522
+  },
+  {
+    "path": "assets/brand-logo.svg",
+    "sha256": "063ee0b6498b2a12af0032497c8d2f14235b62c2387d6cca1ce42d9cb9881bc8",
+    "bytes": 7522
+  },
+  {
+    "path": "assets/brand-mark.svg",
+    "sha256": "243e18bd7cac730ce267f61adb43e5da8f774caaf7c5d55f075289e444e0a717",
+    "bytes": 1495
+  },
+  {
+    "path": "assets/favicon.svg",
+    "sha256": "dbf2bf239d1c9214d94e69979fc40dbeece356215ec061d539999380c6a3b296",
+    "bytes": 1551
+  },
+  {
+    "path": "assets/css/feedback.css",
+    "sha256": "a7db5bcb39eb0759c5c215b0978ebfccd45ee30574006a23e4c87cd0f6119370",
+    "bytes": 11579
+  },
+  {
+    "path": "assets/css/home-reference.css",
+    "sha256": "ba718abdcb1b39324125e6e7aa56e995c5ec4e19e547ccefca7af044179a4774",
+    "bytes": 17207
+  },
+  {
+    "path": "assets/css/info.css",
+    "sha256": "67744d85d9bbddee65fc86c87edf11f73a386f2a3dd63ce7cc516e2ae8769720",
+    "bytes": 13793
+  },
+  {
+    "path": "assets/css/information-reference.css",
+    "sha256": "7ffe5180460d44be72d4181931bc86600ce00559ee853e9440c407f78470d74b",
+    "bytes": 17555
+  },
+  {
+    "path": "assets/css/map-neighbourhood.css",
+    "sha256": "6c57f96c8bfce6e0f8d7d33058e5a2cabcec6d3c3cf0dbe1b3c2bab3f7dd7ef3",
+    "bytes": 6191
+  },
+  {
+    "path": "assets/css/map-three.css",
+    "sha256": "076681581b38fb118743ca23fdb6bc5b1d4980154020d504c097a0e7c0d8c5c4",
+    "bytes": 5220
+  },
+  {
+    "path": "assets/css/map.css",
+    "sha256": "045c104813f61041bdf1912f877743d1aa4a49f233c3b95d9b36c0f0fb2fcd5c",
+    "bytes": 9523
+  },
+  {
+    "path": "assets/css/route-explorer.css",
+    "sha256": "4952259ef93bc855413576a1e83863fb3350e9f7b7e962c8eab1776e04b56919",
+    "bytes": 23401
+  },
+  {
+    "path": "assets/css/styles.css",
+    "sha256": "a28716d08e38f353a79760279fd5a9a9ccc4244ad8a5cec59b88602743f57073",
+    "bytes": 21295
+  },
+  {
+    "path": "assets/data/course-road-network.geojson",
+    "sha256": "bc91f8e02bf29ff01ff87c81d09a4227350c483451169ad17ed33e528c135ab8",
+    "bytes": 161005
+  },
+  {
+    "path": "assets/fonts/barlow-condensed-extrabold-italic.ttf",
+    "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9",
+    "bytes": 113004
+  },
+  {
+    "path": "assets/fonts/manrope-variable.ttf",
+    "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+    "bytes": 164700
+  },
+  {
+    "path": "assets/fonts/OFL-BarlowCondensed.txt",
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+    "bytes": 4377
+  },
+  {
+    "path": "assets/fonts/OFL-Manrope.txt",
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "bytes": 4387
+  },
+  {
+    "path": "assets/fonts/pt-sans-bold.ttf",
+    "sha256": "c6720788e897417c09f455fefb0e7b1bbec66fe4869b8e82b13e9a600eb88bbb",
+    "bytes": 101216
+  },
+  {
+    "path": "assets/fonts/pt-sans-regular.ttf",
+    "sha256": "1dc8e0e0ffc14cfe2e89ad8f5d1e82b0288af11af8a005ecbb42d5dede0d622d",
+    "bytes": 97896
+  },
+  {
+    "path": "assets/images/community-1-mobile.png",
+    "sha256": "82bb1be61f0de28b1eb539197178f2f151a7966b75f3742c80fff2c5825093e5",
+    "bytes": 297713
+  },
+  {
+    "path": "assets/images/community-1.png",
+    "sha256": "c3a755d142192a5a546b56df150f3da0ba63934d069c27576eae27ef8a1f8c70",
+    "bytes": 1784884
+  },
+  {
+    "path": "assets/images/community-2-mobile.png",
+    "sha256": "34abbe0331ad91e127c827a9dde966caa288eee0b1cbc8d182b041d5a3625a96",
+    "bytes": 299135
+  },
+  {
+    "path": "assets/images/community-2.png",
+    "sha256": "cf7e18e62b59b35c58cbb25c4fca7e8d56f58d99fa448cd83318b5986251d1ed",
+    "bytes": 1701946
+  },
+  {
+    "path": "assets/images/community-3-mobile.png",
+    "sha256": "1487f8a5f11d5cea8322734e6b9883aa460e6adaa058dcf532881f6d98d1b593",
+    "bytes": 264784
+  },
+  {
+    "path": "assets/images/community-3.png",
+    "sha256": "67f3fe690441693f81b0af4793638f63cc32667d7fc2e8e4952ba5b12ee39d51",
+    "bytes": 1549179
+  },
+  {
+    "path": "assets/images/ref-business-illustration.png",
+    "sha256": "52a7653f0f6451f4a4267f80976d33546f45c106eac59b641c069bcc5e347c4f",
+    "bytes": 305484
+  },
+  {
+    "path": "assets/images/ref-city-topic.png",
+    "sha256": "fd56f2b281832ae4ff71d62dd9f2fbb836630eb51e835aa472bfae2196e2f5c9",
+    "bytes": 232236
+  },
+  {
+    "path": "assets/images/ref-community-topic.png",
+    "sha256": "2819dde59197e279d85fa5a1cbcad25c3711acde46584458fd54b58324866c17",
+    "bytes": 264329
+  },
+  {
+    "path": "assets/images/ref-directory-hero-mobile.png",
+    "sha256": "4c9ee177a31dbe4478a4a2cda2f25b11210c8bc3893c970e5f687982a4170184",
+    "bytes": 297958
+  },
+  {
+    "path": "assets/images/ref-directory-hero.png",
+    "sha256": "9bb65a5b4261242164dffe34d5f4643379324cbd222f2c3c0602a65905c022f1",
+    "bytes": 1934812
+  },
+  {
+    "path": "assets/images/ref-home-feedback-mobile.png",
+    "sha256": "a70fc224573dbf10c0f19ac8b1fab3428949c2e181f73860b6d2d730b9930eb1",
+    "bytes": 196192
+  },
+  {
+    "path": "assets/images/ref-home-feedback.png",
+    "sha256": "38913a965cf66de80151f9319b70b6f39fb42604bc7e32b0e5ad5daca9b99e34",
+    "bytes": 852395
+  },
+  {
+    "path": "assets/images/ref-home-line.png",
+    "sha256": "46f56b4d9698cfdbefe7f20a1d6476ebe4ec309d3c173937102ac361d8ee5123",
+    "bytes": 226585
+  },
+  {
+    "path": "assets/images/ref-home-transit.jpg",
+    "sha256": "c97d13dd41134b7cc02c1ad603b5f29f40d5cc3b0c4a9868727101cb7c743316",
+    "bytes": 241527
+  },
+  {
+    "path": "assets/images/ref-penang-panorama.jpg",
+    "sha256": "e242ca5b74325ca6f2466aa97ce734411eff223aeebaab839c6da8a899f00276",
+    "bytes": 367054
+  },
+  {
+    "path": "assets/images/ref-traffic-card-mobile.png",
+    "sha256": "7acb95d1f95c35872b9746dc6bef3b9a76f503ee5ce4795386df67bc513c5aa8",
+    "bytes": 259942
+  },
+  {
+    "path": "assets/images/ref-traffic-card.png",
+    "sha256": "476b940fd6e2c622e2f7ad6d56b6462e1b71f14a9c479409eb66dc5bdcca2c8c",
+    "bytes": 451932
+  },
+  {
+    "path": "assets/images/ref-traffic-hero-mobile.png",
+    "sha256": "af5c69eb252ff0191ee917f31e7d014f562e8536a0497d4195b25ebeb7a96cf1",
+    "bytes": 248097
+  },
+  {
+    "path": "assets/images/ref-traffic-hero.png",
+    "sha256": "479d40d061bfb4eaeff87ec952ae10085173828ccadd34c18517630f6f17c460",
+    "bytes": 1603692
+  },
+  {
+    "path": "assets/images/service-community.png",
+    "sha256": "979c4fb59783815f119c65df065c8a0e614fed8081d58fac77e446c32fddd96a",
+    "bytes": 262586
+  },
+  {
+    "path": "assets/images/service-wave.png",
+    "sha256": "12956ad1490ba26909b311c3900cb75aad7c1c2b6683d521637c486a437eb2c0",
+    "bytes": 258209
+  },
+  {
+    "path": "assets/js/announcements.js",
+    "sha256": "824114a3bc397edb1c2df6cf84e0ca62c0f0c731822ee912c2a637f6d0ce9650",
+    "bytes": 12437
+  },
+  {
+    "path": "assets/js/common-strings.js",
+    "sha256": "8ceb35c2c485b7a7a92425b1a8ac1495bb9d2f9215c259f9a1ed4aafb5b4d80c",
+    "bytes": 9981
+  },
+  {
+    "path": "assets/js/common.js",
+    "sha256": "fbf2b3097b9d5e0dac8a465e5086a56f1ab3542a853a7c71378536e15340d067",
+    "bytes": 10821
+  },
+  {
+    "path": "assets/js/construction-impact.js",
+    "sha256": "5be071aa4ca88b1cf2b41668e7170379a506fa0d709503647a21df9453c74ded",
+    "bytes": 4709
+  },
+  {
+    "path": "assets/js/course-panel.js",
+    "sha256": "73d0ef916b960d7715e0d3a316c85363e0c9856c6fc87e3ffa0e463c1b66fdae",
+    "bytes": 6231
+  },
+  {
+    "path": "assets/js/course-strings.js",
+    "sha256": "d1f8e30d9142df7ccff7defe0e99544f573921b012fa6cd3267058f9a79df42a",
+    "bytes": 13837
+  },
+  {
+    "path": "assets/js/data.js",
+    "sha256": "379658975a818af35f14d48b2d1e9963809bec1f998444b6b39c5630fe1d1569",
+    "bytes": 28925
+  },
+  {
+    "path": "assets/js/demo-impact-data.js",
+    "sha256": "f880a0adee182aa63cd6aee550ec5e111d1cd056f730522c1dcfffbfd354df59",
+    "bytes": 24592
+  },
+  {
+    "path": "assets/js/demo-road-network.js",
+    "sha256": "d44e995a1d0bd9087cfd11c3f8b2c020bc565d03c4a1b973c9df7e4bd7ccab60",
+    "bytes": 183651
+  },
+  {
+    "path": "assets/js/directory.js",
+    "sha256": "ddda759d05be80bed9e56c631ac45761467be146f2034df67a64487776428c81",
+    "bytes": 11560
+  },
+  {
+    "path": "assets/js/feedback-store.js",
+    "sha256": "f65bf3bfe0ba57d33e002f82dab19d0a300fa5d2c98a6df80b12824ab1e4b1be",
+    "bytes": 10982
+  },
+  {
+    "path": "assets/js/feedback-strings.js",
+    "sha256": "34d92a5cd36bdac7b74d346fda23bd040bcc2aa6bfe2ff2744c27b96ef565a66",
+    "bytes": 26060
+  },
+  {
+    "path": "assets/js/feedback.js",
+    "sha256": "e207a8cb65da6d0b7bb5aa21b874c50a253dfede35641780949901781bad9588",
+    "bytes": 9612
+  },
+  {
+    "path": "assets/js/home-motion.js",
+    "sha256": "c65aed82883147ee75fc868a3c4c4b7b8e6948219888730a2f0a3ccaeaba338a",
+    "bytes": 8696
+  },
+  {
+    "path": "assets/js/home-service-strings.js",
+    "sha256": "ecefc46c3c76f6c747a4040a733bfbde34c9326ab35d209ef2c2b2d92bd21fb5",
+    "bytes": 3124
+  },
+  {
+    "path": "assets/js/home.js",
+    "sha256": "132c049aa78b3e403ffb9bbd7d0288dfe614361a84a4603067bbfdaecbf1cd30",
+    "bytes": 8551
+  },
+  {
+    "path": "assets/js/i18n.js",
+    "sha256": "4995110f23a40729aab297e0dd6abd3e32f89df375b3fbfe52d49f8c86b648a3",
+    "bytes": 1890
+  },
+  {
+    "path": "assets/js/impact-overlay.js",
+    "sha256": "8c7bd6bdec22d50bbd4aa1a94dd2b22531a2c8222a87c4b6d36a98f46bb28182",
+    "bytes": 894
+  },
+  {
+    "path": "assets/js/impact-strings.js",
+    "sha256": "8a56e3ba1182230d53bc0576ab69a6adafe685f2457fb57f77e76c4da06315a2",
+    "bytes": 8719
+  },
+  {
+    "path": "assets/js/info-strings.js",
+    "sha256": "56c916545cfa7fbc79ca2872aa18370821bdee2d80ac33bec5f45b8d2aeae34a",
+    "bytes": 33574
+  },
+  {
+    "path": "assets/js/legacy-data.js",
+    "sha256": "6e11f41eae56db1765a14e5e71971e48e3905cdae5564aaaccf8588395b97273",
+    "bytes": 49375
+  },
+  {
+    "path": "assets/js/locations.js",
+    "sha256": "9fe4b2a7419793d31ccfe441c4467a0265059f84b21124c4f53132dd0b6cea87",
+    "bytes": 789
+  },
+  {
+    "path": "assets/js/map-diagram.js",
+    "sha256": "3f496e68c97aebea75815b8053e9ef85fe6a5104f76d266c3ce93ac949a3b636",
+    "bytes": 6477
+  },
+  {
+    "path": "assets/js/map-impact.js",
+    "sha256": "bd3802c972d00753fd767ecc7c75ab2f66b24084a7bca048dccefab6caa7673d",
+    "bytes": 12284
+  },
+  {
+    "path": "assets/js/map-neighbourhood.js",
+    "sha256": "beb28b324fe582f94c0c800d837daefa555cba60ddc8a4be2fcebc8dafebdca4",
+    "bytes": 9855
+  },
+  {
+    "path": "assets/js/map-strings.js",
+    "sha256": "b43c68e0d4dc71dcc35c2e6a6263b67f3c423495e09b90a58710ae51f1a3b15b",
+    "bytes": 14858
+  },
+  {
+    "path": "assets/js/map-three.js",
+    "sha256": "c9e109c1803eadd4a97c2a9abc38c2f30a1e7f169fee0a4a1b56caee1b0c472b",
+    "bytes": 9635
+  },
+  {
+    "path": "assets/js/map.js",
+    "sha256": "0ae355698d5511d220f36cf6b4424a0ab70fd484922b13244acc40e023f818f6",
+    "bytes": 13954
+  },
+  {
+    "path": "assets/js/official-impact-geometries.js",
+    "sha256": "7e1300e5f557d30ea635d08670f67d714a74660b6d6ce4a00b5bc89dfd05687b",
+    "bytes": 1572
+  },
+  {
+    "path": "assets/js/project-home.js",
+    "sha256": "3e9d23455b544e8d6e51dd4d343f0ee6cb6888c16814715d80dc5564dc09b1b7",
+    "bytes": 3503
+  },
+  {
+    "path": "assets/js/route-data.js",
+    "sha256": "4f8d81695dc8c7b65bb5e373908df08d069e6be978e7532321364b8cf472792c",
+    "bytes": 18104
+  },
+  {
+    "path": "assets/js/route-diagram.js",
+    "sha256": "3628d87392a9a6e1f6fe71f14618fb59fc4a1465de73f97844ae4ded25e2a89d",
+    "bytes": 3781
+  },
+  {
+    "path": "assets/js/route-geographic.js",
+    "sha256": "69410c871fd4030a5a8b06175118f06b5cc42165ea7a7e8b7fbea6970478042d",
+    "bytes": 11950
+  },
+  {
+    "path": "assets/js/route-geography.js",
+    "sha256": "3057835f4f2c5009db0d20500e1946d5a9491ff4f25a137b59175085089eccf0",
+    "bytes": 28444
+  },
+  {
+    "path": "assets/js/route-page.js",
+    "sha256": "728b1b4abc7ac77402433c5036578a8845a0c5c3fef7eda3c5b67a85313891d9",
+    "bytes": 17718
+  },
+  {
+    "path": "assets/js/route-strings.js",
+    "sha256": "4396304133caaa9b556cfb32e7b3dba4aa7df6fd89e01f8a77e0dbb1920d7008",
+    "bytes": 18286
+  },
+  {
+    "path": "assets/js/source-controls.js",
+    "sha256": "36f316db85d577f4534c70c78c273b534f224701bc54778fa67a6ec6ddbfdcb6",
+    "bytes": 950
+  },
+  {
+    "path": "assets/js/source-status.js",
+    "sha256": "b9b1c9172389442ba97e17ff2a6b4a4b121f63c0f0e05a5522fa86931a2689df",
+    "bytes": 314
+  },
+  {
+    "path": "assets/js/track.js",
+    "sha256": "705fc9d33bbe9b20d17ca2692aab04d0fcc2fd13222359cd857c0f092045a0f5",
+    "bytes": 8618
+  },
+  {
+    "path": "assets/vendor/maplibre/LICENSE.txt",
+    "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+    "bytes": 5984
+  },
+  {
+    "path": "assets/vendor/maplibre/maplibre-gl.css",
+    "sha256": "43c1d886b5fdf0aac4e7135bd6f84b823d9f48283a648012665f9be52c01389f",
+    "bytes": 69430
+  },
+  {
+    "path": "assets/vendor/maplibre/maplibre-gl.js",
+    "sha256": "1525f971223d81f169f049f1ce50083e6f1643aa6b0ea0716653a550d2d57fc2",
+    "bytes": 937395
+  }
+]

@@ -1,0 +1,1016 @@
+[
+  {
+    "check": "home-mobile-menu",
+    "lang": "en",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo"
+    ],
+    "open": "true",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "check": "home-mobile-menu",
+    "lang": "ms",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo"
+    ],
+    "open": "true",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "check": "home-mobile-menu",
+    "lang": "zh-Hans",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo"
+    ],
+    "open": "true",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "check": "home-mobile-menu",
+    "lang": "zh-Hant",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=demo",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo"
+    ],
+    "open": "true",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "category": "roadClosure",
+    "check": "announcement-filter",
+    "lang": "en",
+    "overflow": false,
+    "records": [
+      "announcement-open-DA01"
+    ],
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "roadClosure",
+    "check": "announcement-filter",
+    "lang": "ms",
+    "overflow": false,
+    "records": [
+      "announcement-open-DA01"
+    ],
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "roadClosure",
+    "check": "announcement-filter",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "records": [
+      "announcement-open-DA01"
+    ],
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "category": "roadClosure",
+    "check": "announcement-filter",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "records": [
+      "announcement-open-DA01"
+    ],
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "check": "announcement-detail",
+    "dialog": true,
+    "lang": "en",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "View on map: Jalan Tengah"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 closure",
+    "width": 375
+  },
+  {
+    "check": "announcement-detail",
+    "dialog": true,
+    "lang": "ms",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "Lihat pada peta: Jalan Tengah"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "Laporkan masalah akses di sini"
+      }
+    ],
+    "overflow": false,
+    "title": "Penutupan Lintang Mayang Pasir 5",
+    "width": 375
+  },
+  {
+    "check": "announcement-detail",
+    "dialog": true,
+    "lang": "zh-Hans",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地图查看: Jalan Tengah"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "反馈此处出入问题"
+      }
+    ],
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 道路封闭",
+    "width": 375
+  },
+  {
+    "check": "announcement-detail",
+    "dialog": true,
+    "lang": "zh-Hant",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&notice=DA01",
+        "text": "在地圖查看: Jalan Tengah"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "反映此處出入問題"
+      }
+    ],
+    "overflow": false,
+    "title": "Lintang Mayang Pasir 5 道路封閉",
+    "width": 375
+  },
+  {
+    "check": "announcement-to-map",
+    "lang": "zh-Hant",
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "map-locale-layers",
+    "credit": "Route geometry: © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "en",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "check": "map-locale-layers",
+    "credit": "Geometri laluan: © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "ms",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "check": "map-locale-layers",
+    "credit": "路线几何： © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "zh-Hans",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "check": "map-locale-layers",
+    "credit": "路線幾何： © OpenStreetMap contributors · ODbL | OpenFreeMap © OpenMapTiles Data from OpenStreetMap",
+    "lang": "zh-Hant",
+    "layers": [
+      {
+        "name": "hoarding",
+        "on": true
+      },
+      {
+        "name": "detour",
+        "on": false
+      },
+      {
+        "name": "pedestrian",
+        "on": true
+      }
+    ],
+    "overflow": false,
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&notice=DA01&view=streets&impacts=1&hoarding=1&detour=0&pedestrian=1",
+    "width": 375
+  },
+  {
+    "check": "map-to-business",
+    "dialog": true,
+    "lang": "zh-Hant",
+    "title": "Canopy Coffee",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=demo&business=DB01"
+  },
+  {
+    "check": "business-detail",
+    "dialog": true,
+    "lang": "en",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "text": "Shop access point · View on map"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "Report an access issue here"
+      }
+    ],
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "width": 375
+  },
+  {
+    "check": "business-detail",
+    "dialog": true,
+    "lang": "ms",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "text": "Titik akses kedai · Lihat pada peta"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "Laporkan masalah akses di sini"
+      }
+    ],
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "width": 375
+  },
+  {
+    "check": "business-detail",
+    "dialog": true,
+    "lang": "zh-Hans",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "text": "商家接入点 · 在地图查看"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "反馈此处出入问题"
+      }
+    ],
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "width": 375
+  },
+  {
+    "check": "business-detail",
+    "dialog": true,
+    "lang": "zh-Hant",
+    "links": [
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01",
+        "text": "商家接入點 · 在地圖查看"
+      },
+      {
+        "href": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+        "text": "反映此處出入問題"
+      }
+    ],
+    "overflow": false,
+    "title": "Canopy Coffee",
+    "width": 375
+  },
+  {
+    "check": "business-to-map",
+    "lang": "zh-Hant",
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&scenario=DEMO-S07&business=DB01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "feedback-invalid",
+    "errors": [],
+    "invalid": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ],
+    "lang": "en",
+    "overflow": false,
+    "station": "S07"
+  },
+  {
+    "check": "feedback-invalid",
+    "errors": [],
+    "invalid": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ],
+    "lang": "ms",
+    "overflow": false,
+    "station": "S07"
+  },
+  {
+    "check": "feedback-invalid",
+    "errors": [],
+    "invalid": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "station": "S07"
+  },
+  {
+    "check": "feedback-invalid",
+    "errors": [],
+    "invalid": [
+      "category",
+      "title",
+      "description",
+      "consent"
+    ],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "station": "S07"
+  },
+  {
+    "category": "enquiry",
+    "check": "feedback-filled",
+    "consent": true,
+    "description": "这是一条网站公网功能验收记录，仅检查四语、地图带入地点、保存与状态查询，不代表实际通行问题。This is a QA record, not a real access report.",
+    "email": "",
+    "lang": "en",
+    "overflow": false,
+    "station": "S07",
+    "title": "QA 公网验收 2026-10-19 · S07"
+  },
+  {
+    "category": "enquiry",
+    "check": "feedback-filled",
+    "consent": true,
+    "description": "这是一条网站公网功能验收记录，仅检查四语、地图带入地点、保存与状态查询，不代表实际通行问题。This is a QA record, not a real access report.",
+    "email": "",
+    "lang": "ms",
+    "overflow": false,
+    "station": "S07",
+    "title": "QA 公网验收 2026-10-19 · S07"
+  },
+  {
+    "category": "enquiry",
+    "check": "feedback-filled",
+    "consent": true,
+    "description": "这是一条网站公网功能验收记录，仅检查四语、地图带入地点、保存与状态查询，不代表实际通行问题。This is a QA record, not a real access report.",
+    "email": "",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "station": "S07",
+    "title": "QA 公网验收 2026-10-19 · S07"
+  },
+  {
+    "category": "enquiry",
+    "check": "feedback-filled",
+    "consent": true,
+    "description": "这是一条网站公网功能验收记录，仅检查四语、地图带入地点、保存与状态查询，不代表实际通行问题。This is a QA record, not a real access report.",
+    "email": "",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "station": "S07",
+    "title": "QA 公网验收 2026-10-19 · S07"
+  },
+  {
+    "check": "new-feedback-submit",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "lang": "zh-Hant",
+    "pending": 3,
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "check": "track-reload-locale",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "lang": "en",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "stages": [
+      {
+        "class": "is-complete is-current",
+        "text": "Submitted"
+      },
+      {
+        "class": "is-pending ",
+        "text": "In Review"
+      },
+      {
+        "class": "is-pending ",
+        "text": "In Progress"
+      },
+      {
+        "class": "is-pending ",
+        "text": "Resolved"
+      }
+    ],
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "check": "track-reload-locale",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "lang": "ms",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "stages": [
+      {
+        "class": "is-complete is-current",
+        "text": "Dihantar"
+      },
+      {
+        "class": "is-pending ",
+        "text": "Dalam Semakan"
+      },
+      {
+        "class": "is-pending ",
+        "text": "Dalam Tindakan"
+      },
+      {
+        "class": "is-pending ",
+        "text": "Selesai"
+      }
+    ],
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "check": "track-reload-locale",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "lang": "zh-Hans",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "stages": [
+      {
+        "class": "is-complete is-current",
+        "text": "已提交"
+      },
+      {
+        "class": "is-pending ",
+        "text": "审核中"
+      },
+      {
+        "class": "is-pending ",
+        "text": "处理中"
+      },
+      {
+        "class": "is-pending ",
+        "text": "已办结"
+      }
+    ],
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "check": "track-reload-locale",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "lang": "zh-Hant",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=demo&station=S07&view=streets"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "stages": [
+      {
+        "class": "is-complete is-current",
+        "text": "已提交"
+      },
+      {
+        "class": "is-pending ",
+        "text": "審核中"
+      },
+      {
+        "class": "is-pending ",
+        "text": "處理中"
+      },
+      {
+        "class": "is-pending ",
+        "text": "已辦結"
+      }
+    ],
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "check": "track-return-map",
+    "lang": "zh-Hans",
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&view=streets&impacts=1&scenario=DEMO-S07&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "check": "five-scenario-live",
+    "heading": "Jalan Tengah · Mayang Pasir 通行安排",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA01",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA06",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S07",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo&station=S07"
+    ],
+    "overflow": false,
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&view=streets&impacts=1&scenario=DEMO-S07&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-live",
+    "heading": "SPICE · Persiaran Mahsuri 通行安排",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA02",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S08",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo&station=S08"
+    ],
+    "overflow": false,
+    "station": "S08",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S08&view=streets&impacts=1&scenario=DEMO-S08&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-live",
+    "heading": "Bukit Jambul · Relau 路网连接",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA03",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S09",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo&station=S09"
+    ],
+    "overflow": false,
+    "station": "S09",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S09&view=streets&impacts=1&scenario=DEMO-S09&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-live",
+    "heading": "Macallum · 过往通行安排",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA04",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S19",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo&station=S19"
+    ],
+    "overflow": false,
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S19&view=streets&impacts=1&scenario=DEMO-S19&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "five-scenario-live",
+    "heading": "KOMTAR · Cheong Fatt Tze 通行安排",
+    "links": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=demo&announcement=DA05",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=demo&station=S20",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=demo&station=S20"
+    ],
+    "overflow": false,
+    "station": "S20",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S20&view=streets&impacts=1&scenario=DEMO-S20&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "satellite-return-streets",
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S19&view=streets&impacts=1&scenario=DEMO-S19&hoarding=1&detour=1&pedestrian=1"
+  },
+  {
+    "check": "official-announcement",
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "overflow": false,
+    "title": "Segment 2: potential construction access impacts",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=official&announcement=EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement",
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "overflow": false,
+    "title": "Segmen 2: potensi kesan akses semasa pembinaan",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=official&announcement=EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement",
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "overflow": false,
+    "title": "第二段：施工期潜在通行影响",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=official&announcement=EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-announcement",
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S19",
+      "map.html?source=official&station=S30&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S30",
+      "map.html?source=official&station=S31&impacts=1&notice=EIA-SEG2-ACCESS#construction-content",
+      "feedback.html?source=official&station=S31"
+    ],
+    "overflow": false,
+    "title": "第二段：施工期潛在通行影響",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements?source=official&announcement=EIA-SEG2-ACCESS"
+  },
+  {
+    "check": "official-directory-filter",
+    "lang": "en",
+    "overflow": false,
+    "records": [
+      "business-open-PLACE-DORIENT"
+    ],
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-directory-filter",
+    "lang": "ms",
+    "overflow": false,
+    "records": [
+      "business-open-PLACE-DORIENT"
+    ],
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-directory-filter",
+    "lang": "zh-Hans",
+    "overflow": false,
+    "records": [
+      "business-open-PLACE-DORIENT"
+    ],
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-directory-filter",
+    "lang": "zh-Hant",
+    "overflow": false,
+    "records": [
+      "business-open-PLACE-DORIENT"
+    ],
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-business-detail",
+    "dialog": true,
+    "lang": "en",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "overflow": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-business-detail",
+    "dialog": true,
+    "lang": "ms",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "overflow": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-business-detail",
+    "dialog": true,
+    "lang": "zh-Hans",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "overflow": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "check": "official-business-detail",
+    "dialog": true,
+    "lang": "zh-Hant",
+    "links": [
+      "map.html?source=official&station=S19&impacts=1",
+      "feedback.html?source=official&station=S19"
+    ],
+    "overflow": false,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory?source=official&station=S19"
+  },
+  {
+    "category": "suggestion",
+    "check": "official-feedback-filled",
+    "consent": true,
+    "lang": "en",
+    "overflow": false,
+    "station": "S19",
+    "title": "QA 公网验收 2026-10-19 · 官方模式 S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S19"
+  },
+  {
+    "category": "suggestion",
+    "check": "official-feedback-filled",
+    "consent": true,
+    "lang": "ms",
+    "overflow": false,
+    "station": "S19",
+    "title": "QA 公网验收 2026-10-19 · 官方模式 S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S19"
+  },
+  {
+    "category": "suggestion",
+    "check": "official-feedback-filled",
+    "consent": true,
+    "lang": "zh-Hans",
+    "overflow": false,
+    "station": "S19",
+    "title": "QA 公网验收 2026-10-19 · 官方模式 S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S19"
+  },
+  {
+    "category": "suggestion",
+    "check": "official-feedback-filled",
+    "consent": true,
+    "lang": "zh-Hant",
+    "overflow": false,
+    "station": "S19",
+    "title": "QA 公网验收 2026-10-19 · 官方模式 S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback?source=official&station=S19"
+  },
+  {
+    "check": "official-track-reload",
+    "complete": 1,
+    "id": "FB-20261019-0FD818CA",
+    "lang": "en",
+    "map": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official&station=S19&view=streets"
+    ],
+    "nav": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-0FD818CA"
+  },
+  {
+    "check": "official-track-reload",
+    "complete": 1,
+    "id": "FB-20261019-0FD818CA",
+    "lang": "ms",
+    "map": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official&station=S19&view=streets"
+    ],
+    "nav": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-0FD818CA"
+  },
+  {
+    "check": "official-track-reload",
+    "complete": 1,
+    "id": "FB-20261019-0FD818CA",
+    "lang": "zh-Hans",
+    "map": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official&station=S19&view=streets"
+    ],
+    "nav": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-0FD818CA"
+  },
+  {
+    "check": "official-track-reload",
+    "complete": 1,
+    "id": "FB-20261019-0FD818CA",
+    "lang": "zh-Hant",
+    "map": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official&station=S19&view=streets"
+    ],
+    "nav": [
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/index.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/announcements.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/directory.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track.html?source=official",
+      "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/feedback.html?source=official"
+    ],
+    "overflow": false,
+    "pending": 3,
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=official&id=FB-20261019-0FD818CA"
+  },
+  {
+    "check": "official-track-return-map",
+    "lang": "zh-Hant",
+    "station": "S19",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=official&station=S19&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1",
+    "view": "view-streets"
+  },
+  {
+    "alert": "Use a valid ID such as FB-20261012-A1B2C3D4. The date must be a real calendar date.",
+    "check": "track-invalid-public",
+    "invalid": "true",
+    "lang": "en"
+  },
+  {
+    "alert": "No record was found for this ID. Only reference records and records saved in this browser at this website address are available.Submit new feedback",
+    "check": "track-not-found-public",
+    "lang": "en",
+    "overflow": false
+  },
+  {
+    "alert": "Gunakan ID sah seperti FB-20261012-A1B2C3D4. Tarikh mesti merupakan tarikh kalendar sebenar.",
+    "check": "track-invalid-public",
+    "invalid": "true",
+    "lang": "ms"
+  },
+  {
+    "alert": "Tiada rekod ditemui untuk ID ini. Hanya rekod rujukan dan rekod yang disimpan dalam pelayar ini pada alamat laman ini tersedia.Hantar maklum balas baharu",
+    "check": "track-not-found-public",
+    "lang": "ms",
+    "overflow": false
+  },
+  {
+    "alert": "请输入有效编号，例如 FB-20261012-A1B2C3D4。编号中的日期必须为有效日历日期。",
+    "check": "track-invalid-public",
+    "invalid": "true",
+    "lang": "zh-Hans"
+  },
+  {
+    "alert": "未找到此编号的记录。仅支持参考记录，以及本浏览器在相同网站地址保存的记录。提交新反馈",
+    "check": "track-not-found-public",
+    "lang": "zh-Hans",
+    "overflow": false
+  },
+  {
+    "alert": "請輸入有效編號，例如 FB-20261012-A1B2C3D4。編號中的日期必須為有效日曆日期。",
+    "check": "track-invalid-public",
+    "invalid": "true",
+    "lang": "zh-Hant"
+  },
+  {
+    "alert": "找不到此編號的紀錄。僅支援參考紀錄，以及本瀏覽器在相同網站位址儲存的紀錄。提交新回饋",
+    "check": "track-not-found-public",
+    "lang": "zh-Hant",
+    "overflow": false
+  },
+  {
+    "check": "typed-record-query",
+    "complete": 1,
+    "id": "FB-20261019-2F5DFF4E",
+    "pending": 3,
+    "title": "QA 公网验收 2026-10-19 · S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/track?source=demo&id=FB-20261019-2F5DFF4E"
+  },
+  {
+    "canvas": true,
+    "check": "map-scenario-fit-public",
+    "overflow": false,
+    "scale": "50 m",
+    "station": "S07",
+    "url": "https://mutialine-hub-cmt322.hanbowen9698397.chatgpt.site/map?source=demo&station=S07&view=streets&impacts=1&scenario=DEMO-S07&hoarding=1&detour=1&pedestrian=1",
+    "width": 375
+  }
+]

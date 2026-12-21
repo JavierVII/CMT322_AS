@@ -1,0 +1,52 @@
+[
+  {
+    "actions": 2,
+    "lang": "en",
+    "lead": 0,
+    "mainTop": 0,
+    "navTop": 24,
+    "overflow": false,
+    "utility": 0
+  },
+  {
+    "actions": 2,
+    "lang": "ms",
+    "lead": 0,
+    "mainTop": 0,
+    "navTop": 24,
+    "overflow": false,
+    "utility": 0
+  },
+  {
+    "actions": 2,
+    "lang": "zh-Hans",
+    "lead": 0,
+    "mainTop": 0,
+    "navTop": 24,
+    "overflow": false,
+    "utility": 0
+  },
+  {
+    "actions": 2,
+    "lang": "zh-Hant",
+    "lead": 0,
+    "mainTop": 0,
+    "navTop": 24,
+    "overflow": false,
+    "utility": 0
+  },
+  {
+    "actions": 2,
+    "mainTop": 0,
+    "navTop": 24,
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "mainTop": 68,
+    "menu": true,
+    "navHeight": 68,
+    "page": "map",
+    "utility": 0
+  }
+]

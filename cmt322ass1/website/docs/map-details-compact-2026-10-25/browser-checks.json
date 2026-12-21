@@ -1,0 +1,254 @@
+[
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "en",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeSelected shop",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "ms",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeKedai dipilih",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hans",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所选商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hant",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所選商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 1280
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "en",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeSelected shop",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "ms",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeKedai dipilih",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hans",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所选商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hant",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所選商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 768
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "en",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeSelected shop",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "ms",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy CoffeeKedai dipilih",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hans",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所选商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "accessSections": 3,
+    "businessLinks": 2,
+    "feedbackLinks": 1,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02"
+    ],
+    "locale": "zh-Hant",
+    "minActionHeight": 44,
+    "noticeLinks": 1,
+    "overflow": false,
+    "selectedBusiness": "Canopy Coffee所選商家",
+    "sharedNotes": 1,
+    "station": "S07",
+    "width": 375
+  }
+]

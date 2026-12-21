@@ -1,0 +1,218 @@
+[
+  {
+    "mode": "register",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Register · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "register",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Daftar · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "注册 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "註冊 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "register",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Register · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "register",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Daftar · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "注册 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "註冊 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "register",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Register · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "register",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "Daftar · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "注册 · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "register",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-register",
+    "title": "註冊 · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "forgot",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Reconnect with your account. · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "forgot",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Sambung semula ke akaun anda. · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新连接你的账户。 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新連接你的帳戶。 · MutiaLine Hub",
+    "width": 375
+  },
+  {
+    "mode": "forgot",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Reconnect with your account. · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "forgot",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Sambung semula ke akaun anda. · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新连接你的账户。 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新連接你的帳戶。 · MutiaLine Hub",
+    "width": 768
+  },
+  {
+    "mode": "forgot",
+    "lang": "en",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Reconnect with your account. · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "forgot",
+    "lang": "ms",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "Sambung semula ke akaun anda. · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hans",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新连接你的账户。 · MutiaLine Hub",
+    "width": 1280
+  },
+  {
+    "mode": "forgot",
+    "lang": "zh-Hant",
+    "offscreen": 0,
+    "overflow": false,
+    "screen": "screen-forgot",
+    "title": "重新連接你的帳戶。 · MutiaLine Hub",
+    "width": 1280
+  }
+]

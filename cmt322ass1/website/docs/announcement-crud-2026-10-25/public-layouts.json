@@ -1,0 +1,74 @@
+[
+  {
+    "badControls": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badControls": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "badControls": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badControls": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "badControls": [],
+    "lang": "en",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badControls": [],
+    "lang": "ms",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "badControls": [],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "width": 1280
+  }
+]

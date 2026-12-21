@@ -1,0 +1,796 @@
+{
+  "type": "FeatureCollection",
+  "name": "pegis-legacy-station-centres-all",
+  "description": "Research reference from an older public PEGIS plan. Not the current 2026 approved engineering alignment. EPSG:4326; current station identifiers are matched by name/context only.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "legacyName": "KOMTAR STATION",
+        "sourceFeatureId": 1,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S20",
+        "currentStationName": "KOMTAR",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3335142,
+          5.4122281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "legacyName": "MACALLUM STATION",
+        "sourceFeatureId": 2,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S19",
+        "currentStationName": "Macallum",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3335301,
+          5.408674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "legacyName": "BANDAR SRI PINANG STATION",
+        "sourceFeatureId": 3,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S18",
+        "currentStationName": "Bandar Sri Pinang",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3289649,
+          5.4021343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "legacyName": "SKY CAB STATION",
+        "sourceFeatureId": 4,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": "Possible counterpart based on old station sequence and current Sungai Pinang locality; no direct rename evidence verified. Withheld from matched set.",
+        "currentProvisional": null,
+        "suggestedCurrentStationId": "S17",
+        "suggestedCurrentStationName": "Sungai Pinang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3221953,
+          5.3939686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "legacyName": "EAST JELUTONG STATION",
+        "sourceFeatureId": 5,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S16",
+        "currentStationName": "East Jelutong",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3184255,
+          5.3873241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "legacyName": "THE LIGHT STATION",
+        "sourceFeatureId": 6,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S15",
+        "currentStationName": "Penang Waterfront",
+        "matchMethod": "contextual_inference",
+        "matchNote": "Current Penang Waterfront catalogue cites The Light City Development. Proposed match by landmark context; official rename and unchanged siting not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3159041,
+          5.374948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "legacyName": "GELUGOR STATION",
+        "sourceFeatureId": 7,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S14",
+        "currentStationName": "Gelugor",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3105161,
+          5.3671186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "legacyName": "USM STATION",
+        "sourceFeatureId": 8,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S13",
+        "currentStationName": "Jalan Universiti",
+        "matchMethod": "contextual_inference",
+        "matchNote": "Current Jalan Universiti catalogue cites Universiti Sains Malaysia. Proposed match by landmark context; official rename and unchanged siting not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3107233,
+          5.3607839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "legacyName": "BATU UBAN STATION",
+        "sourceFeatureId": 9,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S12",
+        "currentStationName": "Batu Uban",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3039618,
+          5.3497084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "legacyName": "PESTA STATION",
+        "sourceFeatureId": 10,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S11",
+        "currentStationName": "Sungai Dua",
+        "matchMethod": "contextual_inference",
+        "matchNote": "Current Sungai Dua (S11) is explicitly associated with the handed-over Tapak Pesta site in the state-government Buletin Mutiara report dated 2026-04-10. Legacy PESTA roof association is a contextual inference; unchanged precise station siting is not verified.",
+        "currentProvisional": false,
+        "matchEvidenceUrls": [
+          "https://www.buletinmutiara.com/handover-of-iconic-tapak-pesta-to-mrt-corp-signals-positive-lrt-mutiara-line-progress/",
+          "https://laluanmutiara.mymrt.com.my/lrt-mutiara-line/"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.300686,
+          5.3432832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "legacyName": "SUNGAI NIBONG STATION",
+        "sourceFeatureId": 11,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S10",
+        "currentStationName": "Sungai Nibong",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.295666,
+          5.3335796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "legacyName": "BUKIT JAMBUL STATION",
+        "sourceFeatureId": 12,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S09",
+        "currentStationName": "Bukit Jambul",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2908826,
+          5.3326251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "legacyName": "SPICE STATION",
+        "sourceFeatureId": 13,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S08",
+        "currentStationName": "SPICE",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2817033,
+          5.3279226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "legacyName": "JALAN TENGAH STATION",
+        "sourceFeatureId": 14,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S07",
+        "currentStationName": "Jalan Tengah",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2833909,
+          5.3203722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "properties": {
+        "legacyName": "FIZ NORTH STATION",
+        "sourceFeatureId": 15,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S06",
+        "currentStationName": "FIZ North",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2864121,
+          5.3148459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "properties": {
+        "legacyName": "FIZ SOUTH STATION",
+        "sourceFeatureId": 16,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S05",
+        "currentStationName": "FIZ South",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2831651,
+          5.3095684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "legacyName": "SUNGAI TIRAM STATION",
+        "sourceFeatureId": 17,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S04",
+        "currentStationName": "Sungai Tiram",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2752696,
+          5.3017514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "properties": {
+        "legacyName": "PENANG AIRPORT STATION",
+        "sourceFeatureId": 18,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S03",
+        "currentStationName": "Penang International Airport",
+        "matchMethod": "name_variant",
+        "matchNote": "Airport name expanded to Penang International Airport; proposed position may have changed.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2648596,
+          5.2956869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "properties": {
+        "legacyName": "PERMATANG DAMAR LAUT STATION",
+        "sourceFeatureId": 19,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "S02",
+        "currentStationName": "Permatang Damar Laut",
+        "matchMethod": "exact_name",
+        "matchNote": "Matched by station name, not old codes or array position. Current siting is not verified.",
+        "currentProvisional": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2558144,
+          5.2813988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "properties": {
+        "legacyName": "STN A1 STATION",
+        "sourceFeatureId": 20,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": "A01",
+        "currentStationName": "PSR-A",
+        "matchMethod": "code_name_variant",
+        "matchNote": "Legacy A1 name matches current A01/A1 alias. Reclamation and station siting changed; identical name does not establish identical position.",
+        "currentProvisional": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2438597,
+          5.2647525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "properties": {
+        "legacyName": "STN A2 STATION",
+        "sourceFeatureId": 21,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2380381,
+          5.2613715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "properties": {
+        "legacyName": "STN B1 STATION",
+        "sourceFeatureId": 22,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2308421,
+          5.2705144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "properties": {
+        "legacyName": "STN B2 STATION",
+        "sourceFeatureId": 23,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2262137,
+          5.2724496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "properties": {
+        "legacyName": "STN B3 STATION",
+        "sourceFeatureId": 24,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2184622,
+          5.2718749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "properties": {
+        "legacyName": "STN C1 STATION",
+        "sourceFeatureId": 25,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2093554,
+          5.2734364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "properties": {
+        "legacyName": "STN C2 STATION",
+        "sourceFeatureId": 26,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.203003,
+          5.2719681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "properties": {
+        "legacyName": "STN C3 STATION",
+        "sourceFeatureId": 27,
+        "sourceLayerId": 86,
+        "sourceUrl": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86",
+        "sourceCoordinateSystem": "EPSG:4326",
+        "coordinateDerivation": "Area-weighted centroid of original station-roof polygon rings, calculated in longitude/latitude coordinates. Not a station entrance or a survey coordinate.",
+        "coordinateStatus": "legacy_public_planning_approximate_reference",
+        "sourcePlanningDate": null,
+        "sourcePlanningDateStatus": "not_stated_in_retrieved_metadata",
+        "horizontalAccuracyMetres": null,
+        "currentAlignmentVerified": false,
+        "currentStationId": null,
+        "currentStationName": null,
+        "matchMethod": null,
+        "matchNote": null,
+        "currentProvisional": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1963239,
+          5.2741452
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "detour": false,
+    "layerColumns": "repeat(3, minmax(0px, 1fr))",
+    "legendBelow": true,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07"
+    ],
+    "locale": "en",
+    "overflow": false,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "detour": false,
+    "layerColumns": "repeat(3, minmax(0px, 1fr))",
+    "legendBelow": true,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "locale": "ms",
+    "overflow": false,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "detour": false,
+    "layerColumns": "repeat(3, minmax(0px, 1fr))",
+    "legendBelow": true,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "locale": "zh-Hans",
+    "overflow": false,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "detour": false,
+    "layerColumns": "repeat(3, minmax(0px, 1fr))",
+    "legendBelow": true,
+    "links": [
+      "feedback.html?source=demo&station=S07",
+      "directory.html?source=demo&station=S07",
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "locale": "zh-Hant",
+    "overflow": false,
+    "station": "S07",
+    "width": 375
+  },
+  {
+    "loadedLinks": [
+      "directory.html?source=demo&business=DB01",
+      "directory.html?source=demo&business=DB02",
+      "announcements.html?source=demo&announcement=DA01",
+      "announcements.html?source=demo&announcement=DA06"
+    ],
+    "locale": "en"
+  }
+]

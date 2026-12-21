@@ -1,0 +1,124 @@
+[
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "reminder": "Includes illustrative information; maps are not for navigation; feedback stays in this browser.",
+    "sourceLinks": 16,
+    "step": "expanded language en"
+  },
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "reminder": "Mengandungi maklumat contoh; peta bukan untuk navigasi; maklum balas kekal dalam pelayar ini.",
+    "sourceLinks": 16,
+    "step": "expanded language ms"
+  },
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "reminder": "本站含示例信息；地图不用于导航；反馈仅保存在本浏览器。",
+    "sourceLinks": 16,
+    "step": "expanded language zh-Hans"
+  },
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "reminder": "本站含示例資訊；地圖不作導航用途；回饋僅儲存在本瀏覽器。",
+    "sourceLinks": 16,
+    "step": "expanded language zh-Hant"
+  },
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "step": "return to station"
+  },
+  {
+    "aboutOpen": true,
+    "roadBasisAbsent": true,
+    "source": "true",
+    "sourcesOpen": true,
+    "step": "official mode"
+  },
+  {
+    "opened": [
+      {
+        "key": "about",
+        "open": true
+      },
+      {
+        "key": "map-road-basis-S07",
+        "open": true
+      },
+      {
+        "key": "map-sources",
+        "open": true
+      }
+    ],
+    "step": "return service mode"
+  },
+  {
+    "focused": "footer-info-summary",
+    "open": false,
+    "step": "keyboard close"
+  }
+]

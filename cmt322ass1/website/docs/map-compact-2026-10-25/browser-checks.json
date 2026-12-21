@@ -1,0 +1,636 @@
+{
+  "before": [
+    {
+      "heading": "施工影响地图",
+      "mapTop": 798,
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "heading": "施工影响地图",
+      "mapTop": 826,
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "heading": "施工影响地图",
+      "mapTop": 870,
+      "overflow": false,
+      "width": 375
+    }
+  ],
+  "after": [
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Send feedback about this location"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "View associated businesses"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeSelected shop"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 closure"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir shop access arrangements"
+        }
+      ],
+      "locale": "en",
+      "mapTop": 459,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 1280
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Hantar maklum balas tentang lokasi ini"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "Lihat perniagaan berkaitan"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeKedai dipilih"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Penutupan Lintang Mayang Pasir 5"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Aturan akses kedai Mayang Pasir"
+        }
+      ],
+      "locale": "ms",
+      "mapTop": 459,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 1280
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "反馈此地点的问题"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相关商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所选商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封闭"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入说明"
+        }
+      ],
+      "locale": "zh-Hans",
+      "mapTop": 459,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 1280
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "回饋此地點的問題"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相關商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所選商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封閉"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入說明"
+        }
+      ],
+      "locale": "zh-Hant",
+      "mapTop": 459,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 1280
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Send feedback about this location"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "View associated businesses"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeSelected shop"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 closure"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir shop access arrangements"
+        }
+      ],
+      "locale": "en",
+      "mapTop": 542,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 768
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Hantar maklum balas tentang lokasi ini"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "Lihat perniagaan berkaitan"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeKedai dipilih"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Penutupan Lintang Mayang Pasir 5"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Aturan akses kedai Mayang Pasir"
+        }
+      ],
+      "locale": "ms",
+      "mapTop": 542,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 768
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "反馈此地点的问题"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相关商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所选商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封闭"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入说明"
+        }
+      ],
+      "locale": "zh-Hans",
+      "mapTop": 498,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 768
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "回饋此地點的問題"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相關商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所選商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封閉"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入說明"
+        }
+      ],
+      "locale": "zh-Hant",
+      "mapTop": 498,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 768
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Send feedback about this location"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "View associated businesses"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeSelected shop"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 closure"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir shop access arrangements"
+        }
+      ],
+      "locale": "en",
+      "mapTop": 651,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 375
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "Hantar maklum balas tentang lokasi ini"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "Lihat perniagaan berkaitan"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy CoffeeKedai dipilih"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Penutupan Lintang Mayang Pasir 5"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Aturan akses kedai Mayang Pasir"
+        }
+      ],
+      "locale": "ms",
+      "mapTop": 673,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 375
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "反馈此地点的问题"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相关商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所选商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封闭"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入说明"
+        }
+      ],
+      "locale": "zh-Hans",
+      "mapTop": 588,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 375
+    },
+    {
+      "controlMinHeight": 44,
+      "layers": [
+        {
+          "checked": true,
+          "key": "hoarding"
+        },
+        {
+          "checked": false,
+          "key": "detour"
+        },
+        {
+          "checked": true,
+          "key": "pedestrian"
+        }
+      ],
+      "legendAfterMap": true,
+      "links": [
+        {
+          "href": "feedback.html?source=demo&station=S07",
+          "text": "回饋此地點的問題"
+        },
+        {
+          "href": "directory.html?source=demo&station=S07",
+          "text": "查看相關商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB01",
+          "text": "Canopy Coffee所選商家"
+        },
+        {
+          "href": "directory.html?source=demo&business=DB02",
+          "text": "Paper & Thread"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA01",
+          "text": "Lintang Mayang Pasir 5 道路封閉"
+        },
+        {
+          "href": "announcements.html?source=demo&announcement=DA06",
+          "text": "Mayang Pasir 商家接入說明"
+        }
+      ],
+      "locale": "zh-Hant",
+      "mapTop": 588,
+      "overflow": false,
+      "scenario": "DEMO-S07",
+      "station": "S07",
+      "view": "streets",
+      "width": 375
+    }
+  ]
+}

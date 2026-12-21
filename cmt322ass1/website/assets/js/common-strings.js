@@ -1,6 +1,7 @@
 export const strings = {
   "en": {
     "nav.home": "Home",
+    "nav.project": "About the project",
     "nav.announcements": "Announcements",
     "nav.map": "Impact Map",
     "nav.directory": "Business Directory",
@@ -14,12 +15,12 @@ export const strings = {
     "common.menu": "Menu",
     "common.skip": "Skip to content",
     "common.backTop": "Back to top",
-    "common.course": "CMT322 · Group project",
+    "common.course": "Penang · Malaysia",
     "common.portal": "Mutiara Line community portal",
-    "common.demo": "Course demonstration",
-    "common.demoText": "Construction schedules, routes, businesses and feedback shown here are examples. This portal does not provide official live information.",
+    "common.demo": "About the data",
+    "common.demoText": "Sample construction arrangements and shops are fictional. Official references identify their published sources.",
     "common.footer": "Helping communities stay informed during Mutiara Line construction.",
-    "common.footerNote": "Part A · Frontend simulation · No real submissions or notifications",
+    "common.footerNote": "Independent community information portal",
     "common.localeFailure": "The language has changed, but this browser could not save your preference.",
     "common.zone": "Affected area",
     "common.impactPeriod": "Impact period",
@@ -49,10 +50,13 @@ export const strings = {
     "status.In Review": "In Review",
     "status.In Progress": "In Progress",
     "status.Resolved": "Resolved",
-    "common.demoSummary": "Course demonstration · Sample information, not a live service"
+    "common.demoSummary": "About the data",
+    "common.visualCredit": "Visual reference & community imagery:",
+    "common.closeMenu": "Close menu"
   },
   "ms": {
     "nav.home": "Utama",
+    "nav.project": "Tentang projek",
     "nav.announcements": "Pengumuman",
     "nav.map": "Peta Kesan",
     "nav.directory": "Direktori Perniagaan",
@@ -66,12 +70,12 @@ export const strings = {
     "common.menu": "Menu",
     "common.skip": "Langkau ke kandungan",
     "common.backTop": "Kembali ke atas",
-    "common.course": "CMT322 · Projek kumpulan",
+    "common.course": "Pulau Pinang · Malaysia",
     "common.portal": "Portal komuniti Laluan Mutiara",
-    "common.demo": "Demonstrasi kursus",
-    "common.demoText": "Jadual pembinaan, laluan, perniagaan dan maklum balas di sini ialah contoh. Portal ini tidak menyediakan maklumat rasmi secara langsung.",
+    "common.demo": "Tentang data",
+    "common.demoText": "Aturan pembinaan dan kedai contoh ialah rekaan. Rujukan rasmi menyatakan sumber terbitannya.",
     "common.footer": "Membantu komuniti mendapatkan maklumat sepanjang pembinaan Laluan Mutiara.",
-    "common.footerNote": "Bahagian A · Simulasi bahagian hadapan · Tiada penghantaran atau pemberitahuan sebenar",
+    "common.footerNote": "Portal maklumat komuniti bebas",
     "common.localeFailure": "Bahasa telah ditukar, tetapi pelayar ini tidak dapat menyimpan pilihan anda.",
     "common.zone": "Kawasan terjejas",
     "common.impactPeriod": "Tempoh kesan",
@@ -101,10 +105,13 @@ export const strings = {
     "status.In Review": "Dalam Semakan",
     "status.In Progress": "Sedang Diproses",
     "status.Resolved": "Selesai",
-    "common.demoSummary": "Demonstrasi kursus · Maklumat contoh, bukan perkhidmatan langsung"
+    "common.demoSummary": "Tentang data",
+    "common.visualCredit": "Rujukan visual & imej komuniti:",
+    "common.closeMenu": "Tutup menu"
   },
   "zh-Hans": {
     "nav.home": "首页",
+    "nav.project": "工程介绍",
     "nav.announcements": "公告板",
     "nav.map": "施工影响地图",
     "nav.directory": "商家目录",
@@ -118,12 +125,12 @@ export const strings = {
     "common.menu": "菜单",
     "common.skip": "跳至正文",
     "common.backTop": "返回顶部",
-    "common.course": "CMT322 · 小组项目",
+    "common.course": "槟城 · 马来西亚",
     "common.portal": "珍珠线社区信息平台",
-    "common.demo": "课程演示",
-    "common.demoText": "这里的施工安排、路线、商家及反馈均为示例。本平台不提供官方实时信息。",
+    "common.demo": "资料说明",
+    "common.demoText": "示例施工安排与商家为虚构；官方资料保留其发布来源。",
     "common.footer": "让社区在珍珠线施工期间及时了解身边的变化。",
-    "common.footerNote": "Part A · 前端模拟 · 不受理真实诉求或发送通知",
+    "common.footerNote": "独立社区信息平台",
     "common.localeFailure": "语言已切换，但浏览器无法保存你的偏好设置。",
     "common.zone": "受影响区域",
     "common.impactPeriod": "实际影响时段",
@@ -153,10 +160,13 @@ export const strings = {
     "status.In Review": "审核中",
     "status.In Progress": "处理中",
     "status.Resolved": "已办结",
-    "common.demoSummary": "课程演示 · 示例信息，非实时服务"
+    "common.demoSummary": "资料说明",
+    "common.visualCredit": "界面参考与社区图片来源：",
+    "common.closeMenu": "关闭菜单"
   },
   "zh-Hant": {
     "nav.home": "首頁",
+    "nav.project": "工程介紹",
     "nav.announcements": "公告板",
     "nav.map": "施工影響地圖",
     "nav.directory": "商家目錄",
@@ -170,12 +180,12 @@ export const strings = {
     "common.menu": "選單",
     "common.skip": "跳至正文",
     "common.backTop": "返回頂部",
-    "common.course": "CMT322 · 小組專案",
+    "common.course": "檳城 · 馬來西亞",
     "common.portal": "珍珠線社區資訊平台",
-    "common.demo": "課程示範",
-    "common.demoText": "這裡的施工安排、路線、商家及回饋均為示例。本平台不提供官方即時資訊。",
+    "common.demo": "資料說明",
+    "common.demoText": "示例施工安排與商家為虛構；官方資料保留其發布來源。",
     "common.footer": "讓社區在珍珠線施工期間及時了解身邊的變化。",
-    "common.footerNote": "Part A · 前端模擬 · 不受理真實訴求或發送通知",
+    "common.footerNote": "獨立社區資訊平台",
     "common.localeFailure": "語言已切換，但瀏覽器無法儲存你的偏好設定。",
     "common.zone": "受影響區域",
     "common.impactPeriod": "實際影響時段",
@@ -205,6 +215,79 @@ export const strings = {
     "status.In Review": "審核中",
     "status.In Progress": "處理中",
     "status.Resolved": "已辦結",
-    "common.demoSummary": "課程示範 · 示例資訊，非即時服務"
+    "common.demoSummary": "資料說明",
+    "common.visualCredit": "介面參考與社區圖片來源：",
+    "common.closeMenu": "關閉選單"
   }
 };
+
+// Reference imagery illustrates the community; it is not evidence for sample records.
+const visualCredits = {
+  en: 'Visual reference & community imagery:',
+  ms: 'Rujukan visual & imej komuniti:',
+  'zh-Hans': '界面参考与社区图片来源：',
+  'zh-Hant': '介面參考與社區圖片來源：'
+};
+for (const [code, value] of Object.entries(visualCredits)) strings[code]['common.visualCredit'] = value;
+for (const [code, value] of Object.entries({en:'Close menu',ms:'Tutup menu','zh-Hans':'关闭菜单','zh-Hant':'關閉選單'})) strings[code]['common.closeMenu'] = value;
+
+// A short reminder stays visible; detailed information opens on demand.
+const informationNotes={
+  en:{
+    infoTitle:'About this information',
+    reminder:'Includes illustrative information; maps are not for navigation; keep your feedback query key private.',
+    detailsTitle:'Information & use',
+    servicesTitle:'Service information',
+    services:'The five work scenarios, their notices and eight businesses are fictional. Dates and statuses use a fixed 26 October 2026 snapshot. Official references retain their publication sources and dates; they are not live updates.',
+    mapsTitle:'Map information',
+    maps:'Routes follow recorded OpenStreetMap roads. Work boundaries and shop entrances are illustrative; traffic restrictions, crossings and step-free access have not been checked on site. Planning maps are not navigation guidance.',
+    feedbackTitle:'Feedback records',
+    feedback:'New feedback is saved on the platform for authorised administrators to review. It starts as Submitted and changes only after an administrator acts. Keep the reference and private query key to view updates. Older browser-local records and prewritten reference records remain separate. Platform handling does not mean a government agency or contractor has received the issue; no email notifications are sent.'
+  },
+  ms:{
+    infoTitle:'Tentang maklumat ini',
+    reminder:'Mengandungi maklumat contoh; peta bukan untuk navigasi; rahsiakan kunci semakan maklum balas.',
+    detailsTitle:'Maklumat & penggunaan',
+    servicesTitle:'Maklumat perkhidmatan',
+    services:'Lima senario kerja, notisnya dan lapan perniagaan ialah rekaan. Tarikh dan status menggunakan gambaran tetap pada 26 Oktober 2026. Rujukan rasmi mengekalkan sumber dan tarikh penerbitan; ia bukan kemas kini langsung.',
+    mapsTitle:'Maklumat peta',
+    maps:'Laluan mengikut jalan OpenStreetMap yang direkodkan. Sempadan kerja dan pintu masuk kedai ialah ilustrasi; sekatan trafik, lintasan dan akses tanpa tangga belum disemak di tapak. Peta perancangan bukan panduan navigasi.',
+    feedbackTitle:'Rekod maklum balas',
+    feedback:'Maklum balas baharu disimpan pada platform untuk disemak oleh pentadbir yang dibenarkan. Status bermula sebagai Dihantar dan berubah hanya selepas tindakan pentadbir. Simpan nombor rujukan dan kunci semakan peribadi untuk melihat kemas kini. Rekod lama dalam pelayar dan rekod rujukan pratulis kekal berasingan. Pengendalian platform tidak bermakna agensi kerajaan atau kontraktor menerima isu tersebut; tiada pemberitahuan e-mel dihantar.'
+  },
+  'zh-Hans':{
+    infoTitle:'资料说明',
+    reminder:'本站含示例信息；地图不用于导航；请妥善保管反馈查询凭证。',
+    detailsTitle:'资料与使用说明',
+    servicesTitle:'服务信息',
+    services:'五个施工情境、相关公告和八家商家为虚构示例，日期与状态以 2026 年 10 月 26 日为固定情境。官方资料保留发布来源及日期，不代表实时更新。',
+    mapsTitle:'地图资料',
+    maps:'通行路线参考已记录的 OpenStreetMap 道路。施工边界与商家入口为示意，车辆限制、过街及无障碍条件未经现场核查；规划地图不作为现场导航依据。',
+    feedbackTitle:'反馈记录',
+    feedback:'新反馈保存在平台服务器，供获授权的管理员处理，初始状态仅为已提交，管理员操作后才更新。凭编号和私密查询凭证查看进度。旧浏览器本地记录与预设参考记录保持独立。平台处理不代表政府机构或施工方已收到问题；网站不发送邮件通知。'
+  },
+  'zh-Hant':{
+    infoTitle:'資料說明',
+    reminder:'本站含示例資訊；地圖不作導航用途；請妥善保管回饋查詢憑證。',
+    detailsTitle:'資料與使用說明',
+    servicesTitle:'服務資訊',
+    services:'五個施工情境、相關公告和八家商家為虛構示例，日期與狀態以 2026 年 10 月 26 日為固定情境。官方資料保留發布來源及日期，不代表即時更新。',
+    mapsTitle:'地圖資料',
+    maps:'通行路線參考已記錄的 OpenStreetMap 道路。施工邊界與商家入口為示意，車輛限制、過街及無障礙條件未經現場核查；規劃地圖不作為現場導航依據。',
+    feedbackTitle:'回饋紀錄',
+    feedback:'新回饋儲存在平台伺服器，供獲授權的管理員處理，初始狀態僅為已提交，管理員操作後才更新。憑編號和私密查詢憑證查看進度。舊瀏覽器本地紀錄與預設參考紀錄保持獨立。平台處理不代表政府機構或施工方已收到問題；網站不傳送電郵通知。'
+  }
+};
+for(const [code,notes] of Object.entries(informationNotes)) {
+  strings[code]['common.infoTitle']=notes.infoTitle;
+  for(const [key,value] of Object.entries(notes))if(key!=='infoTitle')strings[code]['common.info.'+key]=value;
+}
+for (const [code, label] of Object.entries({en:'Administrator access',ms:'Akses pentadbir','zh-Hans':'管理入口','zh-Hant':'管理入口'})) strings[code]['common.admin']=label;
+
+const sourceLinks={
+  en:{sourcesTitle:'Sources & references',sourcesIntro:'Browse the published references and their original sources and dates. These are not live updates.',officialNotices:'Official notices & documents',officialMap:'Line & map references',officialPlaces:'Along-the-line place references'},
+  ms:{sourcesTitle:'Sumber & rujukan',sourcesIntro:'Lihat rujukan yang diterbitkan bersama sumber dan tarikh asalnya. Maklumat ini bukan kemas kini langsung.',officialNotices:'Notis & dokumen rasmi',officialMap:'Rujukan laluan & peta',officialPlaces:'Rujukan tempat sepanjang laluan'},
+  'zh-Hans':{sourcesTitle:'资料来源',sourcesIntro:'查阅已发布资料及其原始来源和日期；这些资料不代表实时更新。',officialNotices:'官方公告与文件',officialMap:'线路与地图依据',officialPlaces:'沿线地点资料'},
+  'zh-Hant':{sourcesTitle:'資料來源',sourcesIntro:'查閱已發布資料及其原始來源和日期；這些資料不代表即時更新。',officialNotices:'官方公告與文件',officialMap:'路線與地圖依據',officialPlaces:'沿線地點資料'}
+};
+for(const [code,labels] of Object.entries(sourceLinks))for(const [key,value] of Object.entries(labels))strings[code]['common.info.'+key]=value;

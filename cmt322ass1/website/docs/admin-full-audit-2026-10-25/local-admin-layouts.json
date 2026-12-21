@@ -1,0 +1,386 @@
+[
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 375
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 375
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 375
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 375
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 closure",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 375
+  },
+  {
+    "detail": "Penutupan Lintang Mayang Pasir 5",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 375
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封闭",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 375
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封閉",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 375
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 375
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 375
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 375
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 375
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir access",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 375
+  },
+  {
+    "detail": "Jalan Tengah · akses Mayang Pasir",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 375
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 375
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 375
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 768
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 768
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 768
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 768
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 closure",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 768
+  },
+  {
+    "detail": "Penutupan Lintang Mayang Pasir 5",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 768
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封闭",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 768
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封閉",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 768
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 768
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 768
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 768
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 768
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir access",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 768
+  },
+  {
+    "detail": "Jalan Tengah · akses Mayang Pasir",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 768
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 768
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 768
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 1280
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 1280
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 1280
+  },
+  {
+    "detail": "Walking route sign near SPICE",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "feedback",
+    "width": 1280
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 closure",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 1280
+  },
+  {
+    "detail": "Penutupan Lintang Mayang Pasir 5",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 1280
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封闭",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 1280
+  },
+  {
+    "detail": "Lintang Mayang Pasir 5 道路封閉",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "announcements",
+    "width": 1280
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 1280
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 1280
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 1280
+  },
+  {
+    "detail": "Canopy Coffee",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "businesses",
+    "width": 1280
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir access",
+    "lang": "en",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 1280
+  },
+  {
+    "detail": "Jalan Tengah · akses Mayang Pasir",
+    "lang": "ms",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 1280
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hans",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 1280
+  },
+  {
+    "detail": "Jalan Tengah · Mayang Pasir 通行安排",
+    "lang": "zh-Hant",
+    "minLanguageWidth": 44,
+    "overflow": false,
+    "section": "scenarios",
+    "width": 1280
+  }
+]

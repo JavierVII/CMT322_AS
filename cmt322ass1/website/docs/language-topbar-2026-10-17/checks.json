@@ -1,0 +1,282 @@
+{
+  "languages": [
+    {
+      "barHeight": 52,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-en",
+      "language": "en",
+      "mainTop": 52,
+      "navTop": 76,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "en",
+      "width": 1280
+    },
+    {
+      "barHeight": 52,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-ms",
+      "language": "ms",
+      "mainTop": 52,
+      "navTop": 76,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "ms",
+      "width": 1280
+    },
+    {
+      "barHeight": 52,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-zh-Hant",
+      "language": "zh-Hant",
+      "mainTop": 52,
+      "navTop": 76,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "zh-Hant",
+      "width": 1280
+    },
+    {
+      "barHeight": 52,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-zh-Hans",
+      "language": "zh-Hans",
+      "mainTop": 52,
+      "navTop": 76,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "zh-Hans",
+      "width": 1280
+    },
+    {
+      "barHeight": 44,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-en",
+      "language": "en",
+      "mainTop": 44,
+      "navTop": 68,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "en",
+      "width": 375
+    },
+    {
+      "barHeight": 44,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-ms",
+      "language": "ms",
+      "mainTop": 44,
+      "navTop": 68,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "ms",
+      "width": 375
+    },
+    {
+      "barHeight": 44,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-zh-Hant",
+      "language": "zh-Hant",
+      "mainTop": 44,
+      "navTop": 68,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "zh-Hant",
+      "width": 375
+    },
+    {
+      "barHeight": 44,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 52
+        },
+        {
+          "h": 44,
+          "w": 56
+        },
+        {
+          "h": 44,
+          "w": 56
+        }
+      ],
+      "focused": "top-locale-zh-Hans",
+      "language": "zh-Hans",
+      "mainTop": 44,
+      "navTop": 68,
+      "oldSelectorPresent": false,
+      "overflow": false,
+      "selected": "zh-Hans",
+      "width": 375
+    }
+  ],
+  "pages": [
+    {
+      "barHeight": 52,
+      "mainTop": 52,
+      "navTop": 76,
+      "overflow": false,
+      "page": "announcements"
+    },
+    {
+      "barHeight": 52,
+      "mainTop": 52,
+      "navTop": 76,
+      "overflow": false,
+      "page": "directory"
+    },
+    {
+      "barHeight": 52,
+      "mainTop": 52,
+      "navTop": 76,
+      "overflow": false,
+      "page": "feedback"
+    },
+    {
+      "barHeight": 52,
+      "mainTop": 52,
+      "navTop": 76,
+      "overflow": false,
+      "page": "track"
+    },
+    {
+      "barHeight": 52,
+      "mainTop": 128,
+      "navTop": 52,
+      "overflow": false,
+      "page": "map"
+    }
+  ],
+  "mapBefore": {
+    "mainTop": 128
+  },
+  "mapAfter": {
+    "headerHeight": 128,
+    "mainTop": 128,
+    "navPosition": "fixed",
+    "navTop": 20
+  }
+}

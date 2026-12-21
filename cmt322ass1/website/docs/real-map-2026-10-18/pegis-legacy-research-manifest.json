@@ -1,0 +1,147 @@
+{
+  "checkedOn": "2026-10-18",
+  "purpose": "Read-only public research archive and explicitly marked approximate legacy geographic references; not application runtime data.",
+  "service": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer",
+  "files": [
+    {
+      "file": "pegis-legacy-station-roofs-metadata.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86?f=pjson",
+      "featureCount": null
+    },
+    {
+      "file": "pegis-legacy-station-roofs-raw.esri.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=true&f=json",
+      "featureCount": 27
+    },
+    {
+      "file": "pegis-legacy-station-roofs-raw.geojson",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/86/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=false&f=geojson",
+      "featureCount": 27
+    },
+    {
+      "file": "pegis-legacy-track-surface-metadata.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/90?f=pjson",
+      "featureCount": null
+    },
+    {
+      "file": "pegis-legacy-track-surface-raw.esri.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/90/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=true&f=json",
+      "featureCount": 1
+    },
+    {
+      "file": "pegis-legacy-track-surface-raw.geojson",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/90/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=false&f=geojson",
+      "featureCount": 1
+    },
+    {
+      "file": "pegis-legacy-track-beam-metadata.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/91?f=pjson",
+      "featureCount": null
+    },
+    {
+      "file": "pegis-legacy-track-beam-raw.esri.json",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/91/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=true&f=json",
+      "featureCount": 1
+    },
+    {
+      "file": "pegis-legacy-track-beam-raw.geojson",
+      "url": "https://pegis.penang.gov.my/arcgis/rest/services/Hosted/GeorgeTown_Heritage_3D_WFL1/FeatureServer/91/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=true&returnM=false&f=geojson",
+      "featureCount": 1
+    }
+  ],
+  "derivedFiles": [
+    "pegis-legacy-station-centres-all.geojson",
+    "pegis-legacy-station-centres-current-matches.geojson"
+  ],
+  "rawStationCount": 27,
+  "matchedCurrentCount": 19,
+  "notMatchedCurrentIds": [
+    "S17",
+    "S30",
+    "S31"
+  ],
+  "withheldLegacyStations": [
+    {
+      "legacyName": "SKY CAB STATION",
+      "reason": "Possible counterpart based on old station sequence and current Sungai Pinang locality; no direct rename evidence verified. Withheld from matched set."
+    },
+    {
+      "legacyName": "STN A2 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN B1 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN B2 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN B3 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN C1 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN C2 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    },
+    {
+      "legacyName": "STN C3 STATION",
+      "reason": "No retained current station matched. Obsolete reclamation-island stations are excluded."
+    }
+  ],
+  "matchCounts": {
+    "exact_name": 14,
+    "name_variant": 1,
+    "code_name_variant": 1,
+    "contextual_inference": 3
+  },
+  "limits": [
+    "Source metadata supplies EPSG:4326 but no usable survey accuracy, planning revision date or reuse license.",
+    "Station roof centroids are approximate cartographic reference points, not station access points.",
+    "Same station identity does not prove unchanged 2026 siting.",
+    "Layer 90 and 91 contain legacy track surface/beam polygons, not a verified current centreline.",
+    "Legacy data includes 27 station roofs including island B/C and A2, and lacks the mainland cross-sea connection.",
+    "Current 2026 scheme has 20 regular stations plus A1 and Bagan Luar provisional, with Macallum as mainland branch point.",
+    "Do not connect KOMTAR directly to the mainland by following old IDs or station row order.",
+    "Layer 89 Track query returned HTTP 500 / invalid server-side filter; no centreline was archived.",
+    "All archived station-roof, track-surface and beam coordinate Z values are 0. These are not verified ground elevations or viaduct heights."
+  ],
+  "currentComparators": [
+    {
+      "url": "https://www.mymrt.com.my/wp-content/uploads/2026/02/PML-PI-Notice-BW-ENG-1.pdf",
+      "comparison": "Three-island PSR reduced to one; A1 provisional; three stations and 3.15 km omitted in the notice; 6.00 km Macallum-Penang Sentral link added."
+    },
+    {
+      "url": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+      "comparison": "Segment 2 runs from Macallum to Penang Sentral via a marine viaduct; legacy PEGIS layer longitude maximum ~100.3347 does not cover Penang Sentral ~100.3679."
+    },
+    {
+      "url": "https://laluanmutiara.mymrt.com.my/lrt-mutiara-line/",
+      "comparison": "Current station names/IDs and landmark context are captured in official-stations-catalogue.json; exact coordinate stability is not established."
+    },
+    {
+      "url": "https://www.buletinmutiara.com/handover-of-iconic-tapak-pesta-to-mrt-corp-signals-positive-lrt-mutiara-line-progress/",
+      "date": "2026-04-10",
+      "comparison": "Tapak Pesta handover explicitly includes the alignment area for Sungai Dua Station (S11); supports locality association, not equality of old and new station geometry."
+    }
+  ],
+  "validation": {
+    "jsonParsed": true,
+    "nativeGeoJsonFeatureCounts": {
+      "stationRoofs": 27,
+      "trackSurface": 1,
+      "trackBeam": 1
+    },
+    "derivedMatchedPointCount": 19,
+    "matchedCurrentIdsUnique": true,
+    "coordinatesFiniteWithinPenang": true,
+    "responsesComplete": true,
+    "sourcePolygonValidityNotAssessed": true,
+    "currentAlignmentAccuracyNotValidated": true
+  }
+}

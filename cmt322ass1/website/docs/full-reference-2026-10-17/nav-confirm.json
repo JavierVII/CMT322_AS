@@ -1,0 +1,44 @@
+[
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 360,
+    "page": "home",
+    "scroll": 360,
+    "width": 375
+  },
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 360,
+    "page": "announcements",
+    "scroll": 360,
+    "width": 375
+  },
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 360,
+    "page": "directory",
+    "scroll": 360,
+    "width": 375
+  },
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 753,
+    "page": "home",
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 753,
+    "page": "announcements",
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "bg": "rgba(42, 96, 120, 0.9)",
+    "client": 753,
+    "page": "directory",
+    "scroll": 753,
+    "width": 768
+  }
+]

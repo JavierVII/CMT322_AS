@@ -1,0 +1,98 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/announcements.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/map.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/directory.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/feedback.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/track.html",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/js/home.js",
+    "status": 200,
+    "type": "application/javascript; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/css/home-reference.css",
+    "status": 200,
+    "type": "text/css",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/images/community-1.png",
+    "status": 200,
+    "type": "image/png",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/images/ref-home-transit.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/fonts/pt-sans-regular.ttf",
+    "status": 200,
+    "type": "font/ttf",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/healthz",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/missing-page.html",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/docs/ACCEPTANCE.md",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/server.mjs",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  },
+  {
+    "path": "/assets/images/README.md",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "cache": "no-cache"
+  }
+]

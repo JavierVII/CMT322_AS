@@ -1,0 +1,73 @@
+{
+  "origin": "https://mutialine-hub.hanbowen9698397.chatgpt.site",
+  "scenarios": [
+    {
+      "id": "DEMO-S07",
+      "version": 0,
+      "status": "inProgress",
+      "period": [
+        "2026-10-19",
+        "2026-11-08"
+      ],
+      "daily": "08:00–18:00"
+    },
+    {
+      "id": "DEMO-S08",
+      "version": 0,
+      "status": "planned",
+      "period": [
+        "2026-11-09",
+        "2026-11-30"
+      ],
+      "daily": "08:00–18:00"
+    },
+    {
+      "id": "DEMO-S09",
+      "version": 0,
+      "status": "inProgress",
+      "period": [
+        "2026-10-19",
+        "2026-11-16"
+      ],
+      "daily": "08:00–18:00"
+    },
+    {
+      "id": "DEMO-S19",
+      "version": 0,
+      "status": "completed",
+      "period": [
+        "2026-10-01",
+        "2026-10-18"
+      ],
+      "daily": "08:00–18:00"
+    },
+    {
+      "id": "DEMO-S20",
+      "version": 0,
+      "status": "planned",
+      "period": [
+        "2026-11-02",
+        "2026-11-23"
+      ],
+      "daily": "08:00–18:00"
+    }
+  ],
+  "geometryExact": true,
+  "related": {
+    "announcements": {
+      "status": 200,
+      "count": 6,
+      "unchanged": true
+    },
+    "businesses": {
+      "status": 200,
+      "count": 8,
+      "unchanged": true
+    }
+  },
+  "unauthorized": {
+    "/api/admin/scenarios": 401,
+    "/api/admin/scenarios/DEMO-S07": 401,
+    "edit": 401
+  }
+}

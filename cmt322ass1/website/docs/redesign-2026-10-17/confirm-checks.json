@@ -1,0 +1,36 @@
+[
+  {
+    "active": "0",
+    "check": "play resumes with button focused",
+    "focus": true,
+    "label": "Pause slideshow",
+    "observedIndices": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "active": "1",
+    "check": "slideshow language state",
+    "label": "播放轮播",
+    "paused": "true"
+  },
+  {
+    "border": "rgb(118, 150, 161)",
+    "check": "input border"
+  },
+  {
+    "check": "mobile selected area details",
+    "detailsTop": 48.4375,
+    "focus": "zone-details",
+    "heading": "Waterfront Walk",
+    "overflow": false,
+    "selected": "Z04"
+  },
+  {
+    "check": "map details link Malay",
+    "overflow": false,
+    "text": "Lihat butiran kawasan dipilih"
+  }
+]

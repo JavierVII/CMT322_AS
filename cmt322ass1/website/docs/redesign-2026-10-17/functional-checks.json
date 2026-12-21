@@ -1,0 +1,220 @@
+[
+  {
+    "check": "announcement filter",
+    "count": 2
+  },
+  {
+    "check": "dialog language",
+    "filter": "roadClosure",
+    "lang": "ms",
+    "open": true,
+    "title": "Market Street: guna laluan masuk selatan"
+  },
+  {
+    "check": "dialog language",
+    "filter": "roadClosure",
+    "lang": "zh-Hans",
+    "open": true,
+    "title": "Market Street：请由南侧驶入"
+  },
+  {
+    "check": "dialog language",
+    "filter": "roadClosure",
+    "lang": "zh-Hant",
+    "open": true,
+    "title": "Market Street：請由南側駛入"
+  },
+  {
+    "check": "dialog language",
+    "filter": "roadClosure",
+    "lang": "en",
+    "open": true,
+    "title": "Market Street: use the south approach"
+  },
+  {
+    "check": "dialog focus return",
+    "focused": "announcement-open-ANN01",
+    "open": false
+  },
+  {
+    "check": "business filter",
+    "category": "food",
+    "count": 3
+  },
+  {
+    "check": "business filter",
+    "category": "retail",
+    "count": 2
+  },
+  {
+    "check": "business filter",
+    "category": "service",
+    "count": 3
+  },
+  {
+    "check": "business filter",
+    "category": "all",
+    "count": 8
+  },
+  {
+    "check": "business detail",
+    "text": "Food & drink\nSample information\n\nOperating during works\n\nOperating status describes the construction period. It does not indicate whether a business is open at this exact time.\n\nSample information for a course demonstration. Times and access arrangements are not verified live information.\n\nOpening hours\nDaily, 07:30–17:00\nLocation\nWest-side row at Esplanade Edge, beside the protected footway.\nRelated construction area\nEsplanade Edge\nTemporary entrance & access\nUse the west entrance from Community Road. The green dashed path on the Z01 map leads directly to this entrance; keep clear of the eastern hoarding.\nView this area on the map"
+  },
+  {
+    "check": "map deep link",
+    "markers": 5,
+    "selected": "Z02"
+  },
+  {
+    "check": "map language state",
+    "detourHidden": true,
+    "lang": "ms",
+    "pedestrianHidden": true,
+    "replayDisabled": true,
+    "selected": "Z02"
+  },
+  {
+    "check": "map language state",
+    "detourHidden": true,
+    "lang": "zh-Hans",
+    "pedestrianHidden": true,
+    "replayDisabled": true,
+    "selected": "Z02"
+  },
+  {
+    "check": "map language state",
+    "detourHidden": true,
+    "lang": "zh-Hant",
+    "pedestrianHidden": true,
+    "replayDisabled": true,
+    "selected": "Z02"
+  },
+  {
+    "check": "map language state",
+    "detourHidden": true,
+    "lang": "en",
+    "pedestrianHidden": true,
+    "replayDisabled": true,
+    "selected": "Z02"
+  },
+  {
+    "check": "map keyboard",
+    "focus": "zone-Z03",
+    "heading": "Kampung Baru Link",
+    "selected": "Z03"
+  },
+  {
+    "check": "route replay",
+    "playing": true,
+    "selected": "Z03"
+  },
+  {
+    "check": "empty form errors",
+    "errors": 5,
+    "first": "category"
+  },
+  {
+    "category": "suggestion",
+    "check": "form language state",
+    "consent": true,
+    "description": "This is a local design verification record for the temporary pedestrian entrance. No real report is being sent.",
+    "lang": "ms",
+    "title": "Design QA — local demo",
+    "zone": "Z01"
+  },
+  {
+    "category": "suggestion",
+    "check": "form language state",
+    "consent": true,
+    "description": "This is a local design verification record for the temporary pedestrian entrance. No real report is being sent.",
+    "lang": "zh-Hans",
+    "title": "Design QA — local demo",
+    "zone": "Z01"
+  },
+  {
+    "category": "suggestion",
+    "check": "form language state",
+    "consent": true,
+    "description": "This is a local design verification record for the temporary pedestrian entrance. No real report is being sent.",
+    "lang": "zh-Hant",
+    "title": "Design QA — local demo",
+    "zone": "Z01"
+  },
+  {
+    "category": "suggestion",
+    "check": "form language state",
+    "consent": true,
+    "description": "This is a local design verification record for the temporary pedestrian entrance. No real report is being sent.",
+    "lang": "en",
+    "title": "Design QA — local demo",
+    "zone": "Z01"
+  },
+  {
+    "check": "local save reload",
+    "current": "Submitted",
+    "emailShown": false,
+    "id": "FB-20261017-BF5FF4F3",
+    "recordedSteps": 1,
+    "title": "Design QA — local demo"
+  },
+  {
+    "check": "query language state",
+    "current": "Dihantar",
+    "id": "FB-20261017-BF5FF4F3",
+    "lang": "ms",
+    "title": "Design QA — local demo"
+  },
+  {
+    "check": "query language state",
+    "current": "已提交",
+    "id": "FB-20261017-BF5FF4F3",
+    "lang": "zh-Hans",
+    "title": "Design QA — local demo"
+  },
+  {
+    "check": "query language state",
+    "current": "已提交",
+    "id": "FB-20261017-BF5FF4F3",
+    "lang": "zh-Hant",
+    "title": "Design QA — local demo"
+  },
+  {
+    "check": "query language state",
+    "current": "Submitted",
+    "id": "FB-20261017-BF5FF4F3",
+    "lang": "en",
+    "title": "Design QA — local demo"
+  },
+  {
+    "check": "sample query",
+    "historyDates": 1,
+    "id": "FB-20261012-A1B2C3D4",
+    "status": "Submitted"
+  },
+  {
+    "check": "sample query",
+    "historyDates": 2,
+    "id": "FB-20261012-B2C3D4E5",
+    "status": "In Review"
+  },
+  {
+    "check": "sample query",
+    "historyDates": 3,
+    "id": "FB-20261012-C3D4E5F6",
+    "status": "In Progress"
+  },
+  {
+    "check": "sample query",
+    "historyDates": 4,
+    "id": "FB-20261012-D4E5F6A7",
+    "status": "Resolved"
+  },
+  {
+    "check": "invalid query",
+    "text": "Use a valid ID such as FB-20261012-A1B2C3D4. The date must be a real calendar date."
+  },
+  {
+    "check": "not found query",
+    "text": "No record was found for this ID. Only sample records and records saved in this browser at this website address are available.\n\nSubmit new feedback"
+  }
+]

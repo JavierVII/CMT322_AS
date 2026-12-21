@@ -1,0 +1,16 @@
+{
+  "origin": "http://localhost:3221",
+  "recordedAt": "2026-10-23T08:50:00.111Z",
+  "localRecordId": "FB-20261023-930EFD9C",
+  "results": [
+    "Configured anonymous session exposes no user",
+    "Anonymous and forged platform headers cannot access user/admin records",
+    "Cross-origin write rejected",
+    "Anonymous submission is idempotent and tracks only Submitted with source/station preserved",
+    "Wrong private query key rejected"
+  ],
+  "limits": [
+    "No real user/provider authentication tested by this script.",
+    "Local D1 only; no production feedback created."
+  ]
+}

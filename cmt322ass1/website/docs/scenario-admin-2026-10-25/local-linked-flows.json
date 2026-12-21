@@ -1,0 +1,73 @@
+{
+  "saves": [
+    {
+      "end": "2026-12-01",
+      "saved": "Senario disimpan. Jadual dan maklumat aksesnya telah dikemas kini.",
+      "status": "planned",
+      "url": "http://localhost:3222/admin?source=demo&section=scenarios&scenario=DEMO-S07",
+      "version": "DEMO-S07 · Versi 1"
+    },
+    {
+      "end": "2026-12-01",
+      "saved": "Senario disimpan. Jadual dan maklumat aksesnya telah dikemas kini.",
+      "status": "inProgress",
+      "url": "http://localhost:3222/admin?source=demo&section=scenarios&scenario=DEMO-S08",
+      "version": "DEMO-S08 · Versi 1"
+    },
+    {
+      "end": "2026-12-01",
+      "saved": "Senario disimpan. Jadual dan maklumat aksesnya telah dikemas kini.",
+      "status": "planned",
+      "url": "http://localhost:3222/admin?source=demo&section=scenarios&scenario=DEMO-S09",
+      "version": "DEMO-S09 · Versi 1"
+    },
+    {
+      "end": "2026-12-01",
+      "saved": "Senario disimpan. Jadual dan maklumat aksesnya telah dikemas kini.",
+      "status": "planned",
+      "url": "http://localhost:3222/admin?source=demo&section=scenarios&scenario=DEMO-S19",
+      "version": "DEMO-S19 · Versi 1"
+    },
+    {
+      "end": "2026-12-01",
+      "saved": "Senario disimpan. Jadual dan maklumat aksesnya telah dikemas kini.",
+      "status": "inProgress",
+      "url": "http://localhost:3222/admin?source=demo&section=scenarios&scenario=DEMO-S20",
+      "version": "DEMO-S20 · Versi 1"
+    }
+  ],
+  "directory": [
+    {
+      "feedback": "feedback.html?source=demo&station=S20",
+      "lang": "en",
+      "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "overflow": false,
+      "text": "Road access[Local QA DEMO-S20] Route reference: closure on Jalan Cheong Fatt Tze; amber diversion via Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon.Walking access[Local QA DEMO-S20] The teal route follows Jalan Cheong Fatt Tze → Jalan Pintal Tali → mapped footway. It combines mapped footways and road corridors; a separate pavement is not established along every section.",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S20",
+      "lang": "ms",
+      "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "overflow": false,
+      "text": "Akses jalan raya[Local QA DEMO-S20] Rujukan laluan: penutupan di Jalan Cheong Fatt Tze; lencongan ambar melalui Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon.Akses pejalan kaki[Local QA DEMO-S20] Laluan hijau kebiruan mengikuti Jalan Cheong Fatt Tze → Jalan Pintal Tali → laluan pejalan kaki yang dipetakan. Ia menggabungkan laluan pejalan kaki dan koridor jalan; kaki lima berasingan belum dipastikan di setiap segmen.",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S20",
+      "lang": "zh-Hans",
+      "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "overflow": false,
+      "text": "车辆通行[Local QA DEMO-S20] 路线参考：封闭路段为Jalan Cheong Fatt Tze；橙色绕行路线经Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon。行人通行[Local QA DEMO-S20] 青色路线沿Jalan Cheong Fatt Tze → Jalan Pintal Tali → 已映射人行路径。路线结合已映射步道与道路走廊，未确认各段均有独立人行道。",
+      "width": 375
+    },
+    {
+      "feedback": "feedback.html?source=demo&station=S20",
+      "lang": "zh-Hant",
+      "map": "map.html?source=demo&station=S20&scenario=DEMO-S20&business=DB07",
+      "overflow": false,
+      "text": "車輛通行[Local QA DEMO-S20] 路線參考：封閉路段為Jalan Cheong Fatt Tze；橙色繞行路線經Jalan Cheong Fatt Tze → Jalan Pintal Tali → Jalan Doktor Lim Chwee Leong → Lebuh Carnarvon。行人通行[Local QA DEMO-S20] 青色路線沿Jalan Cheong Fatt Tze → Jalan Pintal Tali → 已映射人行路徑。路線結合已映射步道與道路走廊，未確認各段均有獨立人行道。",
+      "width": 375
+    }
+  ]
+}

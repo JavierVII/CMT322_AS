@@ -1,0 +1,178 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": "mainland-eia-reference",
+    "sourceType": "EIA-map-digitized-reference",
+    "accuracy": "EIA-map-digitized-reference",
+    "indicative": true,
+    "currentAlignmentVerified": false,
+    "source": "https://laluanmutiara.mymrt.com.my/wp-content/uploads/2026/03/EIA-PML-SEGMENT-2-EXECUTIVE-SUMMARY-DAN-RINGKASAN-EKSEKUTIF.pdf",
+    "sourcePage": 78,
+    "sourcePrintedPage": 76,
+    "sourcePdfPage": 78,
+    "mapRevisionDate": "2025-09-04",
+    "sourceCRS": "EPSG:32647 (WGS 1984 UTM zone 47N), printed on the source figure",
+    "sourceFigureLastModified": "2025-09-04",
+    "method": "Native raster trace, registered using printed WGS84 UTM47N map-frame ticks. See digitize_eia_segment2.py and eia-segment2-georeferencing.json.",
+    "geometryMethod": "Native raster trace, registered using printed WGS84 UTM47N map-frame ticks. Source corridor width and vintage uncertainty retained; no station snapping.",
+    "includesTerminalTrackBeyondS31": true,
+    "description": "Published EIA corridor reference; not a final engineering centreline, navigation line or surveyed position."
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        100.333946,
+        5.40897
+      ],
+      [
+        100.334495,
+        5.409174
+      ],
+      [
+        100.334906,
+        5.409105
+      ],
+      [
+        100.335316,
+        5.408624
+      ],
+      [
+        100.335726,
+        5.4078
+      ],
+      [
+        100.336135,
+        5.407045
+      ],
+      [
+        100.336614,
+        5.406563
+      ],
+      [
+        100.337298,
+        5.40615
+      ],
+      [
+        100.338188,
+        5.405737
+      ],
+      [
+        100.339078,
+        5.405392
+      ],
+      [
+        100.339901,
+        5.405322
+      ],
+      [
+        100.343533,
+        5.405314
+      ],
+      [
+        100.34833,
+        5.405303
+      ],
+      [
+        100.353812,
+        5.405291
+      ],
+      [
+        100.359295,
+        5.405278
+      ],
+      [
+        100.364092,
+        5.405268
+      ],
+      [
+        100.365051,
+        5.405266
+      ],
+      [
+        100.365805,
+        5.40547
+      ],
+      [
+        100.366354,
+        5.405468
+      ],
+      [
+        100.366902,
+        5.40533
+      ],
+      [
+        100.367655,
+        5.405123
+      ],
+      [
+        100.368477,
+        5.404915
+      ],
+      [
+        100.368956,
+        5.404708
+      ],
+      [
+        100.369093,
+        5.404433
+      ],
+      [
+        100.369023,
+        5.403816
+      ],
+      [
+        100.368815,
+        5.402719
+      ],
+      [
+        100.368606,
+        5.401485
+      ],
+      [
+        100.368398,
+        5.400251
+      ],
+      [
+        100.36812,
+        5.398743
+      ],
+      [
+        100.367843,
+        5.397235
+      ],
+      [
+        100.367566,
+        5.396001
+      ],
+      [
+        100.367359,
+        5.395178
+      ],
+      [
+        100.367358,
+        5.394698
+      ],
+      [
+        100.367494,
+        5.394286
+      ],
+      [
+        100.367835,
+        5.393874
+      ],
+      [
+        100.368451,
+        5.393324
+      ],
+      [
+        100.369203,
+        5.392636
+      ],
+      [
+        100.370093,
+        5.391948
+      ]
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "case": "after-load",
+    "at": 1792200796787,
+    "value": {
+      "active": 1,
+      "label": "暂停轮播",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "titleOpacity": "1",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "y": 457
+    }
+  },
+  {
+    "case": "manual-image-2-then-locale-ms",
+    "at": 1792200797135,
+    "value": {
+      "active": 1,
+      "label": "Mainkan tayangan gambar",
+      "pause": "true",
+      "statementTransform": "none",
+      "titleOpacity": "1",
+      "titleTransform": "none",
+      "y": 299
+    }
+  },
+  {
+    "case": "paused-still-image-2",
+    "at": 1792200809813,
+    "value": {
+      "active": 1,
+      "label": "Mainkan tayangan gambar",
+      "pause": "true",
+      "statementTransform": "none",
+      "titleOpacity": "1",
+      "titleTransform": "none",
+      "y": 0
+    }
+  },
+  {
+    "case": "fresh-intro",
+    "at": 1792200810194,
+    "value": {
+      "active": 0,
+      "label": "Jeda tayangan gambar",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 82.4092)",
+      "titleOpacity": "0.0433145",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 53.5594)",
+      "y": 0
+    }
+  },
+  {
+    "case": "intro-complete-and-auto-advance",
+    "at": 1792200820875,
+    "value": {
+      "active": 2,
+      "label": "Jeda tayangan gambar",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "titleOpacity": "1",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "y": 0
+    }
+  },
+  {
+    "case": "offscreen-start",
+    "at": 1792200821115,
+    "value": {
+      "active": 2,
+      "label": "Jeda tayangan gambar",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "titleOpacity": "1",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "y": 3000
+    }
+  },
+  {
+    "case": "offscreen-stable",
+    "at": 1792200844639,
+    "value": {
+      "active": 2,
+      "label": "Jeda tayangan gambar",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "titleOpacity": "1",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "y": 3000
+    }
+  },
+  {
+    "case": "resume-from-image-3",
+    "at": 1792200876585,
+    "value": {
+      "active": 2,
+      "label": "暂停轮播",
+      "pause": "false",
+      "statementTransform": "none",
+      "titleOpacity": "1",
+      "titleTransform": "none",
+      "y": 169
+    }
+  },
+  {
+    "case": "resumed-auto-advance",
+    "at": 1792200912462,
+    "value": {
+      "active": 0,
+      "label": "暂停轮播",
+      "pause": "false",
+      "statementTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "titleOpacity": "1",
+      "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "y": 169
+    }
+  }
+]

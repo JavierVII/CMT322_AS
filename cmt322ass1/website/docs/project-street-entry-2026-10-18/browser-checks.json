@@ -1,0 +1,47 @@
+[
+  {
+    "canvas": true,
+    "language": "zh-Hans",
+    "ready": true,
+    "source": "demo",
+    "station": "S03",
+    "streetButton": "true",
+    "view": "streets"
+  },
+  {
+    "canvas": true,
+    "language": "zh-Hans",
+    "ready": true,
+    "source": "demo",
+    "station": "S05",
+    "streetButton": "true",
+    "view": "streets"
+  },
+  {
+    "canvas": true,
+    "language": "zh-Hans",
+    "ready": true,
+    "source": "demo",
+    "station": "S13",
+    "streetButton": "true",
+    "view": "streets"
+  },
+  {
+    "canvas": true,
+    "language": "zh-Hans",
+    "ready": true,
+    "source": "demo",
+    "station": "S20",
+    "streetButton": "true",
+    "view": "streets"
+  },
+  {
+    "canvas": true,
+    "language": "zh-Hans",
+    "ready": true,
+    "source": "demo",
+    "station": "S31",
+    "streetButton": "true",
+    "view": "streets"
+  }
+]

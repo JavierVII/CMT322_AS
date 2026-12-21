@@ -1,0 +1,518 @@
+[
+  {
+    "clipped": [],
+    "count": "36 / 2,000 characters",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "en",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 aksara",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "ms",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字符",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字元",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 375
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 characters",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "en",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 aksara",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "ms",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字符",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字元",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 768
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 characters",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "en",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 aksara",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "ms",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字符",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hans",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "clipped": [],
+    "count": "36 / 2,000 字元",
+    "disclosures": [
+      {
+        "name": "next",
+        "open": false
+      },
+      {
+        "name": "local",
+        "open": true
+      }
+    ],
+    "lang": "zh-Hant",
+    "overflow": false,
+    "values": [
+      {
+        "name": "locationId",
+        "value": "S07"
+      },
+      {
+        "name": "category",
+        "value": "suggestion"
+      },
+      {
+        "name": "title",
+        "value": "QA · 表单联动检查"
+      },
+      {
+        "name": "description",
+        "value": "本条仅用于本地界面验收，检查车站、四语切换和反馈保存到跟踪的完整流程。🚶"
+      },
+      {
+        "name": "email",
+        "value": "<redacted>"
+      },
+      {
+        "name": "consent",
+        "value": true
+      }
+    ],
+    "width": 1280
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "focusWrappedForward": "dialog-locale",
+  "focusWrappedBackward": true,
+  "deepLinkFocus": "business-summary-DB01",
+  "closedMerchant": {
+    "access": "商家暫時停業；接入點仍保留供查閱，不表示可以進入。",
+    "links": [
+      "map.html?source=demo&station=S08&scenario=DEMO-S08&business=DB04",
+      "feedback.html?source=demo&station=S08"
+    ],
+    "status": "暫時停業",
+    "title": "Lantern Gifts"
+  },
+  "topCloseFocus": "business-open-DB04",
+  "official": [
+    {
+      "links": [
+        "map.html?source=official&station=S15&impacts=1",
+        "feedback.html?source=official&station=S15"
+      ],
+      "locale": "en",
+      "overflow": false,
+      "sourcesOpen": true,
+      "status": "Access unverified",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "links": [
+        "map.html?source=official&station=S15&impacts=1",
+        "feedback.html?source=official&station=S15"
+      ],
+      "locale": "ms",
+      "overflow": false,
+      "sourcesOpen": true,
+      "status": "Akses belum disahkan",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "links": [
+        "map.html?source=official&station=S15&impacts=1",
+        "feedback.html?source=official&station=S15"
+      ],
+      "locale": "zh-Hans",
+      "overflow": false,
+      "sourcesOpen": true,
+      "status": "出入情况未核实",
+      "title": "Penang Waterfront Convention Centre"
+    },
+    {
+      "links": [
+        "map.html?source=official&station=S15&impacts=1",
+        "feedback.html?source=official&station=S15"
+      ],
+      "locale": "zh-Hant",
+      "overflow": false,
+      "sourcesOpen": true,
+      "status": "出入情況未核實",
+      "title": "Penang Waterfront Convention Centre"
+    }
+  ],
+  "bottomCloseFocus": "business-open-PLACE-PWCC",
+  "scroll": {
+    "closeVisible": true,
+    "dialogTop": 12,
+    "scrollTop": 504,
+    "toolbarTop": 12
+  },
+  "filteredAfterLocale": {
+    "category": "food",
+    "focus": "business-open-DB01",
+    "ids": [
+      "DB01"
+    ],
+    "station": "S07"
+  },
+  "map": {
+    "locale": "ms",
+    "scenarioText": "Jalan Tengah · akses Mayang Pasir",
+    "selectedBusiness": [
+      "Canopy CoffeeKedai dipilih"
+    ],
+    "station": "S07",
+    "url": "http://localhost:3220/map.html?source=demo&station=S07&scenario=DEMO-S07&business=DB01&view=streets&impacts=1&hoarding=1&detour=1&pedestrian=1"
+  },
+  "feedback": {
+    "description": "",
+    "locale": "ms",
+    "station": "S07",
+    "title": "",
+    "url": "http://localhost:3220/feedback.html?source=demo&station=S07"
+  },
+  "errors": []
+}
