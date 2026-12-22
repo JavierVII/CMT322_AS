@@ -1,3 +1,4 @@
+import * as portal from '../assets/js/portal-context.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -18,7 +19,7 @@ function environment(){
   const get=id=>{if(!nodes.has(id))nodes.set(id,{id,innerHTML:'',textContent:'',hidden:false,disabled:false,dataset:{},focus(){},remove(){this.removed=true;nodes.delete(id);},removeAttribute(){},setSelectionRange(){}});return nodes.get(id);};
   let language='en';
   const location={origin:'https://site.example.test',href:'https://site.example.test/admin?source=demo&section=announcements&announcement=DA01',search:'?source=demo&section=announcements&announcement=DA01',replace(){}};
-  const context=vm.createContext({URL,URLSearchParams,Date,Object,console,AbortController,setTimeout,clearTimeout,crypto:{randomUUID:()=>`action-${++context.uuid}`},uuid:0,
+  const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);}, URL,URLSearchParams,Date,Object,console,AbortController,setTimeout,clearTimeout,crypto:{randomUUID:()=>`action-${++context.uuid}`},uuid:0,
     document:{documentElement:{},activeElement:null,hidden:false,getElementById:get,querySelector:()=>null,querySelectorAll:()=>[],addEventListener:(name,fn)=>listeners[name]=fn},
     window:{confirm:()=>true,scrollY:0,scrollTo(){},addEventListener:(name,fn)=>windowListeners[name]=fn,top:{location:{}}},location,
     history:{replaceState(_state,_title,url){location.href=String(url);}},locale:()=>language,setLocale:value=>{language=value;localeListeners.forEach(fn=>fn());},onLocaleChange:fn=>localeListeners.push(fn),locales,languageNames:Object.fromEntries(locales.map(lang=>[lang,lang])),content:value=>value?.[language]||value?.en||'',formatDate:value=>String(value),t:key=>key,localeSaveFailed:()=>false,stations:[{id:'S07',name:'Jalan Tengah'}],authRequest:async()=>({}),isRecoverySession:()=>false,recoveryURL:()=>'/login?mode=reset',
@@ -540,5 +541,30 @@ test('late mutation results never focus an exited, unauthorized, changed-identit
     if(mode==='hidden')h.context.document.hidden=true;
     if(mode==='otherModule'){h.app.clearPrivate();await h.app.changeSection(spec.section==='feedback'?'announcements':'feedback');}
     const priorCalls=h.dom.focused.length;pending.resolve(200,result);await pending.saving;assert.equal(h.dom.focused.length,priorCalls,`${spec.section}/${mode}`);
+  }
+});
+
+test('QA Q14 future date can be cancelled and is corrected only with confirmation',async()=>{
+  const h=await manager();
+  h.input('publishAt','2099-01-01');
+  h.context.window.confirm=()=>false;
+  await h.app.save(); assert.equal(h.writes.length,0);
+  h.context.window.confirm=()=>true;
+  await h.app.save(); assert.equal(h.writes[0].values.publishAt,new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kuala_Lumpur'}));
+});
+test('QA Q15 four-language supplementary characters fail before sending and remain editable',async()=>{
+  for(const char of ['A','汉','𠀀']){
+    const h=await manager();
+    let warning='';
+    h.context.window.alert=text=>{warning=text;};
+    for(const [key,count] of Object.entries({title:120,summary:400,body:1500,roadAccess:800,pedestrianAccess:800,businessAccess:800}))
+      for(const lang of locales)h.input(key+'.'+lang,char.repeat(count));
+    await h.app.save();
+    if(char==='𠀀'){
+      assert.match(warning,/bytes/);assert.equal(h.writes.length,0);
+      for(const lang of locales)h.input('body.'+lang,'Shorter');
+      await h.app.save();
+    }
+    assert.equal(h.writes.length,1);
   }
 });

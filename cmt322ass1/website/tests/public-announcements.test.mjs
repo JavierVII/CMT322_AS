@@ -1,3 +1,4 @@
+import * as portal from '../assets/js/portal-context.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createAnnouncementStore, validatePublicAnnouncements, announcementsForStation, watchAnnouncementChanges, announcementEmptyText, announcementUnavailableText } from '../assets/js/announcement-data.js';
@@ -233,7 +234,7 @@ test('homepage inserts fresh poster images after its original three photos and p
   };
   const items = [];
   let loads = 0;
-  const context = vm.createContext({
+  const context = vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
     document: { activeElement: null, getElementById: id => id === 'main' ? main : id === 'announcement-load-message' ? loadMessage : emptyNode() },
     communityAnnouncements: () => items,
     loadCommunityAnnouncements: () => { loads++; },

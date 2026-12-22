@@ -1,3 +1,4 @@
+import * as portal from '../../assets/js/portal-context.js';
 import {courseRenderer} from './public-course-renderer.mjs';
 import {scenarioReferences,scenarioReferenceForStation} from '../../assets/js/scenario-data.js';
 import {readFile} from 'node:fs/promises';
@@ -29,7 +30,7 @@ export async function mapController(query,{initialBusinesses=demoBusinesses,init
   // the real controller so its initialization and refresh/close calls run.
   const previewDocument={activeElement:null,addEventListener(){},removeEventListener(){}};
   const previewWindow={addEventListener(){},removeEventListener(){}};
-  const context=vm.createContext({
+  const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
     location,history,URL,URLSearchParams,stations,geographicStations,geographicSources,demoScenarios,demoBusinesses,impactOverlay,scenarioForStation,scenarioReferences,scenarioReferenceForStation,
     document:{activeElement:null,hidden:false,querySelector:selector=>selector==='#main'?main:get(selector),getElementById:get,addEventListener(){}},
     initLayout(){},locale:()=>language,onLocaleChange(){},setFooterContent(){},t:key=>key,

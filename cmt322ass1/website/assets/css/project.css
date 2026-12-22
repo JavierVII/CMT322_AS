@@ -69,7 +69,7 @@
 .project-line .station-ring { fill: white; stroke: #89969d; stroke-width: 4; }
 .project-line .station-core { fill: white; }
 .project-line .station-code { fill: #405964; font: 700 13px 'PT Sans',sans-serif; pointer-events: none; }
-.project-line .station-name { fill: #405964; font: 700 16px 'PT Sans',sans-serif; pointer-events: none; }
+.project-line .station-name { fill: #405964; font: 700 16px 'PT Sans',sans-serif; pointer-events: bounding-box; }
 /* Give the airport's three-line label clearance above its ring in this overview. */
 .project-line .route-schematic-desktop #station-d-S03 .station-name { transform: translateY(-18px); }
 .project-line .route-station.is-provisional .station-ring { stroke-dasharray: 4 3; }
@@ -155,3 +155,13 @@
 @media(prefers-reduced-motion:reduce) {
   .project-line.is-tracing .route-trace path,.project-line.is-tracing .station-core,.project-place.is-entering figure,.project-place.is-entering .project-place-copy { animation: none; }
 }
+
+.route-station .station-name, .route-station .station-name tspan { pointer-events: all; cursor: pointer; }
+.route-station .station-name { pointer-events: bounding-box; }
+@media(max-width: 900px) {
+  .route-schematic-mobile { min-width: 350px; }
+  .route-diagram-wrap, .project-line-canvas { overflow-x: auto; }
+}
+
+.route-diagram-wrap, .project-line-canvas { overflow-x:auto; }
+.route-schematic-desktop { min-width:740px; }

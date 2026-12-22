@@ -1,3 +1,4 @@
+import * as portal from '../../assets/js/portal-context.js';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {webcrypto} from 'node:crypto';
@@ -50,7 +51,7 @@ export async function feedbackController(page,query,{storage=memoryStorage(),sub
  const base=`https://example.test/${page}.html?${query}`,location={href:base,search:new URL(base).search,pathname:new URL(base).pathname,assigned:null,assign(value){this.assigned=String(value);}};
  const history={replaceState(_state,_title,value){const url=new URL(value,location.href);location.href=url.href;location.search=url.search;location.pathname=url.pathname;}};
  const words=(key,vars={})=>{let value=remoteFeedbackStrings[language]?.[key]??dictionaries[language]?.[key]??key;for(const [name,item]of Object.entries(vars))value=value.replaceAll(`{${name}}`,String(item));return value;};
- const context=vm.createContext({
+ const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
   ...feedbackStore,...feedbackAPI,locations,legacyLocations,sampleFeedback,getDataSource,withDataSource,stakeholderText,sampleRoleKey,
   initLayout(){},revealReference(){},content:value=>typeof value==='string'?value:value?.[language]??value?.en??'',esc:escape,formatDate:value=>String(value),locale:()=>language,onLocaleChange:fn=>localeListeners.push(fn),t:words,remoteError:error=>words(error),
   a:key=>accountStrings[key]?.[['en','ms','zh-Hans','zh-Hant'].indexOf(language)]??key,

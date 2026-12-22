@@ -1,3 +1,4 @@
+import {words} from './portal-context.js';
 import { initLayout, content, esc, onLocaleChange, revealReference, locale } from './common.js';
 import { locations } from './locations.js';
 import { validateFeedback, codePointLength, CATEGORIES } from './feedback-store.js';
@@ -16,7 +17,7 @@ const source = getDataSource(window.location.search);
 const requestedLocation = params.get('station') ?? params.get('location');
 const state = {
   values: { category: '', title: '', description: '', locationId: locationIds.includes(requestedLocation) ? requestedLocation : '', email: '', consent: false },
-  errors: {}, failure: null, busy: false, attempt: null, uncertain: false, receipt: null, copyMessage: '', showKey: false,
+  remember:true, errors: {}, failure: null, busy: false, attempt: null, uncertain: false, receipt: null, copyMessage: '', showKey: false,
   disclosures: { next: true, local: false },
   authBlocked: false,
 };
@@ -99,6 +100,7 @@ function render() {
             <h3 id="demo-title">${e(t('fb.demoTitle'))}</h3><p id="demo-terms">${e(t('fb.demoText'))}</p>
             <div class="consent-row"><input id="consent" name="consent" type="checkbox" required ${v.consent ? 'checked' : ''} ${inputAttributes('consent', 'demo-terms')}><label for="consent">${e(t('fb.consent'))}</label></div>
             ${errorFor('consent')}
+<div class="consent-row"><input type="checkbox" id="remember-key" ${state.remember?'checked':''}><label for="remember-key">${words(locale(),'Keep the lookup key after sign-out. Uncheck on shared devices.','Simpan kunci selepas log keluar. Nyahtanda pada peranti kongsi.','退出后仍在此浏览器保存查询密钥。共用设备请取消勾选。','登出後仍在此瀏覽器保存查詢密鑰。共用裝置請取消勾選。')}</label></div>
           </div>
           </fieldset>
           <div class="feedback-form-actions"><button class="button feedback-submit" type="submit" ${state.busy ? 'disabled aria-busy="true"' : ''}><span>${e(t(state.busy ? 'fb.submitting' : state.uncertain ? 'retry' : 'fb.submit'))}</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
@@ -122,7 +124,29 @@ function render() {
   }));
   revealReference(main);
   const form = document.querySelector('#feedback-form');
-  form.addEventListener('input', () => {
+  function checkField(input) {
+    const field=input.name;
+    if (!['title','description','email'].includes(field)) return;
+    readInput();
+    const error=validateFeedback(state.values,locationIds).errors[field];
+    const id=field+'-error';
+    document.getElementById(id)?.remove();
+    const ids=(input.getAttribute('aria-describedby')||'').split(' ').filter(v=>v&&v!==id);
+    if(error){
+      state.errors[field]=error;
+      input.closest('.field').insertAdjacentHTML('beforeend',errorFor(field));
+      input.setAttribute('aria-invalid','true');
+      ids.push(id);
+    } else {
+      delete state.errors[field];
+      input.removeAttribute('aria-invalid');
+    }
+    input.setAttribute('aria-describedby',ids.join(' '));
+  }
+  form.addEventListener('focusout', event=>checkField(event.target));
+  form.addEventListener('input', event => {
+    state.remember=form.querySelector('#remember-key').checked;
+    if(state.errors[event.target.name])checkField(event.target);
     readInput();
     document.querySelector('#description-count').textContent = t('fb.count', { count: codePointLength(state.values.description.trim()) });
     document.querySelector('#location-help').textContent = t(state.values.locationId === 'S17' ? 'fb.locationPending' : 'fb.locationHelp');
@@ -155,7 +179,7 @@ function render() {
     if (result.ok) {
       state.busy = false;
       const { queryToken } = state.attempt;
-      const saved = saveReceipt(result.id, queryToken, source);
+      const saved = state.remember && saveReceipt(result.id, queryToken, source);
       state.receipt = { id: result.id, queryToken, saved };
       state.attempt = null;
       state.uncertain = false;
@@ -189,7 +213,7 @@ onLocaleChange(() => {
 
 function renderReceipt() {
   const receipt = state.receipt;
-  main.innerHTML = `<div class="container feedback-page feedback-submit-page"><div class="feedback-surface"><header class="feedback-heading"><h1 id="receipt-title" tabindex="-1">${e(t('saved'))}</h1><p class="lead">${e(t('savedText'))}</p></header><section class="feedback-receipt" aria-labelledby="receipt-details-title"><h2 id="receipt-details-title">${e(t('receipt'))}</h2>${receipt.saved ? '' : `<p class="notice notice-warning">${e(t('storageNotice'))}</p>`}<div class="field"><label for="receipt-id">${e(t('tr.id'))}</label><input id="receipt-id" readonly value="${e(receipt.id)}"></div><div class="field"><label for="receipt-key">${e(t('key'))}</label><div class="receipt-key-row"><input id="receipt-key" type="${state.showKey ? 'text' : 'password'}" readonly value="${e(receipt.queryToken)}" spellcheck="false" autocomplete="off"><button type="button" id="receipt-reveal" class="button button-secondary" aria-pressed="${state.showKey}">${e(t(state.showKey ? 'hide' : 'show'))}</button></div></div><p>${e(t('privacy'))}</p>${receipt.saved ? '' : `<p id="receipt-manual-help">${e(t('manualTrack'))}</p>`}<div class="feedback-form-actions"><button type="button" id="receipt-copy" class="button">${e(t('copy'))}</button>${receipt.saved ? '' : `<button type="button" id="receipt-copy-key" class="button button-secondary">${e(t('copyKey'))}</button>`}<a class="text-link" href="${e(receiptTrackingLink(receipt, source))}" ${receipt.saved ? '' : 'target="_blank" rel="noopener noreferrer" aria-describedby="receipt-manual-help"'}>${e(t('openTrack'))}</a></div><p id="receipt-copy-status" role="status">${e(state.copyMessage ? t(state.copyMessage) : '')}</p></section></div></div>`;
+  main.innerHTML = `<div class="container feedback-page feedback-submit-page"><div class="feedback-surface"><header class="feedback-heading"><h1 id="receipt-title" tabindex="-1">${e(t('saved'))}</h1><p class="lead">${e(t('savedText'))}</p></header><section class="feedback-receipt" aria-labelledby="receipt-details-title"><h2 id="receipt-details-title">${e(t('receipt'))}</h2>${receipt.saved || !state.remember ? '' : `<p class="notice notice-warning">${e(t('storageNotice'))}</p>`}<div class="field"><label for="receipt-id">${e(t('tr.id'))}</label><input id="receipt-id" readonly value="${e(receipt.id)}"></div><div class="field"><label for="receipt-key">${e(t('key'))}</label><div class="receipt-key-row"><input id="receipt-key" type="${state.showKey ? 'text' : 'password'}" readonly value="${e(receipt.queryToken)}" spellcheck="false" autocomplete="off"><button type="button" id="receipt-reveal" class="button button-secondary" aria-pressed="${state.showKey}">${e(t(state.showKey ? 'hide' : 'show'))}</button></div></div><p>${e(t('privacy'))}</p>${receipt.saved ? '' : `<p id="receipt-manual-help">${e(t('manualTrack'))}</p>`}<div class="feedback-form-actions"><button type="button" id="receipt-copy" class="button">${e(t('copy'))}</button>${receipt.saved ? '' : `<button type="button" id="receipt-copy-key" class="button button-secondary">${e(t('copyKey'))}</button>`}<a class="text-link" href="${e(receiptTrackingLink(receipt, source))}" ${receipt.saved ? '' : 'target="_blank" rel="noopener noreferrer" aria-describedby="receipt-manual-help"'}>${e(t('openTrack'))}</a></div><p id="receipt-copy-status" role="status">${e(state.copyMessage ? t(state.copyMessage) : '')}</p></section></div></div>`;
   document.querySelector('#receipt-reveal').addEventListener('click', () => { state.showKey = !state.showKey; render(); document.querySelector('#receipt-reveal').focus(); });
   document.querySelector('#receipt-copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(`${receipt.id}\n${receipt.queryToken}`); state.copyMessage = 'copied'; }

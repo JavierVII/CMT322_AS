@@ -737,3 +737,24 @@ test('expiry cleanup does not delete a concurrently renewed valid session', asyn
   assert.equal(result.body.sessionTiming.idleExpiresAt, (started + 3599) * 1000);
   assert.equal(sqlite.prepare('SELECT COUNT(*) AS n FROM account_sessions WHERE token_hash=?').get(sha(USER_TOKEN)).n, 1);
 });
+
+test('QA Q09/Q11: clamp filtered pages and batch private histories regardless of page size',async()=>{
+  const {env,sqlite}=setup();
+  const insert=sqlite.prepare("INSERT INTO feedback VALUES (?,?,'x','y','enquiry','Example','Synthetic question',NULL,'internal-user','S07','{}','demo','en','2026-10-22','2026-10-22','2026-10-22','Submitted',1,'','initial')");
+  let reads=0;
+  const prepare=env.DB.prepare.bind(env.DB);
+  env.DB.prepare=sql=>{if(/FROM feedback\b|FROM feedback_events/.test(sql))reads++;return prepare(sql);};
+  for(const [total,page,expected,count] of [[0,1,1,0],[1,1,1,1],[20,2,1,20],[21,2,2,1],[40,3,2,20]]){
+    for(let i=sqlite.prepare('SELECT count(*) AS n FROM feedback').get().n;i<total;i++) insert.run('FB-20261022-'+String(i).padStart(8,'0'),randomUUID());
+    const queue=await call(env,'/api/admin/feedback?status=Submitted&page='+page,{headers:ADMIN});
+    assert.equal(queue.body.page,expected);assert.equal(queue.body.records.length,count);
+    reads=0;
+    const start=performance.now();
+    const own=await call(env,'/api/account/feedback',{headers:USER});
+    assert.equal(own.body.records.length,Math.min(total,20));
+    assert.equal(reads,3);
+    console.log('QA history',total,reads,Buffer.byteLength(JSON.stringify(own.body)),(performance.now()-start).toFixed(2));
+    const other=await call(env,'/api/account/feedback',{headers:OTHER});
+    assert.equal(other.body.records.length,0);
+  }
+});

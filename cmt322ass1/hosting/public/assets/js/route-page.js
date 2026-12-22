@@ -1,3 +1,4 @@
+import {snapshot} from './portal-context.js';
 import { initLayout, content, esc, locale, onLocaleChange, setFooterContent, t } from './common.js';
 import { stations } from './route-data.js';
 import { routeStrings } from './route-strings.js';
@@ -58,7 +59,7 @@ function legend() {
 }
 function details() {
   const r=str(), s=stations.find(s=>s.id===selected), geo=geographicStations.find(p=>p.id===selected), related=source==='demo'?announcementsForStation(selected):impacts.filter(item=>item.stationIds.includes(selected));
-  return `<div class="route-station-summary"><div class="route-station-heading"><span class="route-station-number">${s.id}</span><div><h2>${esc(s.name)}</h2><p>${esc(s.provisional?r.provisional:r.planned)}</p>${s.id==='S19'?`<p>${esc(r.branch)}</p>`:''}${view!=='schematic'&&!geo?.coordinates?`<p>${esc(r.geoUnavailable)}</p>`:''}</div></div><div class="route-location-actions"><a href="feedback.html?source=${source}&amp;station=${selected}">${esc(info().feedback)}${arrow}</a><a href="directory.html?source=${source}&amp;station=${selected}">${esc(info().directory)}${arrow}</a></div></div>
+  return `${source==="demo"?`<small>${snapshot(locale())}</small> `:""}<div class="route-station-summary"><div class="route-station-heading"><span class="route-station-number">${s.id}</span><div><h2>${esc(s.name)}</h2><p>${esc(s.provisional?r.provisional:r.planned)}</p>${s.id==='S19'?`<p>${esc(r.branch)}</p>`:''}${view!=='schematic'&&!geo?.coordinates?`<p>${esc(r.geoUnavailable)}</p>`:''}</div></div><div class="route-location-actions"><a href="feedback.html?source=${source}&amp;station=${selected}">${esc(info().feedback)}${arrow}</a><a href="directory.html?source=${source}&amp;station=${selected}">${esc(info().directory)}${arrow}</a></div></div>
     <section class="route-nearby" aria-labelledby="nearby-title"><h3 id="nearby-title">${pin}${esc(r.nearby)}</h3><ul>${s.nearby.length?s.nearby.map(name=>`<li><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(name+' Penang Malaysia')}" target="_blank" rel="noopener" aria-label="${esc(r.openMap+': '+name)}"><span>${esc(name)}</span>${arrow}</a></li>`).join(''):`<li>${esc(r.none)}</li>`}</ul></section>
     <section class="route-station-information"><h3>${esc(info().related)}</h3>${related.length?`<ul>${related.map(item=>`<li><a href="announcements.html?source=${source}&amp;announcement=${encodeURIComponent(item.id)}">${esc(content(item.title))}</a>${source==='official'?`<span>${esc(item.planningOnly?info().planning:info().source)}</span>`:''}</li>`).join('')}</ul>`:source==='demo'&&!communityAnnouncementsAvailable()?'':`<p>${esc(source==='demo'?courseWords().noneRelated:info().noneRelated)}</p>`}</section>`;
 }
@@ -131,7 +132,7 @@ function render(preservePreview=false) {
   const previewState=businessPreview.snapshot();pendingBusinessPreview=preservePreview?(previewState?.pinned?previewState.id:pendingBusinessPreview):null;businessPreview.close({returnFocus:false});
   for(const key of Object.keys(disclosureOpen)){const disclosure=main.querySelector(`.route-${key}`);if(disclosure)disclosureOpen[key]=disclosure.open;}
   construction?.dispose();construction=null;geographic?.dispose();geographic=null;observer?.disconnect();
-  main.innerHTML=`<div class="container route-page"><header class="route-page-heading"><h1>${esc(source==='demo'?t('nav.map'):r.title)}</h1><p>${esc(source==='demo'?courseWords().homeText:r.intro)}</p></header>
+  main.innerHTML=`<div class="container route-page"><header class="route-page-heading"><h1>${esc(source==='demo'?t('nav.map'):r.title)}</h1><p>${esc(source==='demo'?snapshot(locale()):r.intro)}</p></header>
     <div id="scenario-load-message">${source==='demo'?scenarioLoadMessage(locale()):''}</div><div id="announcement-load-message">${announcementStatus()}</div><div id="business-load-message">${businessStatus()}</div>
     ${legacyLink?`<p class="route-impact-note">${esc(info().legacy)}</p>`:''}<div class="map-control-panel">
     <div class="route-toolbar"><div class="route-views" role="group" aria-label="${esc(r.views)}">${supportedViews.map(key=>`<button type="button" id="view-${key}" data-view="${key}" aria-pressed="${view===key}">${esc(r[key])}</button>`).join('')}</div>
@@ -146,7 +147,7 @@ function render(preservePreview=false) {
     </section>
     <section class="route-station-details" id="station-details" aria-live="polite" aria-label="${esc(r.selected)}">${details()}</section>
     <div id="construction-content"></div>
-    <div class="route-bottom-links"><a href="announcements.html?source=${source}">${esc(info().details)}${arrow}</a><a href="index.html?source=${source}#project-title">${esc(r.projectLink)}${arrow}</a></div></div>`;
+    <div class="route-bottom-links"><a href="announcements.html?source=${source}">${esc(({en:"All announcements",ms:"Semua pengumuman","zh-Hans":"全部公告","zh-Hant":"全部公告"})[locale()])}${arrow}</a><a href="index.html?source=${source}#project-title">${esc(r.projectLink)}${arrow}</a></div></div>`;
   if(source==='official')construction=mountConstructionImpact(main.querySelector('#construction-content'),{state:impactState,stationId:selected,onChange:syncInformation});else syncCoursePanel();
   if(view!=='schematic')startGeographic();
   else {syncMotion();observer=new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting);syncMotion();},{threshold:.1});observer.observe(main.querySelector('.route-diagram-wrap'));}

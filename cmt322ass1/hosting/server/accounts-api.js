@@ -303,7 +303,7 @@ function oauthRetryURL(error, flow, origin) {
   return '/login?' + new URLSearchParams({ error, source: sourceOf(flow.source), locale: localeOf(flow.locale),
     returnTo: safeReturnTo(flow.returnTo, origin, flow.source) });
 }
-export async function handleAccountRequest(auth, loadPublicRecord) {
+export async function handleAccountRequest(auth, loadPublicRecord, publicRecord) {
   const { request, env, origin } = auth, url = new URL(request.url), path = url.pathname;
   if (path === '/api/auth/session' || path === '/api/admin/session') {
     if (request.method !== 'GET') fail(405, 'methodNotAllowed');
@@ -443,8 +443,16 @@ export async function handleAccountRequest(auth, loadPublicRecord) {
     const raw = url.searchParams.get('page') || '1', page = Number(raw);
     if (!/^\d+$/.test(raw) || !Number.isSafeInteger(page) || page < 1 || page > 100000) fail(400, 'validation');
     const total = (await first(env.DB, 'SELECT COUNT(*) AS count FROM feedback WHERE owner_user_id=?', user.id)).count;
-    const rows = await all(env.DB, 'SELECT id FROM feedback WHERE owner_user_id=? ORDER BY submitted_at DESC,id DESC LIMIT 20 OFFSET ?', user.id, (page - 1) * 20);
-    const records = await Promise.all(rows.map(row => loadPublicRecord(env.DB, row.id)));
+    // Both reads see the same version and independently enforce ownership.
+    const pageSql = 'SELECT * FROM feedback WHERE owner_user_id=? ORDER BY submitted_at DESC,id DESC LIMIT 20 OFFSET ?';
+    const offset = (page - 1) * 20;
+    const [rows, events] = await env.DB.batch([
+      statement(env.DB, pageSql, user.id, offset),
+      statement(env.DB, 'SELECT feedback_id,status,timestamp,public_reply,is_public FROM feedback_events WHERE is_public=1 AND feedback_id IN (SELECT id FROM (' + pageSql + ')) ORDER BY feedback_id,version', user.id, offset),
+    ]);
+    const histories = new Map(rows.results.map(row => [row.id, []]));
+    for (const event of events.results) histories.get(event.feedback_id)?.push(event);
+    const records = rows.results.map(row => publicRecord(row,histories.get(row.id)));
     return response({ ok: true, records, total, page, pageSize: 20 });
   }
   const detail = path.match(/^\/api\/account\/feedback\/(FB-\d{8}-[0-9A-F]{8})$/);

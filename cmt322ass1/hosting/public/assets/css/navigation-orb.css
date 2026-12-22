@@ -132,3 +132,15 @@ body.menu-open #site-header.orb-navigation .nav-backdrop { opacity: 1; visibilit
   #site-header.orb-navigation .menu-is-open .brand-lockup { width: 172px; }
   #site-header.orb-navigation .menu-is-open .nav-links a { font-size: 18px; }
 }
+
+@media(max-width: 900px) {
+  body[data-page="feedback"]:not(.menu-open) #site-header.orb-navigation.is-scrolled .nav-shell { position:absolute; top:0; }
+  body[data-page="feedback"] #site-header.orb-navigation { position:relative; }
+  .language-bar button, .language-bar a { min-width:44px; min-height:44px; }
+  #feedback-form :is(select,input,textarea) { scroll-margin-block: 12px; }
+}
+
+@media(max-width: 370px){
+  .language-bar .language-bar-inner { flex-wrap:wrap; row-gap:0; justify-content:center; }
+  .language-bar .language-switcher .locale-button { min-width:44px; }
+}

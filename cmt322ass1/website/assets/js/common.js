@@ -78,7 +78,7 @@ function syncHeader() {
   const header=document.querySelector('#site-header');
   const wasCollapsed=headerCollapsed;
   const threshold=Math.max(80,navOrigin-20);
-  if(!menuOpen)headerCollapsed=window.scrollY>(headerCollapsed?threshold-16:threshold);
+  if(!menuOpen)headerCollapsed=!(document.body.dataset.page==='feedback'&&window.innerWidth<=900)&&window.scrollY>(headerCollapsed?threshold-16:threshold);
   header.classList.toggle('is-scrolled',headerCollapsed);
   const collapsed=headerCollapsed&&!menuOpen;
   const masthead=header.querySelector('.masthead');

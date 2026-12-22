@@ -1,3 +1,4 @@
+window.addEventListener('mutialine:context',()=>render());
 import {a} from './account-strings.js';
 import {authRequest,loginURL,recoveryURL,isRecoverySession,sessionRevision,escapeHTML as e} from './auth-api.js';
 let session=null,request=null;

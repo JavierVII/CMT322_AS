@@ -141,7 +141,7 @@ async function listFeedback(request, env) {
   const source = params.get('source') || '';
   const q = (params.get('q') || '').trim();
   const rawPage = params.get('page') || '1';
-  const page = Number(rawPage);
+  let page = Number(rawPage);
   if ((status && !STATUSES.includes(status)) || (station && !locationIds.includes(station)) || (source && !SOURCES.includes(source)) || codePointLength(q) > 100 || !/^\d+$/.test(rawPage) || !Number.isSafeInteger(page) || page < 1 || page > 100000) fail(400, 'validation');
   const clauses = [], values = [];
   if (station) { clauses.push('location_id = ?'); values.push(station); }
@@ -155,6 +155,7 @@ async function listFeedback(request, env) {
   const counts = Object.fromEntries(STATUSES.map(item => [item, 0]));
   for (const group of groups) counts[group.status] = group.count;
   counts.all = groups.reduce((sum, group) => sum + group.count, 0);
+  page = Math.min(page, Math.max(1, Math.ceil((status ? counts[status] : counts.all) / PAGE_SIZE)));
   if (status) { clauses.push('status = ?'); values.push(status); }
   const where = clauses.length ? `WHERE ${clauses.join(' AND ')}` : '';
   const rows = await all(env.DB, `SELECT * FROM feedback ${where} ORDER BY submitted_at DESC,id DESC LIMIT ? OFFSET ?`, ...values, PAGE_SIZE, (page - 1) * PAGE_SIZE);
@@ -215,7 +216,7 @@ async function dispatch(request, env, auth) {
   try {
     const path = new URL(request.url).pathname;
     await auth.guardRecovery(path);
-    const accountResponse = await handleAccountRequest(auth, loadRecord);
+    const accountResponse = await handleAccountRequest(auth, loadRecord, publicRecord);
     if (accountResponse) return accountResponse;
     const admin = path.startsWith('/api/admin/');
     const actor = admin ? await auth.requireAdmin() : null;

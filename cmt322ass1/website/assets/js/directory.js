@@ -1,3 +1,4 @@
+import {detailURL,filterHelp,testLabel,snapshot} from './portal-context.js';
 import { initLayout, t, locale, content, esc, onLocaleChange, openDialog, revealReference } from './common.js';
 import { businesses as officialBusinesses } from './data.js';
 import { communityScenarios, loadCommunityScenarios, onCommunityScenarios, scenarioLoadMessage } from './scenario-data.js';
@@ -40,7 +41,7 @@ function stationNames(item) {
 }
 
 function summaryBody(item) {
-  return `<span class="business-identity"><span class="business-title-line"><span id="business-title-${item.id}" class="card-title" role="heading" aria-level="3">${esc(itemName(item))}</span><span class="badge ${isDemo(item) ? `status-${esc(item.operatingStatus)}` : ''}">${esc(statusLabel(item))}</span></span><span class="business-meta-line"><span class="business-category">${esc(t(`category.${item.category}`))}</span><span class="business-zone">${esc(stationNames(item))}</span></span></span><span class="reference-disclosure-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="16" r="14"/><path d="m10 13 6 6 6-6"/></svg></span>`;
+  return `<span class="business-identity"><span class="business-title-line"><span id="business-title-${item.id}" class="card-title" role="heading" aria-level="3">${esc(itemName(item))}</span><span class="badge ${isDemo(item) ? `status-${esc(item.operatingStatus)}` : ''}">${esc(statusLabel(item))}</span></span><span class="business-meta-line"><span class="business-category">${esc(t(`category.${item.category}`))} ${testLabel(item,locale())}</span><span class="business-zone">${esc(stationNames(item))}</span></span></span><span class="reference-disclosure-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="16" r="14"/><path d="m10 13 6 6 6-6"/></svg></span>`;
 }
 
 function cardBody(item, compact = false) {
@@ -93,8 +94,14 @@ function refreshLanguage() {
     card.querySelector('.card-body').innerHTML = cardBody(item, true);
     card.querySelector('[data-open-business]').innerHTML = `${esc(isDemo(item) ? courseWords().business : t('info.viewBusiness'))}<span class="sr-only">: ${esc(itemName(item))}</span>`;
   });
+  filterHelp(list,filters,stationSelect,locale(),()=>{
+    selectedCategory='all';
+    stationSelect.value='all';
+    stationSelect.dispatchEvent(new Event('change'));
+    stationSelect.focus();
+  });
   const count = businesses().filter(matches).length;
-  document.getElementById('business-count').textContent = source==='demo'&&!communityBusinessesAvailable()?'':t('info.businessResults', { count });
+  document.getElementById('business-count').textContent = source==='demo'&&!communityBusinessesAvailable()?'':locale()==='en'&&count===1?'1 place':t('info.businessResults', { count });
   document.getElementById('business-load-message').innerHTML=source==='demo'?businessLoadMessage(locale()):'';
   main.querySelector('[data-business-empty]')?.replaceChildren(document.createTextNode(businessEmptyText(locale())));
   if(source==='demo')main.querySelector('[data-info="info.unknownBusiness"]').textContent=businessUnavailableText(locale());
@@ -113,11 +120,12 @@ function renderList() {
 
 function showBusiness(item, trigger) {
   activeBusinessId=item.id;
+  detailURL('business',item.id);
   document.getElementById('business-unknown').hidden=true;
   openDialog({
     title: () => itemName(item),
     trigger,
-    render: () => `<div class="business-detail-meta"><span>${esc(t(`category.${item.category}`))}</span><span class="badge ${isDemo(item) ? `status-${esc(item.operatingStatus)}` : ''}">${esc(statusLabel(item))}</span>${isDemo(item) ? '' : `<span class="sample-tag">${esc(t('info.verifiedPlace'))}</span>`}</div>
+    render: () => `<div class="business-detail-meta"><span>${esc(t(`category.${item.category}`))} ${testLabel(item,locale())}</span><span class="badge ${isDemo(item) ? `status-${esc(item.operatingStatus)}` : ''}">${esc(statusLabel(item))}</span>${isDemo(item) ? '' : `<span class="sample-tag">${esc(t('info.verifiedPlace'))}</span>`}</div>
       <dl class="business-detail-facts"><div><dt>${esc(isDemo(item) ? courseWords().hours : t('info.openingHours'))}</dt><dd>${esc(item.openingHours ? content(item.openingHours) : t('info.hoursUnverified'))}</dd></div><div><dt>${esc(t(isDemo(item) ? 'info.stationContext' : 'info.nearbyStation'))}</dt><dd>${esc(stationNames(item))}</dd></div></dl>
       <section class="business-detail-entrance" aria-labelledby="business-entrance-title"><h3 id="business-entrance-title">${esc(t('info.temporaryAccess'))}</h3><p>${esc(item.accessNote ? content(item.accessNote) : t('info.entranceUnverified'))}</p><dl class="business-detail-location"><dt>${esc(t('info.location'))}</dt><dd>${esc(content(item.locationDescription))}</dd></dl>
       <div class="detail-map-links business-detail-actions">${isDemo(item) ? `<a class="button business-detail-map" href="map.html?source=demo&amp;station=${encodeURIComponent(item.stationId)}&amp;scenario=${encodeURIComponent(item.scenarioId)}&amp;business=${encodeURIComponent(item.id)}"><span>${esc(courseWords().entrance)} · ${esc(courseWords().zoom)}</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>` : item.stationIds.map(id => `<a class="button business-detail-map" href="map.html?source=official&amp;station=${encodeURIComponent(id)}&amp;impacts=1"><span>${esc(t('info.viewStation'))}: ${esc(id)}</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>`).join('')}${feedbackLinks(item)}</div></section>
@@ -136,7 +144,7 @@ stationSelect.addEventListener('change', () => {
   const url = new URL(location.href);
   if (selectedStation === 'all') url.searchParams.delete('station');
   else url.searchParams.set('station', selectedStation);
-  history.replaceState(null, '', url);
+  url.searchParams.delete('business');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
   renderList();
 });
 list.addEventListener('click', event => {
@@ -156,7 +164,7 @@ renderList();
 revealReference(main);
 onLocaleChange(refreshLanguage);
 function clearUnavailableBusinessLink(){
- const url=new URL(location.href);url.searchParams.delete('business');history.replaceState(null,'',url);
+ const url=new URL(location.href);url.searchParams.delete('business');url.searchParams.delete('business');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
 }
 function openRequestedBusiness(){
  if(!pendingRequested||(source==='demo'&&!['ready','local'].includes(businessStore.snapshot().status)))return;
@@ -174,7 +182,7 @@ function refreshOpenBusiness(){
  showBusiness(item,document.getElementById('business-summary-'+item.id)||document.getElementById('business-list-title'));
  if(focus)document.getElementById(focus)?.focus({preventScroll:true});
 }
-document.getElementById('detail-dialog').addEventListener('close',()=>{activeBusinessId=null;});
+document.getElementById('detail-dialog').addEventListener('close',()=>{if(!document.getElementById('detail-dialog').open){activeBusinessId=null;detailURL('business',null);}});
 main.addEventListener('click',event=>{if(event.target.closest('[data-business-retry]'))loadCommunityBusinesses({retry:true});});
 onCommunityBusinesses(()=>{if(source==='demo'){renderList();refreshOpenBusiness();openRequestedBusiness();}});
 openRequestedBusiness();

@@ -7,7 +7,7 @@ const isBrowser = typeof window !== 'undefined' && typeof document !== 'undefine
 function renderNotice() {
   if (!isBrowser || !document.body) return;
   let banner = document.getElementById('session-notice');
-  if (!notice) { banner?.remove(); return; }
+  if (!notice || document.getElementById('account-gate') || document.getElementById('admin-main')) { banner?.remove(); return; }
   if (!banner) {
     banner = document.createElement('aside'); banner.id = 'session-notice';
     banner.className = 'session-notice'; banner.setAttribute('role','alert');
@@ -26,6 +26,7 @@ function renderNotice() {
   link.href = '/login?' + query; link.textContent = a('login');
 }
 if (isBrowser) {
+  window.addEventListener('mutialine:context',renderNotice);
   try { channel = new BroadcastChannel('mutialine-session-events'); } catch { /* Optional tab coordination. */ }
   monitor = createSessionMonitor({
     async request(path, body) {

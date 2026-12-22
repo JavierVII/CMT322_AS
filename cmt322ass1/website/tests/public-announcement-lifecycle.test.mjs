@@ -1,3 +1,4 @@
+import * as portal from '../assets/js/portal-context.js';
 import {mapController} from './helpers/public-map-controller.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -104,7 +105,7 @@ async function announcementController(query){
   class Element{
     constructor(id=''){this.id=id;this.innerHTML='';this.textContent='';this.hidden=false;this.open=false;this.value='';this.dataset={};this.listeners=new Map();this.parentElement={before(){}};}
     addEventListener(name,callback){this.listeners.set(name,callback);}
-    querySelector(selector){return get(selector);}
+    querySelector(selector){return selector==='.empty-state' ? null : get(selector);}
     querySelectorAll(){return [];}
     setAttribute(){}after(){}append(){}focus(){}
     replaceChildren(node){this.textContent=node.textContent;}
@@ -116,7 +117,7 @@ async function announcementController(query){
   const history={replaceState(_state,_title,url){location.href=String(url);location.search=new URL(url).search;}};
   let items=[],status='idle',hasSnapshot=false,language='en',notify,dialogState;
   const words=new Proxy({}, {get:(_target,key)=>String(key)});
-  const context=vm.createContext({
+  const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
     document:{activeElement:null,getElementById:get,createElement:()=>new Element(),createTextNode:textContent=>({textContent})},location,history,URL,URLSearchParams,
     initLayout(){},t:key=>`${language}:${key}`,content:value=>value?.[language]??value?.en??value??'',esc:value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;'),formatDate:value=>value,onLocaleChange(){},revealReference(){},locale:()=>language,
     officialAnnouncements:[],locations:stations.map(item=>({id:item.id,name:item.name})),courseWords:()=>words,initialSource:()=>new URLSearchParams(query).get('source')||'demo',setSourceURL(){},stakeholderText:()=>words,

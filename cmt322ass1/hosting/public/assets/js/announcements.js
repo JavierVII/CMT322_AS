@@ -1,3 +1,4 @@
+import {detailURL,filterHelp,testLabel,snapshot} from './portal-context.js';
 import { initLayout, t, content, esc, formatDate, onLocaleChange, openDialog, revealReference, locale } from './common.js';
 import { announcements as officialAnnouncements } from './data.js';
 import { communityAnnouncements, communityAnnouncementsAvailable, loadCommunityAnnouncements, onCommunityAnnouncements, announcementLoadMessage, announcementEmptyText, announcementUnavailableText, announcementStore } from './announcement-data.js';
@@ -36,14 +37,14 @@ const isDemo = item => item.sourceType === 'demo';
 const publicationLabel = item => isDemo(item) ? courseWords().sourceDate : t('info.published');
 const startLabel = item => t(isDemo(item) ? 'info.exampleStart' : 'info.impactStart');
 const endLabel = item => t(isDemo(item) ? 'info.exampleEnd' : 'info.impactEnd');
-const originBadge = item => isDemo(item) ? '' : `<span class="sample-tag">${esc(t('info.officialSource'))}</span>`;
+const originBadge = item => isDemo(item) ? (testLabel(item,locale()) ? `<span class="badge">${testLabel(item,locale())}</span>` : '') : `<span class="sample-tag">${esc(t('info.officialSource'))}</span>`;
 
 function dateHtml(value) {
   return value ? `<time datetime="${esc(value)}">${esc(formatDate(value, false))}</time>` : esc(t('info.notSpecified'));
 }
 
 function evidenceNote(item) {
-  if (isDemo(item)) return `${courseWords().status}: ${t(`status.${item.currentStatus}`)}`;
+  if (isDemo(item)) return `${snapshot(locale())} · ${courseWords().status}: ${t(`status.${item.currentStatus}`)}`;
   if (item.planningOnly) return t('info.planningOnly');
   return item.impactEndAt && item.impactEndAt < new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kuala_Lumpur' }) ? t('info.archivedWindow') : t('info.sourceWindowOnly');
 }
@@ -78,8 +79,24 @@ function detailActions(item) {
   }).join('');
 }
 
+function summaryText(item) {
+  if(!isDemo(item)||content(item.body)!==content(item.summary))return content(item.summary);
+  return content(item.category==='officialStatement'?item.businessAccess:
+    item.category==='roadClosure'?item.roadAccess:item.pedestrianAccess);
+}
+function leadWithAccess(item) {
+  return isDemo(item) && item.category==='officialStatement' &&
+    content(item.body)===content(item.summary) && Boolean(content(item.businessAccess));
+}
+function detailBody(item) {
+  // Preserve authored wording while making shop access the first section.
+  const lead = leadWithAccess(item)
+    ? '<h4>'+esc(t('info.businessAccess'))+'</h4>'+paragraphs(item.businessAccess)
+    : '';
+  return lead+paragraphs(item.body);
+}
 function cardBody(item) {
-  return `<div class="announcement-copy"><div class="announcement-row-meta"><span class="badge badge-${esc(item.category)}">${esc(t(`category.${item.category}`))}</span>${originBadge(item)}${isDemo(item) ? `<span class="badge status-${esc(item.currentStatus)}">${esc(evidenceNote(item))}</span>` : ''}<span class="announcement-row-publication">${esc(publicationLabel(item))}: ${dateHtml(item.publishAt)}</span></div><h3 id="announcement-title-${item.id}" class="card-title">${esc(content(item.title))}</h3><p class="announcement-row-place"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><span class="sr-only">${esc(t(isDemo(item) ? 'info.location' : 'info.affectedAreas'))}: </span>${esc(content(item.locationText))}</span></p><p class="reference-notice-summary">${esc(content(item.summary))}</p>${isDemo(item) ? '' : `<p class="announcement-row-evidence">${esc(evidenceNote(item))}</p>`}</div><section class="announcement-row-schedule" aria-labelledby="announcement-period-${esc(item.id)}"><h4 id="announcement-period-${esc(item.id)}">${esc(isDemo(item) ? courseWords().period : t('info.impactPeriod'))}</h4><dl class="announcement-row-dates"><div><dt>${esc(startLabel(item))}</dt><dd>${dateHtml(item.impactStartAt)}</dd></div><div><dt>${esc(endLabel(item))}</dt><dd>${dateHtml(item.impactEndAt)}</dd></div><div class="announcement-row-daily"><dt>${esc(isDemo(item) ? courseWords().dailyWindow : t('info.dailyWindow'))}</dt><dd>${esc(item.dailyWindow ? content(item.dailyWindow) : t('info.notSpecified'))}</dd></div></dl></section>`;
+  return `<div class="announcement-copy"><div class="announcement-row-meta"><span class="badge badge-${esc(item.category)}">${esc(t(`category.${item.category}`))}</span>${originBadge(item)}${isDemo(item) ? `<span class="badge status-${esc(item.currentStatus)}">${esc(evidenceNote(item))}</span>` : ''}<span class="announcement-row-publication">${esc(publicationLabel(item))}: ${dateHtml(item.publishAt)}</span></div><h3 id="announcement-title-${item.id}" class="card-title">${esc(content(item.title))}</h3><p class="announcement-row-place"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><span class="sr-only">${esc(t(isDemo(item) ? 'info.location' : 'info.affectedAreas'))}: </span>${esc(content(item.locationText))}</span></p><p class="reference-notice-summary">${esc(summaryText(item))}</p>${isDemo(item) ? '' : `<p class="announcement-row-evidence">${esc(evidenceNote(item))}</p>`}</div><section class="announcement-row-schedule" aria-labelledby="announcement-period-${esc(item.id)}"><h4 id="announcement-period-${esc(item.id)}">${esc(isDemo(item) ? courseWords().period : t('info.impactPeriod'))}</h4><dl class="announcement-row-dates"><div><dt>${esc(startLabel(item))}</dt><dd>${dateHtml(item.impactStartAt)}</dd></div><div><dt>${esc(endLabel(item))}</dt><dd>${dateHtml(item.impactEndAt)}</dd></div><div class="announcement-row-daily"><dt>${esc(isDemo(item) ? courseWords().dailyWindow : t('info.dailyWindow'))}</dt><dd>${esc(item.dailyWindow ? content(item.dailyWindow) : t('info.notSpecified'))}</dd></div></dl></section>`;
 }
 
 function renderList() {
@@ -106,8 +123,14 @@ function refreshLanguage() {
     const button = card.querySelector('[data-open-announcement]');
     button.innerHTML = `${esc(t('info.viewAnnouncement'))}<span class="sr-only">: ${esc(content(item.title))}</span>`;
   });
+  filterHelp(list,filters,stationSelect,locale(),()=>{
+    selectedCategory='all';
+    stationSelect.value='all';
+    stationSelect.dispatchEvent(new Event('change'));
+    stationSelect.focus();
+  });
   const count = sorted().filter(matches).length;
-  document.getElementById('announcement-count').textContent = source==='demo'&&!communityAnnouncementsAvailable() ? '' : t('info.results', { count });
+  document.getElementById('announcement-count').textContent = source==='demo'&&!communityAnnouncementsAvailable() ? '' : locale()==='en'&&count===1?'1 announcement':t('info.results', { count });
   document.getElementById('announcement-load-message').innerHTML=source==='demo'?announcementLoadMessage(locale()):'';
   main.querySelector('[data-announcement-empty]')?.replaceChildren(document.createTextNode(announcementEmptyText(locale())));
   if(source==='demo')main.querySelector('[data-info="info.unknownAnnouncement"]').textContent=announcementUnavailableText(locale());
@@ -120,14 +143,15 @@ function paragraphs(value) {
 
 function showAnnouncement(item, trigger) {
   activeAnnouncementId=item.id;
+  detailURL('announcement',item.id);
   document.getElementById('announcement-unknown').hidden=true;
   openDialog({
     title: () => content(item.title),
     trigger,
     render: () => `<div class="announcement-detail-meta"><span class="badge badge-${esc(item.category)}">${esc(t(`category.${item.category}`))}</span>${originBadge(item)}${isDemo(item) ? `<span class="badge status-${esc(item.currentStatus)}">${esc(evidenceNote(item))}</span>` : ''}<span class="announcement-publication">${esc(publicationLabel(item))}: ${dateHtml(item.publishAt)}</span></div>${isDemo(item) ? '' : `<p class="announcement-evidence">${esc(evidenceNote(item))}</p>`}
       <section class="announcement-detail-period" aria-labelledby="announcement-period-title"><h3 id="announcement-period-title">${esc(isDemo(item) ? courseWords().period : t('info.impactPeriod'))}</h3><dl class="announcement-detail-dates"><div><dt>${esc(startLabel(item))}</dt><dd>${dateHtml(item.impactStartAt)}</dd></div><div><dt>${esc(endLabel(item))}</dt><dd>${dateHtml(item.impactEndAt)}</dd></div><div><dt>${esc(isDemo(item) ? courseWords().dailyWindow : t('info.dailyWindow'))}</dt><dd>${esc(item.dailyWindow ? content(item.dailyWindow) : t('info.notSpecified'))}</dd></div></dl><p class="announcement-timezone">${esc(t('info.localTime'))}</p></section>
-      <section class="announcement-detail-impact" aria-labelledby="announcement-impact-title"><h3 id="announcement-impact-title">${esc(t(isDemo(item) ? 'info.noticeArea' : 'info.affectedAreas'))}</h3><p class="announcement-impact-place">${esc(content(item.locationText))}</p><div class="announcement-impact-body">${paragraphs(item.body)}</div><div class="detail-map-links announcement-detail-actions">${detailActions(item)}</div></section>
-      <div class="announcement-detail-access"><section><h3>${esc(t('info.roadAccess'))}</h3>${paragraphs(item.roadAccess)}</section><section><h3>${esc(t('info.pedestrianAccess'))}</h3>${paragraphs(item.pedestrianAccess)}</section><section><h3>${esc(t('info.businessAccess'))}</h3>${paragraphs(item.businessAccess)}</section></div>${rolesGuide()}${sourceNotes(item)}`
+      <section class="announcement-detail-impact" aria-labelledby="announcement-impact-title"><h3 id="announcement-impact-title">${esc(t(isDemo(item) ? 'info.noticeArea' : 'info.affectedAreas'))}</h3><p class="announcement-impact-place">${esc(content(item.locationText))}</p><div class="announcement-impact-body">${detailBody(item)}</div><div class="detail-map-links announcement-detail-actions">${detailActions(item)}</div></section>
+      <div class="announcement-detail-access"><section><h3>${esc(t('info.roadAccess'))}</h3>${paragraphs(item.roadAccess)}</section><section><h3>${esc(t('info.pedestrianAccess'))}</h3>${paragraphs(item.pedestrianAccess)}</section>${leadWithAccess(item)?'':'<section><h3>'+esc(t('info.businessAccess'))+'</h3>'+paragraphs(item.businessAccess)+'</section>'}</div>${rolesGuide()}${sourceNotes(item)}`
   });
 }
 
@@ -148,7 +172,7 @@ stationSelect.addEventListener('change', () => {
   const url = new URL(location.href);
   if (selectedStation === 'all') url.searchParams.delete('station');
   else url.searchParams.set('station', selectedStation);
-  history.replaceState(null, '', url);
+  url.searchParams.delete('announcement');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
   renderList();
 });
 document.getElementById('detail-dialog').addEventListener('toggle', event => {
@@ -158,7 +182,7 @@ document.getElementById('detail-dialog').addEventListener('toggle', event => {
   if (disclosure.open) expandedSourceNotes.add(id);
   else expandedSourceNotes.delete(id);
 }, true);
-document.getElementById('detail-dialog').addEventListener('close',()=>{activeAnnouncementId=null;});
+document.getElementById('detail-dialog').addEventListener('close',()=>{if(!document.getElementById('detail-dialog').open){activeAnnouncementId=null;detailURL('announcement',null);}});
 renderList();
 revealReference(main);
 onLocaleChange(refreshLanguage);
@@ -171,7 +195,7 @@ function openRequestedAnnouncement(){
   pendingRequested=null;
 }
 function clearUnavailableAnnouncementLink(){
-  const url=new URL(location.href);url.searchParams.delete('announcement');history.replaceState(null,'',url);
+  const url=new URL(location.href);url.searchParams.delete('announcement');url.searchParams.delete('announcement');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
 }
 function refreshOpenAnnouncement(){
   if(!activeAnnouncementId||!document.getElementById('detail-dialog').open||!['ready','local'].includes(announcementStore.snapshot().status))return;

@@ -38,7 +38,7 @@
 .station-ring { fill: #fff; stroke: #9da6aa; stroke-width: 4; }
 .station-core { fill: white; stroke: none; animation: station-light 12s ease-in-out infinite; animation-delay: calc(var(--station-order) * 160ms); }
 .station-code { fill: #526975; font: 700 13px 'PT Sans',sans-serif; pointer-events: none; }
-.station-name { fill: #576b75; font: 700 15px 'PT Sans',sans-serif; pointer-events: none; }
+.station-name { fill: #576b75; font: 700 15px 'PT Sans',sans-serif; pointer-events: bounding-box; }
 .route-station.is-provisional .station-ring { stroke-dasharray: 4 3; }
 .route-station.is-interchange .station-ring { stroke: #edc72f; stroke-width: 7; }
 .route-station[aria-pressed="true"] .station-ring { stroke: #e4b91c; stroke-width: 8; }
@@ -278,3 +278,13 @@
 .scenario-sketch>a { display:block; font-size:12px; text-align:right; }
 .course-route-guide{display:flex;gap:12px 24px;flex-wrap:wrap;padding:14px 24px;margin:0;color:#45616c;font-size:.85rem;border-top:1px solid #e2e9e9}
 .course-route-guide b{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:5px;border-radius:50%;background:#175e75;color:white;font-size:12px}
+
+.route-station .station-name, .route-station .station-name tspan { pointer-events: all; cursor: pointer; }
+.route-station .station-name { pointer-events: bounding-box; }
+@media(max-width: 900px) {
+  .route-schematic-mobile { min-width: 350px; }
+  .route-diagram-wrap, .project-line-canvas { overflow-x: auto; }
+}
+
+.route-diagram-wrap, .project-line-canvas { overflow-x:auto; }
+.route-schematic-desktop { min-width:740px; }

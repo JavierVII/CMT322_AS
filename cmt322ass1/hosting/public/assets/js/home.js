@@ -1,3 +1,4 @@
+import {isTestRecord} from './portal-context.js';
 import { initLayout, t, content, esc, onLocaleChange, locale, revealReference } from './common.js';
 import { communityAnnouncements, loadCommunityAnnouncements, onCommunityAnnouncements, announcementLoadMessage } from './announcement-data.js';
 import { renderAnnouncementPoster } from './announcement-poster.js';
@@ -64,7 +65,7 @@ function render() {
   const focus=document.activeElement?.id;
   const activeId=main.querySelector('[data-hero-slide].is-active')?.id;
   disposeMotion();
-  const latest=[...communityAnnouncements()].sort((a,b)=>new Date(b.publishAt)-new Date(a.publishAt)||a.id.localeCompare(b.id)).slice(0,3);
+  const latest=[...communityAnnouncements()].filter(item=>!isTestRecord(item)).sort((a,b)=>new Date(b.publishAt)-new Date(a.publishAt)||a.id.localeCompare(b.id)).slice(0,3);
   const words = homeMotionText(locale());
   const project = projectHomeText(locale());
   const services = homeServiceText(locale());

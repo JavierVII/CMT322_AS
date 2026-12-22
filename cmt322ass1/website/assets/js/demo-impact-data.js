@@ -147,8 +147,13 @@ export const demoAnnouncements = noticeSpecs.map(([id, stationId, category, titl
   scenario.announcementIds.push(id);
   return {
     ...demo, id, scenarioId: scenario.id, stationId, stationIds: [stationId], category, title,
-    summary: scenario.description,
-    body: scenario.description,
+    summary: category==='officialStatement' ? scenario.businessAccess : category==='roadClosure' ? scenario.vehicleAccess : scenario.pedestrianAccess,
+    body: id==='DA06' ? l(
+      'For shops near Jalan Tengah, find the business in the directory and check its entrance before following the marked walking route. The vehicle diversion is shown separately.',
+      'Untuk kedai berhampiran Jalan Tengah, semak pintu masuk dalam direktori sebelum mengikuti laluan pejalan kaki. Lencongan kenderaan ditunjukkan berasingan.',
+      '前往 Jalan Tengah 附近商家时，先在目录中确认店铺入口，再沿标示的步行路线前往。驾车绕行路线另行标示。',
+      '前往 Jalan Tengah 附近商家時，先在目錄中確認店舖入口，再沿標示的步行路線前往。駕車繞行路線另行標示。'
+    ) : scenario.description,
     publishAt: '2026-10-18', impactStartAt: scenario.impactStartAt, impactEndAt: scenario.impactEndAt,
     dailyWindow, sourceWindow: scenario.sourceWindow, locationText: scenario.locationText,
     roadAccess: scenario.vehicleAccess, pedestrianAccess: scenario.pedestrianAccess, businessAccess: scenario.businessAccess,

@@ -5,7 +5,7 @@ await mkdir('public/assets', { recursive: true });
 await mkdir('site-pages', { recursive: true });
 await cp(path.join(source, 'assets'), 'public/assets', { recursive: true });
 await mkdir('assets/js', { recursive: true });
-for (const name of ['locations.js', 'route-data.js', 'legacy-data.js', 'feedback-store.js']) {
+for (const name of ['locations.js', 'route-data.js', 'legacy-data.js', 'feedback-store.js', 'demo-impact-data.js', 'demo-road-network.js', 'route-geography.js', 'scenario-contract.js', 'business-contract.js']) {
   await cp(path.join(source, 'assets/js', name), path.join('assets/js', name));
 }
 for (const name of await readdir(source)) {

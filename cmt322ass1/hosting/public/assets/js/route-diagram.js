@@ -31,7 +31,7 @@ export function routeDiagram({selected,strings:r,mobile=false,showPlaces=true,pa
     const name=lines(s.name,max);
     const active=s.id===selected;
     return `<g class="route-station ${s.provisional?'is-provisional':''} ${s.id==='S19'?'is-interchange':''}" id="station-${mobile?'m':'d'}-${s.id}" data-station="${s.id}" role="button" tabindex="0" aria-pressed="${active}" aria-label="${esc(s.id+' '+s.name+(s.provisional?' · '+r.provisional:''))}" style="--station-order:${i}">
-      <circle class="station-hit" cx="${x}" cy="${y}" r="${mobile?35:28}"/><circle class="station-ring" cx="${x}" cy="${y}" r="${mobile?22:21}"/><circle class="station-core" cx="${x}" cy="${y}" r="${mobile?17:16}"/>
+      <circle class="station-hit" cx="${x}" cy="${y}" r="${mobile?38:36}"/><circle class="station-ring" cx="${x}" cy="${y}" r="${mobile?22:21}"/><circle class="station-core" cx="${x}" cy="${y}" r="${mobile?17:16}"/>
       <circle class="station-information" data-information="${s.id}" cx="${x+19}" cy="${y-19}" r="6" aria-hidden="true" style="display:${informationIds.includes(s.id)?'':'none'}"/>
       <text class="station-code" x="${x}" y="${y+5}" text-anchor="middle">${s.id}</text>
       <text class="station-name" x="${lx}" y="${ly}" text-anchor="${anchor}">${name.map((l,j)=>`<tspan x="${lx}" dy="${j?mobile?25:17:0}">${esc(l)}</tspan>`).join('')}</text>

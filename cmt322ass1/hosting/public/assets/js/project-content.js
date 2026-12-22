@@ -103,9 +103,9 @@ export const projectSources = [
     date: {en:'Images captured 18 September 2026; published 21 September 2026.',ms:'Imej dirakam pada 18 September 2026; diterbitkan pada 21 September 2026.','zh-Hans':'图片拍摄于 2026 年 9 月 18 日，发布于 9 月 21 日。','zh-Hant':'圖片拍攝於 2026 年 9 月 18 日，發布於 9 月 21 日。'}
   },
   {
-    url: 'https://www.usm.my/en/',
+    url: 'assets/images/project-usm-campus.png',
     title: 'Universiti Sains Malaysia — Main campus photograph',
-    date: {en:'Image source: USM. Capture date not stated.',ms:'Sumber imej: USM. Tarikh rakaman tidak dinyatakan.','zh-Hans':'图片来源：马来西亚理科大学；拍摄日期未注明。','zh-Hant':'圖片來源：馬來西亞理科大學；拍攝日期未註明。'}
+    date: {en:'Archived USM image · 18 Oct 2026. Capture date not stated.',ms:'Arkib imej USM · 18 Okt 2026. Tarikh rakaman tidak dinyatakan.','zh-Hans':'马来西亚理科大学图片存档（2026-10-18）；拍摄日期未注明。','zh-Hant':'馬來西亞理科大學圖片存檔（2026-10-18）；拍攝日期未註明。'}
   },
   {
     url: 'https://penangsentral.com.my/',

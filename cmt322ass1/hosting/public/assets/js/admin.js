@@ -48,7 +48,7 @@ function clearPrivate() {
   Object.assign(state,{records:[],counts:null,total:0,record:null,draft:null,selectedId:'',q:'',searchDraft:'',page:1,saveError:'',message:'',conflict:false,saving:false,listLoading:false,detailLoading:false,listError:'',detailError:'',mobileDetail:false,pendingRequest:null});
 }
 function loseAccess(status) {
-  clearPrivate();state.session={authenticated:status===403,authorized:false};state.sessionError='errorSession';render();
+  clearPrivate();state.session={authenticated:status===403,authorized:false};state.sessionError=status===403?'':'errorSession';render();
 }
 async function api(url,options={}) {
   const revision=sessionRevision();
@@ -124,10 +124,10 @@ function renderHeader() {
 function renderGate(main) {
   const loading=state.session===null&&!state.sessionError;
   const denied=state.session?.authenticated&&!state.session?.authorized;
-  main.innerHTML=`<section class="admin-gate"><span class="admin-gate-mark">MUTIALINE HUB / ${esc(a('administration'))}</span><h1>${esc(a(loading?'verifying':denied?'deniedTitle':'gateTitle'))}</h1>${state.sessionError?`<div class="admin-message admin-message-error" role="alert">${esc(a(state.sessionError))}</div>`:''}${!loading?`<p>${esc(denied?a('deniedText'):sc('gateIntro'))}</p>${!denied?`<a class="admin-button admin-button-primary" id="admin-signin" href="${esc(loginURL())}" target="_top">${esc(a('signIn'))}${icon('next')}</a>`:''}${state.sessionError&&state.sessionError!=='errorSession'?`<button type="button" class="admin-button" data-action="session">${esc(a('retry'))}</button>`:''}<p class="admin-help">${esc(a('publicAccess'))}</p>`:''}</section>`;
+  main.innerHTML=`<section class="admin-gate"><span class="admin-gate-mark">MUTIALINE HUB / ${esc(a('administration'))}</span><h1>${esc(a(loading?'verifying':denied?'deniedTitle':'gateTitle'))}</h1>${state.sessionError?`<div class="admin-message admin-message-error" role="alert">${esc(a(state.sessionError))}</div>`:''}${!loading?`<p>${esc(denied?a('deniedText'):sc('gateIntro'))}</p>${denied?`<a class="admin-button admin-button-primary" href="/account?source=${siteSource}">${esc(({en:'My account',ms:'Akaun saya','zh-Hans':'我的账户','zh-Hant':'我的帳戶'})[locale()])}</a>`:`<a class="admin-button admin-button-primary" id="admin-signin" href="${esc(loginURL())}" target="_top">${esc(a('signIn'))}${icon('next')}</a>`}${state.sessionError&&state.sessionError!=='errorSession'?`<button type="button" class="admin-button" data-action="session">${esc(a('retry'))}</button>`:''}<p class="admin-help">${esc(a('publicAccess'))}</p>`:''}</section>`;
 }
 function renderList() {
-  return `<div class="admin-list-heading"><h2 id="admin-queue-title">${esc(a('queue'))}</h2><span class="admin-total">${state.listLoading?esc(a('loading')):esc(a('count',{count:state.total}))}</span></div>
+  return `<div class="admin-list-heading"><h2 id="admin-queue-title">${esc(a('queue'))}</h2><span class="admin-total">${state.listLoading?esc(a('loading')):esc(locale()==='en'&&state.total===1?'1 record':a('count',{count:state.total}))}</span></div>
   ${state.listError?`<div class="admin-empty"><p class="admin-message admin-message-error" role="alert">${esc(a(state.listError))}</p><button type="button" class="admin-button" data-action="list-retry">${esc(a('retry'))}</button></div>`:state.listLoading?`<div class="admin-empty" role="status">${esc(a('loading'))}</div>`:state.records.length?`<ul class="admin-record-list">${state.records.map(record=>`<li><button type="button" id="record-${esc(record.id)}" class="admin-record-button" data-record="${esc(record.id)}" aria-current="${state.selectedId===record.id}"><span class="admin-record-title">${esc(record.title)}</span><span class="admin-record-context admin-record-meta"><span>${esc(record.locationId)} · ${esc(stationName(record))}</span>${badge(record.status)}</span><time class="admin-record-timing" datetime="${esc(record.submittedAt)}">${esc(date(record.submittedAt))}</time><span class="admin-record-reference admin-record-id">${esc(record.id)}</span></button></li>`).join('')}</ul>`:`<div class="admin-empty"><h2>${esc(a('emptyTitle'))}</h2><p>${esc(a('emptyText'))}</p><button type="button" class="admin-button" data-action="clear-filters">${esc(a('clearFilters'))}</button></div>`}
   ${!state.listLoading&&!state.listError?`<div class="admin-pagination"><button type="button" id="admin-prev" data-page="${state.page-1}" ${state.page<=1?'disabled':''} aria-label="${esc(a('previous'))}">←</button><span>${esc(a('page',{page:state.page,pages:Math.max(1,Math.ceil(state.total/state.pageSize))}))}</span><button type="button" id="admin-next" data-page="${state.page+1}" ${state.page*state.pageSize>=state.total?'disabled':''} aria-label="${esc(a('next'))}">→</button></div>`:''}`;
 }
@@ -163,6 +163,15 @@ async function loadSession() {
   const seq=++sessionSequence;state.sessionError='';state.session=null;render();
   try {const session=await api('/api/admin/session');if(seq!==sessionSequence)return;if(isRecoverySession(session)){clearPrivate();state.session=null;render();location.replace(recoveryURL());return;}state.session=session;render();if(session.authorized){if(activeManager()){await activeManager().enter();return;}await loadList();const initialId=params.get('id');if(initialId&&/^FB-\d{8}-[A-F0-9]{8}$/.test(initialId))await selectRecord(initialId);}}
   catch(error){if(seq!==sessionSequence)return;state.sessionError=errorKey(error);state.session={authenticated:false,authorized:false};render();}
+}
+function filterFeedback(update) {
+  if (state.saving || state.pendingRequest || (dirty() && !allowDiscard())) { render(); return; }
+  detailSequence++;
+  Object.assign(state,{selectedId:'',record:null,draft:null,mobileDetail:false,detailLoading:false,detailError:'',message:'',saveError:'',conflict:false,page:1},update);
+  const url=new URL(location.href);
+  url.searchParams.delete('id');
+  history.replaceState(null,'',url);
+  loadList();
 }
 async function loadList() {
   if(section!=='feedback'||!state.session?.authorized)return;
@@ -223,7 +232,13 @@ async function saveAction() {
     state.pendingRequest=null;
     if(result.record){state.record=result.record;state.draft=draftFor(result.record);}else{const detail=await api('/api/admin/feedback/'+encodeURIComponent(id));if(epoch!==privateEpoch||!state.session?.authorized)return;state.record=detail.record;state.draft=draftFor(detail.record);}
     state.message='saved';state.conflict=false;announce(a('saved'));
-    await loadList();if(state.listError)state.message='savedListStale';
+    await loadList();
+    if(state.listError)state.message='savedListStale';
+    else if(section==='feedback' && state.selectedId===id && !state.records.some(row=>row.id===id)){
+      detailSequence++;
+      Object.assign(state,{selectedId:'',record:null,draft:null,mobileDetail:false});
+      const url=new URL(location.href);url.searchParams.delete('id');history.replaceState(null,'',url);
+    }
   }catch(error){if(!state.session?.authorized||epoch!==privateEpoch)return;state.saveError=errorKey(error);state.conflict=state.saveError==='conflict';if(state.conflict)state.pendingRequest=null;else if(!error.status||error.status>=500||state.pendingRequest){state.pendingRequest=request;state.saveError='errorTimeout';}}
   finally{
     const focusResult=epoch===privateEpoch&&uid===state.session?.user?.id&&canFocusResult();
@@ -242,13 +257,13 @@ document.addEventListener('input',event=>{
 document.addEventListener('change',event=>{
   if(activeManager()?.input(event))return;
   const id=event.target.id;
-  if(id==='admin-station'||id==='admin-source'){state[id==='admin-station'?'station':'source']=event.target.value;state.page=1;loadList();}
+  if(id==='admin-station'||id==='admin-source'){filterFeedback({[id==='admin-station'?'station':'source']:event.target.value});}
   if(id==='admin-next-status'){updateDraft('status',event.target.value);render();}
   if(id==='admin-assigned')updateDraft('assignedTo',event.target.value);
 });
 document.addEventListener('submit',event=>{
   if(activeManager()?.submit(event))return;
-  if(event.target.id==='admin-filters'){event.preventDefault();state.q=state.searchDraft.trim();state.page=1;loadList();}
+  if(event.target.id==='admin-filters'){event.preventDefault();filterFeedback({q:state.searchDraft.trim()});}
   if(event.target.id==='admin-action-form'){event.preventDefault();saveAction();}
 });
 document.addEventListener('click',event=>{
@@ -257,8 +272,8 @@ document.addEventListener('click',event=>{
   if(activeManager()?.click(target))return;
   if(target.matches('[data-admin-locale]')){setLocale(target.dataset.adminLocale);byId(target.id)?.focus({preventScroll:true});return;}
   if(target.matches('[data-leave]')&&!allowDiscard()){event.preventDefault();return;}
-  if(target.matches('[data-status]')){state.status=target.dataset.status;state.page=1;loadList();return;}
-  if(target.matches('[data-page]')){state.page=Number(target.dataset.page);loadList();return;}
+  if(target.matches('[data-status]')){filterFeedback({status:target.dataset.status});return;}
+  if(target.matches('[data-page]')){filterFeedback({page:Number(target.dataset.page)});return;}
   if(target.matches('[data-record]')){if(target.dataset.record===state.selectedId&&state.record){state.queueScrollY=window.scrollY;state.mobileDetail=true;render();byId('admin-detail-title')?.focus();}else selectRecord(target.dataset.record);return;}
   switch(target.dataset.action){
     case 'session':loadSession();break;
@@ -267,7 +282,7 @@ document.addEventListener('click',event=>{
     case 'detail-retry':selectRecord(state.selectedId,{keepDraft:!!state.draft});break;
     case 'reload-latest':selectRecord(state.selectedId,{keepDraft:true});break;
     case 'back':if(state.saving||state.pendingRequest)return;state.mobileDetail=false;render();window.scrollTo({top:state.queueScrollY,behavior:'instant'});byId('record-'+state.selectedId)?.focus({preventScroll:true});break;
-    case 'clear-filters':Object.assign(state,{status:'',station:'',source:'',q:'',searchDraft:'',page:1});loadList();break;
+    case 'clear-filters':filterFeedback({status:'',station:'',source:'',q:'',searchDraft:''});break;
     case 'signout':event.preventDefault();if(state.saving||notices.busy()||businesses.busy()||scenarios.busy()||!allowDiscard())return;{const url=logoutURL();state.saving=true;authRequest('/api/auth/logout',{}).then(()=>{clearPrivate();state.session={authenticated:false,authorized:false};render();window.top.location.href=url;}).catch(()=>{state.saving=false;state.sessionError='errorUnavailable';announce(a('errorUnavailable'));render();});}break;
   }
 });

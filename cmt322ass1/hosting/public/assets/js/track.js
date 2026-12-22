@@ -1,3 +1,5 @@
+import {words as portalWords} from './portal-context.js';
+import {RECEIPT_PREFIX} from './feedback-api.js';
 import { initLayout, content, esc, formatDate, onLocaleChange, revealReference, locale } from './common.js';
 import { sampleFeedback } from './legacy-data.js';
 import { locations, legacyLocations } from './locations.js';
@@ -11,7 +13,7 @@ initLayout('track');
 const main = document.querySelector('#main');
 const store = createFeedbackStore({ samples: sampleFeedback, locations, legacyLocationIds: legacyLocations.map(location => location.id) });
 let source = getDataSource(window.location.search);
-const state = { input: '', queryToken: '', tokenId: '', recordToken: '', result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true, copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false };
+const state = { remember:true, input: '', queryToken: '', tokenId: '', recordToken: '', result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true, copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false };
 let querySequence = 0;
 const e = value => esc(String(value));
 const stageLabel = status => t(`tr.stage${STATUSES.indexOf(status)}`);
@@ -70,7 +72,7 @@ async function runQuery(raw, moveFocus = false) {
   const id = normalizeFeedbackId(raw);
   const local = store.lookup(id);
   state.input = id;
-  if (id !== state.tokenId) { state.queryToken = readReceipt(id)?.queryToken ?? ''; state.tokenId = id; }
+  if (id !== state.tokenId) { state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; }
   state.copyMessage = '';
   const url = withDataSource(window.location.pathname, source,
     isValidFeedbackId(id) ? { id } : {});
@@ -93,7 +95,7 @@ async function runQuery(raw, moveFocus = false) {
       window.history.replaceState(null, '', withDataSource(window.location.pathname, source, { id }));
       document.dispatchEvent(new CustomEvent('mutialine:source'));
       state.recordToken = state.queryToken;
-      state.receiptSaved = saveReceipt(id, state.queryToken, source);
+      state.receiptSaved = state.remember && saveReceipt(id, state.queryToken, source);
       state.receiptOpen = state.receiptOpen || !state.receiptSaved;
       state.checkedAt = new Date().toISOString();
     }
@@ -108,7 +110,7 @@ async function runQuery(raw, moveFocus = false) {
 }
 
 function renderReceipt(record) {
-  return `<details class="track-receipt feedback-disclosure" ${state.receiptOpen ? 'open' : ''}><summary id="receipt-summary">${e(t('receipt'))}</summary><div class="disclosure-content">${state.receiptSaved ? '' : `<p class="notice notice-warning">${e(t('storageNotice'))}</p>`}<p>${e(t('privacy'))}</p><label for="saved-receipt">${e(t('tr.id'))} · ${e(t('key'))}</label><textarea id="saved-receipt" readonly rows="3" autocomplete="off" spellcheck="false">${e(record.id)}\n${e(state.recordToken)}</textarea><button type="button" class="button button-secondary" id="receipt-copy">${e(t('copy'))}</button><p id="copy-status" role="status">${e(state.copyMessage ? t(state.copyMessage) : '')}</p></div></details>`;
+  return `<details class="track-receipt feedback-disclosure" ${state.receiptOpen ? 'open' : ''}><summary id="receipt-summary">${e(t('receipt'))}</summary><div class="disclosure-content">${state.receiptSaved || !state.remember ? '' : `<p class="notice notice-warning">${e(t('storageNotice'))}</p>`}<p>${e(t('privacy'))}</p><label for="saved-receipt">${e(t('tr.id'))} · ${e(t('key'))}</label><textarea id="saved-receipt" readonly rows="3" autocomplete="off" spellcheck="false">${e(record.id)}\n${e(state.recordToken)}</textarea><button type="button" class="button button-secondary" id="receipt-copy">${e(t('copy'))}</button><p id="copy-status" role="status">${e(state.copyMessage ? t(state.copyMessage) : '')}</p></div></details>`;
 }
 
 function render() {
@@ -121,7 +123,10 @@ function render() {
         <form id="track-form" novalidate><div class="field"><div class="track-query-heading"><label for="feedback-id">${e(t('tr.label'))}</label><a class="text-link track-new-link" href="${e(withDataSource('feedback.html', source))}">${e(t('tr.new'))}</a></div>
           <div class="track-input-row"><input id="feedback-id" name="feedback-id" type="text" value="${e(state.input)}" placeholder="FB-20261012-A1B2C3D4" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="track-help${invalid ? ' track-result' : ''}" ${invalid ? 'aria-invalid="true"' : ''} ${state.busy ? 'disabled' : ''}><button type="submit" class="button" ${state.busy ? 'disabled aria-busy="true"' : ''}><span>${e(t(state.busy ? 'loading' : 'tr.search'))}</span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div>
           <p class="muted field-help" id="track-help">${e(t('tr.help'))}</p>
-        </div><div class="field track-key-field"><label for="query-token">${e(t('key'))}</label><div class="track-key-row"><input id="query-token" name="query-token" type="${state.showKey ? 'text' : 'password'}" value="${e(state.queryToken)}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="query-token-help" ${state.busy ? 'disabled' : ''}><button type="button" class="button button-secondary" id="key-reveal" aria-pressed="${state.showKey}">${e(t(state.showKey ? 'hide' : 'show'))}</button></div><p id="query-token-help" class="muted field-help">${e(t('keyHelp'))}</p></div></form>
+        </div><div class="field track-key-field"><label for="query-token">${e(t('key'))}</label><div class="track-key-row"><input id="query-token" name="query-token" type="${state.showKey ? 'text' : 'password'}" value="${e(state.queryToken)}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="query-token-help" ${state.busy ? 'disabled' : ''}><button type="button" class="button button-secondary" id="key-reveal" aria-pressed="${state.showKey}">${e(t(state.showKey ? 'hide' : 'show'))}</button></div><p id="query-token-help" class="muted field-help">${e(t('keyHelp'))}</p>
+<label><input type="checkbox" id="remember-key" ${state.remember?'checked':''} ${state.busy?'disabled':''}> ${portalWords(locale(),'Remember this key after sign-out','Ingat kunci ini selepas log keluar','退出后在本机记住密钥','登出後在本機記住密鑰')}</label>
+<button type="button" class="text-link" id="forget-key" ${state.busy?'disabled':''}>${portalWords(locale(),'Remove this receipt from this browser','Padam resit ini daripada pelayar','清除此编号的本机回执','清除此編號的本機回執')}</button>
+</div></form>
       </section>
       <div id="track-result" class="track-result" tabindex="-1" aria-live="polite">${renderResult()}</div>
       <section class="sample-panel" aria-labelledby="sample-title"><div class="sample-heading"><h2 id="sample-title">${e(t('tr.samples'))}</h2><p class="muted">${e(t('tr.sampleHelp'))}</p></div>
@@ -148,8 +153,21 @@ function render() {
   document.querySelector('#feedback-id').addEventListener('input', event => {
     state.input = event.target.value;
     const id = normalizeFeedbackId(state.input);
-    if (id !== state.tokenId) { state.queryToken = readReceipt(id)?.queryToken ?? ''; state.tokenId = id; document.querySelector('#query-token').value = state.queryToken; }
+    if (id !== state.tokenId) { state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; document.querySelector('#query-token').value = state.queryToken; }
   });
+  document.querySelector('#remember-key').onchange=event=>{
+    state.remember=event.target.checked;
+    if(!state.remember && readReceipt(normalizeFeedbackId(state.input))) forgetKey();
+  };
+  function forgetKey(){
+    const id=normalizeFeedbackId(state.input);
+    if(!readReceipt(id)){window.alert(portalWords(locale(),'No saved receipt for this ID.','Tiada resit untuk ID ini.','本机没有该编号的回执。','本機沒有該編號的回執。'));return;}
+    if(!window.confirm(id+' · '+portalWords(locale(),'Save a copy first. Remove only the local key?','Simpan salinan dahulu. Padam kunci setempat sahaja?','请先另存密钥。确认仅清除本机副本？','請先另存密鑰。確認僅清除本機副本？'))){state.remember=true;render();return;}
+    try {localStorage.removeItem(RECEIPT_PREFIX+id);}catch{window.alert(t('storageNotice'));return;}
+    Object.assign(state,{remember:false,queryToken:'',recordToken:'',result:null,receiptOpen:false,copyMessage:''});
+    render();
+  }
+  document.querySelector('#forget-key').onclick=forgetKey;
   document.querySelector('#query-token').addEventListener('input', event => { state.queryToken = event.target.value; state.tokenId = normalizeFeedbackId(state.input); });
   document.querySelector('#key-reveal').addEventListener('click', () => { state.showKey = !state.showKey; const input = document.querySelector('#query-token'); input.type = state.showKey ? 'text' : 'password'; const button = document.querySelector('#key-reveal'); button.textContent = t(state.showKey ? 'hide' : 'show'); button.setAttribute('aria-pressed', String(state.showKey)); });
   document.querySelector('#record-refresh')?.addEventListener('click', () => {

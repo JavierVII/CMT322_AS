@@ -23,3 +23,12 @@ HTML、assets、server 和 tests 在此维护。修改后进入 `../hosting/` �
 - [AI 与资料记录](docs/AI-AND-SOURCES.md)
 
 公网：https://mutialine-hub.hanbowen9698397.chatgpt.site/ 。GitHub 与 localhost 都不自动更新公网部署；历史文档按原日期保留，不能用早期“纯本地反馈／无后台”说明覆盖当前服务器实现。旧 localStorage v1/v2 反馈保持只读，当前新反馈由服务端保存且初态仅 Submitted，管理员实际处理后才改变。
+
+## 维护与复验
+
+以 website 的页面、assets 和 server 为编辑源。hosting 是部署副本。进入 hosting 运行 node scripts/sync-portal.mjs 后在 website 执行 node scripts/check-service-parity.mjs。发布前按相同步骤同步实际 Sites 工作区，并传入其绝对目录再次核对。
+
+- 登录页 assets/js/auth.js 调用 auth-api.js。server/accounts-api.js 校验 Supabase 身份、会话时限及管理员 UID 白名单。界面角色不授予权限。
+- 管理端 assets/js/admin.js 维护反馈筛选和权限，有关公告、商家与情境的独立控制器按 admin- 模块拆分。
+- 服务入口 server/feedback-api.js 负责分派和反馈事务。请求大小及同源检查见 api-utils.js。announcements-api.js、businesses-api.js、scenarios-api.js 处理各自校验和版本审计。业务库为 D1，迁移位于 hosting/drizzle。
+- 公告日期使用马来西亚日期，保存立即发布。测试记录展示规则由 assets/js/portal-context.js 的稳定编号决定。截图记录保留，测试公告不参与首页推荐。
