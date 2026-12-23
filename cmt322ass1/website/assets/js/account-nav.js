@@ -4,7 +4,7 @@ import {authRequest,loginURL,recoveryURL,isRecoverySession,sessionRevision,escap
 let session=null,request=null;
 window.addEventListener('mutialine:session-session',event=>{session=event.detail;render();});
 window.addEventListener('mutialine:session-ended',()=>{session={authenticated:false};render();});
-export async function readAccountSession({refresh=false}={}){if(session&&!refresh)return session;if(request)return request;const revision=sessionRevision();request=authRequest('/api/auth/session').then(result=>{if(revision===sessionRevision())session=result;return session||{authenticated:false};}).catch(()=>{if(revision===sessionRevision())session={authenticated:false,configured:false};return session||{authenticated:false};}).finally(()=>{request=null;});return request;}
+export async function readAccountSession({refresh=false}={}){if(session&&!refresh)return session;if(request)return request;const revision=sessionRevision();request=authRequest('/api/auth/session').then(result=>{if(revision===sessionRevision())session=result;return session||{authenticated:false};}).catch(error=>{if(revision===sessionRevision())session={authenticated:false,configured:false,unavailable:![401,403,409].includes(error?.status)};return session||{authenticated:false};}).finally(()=>{request=null;});return request;}
 function destination(action){
   const source=new URLSearchParams(location.search).get('source')==='official'?'official':'demo';
   if(action==='account'||action==='admin')return `${action}.html?source=${source}`;

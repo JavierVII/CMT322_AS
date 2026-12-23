@@ -19,16 +19,20 @@ const state = {
   values: { category: '', title: '', description: '', locationId: locationIds.includes(requestedLocation) ? requestedLocation : '', email: '', consent: false },
   remember:true, errors: {}, failure: null, busy: false, attempt: null, uncertain: false, receipt: null, copyMessage: '', showKey: false,
   disclosures: { next: true, local: false },
-  authBlocked: false,
+  authBlocked: false, authReason: '',
 };
 let draftUserId = null;
 window.addEventListener('mutialine:session-session',event=>{
   const userId=event.detail.authenticated?event.detail.user?.id:null;
-  if(userId&&(!draftUserId||draftUserId===userId)){draftUserId=userId;if(state.authBlocked){state.authBlocked=false;render();}}
+  if(state.authBlocked && state.authReason==='unavailable' && userId!==draftUserId){
+    state.authReason=userId?'changed':event.detail.sessionExpired?'expired':'logout';
+    render();
+  }
+  if(userId&&(!draftUserId||draftUserId===userId)){draftUserId=userId;if(state.authBlocked){state.authBlocked=false;state.authReason='';render();}}
 });
-window.addEventListener('mutialine:session-ended',()=>{
+window.addEventListener('mutialine:session-ended',event=>{
   if(!draftUserId||state.receipt)return;
-  readInput();state.authBlocked=true;render();
+  readInput();state.authReason=event.detail?.reason;state.authBlocked=true;render();
 });
 const fieldOrder = ['locationId', 'category', 'title', 'description', 'email', 'consent'];
 const e = value => esc(String(value));
@@ -54,7 +58,17 @@ function inputAttributes(field, help = '') {
 
 function render() {
   if (state.receipt) return renderReceipt();
-  if(state.authBlocked){main.innerHTML=`<div class="container feedback-page"><section class="feedback-surface"><h1>${e(t('fb.heading'))}</h1><p role="alert">${e(a('feedbackSessionPaused'))}</p><a class="button" href="${e(loginURL())}" target="_blank" rel="noopener noreferrer">${e(a('login'))}</a></section></div>`;return;}
+  if(state.authBlocked){
+    const offline=state.authReason==='unavailable';
+    const reason=({logout:'sessionLogout',expired:'errorExpired',changed:'errorSessionChanged'})[state.authReason];
+    const explanation=offline?a('sessionUnavailable'):[reason?a(reason):'',a('feedbackSessionPaused')].filter(Boolean).join(' ');
+    const action=offline
+      ? '<button class="button" type="button" id="feedback-retry-session">'+e(a('retrySession'))+'</button>'
+      : '<a class="button" href="'+e(loginURL())+'" target="_blank" rel="noopener noreferrer">'+e(a('login'))+'</a>';
+    main.innerHTML='<div class="container feedback-page"><section id="feedback-session-gate" class="feedback-surface"><h1>'+e(t('fb.heading'))+'</h1><p role="alert">'+e(explanation)+'</p>'+action+'</section></div>';
+    document.querySelector('#feedback-retry-session')?.addEventListener('click',()=>readAccountSession({refresh:true}));
+    return;
+  }
   const v = state.values;
   main.innerHTML = `<div class="container feedback-page feedback-submit-page"><div class="feedback-surface">
     <header class="feedback-heading">
@@ -159,7 +173,10 @@ function render() {
     // may already have cleared cookies; never silently downgrade this draft.
     const fresh=await readAccountSession({refresh:true});
     if(state.busy)return;
-    if(state.authBlocked||(draftUserId&&(!fresh.authenticated||fresh.user?.id!==draftUserId))){state.authBlocked=true;render();return;}
+    if(state.authBlocked||(draftUserId&&(!fresh.authenticated||fresh.user?.id!==draftUserId))){
+      if(!state.authBlocked&&fresh.unavailable)state.authReason='unavailable';
+      state.authBlocked=true;render();return;
+    }
     state.failure = null;
     const checked = validateFeedback(state.values, locationIds);
     state.errors = checked.errors;

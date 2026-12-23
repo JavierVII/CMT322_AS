@@ -309,3 +309,32 @@ for(const reason of ['logout','expired','unavailable']) test('Q04 single confirm
  await h.monitor.check(reason);
  assert.deepEqual(h.events.filter(e=>e.type==='ended').map(e=>e.data.reason),[reason]);
 });
+
+test('failed heartbeat hides private data before the deadline if a passive recheck also fails', async t => {
+  const h=setup(t);
+  h.monitor.observe(h.session());
+  h.replyWith(async()=>{throw new TypeError('offline');});
+  await h.monitor.activity({trusted:true,visible:true});
+  assert.deepEqual(h.calls.map(c=>c.path),['/api/auth/activity','/api/auth/session']);
+  assert.deepEqual(h.ended().map(event=>event.data.reason),['unavailable']);
+  assert.equal(h.broadcasts.length,0);
+  h.replyWith(async()=>h.session());
+  await h.monitor.check();
+  assert.equal(h.events.at(-1).data.authenticated,true);
+});
+test('transient activity failure reads back the original expiry without replay or false logout',async t=>{
+  const h=setup(t), original=h.session();
+  h.monitor.observe(original);
+  h.replyWith(async path=>{
+    if(path==='/api/auth/activity')throw {status:503};
+    return {...original,sessionTiming:{...original.sessionTiming,serverNow:h.now()}};
+  });
+  await h.advance(60000);
+  await h.monitor.activity({trusted:true,visible:true});
+  assert.equal(h.ended().length,0);
+  assert.equal(h.broadcasts.length,0);
+  assert.deepEqual(h.calls.map(c=>c.path),['/api/auth/activity','/api/auth/session']);
+  h.replyWith(async()=>({authenticated:false,sessionExpired:true}));
+  await h.advance(idleMs-60000+151);
+  assert.equal(h.ended().at(-1).data.reason,'expired');
+});

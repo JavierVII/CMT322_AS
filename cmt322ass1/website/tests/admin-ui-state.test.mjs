@@ -603,3 +603,17 @@ for(const lang of ['en','ms','zh-Hans','zh-Hant']){
   }
  });
 }
+
+test('repeated admin session failure never promises a preserved draft and can recover', async()=>{
+ const h=await admin();
+ h.app.updateDraft('internalNote','private');
+ h.windowListeners['mutialine:session-ended']({detail:{reason:'unavailable'}});
+ h.setOverride(path=>path==='/api/admin/session'?{status:503,body:{error:'unavailable'}}:null);
+ await h.app.loadSession();
+ assert.equal(h.app.state.sessionError,'sessionUnavailable');
+ assert.equal(h.app.state.draft,null);
+ assert.equal(h.app.state.record,null);
+ h.setOverride(()=>null);await h.app.loadSession();
+ assert.equal(h.app.state.session.authorized,true);
+ assert.equal(h.app.state.sessionError,'');
+});

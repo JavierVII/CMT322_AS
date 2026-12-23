@@ -406,7 +406,7 @@ function renderGate(main) {
   const denied = state.session?.authenticated && !state.session?.authorized;
   main.innerHTML = `
     <section class="admin-gate"><span class="admin-gate-mark">MUTIALINE HUB / ${esc(a('administration'))}</span><h1>${esc(a(loading ? 'verifying' : denied ? 'deniedTitle' : 'gateTitle'))}</h1>${state.sessionError ? `
-    <div class="admin-message admin-message-error" role="alert">${esc(['sessionLogout', 'sessionUnavailable', 'errorSessionChanged'].includes(state.sessionError) ? accountText(state.sessionError) : a(state.sessionError))}</div>` : ''}${!loading ? `<p>${esc(denied ? a('deniedText') : sc('gateIntro'))}</p>${denied ? `<a class="admin-button admin-button-primary" href="/account?source=${siteSource}">${esc({ en: 'My account', ms: 'Akaun saya', 'zh-Hans': '我的账户', 'zh-Hant': '我的帳戶' }[locale()])}</a>` : `<a class="admin-button admin-button-primary" id="admin-signin" href="${esc(loginURL())}" target="_top">${esc(a('signIn'))}${icon('next')}</a>`}${state.sessionError && state.sessionError !== 'errorSession' ? `
+    <div class="admin-message admin-message-error" role="alert">${esc(['sessionLogout', 'sessionUnavailable', 'errorSessionChanged', 'sessionIdleExpired'].includes(state.sessionError) ? accountText(state.sessionError) : a(state.sessionError))}</div>` : ''}${!loading ? `<p>${esc(denied ? a('deniedText') : sc('gateIntro'))}</p>${denied ? `<a class="admin-button admin-button-primary" href="/account?source=${siteSource}">${esc({ en: 'My account', ms: 'Akaun saya', 'zh-Hans': '我的账户', 'zh-Hant': '我的帳戶' }[locale()])}</a>` : `<a class="admin-button admin-button-primary" id="admin-signin" href="${esc(loginURL())}" target="_top">${esc(a('signIn'))}${icon('next')}</a>`}${state.sessionError && state.sessionError !== 'errorSession' ? `
     <button type="button" class="admin-button" data-action="session">${esc(a('retry'))}</button>` : ''}
     <p class="admin-help">${esc(a('publicAccess'))}</p>` : ''}</section>`;
 }
@@ -526,7 +526,7 @@ async function loadSession() {
     }
   } catch (error) {
     if (seq !== sessionSequence) return;
-    state.sessionError = errorKey(error);
+    state.sessionError = !error?.status || error.status >= 500 ? 'sessionUnavailable' : errorKey(error);
     state.session = { authenticated: false, authorized: false };
     render();
   }
@@ -1041,7 +1041,7 @@ window.addEventListener('mutialine:session-ended', (event) => {
   clearPrivate();
   state.session = { authenticated: false, authorized: false };
   state.sessionError =
-    { logout: 'sessionLogout', unavailable: 'sessionUnavailable', changed: 'errorSessionChanged' }[
+    { expired: 'sessionIdleExpired', logout: 'sessionLogout', unavailable: 'sessionUnavailable', changed: 'errorSessionChanged' }[
       event.detail?.reason
     ] || 'errorSession';
   render();

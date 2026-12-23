@@ -128,3 +128,29 @@ for(const first of [true,false]) test('Q12 uncheck before typing = '+first,async
  await settle();assert.equal(fresh.lookupCalls.length,0);assert.equal(fresh.state.queryToken,'');
  await fresh.query(id,key);assert.equal(fresh.state.result.ok,true);assert.equal(readReceipt(id,storage),null);
 });
+
+test('offline draft gate offers one retry, keeps form private and never auto-submits after recovery',async()=>{
+ const signedIn={authenticated:true,user:{id:'internal-user'}};
+ const app=await feedbackController('feedback','?source=demo&station=S07',{session:signedIn});
+ enterDraft(app);app.sessionEnded('unavailable');
+ for(const lang of languages){
+  app.language(lang);
+  assert.equal(app.get('feedback-form'),null);
+  assert.ok(app.get('feedback-retry-session'));
+  assert.equal(app.markup().includes(draft.description),false);
+  assert.equal(app.markup().includes('target="_blank"'),false);
+ }
+ app.session(signedIn);
+ assert.equal(app.get('title').value,draft.title);
+ assert.equal(app.submitCalls.length,0);
+});
+
+test('a failed pre-submit session read protects the signed-in draft and offers retry',async()=>{
+ const session={authenticated:true,user:{id:'internal-user'}};
+ const app=await feedbackController('feedback','?source=demo&station=S07',{session,sessionRead:async()=>({authenticated:false,unavailable:true})});
+ enterDraft(app);await app.submit();
+ assert.ok(app.get('feedback-retry-session'));
+ assert.equal(app.submitCalls.length,0);
+ app.session(session);
+ assert.equal(app.get('title').value,draft.title);
+});

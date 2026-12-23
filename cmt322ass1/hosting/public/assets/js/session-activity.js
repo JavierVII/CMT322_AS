@@ -7,7 +7,7 @@ const isBrowser = typeof window !== 'undefined' && typeof document !== 'undefine
 function renderNotice() {
   if (!isBrowser || !document.body) return;
   let banner = document.getElementById('session-notice');
-  if (!notice || document.getElementById('account-gate') || document.getElementById('admin-main')) { banner?.remove(); return; }
+  if (!notice || document.getElementById('feedback-session-gate') || document.getElementById('account-gate') || document.getElementById('admin-main')) { banner?.remove(); return; }
   if (!banner) {
     banner = document.createElement('aside'); banner.id = 'session-notice';
     banner.className = 'session-notice'; banner.setAttribute('role','alert');
@@ -46,7 +46,8 @@ if (isBrowser) {
       if (type === 'ended') notice = detail.reason;
       else if (detail.authenticated) notice = '';
       else if (notice==='unavailable')notice=detail.sessionExpired?'expired':'logout';
-      renderNotice(); window.dispatchEvent(new CustomEvent('mutialine:session-' + type, {detail}));
+      window.dispatchEvent(new CustomEvent('mutialine:session-' + type, {detail}));
+      renderNotice();
     },
     broadcast(reason) { channel?.postMessage(reason || 'recheck'); },
   });
@@ -55,6 +56,7 @@ if (isBrowser) {
   }, {capture:true, passive:true});
   channel?.addEventListener('message', event => monitor.check(event.data));
   document.addEventListener('visibilitychange', () => { if (!document.hidden) monitor.check(); });
+  window.addEventListener('offline', () => monitor.check());
   window.addEventListener('pageshow', event => { if (event.persisted) monitor.check(); });
   onLocaleChange(renderNotice);
 }

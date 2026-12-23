@@ -29,17 +29,26 @@ export function createSessionMonitor({request, now = Date.now, schedule = setTim
     }
     emit('session', data);
   }
-  async function check(reason) {
-    // A logout/identity message from another tab must not be swallowed by an
-    // in-flight heartbeat, even while the previous deadline is still far away.
-    if (pending) return pending.then(() => check(reason));
-    const epoch = revision;
-    pending = request('/api/auth/session').then(data => {
-      if (typeof data?.authenticated !== 'boolean' || (data.authenticated && (!data.user?.id || !Number.isFinite(data.sessionTiming?.idleExpiresAt) || !Number.isFinite(data.sessionTiming?.expiresAt) || !Number.isFinite(data.sessionTiming?.serverNow)))) throw new Error('Invalid session response');
+  function verifiedTiming(data) {
+    const timing = data?.sessionTiming;
+    return data?.user?.id && Number.isFinite(timing?.idleExpiresAt)
+      && Number.isFinite(timing?.expiresAt) && Number.isFinite(timing?.serverNow);
+  }
+  async function verify(epoch, reason) {
+    try {
+      const data = await request('/api/auth/session');
+      if (typeof data?.authenticated !== 'boolean' || (data.authenticated && !verifiedTiming(data))) {
+        throw new Error('Invalid session response');
+      }
       observe(data, epoch, reason);
-    }).catch(() => {
+    } catch {
       if (epoch === revision && userId) end('unavailable');
-    }).finally(() => { pending = null; });
+    }
+  }
+  async function check(reason) {
+    // A cross-tab logout still needs a fresh read after an in-flight request.
+    if (pending) return pending.then(() => check(reason));
+    pending = verify(revision, reason).finally(() => { pending = null; });
     return pending;
   }
   async function activity({trusted, visible}) {
@@ -50,12 +59,17 @@ export function createSessionMonitor({request, now = Date.now, schedule = setTim
     const epoch = revision, expectedUserId = userId;
     pending = request('/api/auth/activity', {expectedUserId}).then(data => {
       if (epoch !== revision) return;
-      if (!data?.authenticated || !data.user?.id || !Number.isFinite(data.sessionTiming?.idleExpiresAt) || !Number.isFinite(data.sessionTiming?.expiresAt) || !Number.isFinite(data.sessionTiming?.serverNow)) { end('unavailable'); return; }
+      if (!data?.authenticated || !verifiedTiming(data)) { end('unavailable'); return; }
       observe(data, epoch); broadcast();
     }).catch(error => {
       if (epoch !== revision) return;
-      if ([401,403,409].includes(error?.status)) end(error.status === 409 ? 'changed' : 'expired', true);
-      // Network failures never extend the timer. The deadline check fails closed.
+      if ([401,403,409].includes(error?.status)) {
+        end(error.status === 409 ? 'changed' : 'expired', true);
+        return;
+      }
+      // A lost POST response does not prove either expiry or renewal. Never
+      // replay the write. A deadline already reached has its own queued read.
+      if (now() < deadline) return verify(epoch);
     }).finally(() => { pending = null; });
     return pending;
   }
