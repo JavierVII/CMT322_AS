@@ -9,7 +9,8 @@ import { stakeholderText } from './stakeholder-content.js';
 initLayout('announcements');
 const main = document.getElementById('main');
 const categories = ['all', 'roadClosure', 'progressUpdate', 'officialStatement'];
-let selectedCategory = 'all';
+let selectedCategory = new URLSearchParams(location.search).get('category');
+if(!categories.includes(selectedCategory)) selectedCategory='all';
 const query = new URLSearchParams(location.search);
 const requestedId = query.get('announcement');
 let source = initialSource(!query.has('source') && officialAnnouncements.some(item => item.id === requestedId) ? 'official' : 'demo');
@@ -125,6 +126,7 @@ function refreshLanguage() {
   });
   filterHelp(list,filters,stationSelect,locale(),()=>{
     selectedCategory='all';
+    detailURL('category',null);
     stationSelect.value='all';
     stationSelect.dispatchEvent(new Event('change'));
     stationSelect.focus();
@@ -159,6 +161,7 @@ filters.addEventListener('click', event => {
   const button = event.target.closest('[data-category]');
   if (!button) return;
   selectedCategory = button.dataset.category;
+  detailURL('category',selectedCategory==='all'?null:selectedCategory);
   renderList();
 });
 list.addEventListener('click', event => {
@@ -195,7 +198,7 @@ function openRequestedAnnouncement(){
   pendingRequested=null;
 }
 function clearUnavailableAnnouncementLink(){
-  const url=new URL(location.href);url.searchParams.delete('announcement');url.searchParams.delete('announcement');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
+  const url=new URL(location.href);url.searchParams.delete('announcement');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
 }
 function refreshOpenAnnouncement(){
   if(!activeAnnouncementId||!document.getElementById('detail-dialog').open||!['ready','local'].includes(announcementStore.snapshot().status))return;

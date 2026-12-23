@@ -25,7 +25,7 @@ function environment(){
     history:{replaceState(_state,_title,url){location.href=String(url);}},locale:()=>language,setLocale:value=>{language=value;localeListeners.forEach(fn=>fn());},onLocaleChange:fn=>localeListeners.push(fn),locales,languageNames:Object.fromEntries(locales.map(lang=>[lang,lang])),content:value=>value?.[language]||value?.en||'',formatDate:value=>String(value),t:key=>key,localeSaveFailed:()=>false,stations:[{id:'S07',name:'Jalan Tengah'}],authRequest:async()=>({}),isRecoverySession:()=>false,recoveryURL:()=>'/login?mode=reset',
     // Timer/transport semantics are exercised by session-monitor.test.mjs. Here
     // the real admin controller receives explicit session lifecycle events.
-    observeSession(){},sessionRevision:()=>0});
+    accountText:key=>key,observeSession(){},sessionRevision:()=>0});
   return {context,get,setLanguage:value=>context.setLocale(value),listeners,windowListeners};
 }
 async function installManager(context){
@@ -97,7 +97,7 @@ async function admin(query='?source=demo&id=FB-20261024-12345678'){
     if(override){const result=await override(path,payload);if(result)return {ok:result.status<400,status:result.status,json:async()=>result.body};}
     const body=path==='/api/admin/session'?identity:path==='/api/admin/scenarios'?{records:SCENARIO_IDS.map(id=>scenarioDetail(0,id).record)}:path.startsWith('/api/admin/scenarios/')?scenarioDetail(0,path.split('/').at(-1)):path==='/api/admin/businesses'?{records:[businessDetail().record]}:path.startsWith('/api/admin/businesses/')?businessDetail():path==='/api/admin/announcements'?{records:[detail().record]}:path.startsWith('/api/admin/announcements/')?detail():path.startsWith('/api/admin/feedback?')?{records:[record],total:1,counts:{all:1,Submitted:1},page:1,pageSize:20}:{record};return {ok:true,status:200,json:async()=>body};
   };
-  const source=(await readFile(new URL('../assets/js/admin.js',import.meta.url),'utf8')).replace(/^import .*;\r?\n/gm,'');
+  const source=(await readFile(new URL('../assets/js/admin.js',import.meta.url),'utf8')).replace(/^import [^;]+;\r?\n/gm,'');
   const app=vm.runInContext(`(()=>{${source};return {state,loadSession,saveAction,updateDraft,recheckSession,clearPrivate,changeSection,businesses,notices,scenarios,loginURL,selectRecord,refresh,render};})()`,env.context);await flush();await flush();
   return {...env,app,writes,setOverride:fn=>override=fn,setSession:value=>identity=value};
 }
@@ -279,7 +279,7 @@ test('business request contains only editable fields and saved entrance, with al
   const h=await businessManager();await h.app.save();assert.equal(h.writes.length,0);h.app.click({dataset:{bizAction:'new'}});fillBusiness(h);h.input('entranceId','DB08');h.input('operatingStatus','temporarilyClosed');
   h.setOverride((_path,payload)=>({record:{...businessDetail(1).record,id:businessId,stationId:businessEntranceChoices.find(x=>x.id==='DB08').stationId,entranceId:'DB08'},values:payload.values,history:[]}));await h.app.save();
   const payload=h.writes[0];assert.equal(payload.expectedUserId,'admin-A');assert.equal(payload.values.entranceId,'DB08');assert.equal(payload.values.operatingStatus,'temporarilyClosed');assert.equal('expectedVersion' in payload,false);assert.equal('geometry' in payload.values,false);assert.equal('stationId' in payload.values,false);
-  assert.deepEqual(Object.keys(payload.values).sort(),['category','operatingStatus','entranceId',...Object.keys(BUSINESS_TEXT_LIMITS)].sort());assert.equal(h.app.state.selectedId,businessId);assert.equal(h.app.state.message,'created');assert.match(h.context.location.href,new RegExp(businessId));
+  assert.deepEqual(Object.keys(payload.values).sort(),['publication','category','operatingStatus','entranceId',...Object.keys(BUSINESS_TEXT_LIMITS)].sort());assert.equal(h.app.state.selectedId,businessId);assert.equal(h.app.state.message,'created');assert.match(h.context.location.href,new RegExp(businessId));
   const message=h.get('biz-save-success');h.input('openingHours.en','New unsaved hours');assert.equal(message.removed,true);assert.equal(h.app.state.message,'');
 });
 test('ambiguous business creation freezes operation, path, payload and identity through retries',async()=>{
@@ -405,7 +405,7 @@ test('older scenario list refreshes cannot overwrite a confirmed save or newer u
   const refreshing=h.app.refresh();await flush();h.input('description.en','Saved during refresh');const saved=scenarioDetail(1);h.setRecords(SCENARIO_IDS.map(id=>scenarioDetail(1,id).record));h.setOverride((_path,payload)=>({...saved,values:payload.values}));await h.app.save();await flush();h.input('description.en','More typing after save');resolveOldList({records:SCENARIO_IDS.map(id=>scenarioDetail(0,id).record)});await refreshing;assert.equal(h.app.state.record.version,1);assert.equal(h.app.state.records.find(record=>record.id==='DEMO-S07').version,1);assert.equal(h.app.state.draft.description.en,'More typing after save');
 });
 test('leaving feedback invalidates its pending detail and resumes the selected record only on return',async()=>{
-  const h=await admin(),nextId='FB-20261024-87654321',record={...h.app.state.record,id:nextId,title:'Next feedback'};let finish;
+  const h=await admin(),nextId='FB-20261024-87654321',record={...h.app.state.record,id:nextId,title:'Next feedback'};let finish; h.app.state.records.push(record);
   h.setOverride(path=>path===`/api/admin/feedback/${nextId}`?new Promise(resolve=>finish=resolve):null);
   const selecting=h.app.selectRecord(nextId);await flush();assert.equal(h.app.state.detailLoading,true);await h.app.changeSection('scenarios');const url=h.context.location.href;
   finish({status:200,body:{record}});await selecting;assert.equal(h.context.location.href,url);assert.equal(new URL(url).searchParams.has('id'),false);assert.equal(h.app.state.record,null);assert.equal(h.app.state.detailLoading,false);
@@ -568,3 +568,38 @@ test('QA Q15 four-language supplementary characters fail before sending and rema
     assert.equal(h.writes.length,1);
   }
 });
+
+for(const lang of ['en','ms','zh-Hans','zh-Hant']){
+ test('Q01 reload, cancel discard, pending refresh and external queue change '+lang,async()=>{
+  const h=await admin();h.setLanguage(lang);
+  const {app}=h,id=app.state.selectedId;
+  const row={...app.state.record,status:'In Review'};
+  h.context.location.search='?source=demo&queue=In+Review&id='+id;
+  h.context.location.href=h.context.location.origin+'/admin'+h.context.location.search;
+  let resolveList;
+  h.setOverride(path=>path.includes('feedback?')?{status:200,body:{records:[row]}}:path.endsWith(id)?{status:200,body:{record:row}}:null);
+  app.clearPrivate();await app.loadSession();
+  assert.equal(app.state.status,'In Review');
+  assert.equal(app.state.record.id,id);
+  app.updateDraft('internalNote','keep');h.context.window.confirm=()=>false;
+  await app.refresh();assert.equal(app.state.draft.internalNote,'keep');
+  h.context.window.confirm=()=>true;
+  h.setOverride(path=>path.includes('feedback?')?new Promise(r=>resolveList=r):null);
+  const pending=app.refresh();await flush();app.updateDraft('internalNote','stale');
+  await app.saveAction();assert.equal(h.writes.length,0);
+  resolveList({status:200,body:{records:[]}});await pending;
+  assert.equal(app.state.record,null);assert.equal(app.state.selectedId,'');
+  assert.equal(new URL(h.context.location.href).searchParams.has('id'),false);
+  await app.saveAction();assert.equal(h.writes.length,0);
+ });
+ test('Q06 live work dates and manually selected status '+lang,async()=>{
+  for(const [create,key] of [[manager,'currentStatus'],[scenarioManager,'status']]){
+   const h=await create();h.setLanguage(lang);
+   h.input('impactStartAt','2026-12-01');h.input(key,'completed');
+   const warning=h.get('work-date-review').textContent;
+   h.input(key,'planned');
+   assert.ok(warning.length>h.get('work-date-review').textContent.length);
+   assert.equal(h.app.state.draft[key],'planned');
+  }
+ });
+}

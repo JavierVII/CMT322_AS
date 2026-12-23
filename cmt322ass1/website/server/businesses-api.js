@@ -13,7 +13,11 @@ const isObject = value => value !== null && typeof value === 'object' && !Array.
 export function validateBusinessValues(input) {
   const errors = {}, values = {};
   if (!isObject(input)) return { errors: { values: 'required' }, values };
-  if (Object.keys(input).some(key => !FIELDS.includes(key))) errors.fields = 'unknown';
+  if (Object.keys(input).some(key => key !== 'publication' && !FIELDS.includes(key))) errors.fields = 'unknown';
+  if (Object.hasOwn(input,'publication')) {
+    if (!['test','community'].includes(input.publication)) errors.publication='choice';
+    else values.publication=input.publication;
+  }
   for (const field of SCALARS) values[field] = input[field];
   if (!CATEGORIES.includes(input.category)) errors.category = 'choice';
   if (!entranceIds.has(input.entranceId)) errors.entranceId = 'choice';
@@ -57,7 +61,7 @@ async function detail(db, id) {
   return { record: { ...publicRecord(id, row), deletedAt: row?.deleted_at ?? null }, values: row ? JSON.parse(row.values_json) : seedValues(original), history: snapshot[1].results.map(historyEntry) };
 }
 function changedFields(previous, next) {
-  return FIELDS.flatMap(field => Object.hasOwn(TEXT_LIMITS, field)
+  return [...FIELDS,'publication'].flatMap(field => Object.hasOwn(TEXT_LIMITS, field)
     ? LOCALES.filter(locale => previous[field][locale] !== next[field][locale]).map(locale => `${field}.${locale}`)
     : previous[field] !== next[field] ? [field] : []);
 }
@@ -97,7 +101,7 @@ async function created(request, env, actor) {
   const result = await env.DB.batch([
     statement(env.DB, `INSERT INTO business_overrides (id,values_json,version,updated_at,last_action_id,deleted_at)
       VALUES (?,?,1,?,?,NULL) ON CONFLICT(id) DO NOTHING`, id, JSON.stringify(body.values), timestamp, actionId),
-    auditStatement(env.DB, { id, actionId, actionHash, version: 1, timestamp, actor, changes: [...FIELDS], operation: 'create' }),
+    auditStatement(env.DB, { id, actionId, actionHash, version: 1, timestamp, actor, changes: [...FIELDS,...(body.values.publication?['publication']:[])], operation: 'create' }),
   ]);
   const inserted = result[0].meta?.changes === 1;
   if (!inserted && !await replay(env.DB, id, actionId, actionHash, actor, 'create')) fail(409, 'actionConflict');

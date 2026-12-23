@@ -113,3 +113,18 @@ test('concurrent submit clicks awaiting the session check initiate only one feed
  finishSubmit({ok:true,id,record:record()});await Promise.all([first,second]);
  assert.equal(app.state.receipt.id,id);
 });
+
+for(const first of [true,false]) test('Q12 uncheck before typing = '+first,async()=>{
+ const storage=memoryStorage();
+ saveReceipt(id,key,'demo',storage);saveReceipt(otherId,otherKey,'demo',storage);
+ const app=await feedbackController('track','?source=demo',{storage});
+ const disable=()=>app.get('remember-key').onchange({target:{checked:false}});
+ if(first)disable();
+ app.fill('feedback-id',id);
+ if(!first)disable();
+ assert.equal(readReceipt(id,storage),null);
+ assert.equal(readReceipt(otherId,storage).queryToken,otherKey);
+ const fresh=await feedbackController('track','?source=demo&id='+id,{storage,lookup:async()=>({ok:true,record:record()})});
+ await settle();assert.equal(fresh.lookupCalls.length,0);assert.equal(fresh.state.queryToken,'');
+ await fresh.query(id,key);assert.equal(fresh.state.result.ok,true);assert.equal(readReceipt(id,storage),null);
+});

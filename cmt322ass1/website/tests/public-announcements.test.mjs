@@ -272,7 +272,7 @@ test('homepage inserts fresh poster images after its original three photos and p
   assert.equal(page.heroState.active, 3);
   assert.equal(activeId, 'hero-announcement-DA02');
   const restored = { ...items[1] };
-  items.splice(0, items.length, { ...items[0], id: 'AN-12345678-1234-4234-8234-1234567890ab' });
+  items.splice(0, items.length, { ...items[0], publication:'community', id: 'AN-12345678-1234-4234-8234-1234567890ab' });
   updates({ status: 'ready' });
   assert.equal((markup.match(/data-hero-kind="announcement"/g) || []).length, 1);
   assert.equal(page.heroState.active, 0);

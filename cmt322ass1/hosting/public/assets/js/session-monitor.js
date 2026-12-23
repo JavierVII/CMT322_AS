@@ -6,12 +6,12 @@ export function createSessionMonitor({request, now = Date.now, schedule = setTim
     const hadUser = !!userId;
     revision++; userId = null; authorized = null; deadline = 0; clearTimer();
     if (hadUser || reason === 'expired') emit('ended', {reason});
-    if (notify) broadcast();
+    if (notify) broadcast(reason);
   }
-  function observe(data, expectedRevision = revision) {
+  function observe(data, expectedRevision = revision, reason) {
     if (expectedRevision !== revision || typeof data?.authenticated !== 'boolean') return;
     if (!data.authenticated || data.recoveryRequired) {
-      if (userId || data.sessionExpired) end('expired');
+      if (userId || data.sessionExpired) end(data.sessionExpired || reason==='expired' || now()>=deadline ? 'expired' : 'logout');
       emit('session', data); return;
     }
     if (userId && userId !== data.user?.id) end('changed');
@@ -29,14 +29,14 @@ export function createSessionMonitor({request, now = Date.now, schedule = setTim
     }
     emit('session', data);
   }
-  async function check() {
+  async function check(reason) {
     // A logout/identity message from another tab must not be swallowed by an
     // in-flight heartbeat, even while the previous deadline is still far away.
-    if (pending) return pending.then(() => check());
+    if (pending) return pending.then(() => check(reason));
     const epoch = revision;
     pending = request('/api/auth/session').then(data => {
       if (typeof data?.authenticated !== 'boolean' || (data.authenticated && (!data.user?.id || !Number.isFinite(data.sessionTiming?.idleExpiresAt) || !Number.isFinite(data.sessionTiming?.expiresAt) || !Number.isFinite(data.sessionTiming?.serverNow)))) throw new Error('Invalid session response');
-      observe(data, epoch);
+      observe(data, epoch, reason);
     }).catch(() => {
       if (epoch === revision && userId) end('unavailable');
     }).finally(() => { pending = null; });

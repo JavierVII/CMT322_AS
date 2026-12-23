@@ -9,7 +9,8 @@ import { courseWords, initialSource, setSourceURL } from './source-controls.js';
 initLayout('directory');
 const main = document.getElementById('main');
 const categories = ['all', 'food', 'retail', 'service'];
-let selectedCategory = 'all';
+let selectedCategory = new URLSearchParams(location.search).get('category');
+if(!categories.includes(selectedCategory)) selectedCategory='all';
 const query = new URLSearchParams(location.search);
 const requestedId = query.get('business');
 const requestedStation = query.get('station');
@@ -96,6 +97,7 @@ function refreshLanguage() {
   });
   filterHelp(list,filters,stationSelect,locale(),()=>{
     selectedCategory='all';
+    detailURL('category',null);
     stationSelect.value='all';
     stationSelect.dispatchEvent(new Event('change'));
     stationSelect.focus();
@@ -137,6 +139,7 @@ filters.addEventListener('click', event => {
   const button = event.target.closest('[data-category]');
   if (!button) return;
   selectedCategory = button.dataset.category;
+  detailURL('category',selectedCategory==='all'?null:selectedCategory);
   renderList();
 });
 stationSelect.addEventListener('change', () => {
@@ -164,7 +167,7 @@ renderList();
 revealReference(main);
 onLocaleChange(refreshLanguage);
 function clearUnavailableBusinessLink(){
- const url=new URL(location.href);url.searchParams.delete('business');url.searchParams.delete('business');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
+ const url=new URL(location.href);url.searchParams.delete('business');history.replaceState(null,'',url);window.dispatchEvent(new Event('mutialine:context'));
 }
 function openRequestedBusiness(){
  if(!pendingRequested||(source==='demo'&&!['ready','local'].includes(businessStore.snapshot().status)))return;

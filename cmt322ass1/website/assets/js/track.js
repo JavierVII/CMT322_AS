@@ -13,7 +13,16 @@ initLayout('track');
 const main = document.querySelector('#main');
 const store = createFeedbackStore({ samples: sampleFeedback, locations, legacyLocationIds: legacyLocations.map(location => location.id) });
 let source = getDataSource(window.location.search);
-const state = { remember:true, input: '', queryToken: '', tokenId: '', recordToken: '', result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true, copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false };
+// Store the preference per receipt, even when the checkbox changed before the ID.
+const optOutKey=id=>'mutialine.forget.'+id;
+function rememberFor(id, remember){
+  if(!/^FB-\d{8}-[A-F0-9]{8}$/.test(id))return remember;
+  try{
+    if(!remember)localStorage.setItem(optOutKey(id),'1');
+    return remember && localStorage.getItem(optOutKey(id))!=='1';
+  }catch{return false;}
+}
+const state = { explicitOptOut:false, remember:true, input: '', queryToken: '', tokenId: '', recordToken: '', result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true, copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false };
 let querySequence = 0;
 const e = value => esc(String(value));
 const stageLabel = status => t(`tr.stage${STATUSES.indexOf(status)}`);
@@ -72,7 +81,7 @@ async function runQuery(raw, moveFocus = false) {
   const id = normalizeFeedbackId(raw);
   const local = store.lookup(id);
   state.input = id;
-  if (id !== state.tokenId) { state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; }
+  if (id !== state.tokenId) { state.remember=rememberFor(id,!state.explicitOptOut); state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; }
   state.copyMessage = '';
   const url = withDataSource(window.location.pathname, source,
     isValidFeedbackId(id) ? { id } : {});
@@ -153,18 +162,31 @@ function render() {
   document.querySelector('#feedback-id').addEventListener('input', event => {
     state.input = event.target.value;
     const id = normalizeFeedbackId(state.input);
-    if (id !== state.tokenId) { state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; document.querySelector('#query-token').value = state.queryToken; }
+    if(state.explicitOptOut && id!==state.tokenId && readReceipt(id)){
+      state.tokenId=id;
+      state.queryToken='';
+      document.querySelector('#query-token').value='';
+      forgetKey();
+      return;
+    }
+    if (id !== state.tokenId) { state.remember=rememberFor(id,!state.explicitOptOut); state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; document.querySelector('#query-token').value = state.queryToken; }
   });
   document.querySelector('#remember-key').onchange=event=>{
     state.remember=event.target.checked;
+    state.explicitOptOut=!state.remember;
+    const id=normalizeFeedbackId(state.input);
+    if(state.remember){
+      try{localStorage.removeItem(optOutKey(id));}catch{window.alert(t('storageNotice'));}
+    }else if(!readReceipt(id))rememberFor(id,false);
     if(!state.remember && readReceipt(normalizeFeedbackId(state.input))) forgetKey();
   };
   function forgetKey(){
     const id=normalizeFeedbackId(state.input);
     if(!readReceipt(id)){window.alert(portalWords(locale(),'No saved receipt for this ID.','Tiada resit untuk ID ini.','本机没有该编号的回执。','本機沒有該編號的回執。'));return;}
-    if(!window.confirm(id+' · '+portalWords(locale(),'Save a copy first. Remove only the local key?','Simpan salinan dahulu. Padam kunci setempat sahaja?','请先另存密钥。确认仅清除本机副本？','請先另存密鑰。確認僅清除本機副本？'))){state.remember=true;render();return;}
+    if(!window.confirm(id+' · '+portalWords(locale(),'Save a copy first. Remove only the local key?','Simpan salinan dahulu. Padam kunci setempat sahaja?','请先另存密钥。确认仅清除本机副本？','請先另存密鑰。確認僅清除本機副本？'))){state.explicitOptOut=false;state.remember=rememberFor(id,true);state.tokenId='';render();return;}
+    rememberFor(id,false);
     try {localStorage.removeItem(RECEIPT_PREFIX+id);}catch{window.alert(t('storageNotice'));return;}
-    Object.assign(state,{remember:false,queryToken:'',recordToken:'',result:null,receiptOpen:false,copyMessage:''});
+    Object.assign(state,{explicitOptOut:false,remember:false,queryToken:'',recordToken:'',result:null,receiptOpen:false,copyMessage:''});
     render();
   }
   document.querySelector('#forget-key').onclick=forgetKey;

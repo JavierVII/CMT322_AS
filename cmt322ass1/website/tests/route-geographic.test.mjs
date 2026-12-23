@@ -649,7 +649,7 @@ test('one native click previews once across circle and label and gives the busin
   assert.equal(state.businessPreviews.length,before+1);assert.equal(state.businessPreviews.at(-1).id,entrance.properties.businessId);
  }
  assert.deepEqual(state.featureSelections,[]);assert.deepEqual(state.stationSelections,[]);
- assert.ok(map.featureQueries.every(query=>query.options.layers.join(',')==='impact-entrance,impact-entrance-label'));
+ assert.ok(map.featureQueries.every(query=>query.options.layers.join(',')==='impact-entrance,impact-entrance-label,impact-hit'));
  map.renderedFeatures=[];
  map.emit('click',{point:{x:5,y:5},features:[road]},'impact-pedestrian');map.emit('click',{point:{x:10,y:10},features:[{properties:{id:'S07'}}]},'route-stations');
  assert.deepEqual(state.featureSelections,[road.properties]);assert.deepEqual(state.stationSelections,['S07']);

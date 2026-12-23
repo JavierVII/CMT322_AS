@@ -1,3 +1,4 @@
+import {testLabel} from './portal-context.js';
 const copy = {
   en: { preview:'Business preview', close:'Close business preview', details:'View details', hours:'Opening hours', access:'Entrance & access', choose:'Businesses at this access point', open:'Open during works', closed:'Temporarily closed' },
   ms: { preview:'Ringkasan perniagaan', close:'Tutup ringkasan perniagaan', details:'Lihat butiran', hours:'Waktu operasi', access:'Pintu masuk & akses', choose:'Perniagaan di titik akses ini', open:'Dibuka semasa kerja', closed:'Ditutup sementara' },
@@ -15,9 +16,9 @@ export function businessPreviewMarkup(records, id, lang='en', source='demo') {
   const group=records.filter(record=>(record.entranceId || record.id)===entrance && record.stationId===item.stationId);
   const closed=item.operatingStatus==='temporarilyClosed';
   return `<button type="button" class="business-preview-close" id="business-preview-close" aria-label="${escape(words.close)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-    <h2 id="business-preview-title">${escape(text(item.name,lang))}</h2>
+    <h2 id="business-preview-title">${escape(text(item.name,lang))} ${testLabel(item,lang)}</h2>
     <div class="business-preview-meta"><span class="business-preview-status${closed?' is-closed':''}">${escape(closed?words.closed:words.open)}</span><span>${escape(item.stationId)} · ${escape(text(item.locationText,lang))}</span></div>
-    ${group.length>1?`<div class="business-preview-choice"><label for="business-preview-choice">${escape(words.choose)}</label><select id="business-preview-choice">${group.map(record=>`<option value="${escape(record.id)}" ${record.id===id?'selected':''}>${escape(text(record.name,lang))}</option>`).join('')}</select></div>`:''}
+    ${group.length>1?`<div class="business-preview-choice"><label for="business-preview-choice">${escape(words.choose)}</label><select id="business-preview-choice">${group.map(record=>`<option value="${escape(record.id)}" ${record.id===id?'selected':''}>${escape(text(record.name,lang))} ${testLabel(record,lang)}</option>`).join('')}</select></div>`:''}
     <dl class="business-preview-facts"><div><dt>${escape(words.hours)}</dt><dd>${escape(text(item.openingHours,lang))}</dd></div><div><dt>${escape(words.access)}</dt><dd class="business-preview-access">${escape(text(item.accessNote,lang))}</dd></div></dl>
     <a id="business-preview-details" class="business-preview-details" href="directory.html?source=${escape(source)}&amp;business=${encodeURIComponent(item.id)}">${escape(words.details)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>`;
 }

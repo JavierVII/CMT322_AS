@@ -31,7 +31,11 @@ function seedValues(original) {
 export function validateAnnouncementValues(input) {
   const errors = {}, values = {};
   if (!isObject(input)) return { errors: { values: 'required' }, values };
-  if (Object.keys(input).some(key => !FIELDS.includes(key))) errors.fields = 'unknown';
+  if (Object.keys(input).some(key => key !== 'publication' && !FIELDS.includes(key))) errors.fields = 'unknown';
+  if (Object.hasOwn(input,'publication')) {
+    if (!['test','community'].includes(input.publication)) errors.publication='choice';
+    else values.publication=input.publication;
+  }
   for (const field of SCALARS) values[field] = input[field];
   if (!CATEGORIES.includes(input.category)) errors.category = 'choice';
   if (!scenarios.has(input.stationId)) errors.stationId = 'choice';
@@ -89,7 +93,7 @@ async function detail(db, id) {
   return { record: { ...publicRecord(id, row), deletedAt: row?.deleted_at ?? null }, values: row ? JSON.parse(row.values_json) : seedValues(original), history: snapshot[1].results.map(historyEntry) };
 }
 function changedFields(previous, next) {
-  return FIELDS.flatMap(field => Object.hasOwn(TEXT_LIMITS, field)
+  return [...FIELDS,'publication'].flatMap(field => Object.hasOwn(TEXT_LIMITS, field)
     ? LOCALES.filter(locale => previous[field][locale] !== next[field][locale]).map(locale => `${field}.${locale}`)
     : previous[field] !== next[field] ? [field] : []);
 }
@@ -105,7 +109,12 @@ async function mutationBody(request, actor, operation) {
   if (withVersion && (!Number.isSafeInteger(body.expectedVersion) || body.expectedVersion < 0 || body.expectedVersion >= Number.MAX_SAFE_INTEGER)) errors.expectedVersion = 'version';
   if (typeof body.actionId !== 'string' || !UUID.test(body.actionId)) errors.actionId = 'actionId';
   const checked = withValues ? validateAnnouncementValues(body.values) : null;
-  if (checked) Object.assign(errors, checked.errors);
+  if (checked) {
+    Object.assign(errors, checked.errors);
+    // Immediate publication uses the same Malaysian calendar day as the editor.
+    const today = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
+    if (!errors.publishAt && checked.values.publishAt > today) errors.publishAt = 'future';
+  }
   if (Object.keys(errors).length) fail(400, 'validation', { errors });
   return { ...body, actionId: body.actionId.toLowerCase(), ...(checked ? { values: checked.values } : {}) };
 }
@@ -129,7 +138,7 @@ async function created(request, env, actor) {
   const result = await env.DB.batch([
     statement(env.DB, `INSERT INTO announcement_overrides (id,values_json,version,updated_at,last_action_id,deleted_at)
       VALUES (?,?,1,?,?,NULL) ON CONFLICT(id) DO NOTHING`, id, JSON.stringify(body.values), timestamp, actionId),
-    auditStatement(env.DB, { id, actionId, actionHash, version: 1, timestamp, actor, changes: [...FIELDS], operation: 'create' }),
+    auditStatement(env.DB, { id, actionId, actionHash, version: 1, timestamp, actor, changes: [...FIELDS,...(body.values.publication?['publication']:[])], operation: 'create' }),
   ]);
   const inserted = result[0].meta?.changes === 1;
   if (!inserted && !await replay(env.DB, id, actionId, actionHash, actor, 'create')) fail(409, 'actionConflict');

@@ -1,3 +1,4 @@
+import {readdir} from 'node:fs/promises';
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import assert from 'node:assert/strict';
@@ -15,3 +16,14 @@ for (const name of ['locations','route-data','legacy-data','feedback-store','dem
   assert.equal(await read(resolve(target,file)),await read(new URL('../'+file,import.meta.url)),file+' differs');
 }
 console.log('All nine shared modules match.');
+
+for(const [from,to,ext] of [['assets/js','public/assets/js','.js'],['assets/css','public/assets/css','.css'],['.','site-pages','.html']]){
+  const folder=new URL('../'+from+'/',import.meta.url);
+  for(const name of await readdir(folder)){
+    if(!name.endsWith(ext))continue;
+    const original=await readFile(new URL(name,folder),'utf8');
+    const deployed=await readFile(resolve(target,to,name),'utf8');
+    assert.ok(original.replaceAll('\r\n','\n')===deployed.replaceAll('\r\n','\n'),name+' differs');
+  }
+}
+console.log('All portal pages, top-level scripts and styles match.');

@@ -288,3 +288,7 @@
 
 .route-diagram-wrap, .project-line-canvas { overflow-x:auto; }
 .route-schematic-desktop { min-width:740px; }
+
+.scenario-sketch a:focus-visible .sketch-entrance { stroke:#002f49; stroke-width:5; fill:#ffea63; }
+.scenario-sketch a:focus-visible { outline:3px solid #006689; }
+.business-preview-choice select {min-height:44px; max-width:100%;}

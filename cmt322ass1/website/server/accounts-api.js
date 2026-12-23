@@ -8,7 +8,7 @@ const HEX = /^[0-9a-f]{64}$/;
 const SESSION_SECONDS = 7 * 86400;
 const IDLE_SECONDS = 30 * 60;
 const RETURN_PATHS = new Set(['/', '/index', '/index.html', '/project', '/project.html', '/map', '/map.html', '/announcements', '/announcements.html', '/directory', '/directory.html', '/feedback', '/feedback.html', '/track', '/track.html', '/account', '/account.html', '/admin', '/admin.html']);
-const CONTEXT_KEYS = ['source', 'station', 'view', 'scenario', 'impacts', 'hoarding', 'detour', 'pedestrian', 'business', 'announcement', 'notice', 'id', 'section', 'tab'];
+const CONTEXT_KEYS = ['source', 'station','category','view', 'scenario', 'impacts', 'hoarding', 'detour', 'pedestrian', 'business', 'announcement', 'notice', 'id', 'section', 'tab'];
 const ACCOUNT_TABS = new Set(['feedback', 'profile', 'security']);
 const nowSeconds = () => Math.floor(Date.now() / 1000);
 const fields = (body, allowed) => { if (Object.keys(body).some(key => !allowed.includes(key))) fail(400, 'validation', { errors: { fields: 'fields' } }); };

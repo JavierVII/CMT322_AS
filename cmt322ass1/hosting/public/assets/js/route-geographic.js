@@ -30,13 +30,13 @@ const satelliteStyle={
 
 export function mountGeographic({container,view,selected,source='demo',strings:r,onSelect,onStatus,camera,informationIds=[],overlay={type:'FeatureCollection',features:[]},onFeature=()=>{},onBusinessPreview=()=>{},onBusinessLeave=()=>{},onBusinessMove=()=>{},focusSelectedOnLoad=false}) {
   let disposed=false, map, ready=false, timeout, resizeObserver, failed=false, hadTileError=false, pendingBusinessFocus=null;
-  const businessLayers=['impact-entrance','impact-entrance-label'],previewClicks=new WeakSet();
+  const businessLayers=['impact-entrance','impact-entrance-label','impact-hit'],previewClicks=new WeakSet();
   const businessFeature=id=>overlay.features.find(item=>item.properties.businessId===id&&item.properties.type==='entrance'&&item.geometry.type==='Point');
   const businessHit=event=>{
     if(disposed||!ready)return null;
     const hits=event.point?map.queryRenderedFeatures(event.point,{layers:businessLayers}):[];
     const features=[...hits,...(event.features||[])].map(item=>businessFeature(item.properties?.businessId)).filter(Boolean);
-    return features.find(item=>item.properties.selected===true||item.properties.selected==='true')||features[0]||null;
+    return features.find(item=>item.properties.selected===true||item.properties.selected==='true')||features.find(item=>!item.properties.testRecord)||features[0]||null;
   };
   const controller={
     setOverlay(data,fit=false){if(disposed)return;overlay=data;if(ready){map.getSource('construction-overlay').setData(data);map.getSource('impact-endpoints').setData(endpointsFor(data));if(fit)controller.fitOverlay();}onBusinessMove();},
@@ -128,6 +128,7 @@ export function mountGeographic({container,view,selected,source='demo',strings:r
         map.addLayer({id:'impact-endpoint-dot',type:'circle',source:'impact-endpoints',paint:{'circle-radius':11,'circle-color':'#254a5c','circle-stroke-color':'#fff','circle-stroke-width':2}});
         map.addLayer({id:'impact-endpoint-label',type:'symbol',source:'impact-endpoints',layout:{'text-field':['get','label'],'text-font':['Noto Sans Regular'],'text-size':12,'text-allow-overlap':true,'text-ignore-placement':true},paint:{'text-color':'#fff'}});
         map.addLayer({id:'impact-corridor',type:'line',source:'construction-overlay',filter:['==',['get','type'],'corridor'],paint:{'line-color':'#9a6927','line-width':5,'line-dasharray':[3,2]}});
+        map.addLayer({id:'impact-hit',type:'circle',source:'construction-overlay',filter:['==',['get','type'],'entrance'],paint:{'circle-radius':22,'circle-color':'transparent'}});
         map.addLayer({id:'impact-entrance',type:'circle',source:'construction-overlay',filter:['==',['get','type'],'entrance'],layout:{'circle-sort-key':['case',['boolean',['get','selected'],false],1,0]},paint:{'circle-radius':['case',['boolean',['get','selected'],false],13,8],'circle-color':'#755398','circle-stroke-color':'#fff','circle-stroke-width':3}});
         map.addLayer({id:'impact-entrance-label',type:'symbol',source:'construction-overlay',filter:['==',['get','type'],'entrance'],layout:{'text-field':['get','label'],'symbol-sort-key':['case',['boolean',['get','selected'],false],0,1],'text-font':['Noto Sans Regular'],'text-size':13,'text-offset':[0,1.4],'text-anchor':'top'},paint:{'text-color':'#654581','text-halo-color':'#fff','text-halo-width':2}});
         for(const layer of ['impact-hoarding-fill','impact-detour','impact-pedestrian','impact-corridor']){

@@ -144,3 +144,8 @@ body.menu-open #site-header.orb-navigation .nav-backdrop { opacity: 1; visibilit
   .language-bar .language-bar-inner { flex-wrap:wrap; row-gap:0; justify-content:center; }
   .language-bar .language-switcher .locale-button { min-width:44px; }
 }
+
+@media(max-width:900px) {
+  body[data-page="feedback"]:focus-within { scroll-padding-bottom:20vh; }
+  #feedback-form :is(select,input,textarea):focus { scroll-margin-block: min(12vh,64px); }
+}

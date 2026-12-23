@@ -128,7 +128,7 @@ test('values require exact categories, five stations, calendar dates, ordered da
   const { env } = setup();
   for (const [patch, field] of [
     [{ category: 'closure' }, 'category'], [{ currentStatus: 'Resolved' }, 'currentStatus'], [{ stationId: 'S17' }, 'stationId'],
-    [{ publishAt: '2026-02-29' }, 'publishAt'], [{ impactStartAt: '2026-04-31' }, 'impactStartAt'], [{ publishAt: '0000-01-01' }, 'publishAt'],
+    [{ publishAt: '2099-01-01' }, 'publishAt'], [{ publishAt: '2026-02-29' }, 'publishAt'], [{ impactStartAt: '2026-04-31' }, 'impactStartAt'], [{ publishAt: '0000-01-01' }, 'publishAt'],
     [{ publishAt: '2026-1-01' }, 'publishAt'], [{ impactStartAt: '2026-12-01', impactEndAt: '2026-11-01' }, 'impactEndAt'],
     [{ dailyStart: '24:00' }, 'dailyStart'], [{ dailyEnd: '12:60' }, 'dailyEnd'], [{ dailyStart: '18:00', dailyEnd: '06:00' }, 'dailyEnd'],
     [{ dailyStart: '08:00', dailyEnd: '08:00' }, 'dailyEnd'], [{ sourceType: 'official' }, 'fields'],
@@ -136,7 +136,7 @@ test('values require exact categories, five stations, calendar dates, ordered da
     const result = await edit(env, await draft(env, 'DA01', patch));
     assert.equal(result.status, 400, JSON.stringify(patch)); assert.ok(result.body.errors[field]);
   }
-  const validLeap = await edit(env, await draft(env, 'DA01', { publishAt: '2028-02-29' }));
+  const validLeap = await edit(env, await draft(env, 'DA01', { publishAt: '2024-02-29' }));
   assert.equal(validLeap.status, 200);
 });
 
@@ -414,4 +414,28 @@ test('current stored revisions and legacy edit action hashes remain readable and
   const restored = await lifecycle(env, 'DA06', 'restore', lifecycleBody(3)); assert.equal(restored.body.record.version, 4);
   assert.equal(JSON.stringify(restored.body.values), row.values_json);
   assert.equal(restored.body.record.publishAt, '2026-10-24');
+});
+
+test('Q05 Q14 test notices require explicit promotion and reject future creates',async()=>{
+ const {env}=setup();
+ const {isTestRecord}=await import('../assets/js/portal-context.js');
+ for(const publication of ['test','community']){
+  const result=await create(env,await newDraft(env,{publication}));
+  assert.equal(result.body.record.publication,publication);
+  assert.equal(isTestRecord(result.body.record),publication==='test');
+  assert.ok(isTestRecord({id:result.body.record.id}));
+ }
+ assert.equal((await create(env,await newDraft(env,{publication:'invalid'}))).status,400);
+ assert.equal((await create(env,await newDraft(env,{publishAt:'2099-01-01'}))).status,400);
+});
+
+test('Q10 shop notice names both access points and identifies the shared scenario in each locale',async()=>{
+ const {env}=setup();
+ const data=(await call(env,'/api/announcements')).body.announcements;
+ const shops=data.find(item=>item.id==='DA06'),roads=data.find(item=>item.id==='DA01');
+ for(const lang of locales){
+  assert.notEqual(shops.summary[lang],shops.body[lang]);
+  assert.notEqual(shops.body[lang],roads.body[lang]);
+  for(const term of ['DA01','S07','DB01','DB02'])assert.ok(shops.body[lang].includes(term));
+ }
 });

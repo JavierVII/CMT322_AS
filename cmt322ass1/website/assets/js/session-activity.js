@@ -15,15 +15,18 @@ function renderNotice() {
     const link = document.createElement('a'); link.dataset.sessionLogin = ''; link.dataset.accountDestination = 'login';
     banner.append(text,link); document.body.append(banner);
   }
-  banner.querySelector('[data-session-message]').textContent = a(notice === 'unavailable' ? 'sessionUnavailable' : notice === 'changed' ? 'errorSessionChanged' : 'sessionIdleExpired');
+  banner.querySelector('[data-session-message]').textContent = a(notice === 'logout' ? 'sessionLogout' : notice === 'unavailable' ? 'sessionUnavailable' : notice === 'changed' ? 'errorSessionChanged' : 'sessionIdleExpired');
   const link = banner.querySelector('[data-session-login]');
   const source = new URLSearchParams(location.search).get('source') === 'official' ? 'official' : 'demo';
   // Current path is verified again by the login page/server. Never include hash/key.
   const returnQuery=new URLSearchParams();
   const currentQuery=new URLSearchParams(location.search);
-  for(const key of ['source','station','view','business','announcement','notice','scenario','id','impacts','hoarding','detour','pedestrian','tab','section']){const value=currentQuery.get(key);if(value&&value.length<=120)returnQuery.set(key,value);}
+  for(const key of ['source','station','category','view','business','announcement','notice','scenario','id','impacts','hoarding','detour','pedestrian','tab','section']){const value=currentQuery.get(key);if(value&&value.length<=120)returnQuery.set(key,value);}
   const query = new URLSearchParams({source, returnTo:location.pathname + (returnQuery.size?'?'+returnQuery:'')});
-  link.href = '/login?' + query; link.textContent = a('login');
+  if(notice==='unavailable')delete link.dataset.accountDestination;
+  else link.dataset.accountDestination='login';
+  link.onclick=notice==='unavailable'?event=>{event.preventDefault();monitor.check();}:null;
+  link.href = notice==='unavailable'?location.href:'/login?' + query; link.textContent = a(notice==='unavailable'?'retrySession':'login');
 }
 if (isBrowser) {
   window.addEventListener('mutialine:context',renderNotice);
@@ -40,16 +43,17 @@ if (isBrowser) {
       } finally { clearTimeout(timer); }
     },
     emit(type, detail) {
-      if (type === 'ended') notice = detail.reason === 'logout' ? '' : detail.reason;
+      if (type === 'ended') notice = detail.reason;
       else if (detail.authenticated) notice = '';
+      else if (notice==='unavailable')notice=detail.sessionExpired?'expired':'logout';
       renderNotice(); window.dispatchEvent(new CustomEvent('mutialine:session-' + type, {detail}));
     },
-    broadcast() { channel?.postMessage('recheck'); },
+    broadcast(reason) { channel?.postMessage(reason || 'recheck'); },
   });
   for (const type of ['pointerdown','keydown','input','wheel','touchstart']) document.addEventListener(type, event => {
     monitor.activity({trusted:event.isTrusted, visible:document.visibilityState === 'visible'});
   }, {capture:true, passive:true});
-  channel?.addEventListener('message', () => monitor.check());
+  channel?.addEventListener('message', event => monitor.check(event.data));
   document.addEventListener('visibilitychange', () => { if (!document.hidden) monitor.check(); });
   window.addEventListener('pageshow', event => { if (event.persisted) monitor.check(); });
   onLocaleChange(renderNotice);

@@ -5,7 +5,7 @@
 **公网网站：[MutiaLine Hub](https://mutialine-hub.hanbowen9698397.chatgpt.site/)**
 **管理员入口：[管理工作台](https://mutialine-hub.hanbowen9698397.chatgpt.site/admin?source=demo)**
 
-仓库同步基线为已发布的 **第 56 版**（Sites 源提交 `eab9c814c232787e19775900ee48f22c263cf90a`），同时包含随后整理的需求确认及验收记录。GitHub 保存源码；现有公网网站运行在 Sites 托管环境。推送 GitHub 不会自动重新部署网站。
+仓库同步基线为已发布的 **第 57 版**（Sites 源提交 `ea14b2918afb80a799789f110ed632b16c521f83`），同时包含随后整理的需求确认及验收记录。GitHub 保存源码；现有公网网站运行在 Sites 托管环境。推送 GitHub 不会自动重新部署网站。
 
 ## 功能
 
@@ -96,7 +96,9 @@ $env:MUTIALINE_AUTH_SDK_MODULE=([System.Uri](Resolve-Path ../hosting/node_module
 node --test tests/*.test.mjs
 ```
 
-[证据索引](cmt322ass1/website/docs/partb-security-2026-12-05/EVIDENCE-INDEX.md)区分本地、真实公网接口、真实浏览器和发布结果。[第 56 版复验记录](docs/MutiaLine-QA-v56.md)列出 Q01–Q20 的验证范围和未测项。该版 434 项自动测试通过，0 项跳过。此前第 54 版全套为 431 项通过；v54 公网 API 为 192 项断言通过，另有 16 项托管检查和 96 项定向本地安全检查。这些是各自日期和范围的结果，不能相加当作一次完整浏览器验收。
+[证据索引](cmt322ass1/website/docs/partb-security-2026-12-05/EVIDENCE-INDEX.md)区分本地、真实公网接口、真实浏览器和发布结果。[第 57 版复验记录](docs/MutiaLine-QA-v57.md)覆盖 11 项遗留问题及边界场景，455 项自动测试通过，0 项跳过。完整仓库构建会核对服务端、共享模块与页面资源。手动核对请在 website 目录运行 `node scripts/check-service-parity.mjs ../hosting`。
+
+[第 56 版复验记录](docs/MutiaLine-QA-v56.md)列出 Q01–Q20 的验证范围和未测项。该版 434 项自动测试通过，0 项跳过。此前第 54 版全套为 431 项通过；v54 公网 API 为 192 项断言通过，另有 16 项托管检查和 96 项定向本地安全检查。这些是各自日期和范围的结果，不能相加当作一次完整浏览器验收。
 
 Google 登录于 2026-12-09 使用已有所有者账号实际完成；不代表其他组员账号已经验证。普通用户真实公网账号、当前版本完整手机／四语点击回归、注册收信与找回密码复测等空缺见证据索引。历史截图和通过计数不能代替新一轮实测。
 

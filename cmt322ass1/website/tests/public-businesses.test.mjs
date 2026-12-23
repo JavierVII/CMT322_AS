@@ -139,3 +139,24 @@ test('superseded empty response never clears a restored business deep link in th
  assert.equal(map.state().selected,'S20');assert.equal(map.state().selectedBusiness,newId);assert.equal(new URL(map.location.href).searchParams.get('business'),newId);
  assert.equal(directory.dialog.open,true);assert.equal(directory.state().activeBusinessId,newId);
 });
+
+for(const lang of locales)test('Q05 Q18 Q19 directory and grouped shop access '+lang,async()=>{
+ const {courseRenderer}=await import('./helpers/public-course-renderer.mjs');
+ const {businessPreviewMarkup}=await import('../assets/js/business-preview.js');
+ const {testLabel}=await import('../assets/js/portal-context.js');
+ const app=await directoryController('?source=demo&category=food&station=S07&business=DB01');
+ app.language(lang);assert.equal(app.state().selectedCategory,'food');assert.equal(app.state().selectedStation,'S07');
+ for(const entrance of ['DB06','DB07']){
+  const stores=[business(newId,entrance),business(entrance,entrance)];
+  const page=await courseRenderer({businesses:()=>stores,scenarios:()=>demoScenarios,language:()=>lang});
+  const sketch=page.localScenarioSketch(stores[0].stationId,{hoarding:true,pedestrian:true,detour:true});
+  assert.equal(sketch.split('data-business-preview=').length,2);
+  assert.ok(sketch.includes('sketch-business-'+entrance));
+  for(const shop of stores){
+   const preview=businessPreviewMarkup(stores,shop.id,lang);
+   assert.ok(preview.includes('business='+shop.id));
+   assert.ok(preview.includes('business-preview-choice'));
+   assert.ok(preview.includes(testLabel({publication:'test'},lang)));
+  }
+ }
+});

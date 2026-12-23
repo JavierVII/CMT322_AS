@@ -147,12 +147,17 @@ export const demoAnnouncements = noticeSpecs.map(([id, stationId, category, titl
   scenario.announcementIds.push(id);
   return {
     ...demo, id, scenarioId: scenario.id, stationId, stationIds: [stationId], category, title,
-    summary: category==='officialStatement' ? scenario.businessAccess : category==='roadClosure' ? scenario.vehicleAccess : scenario.pedestrianAccess,
+    summary: id==='DA06' ? l(
+      'Customers and shop staff can reach the DB01 and DB02 access points on the S07 walking route.',
+      'Pelanggan dan pekerja kedai boleh ke pintu masuk DB01 dan DB02 melalui laluan pejalan kaki S07.',
+      '顾客及店员可沿 S07 步行路线前往 DB01 和 DB02 两处商家接入点。',
+      '顧客及店員可沿 S07 步行路線前往 DB01 和 DB02 兩處商家接入點。'
+    ) : category==='officialStatement' ? scenario.businessAccess : category==='roadClosure' ? scenario.vehicleAccess : scenario.pedestrianAccess,
     body: id==='DA06' ? l(
-      'For shops near Jalan Tengah, find the business in the directory and check its entrance before following the marked walking route. The vehicle diversion is shown separately.',
-      'Untuk kedai berhampiran Jalan Tengah, semak pintu masuk dalam direktori sebelum mengikuti laluan pejalan kaki. Lencongan kenderaan ditunjukkan berasingan.',
-      '前往 Jalan Tengah 附近商家时，先在目录中确认店铺入口，再沿标示的步行路线前往。驾车绕行路线另行标示。',
-      '前往 Jalan Tengah 附近商家時，先在目錄中確認店舖入口，再沿標示的步行路線前往。駕車繞行路線另行標示。'
+      'Check the directory for your shop’s entrance. On the S07 map, follow the teal route to DB01 or DB02. If driving, bypass the partial closure on Lintang Mayang Pasir 5 via the amber route. The directions below use the same S07 scenario as DA01.',
+      'Semak pintu masuk kedai dalam direktori. Ikuti laluan hijau kebiruan pada peta S07 ke DB01 atau DB02. Jika memandu, ikuti lencongan jingga untuk mengelakkan bahagian Lintang Mayang Pasir 5 yang ditutup. Panduan di bawah berkongsi situasi S07 dengan DA01.',
+      '先在目录确认商家入口，再沿 S07 地图的青绿色步行线前往 DB01 或 DB02。驾车请沿橙色绕行线避开 Lintang Mayang Pasir 5 局部封闭路段。下方通行说明与 DA01 共用 S07 施工情境。',
+      '先在目錄確認商家入口，再沿 S07 地圖的青綠色步行線前往 DB01 或 DB02。駕車請沿橙色繞行線避開 Lintang Mayang Pasir 5 局部封閉路段。下方通行說明與 DA01 共用 S07 施工情境。'
     ) : scenario.description,
     publishAt: '2026-10-18', impactStartAt: scenario.impactStartAt, impactEndAt: scenario.impactEndAt,
     dailyWindow, sourceWindow: scenario.sourceWindow, locationText: scenario.locationText,

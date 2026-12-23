@@ -302,3 +302,10 @@ test('account navigation ignores an old request failure after a new account is c
   assert.equal((await pending).user.id, 'new-user');
   assert.equal((await h.api.readAccountSession()).user.id, 'new-user');
 });
+
+for(const reason of ['logout','expired','unavailable']) test('Q04 single confirmed reason '+reason,async t=>{
+ const h=setup(t);h.monitor.observe(h.session());
+ h.replyWith(async()=>{if(reason==='unavailable')throw Error('offline');return {authenticated:false,sessionExpired:reason==='expired'};});
+ await h.monitor.check(reason);
+ assert.deepEqual(h.events.filter(e=>e.type==='ended').map(e=>e.data.reason),[reason]);
+});

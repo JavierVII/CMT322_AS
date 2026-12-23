@@ -2,7 +2,13 @@ const testIds = new Set([
   'AN-ee4244f5-106b-4579-a9b0-f3319c38ee26','AN-f62b342c-5ed3-44b4-80b1-444d21dc6785',
   'BU-451f8ae6-008a-4baf-969b-2b5fefc5b91e','BU-66f35ebc-6803-413c-9ce3-9612f38717c2'
 ]);
-export const isTestRecord = item => testIds.has(item.id);
+export const isTestRecord = item => item.publication === 'test' || (item.publication !== 'community' &&
+  (testIds.has(item.id) || /^(AN|BU)-/.test(item.id)));
+export function publicationLabel(lang,kind) {
+  if(kind==='test')return testLabel({publication:'test'},lang);
+  if(kind==='community')return words(lang,'Community','Komuniti','社区发布','社區發佈');
+  return words(lang,'Publication type','Jenis penerbitan','发布类型','發佈類型');
+}
 export function words(lang, en, ms, simplified, traditional) {
   return ({en,ms,'zh-Hans':simplified,'zh-Hant':traditional})[lang] || en;
 }

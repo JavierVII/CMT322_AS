@@ -20,7 +20,8 @@ const messages = {
 export const accountStrings=messages;
 Object.assign(messages,{
   sessionIdleExpired:['Your session has ended. Sign in again to continue. Sessions end after 30 minutes without activity.','Sesi anda telah tamat. Log masuk semula untuk meneruskan. Sesi tamat selepas 30 minit tanpa aktiviti.','登录已失效，请重新登录后继续。连续 30 分钟未操作会自动退出。','登入已失效，請重新登入後繼續。連續 30 分鐘未操作會自動登出。'],
-  sessionUnavailable:['Your session could not be verified. Private information has been hidden. Reconnect and sign in to continue.','Sesi anda tidak dapat disahkan. Maklumat peribadi telah disembunyikan. Sambung semula dan log masuk untuk meneruskan.','暂时无法验证登录状态，私人资料已隐藏。请恢复连接后重新登录。','暫時無法驗證登入狀態，私人資料已隱藏。請恢復連線後重新登入。'],
+  sessionLogout:['You signed out in another tab.','Anda telah log keluar di tab lain.','你已在其他标签页退出登录。','你已在其他分頁登出。'],
+  sessionUnavailable:['Your session could not be verified. Private information has been hidden. Reconnect and check again.','Sesi anda tidak dapat disahkan. Maklumat peribadi telah disembunyikan. Sambung semula dan semak lagi.','暂时无法验证登录状态，私人资料已隐藏。请恢复连接后重试。','暫時無法驗證登入狀態，私人資料已隱藏。請恢復連線後重試。'],
   feedbackSessionPaused:['Sign in to the same account in a new tab, then return here to continue this feedback. It will not be submitted anonymously.','Log masuk ke akaun yang sama dalam tab baharu, kemudian kembali untuk meneruskan maklum balas ini. Ia tidak akan dihantar tanpa akaun.','请在新标签页登录原账户，再返回此页继续填写。此反馈不会自动转为匿名提交。','請在新分頁登入原帳戶，再返回此頁繼續填寫。此回饋不會自動轉為匿名提交。'],
 });
 Object.assign(messages,{

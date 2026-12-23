@@ -164,3 +164,15 @@ test('deleting an open announcement closes its stale details, preserves filters 
   assert.ok(app.get('announcement-list').innerHTML.includes(newId));
   assert.equal(app.dialog.open,false,'Restoration must not unexpectedly reopen a closed dialog');
 });
+
+test('Q18 restoring the category and station with notice details',async()=>{
+ const app=await announcementController('?source=demo&category=roadClosure&station=S07&announcement=DA01');
+ for(const lang of locales){app.language(lang);assert.equal(app.state().selectedCategory,'roadClosure');assert.equal(app.state().selectedStation,'S07');}
+});
+
+test('Q18 login return keeps both filters and detail but excludes private keys',async()=>{
+ const {safeReturnTo}=await import('../server/accounts-api.js');
+ for(const path of ['/announcements?source=demo&station=S07&category=roadClosure&announcement=DA01','/directory?source=demo&station=S07&category=food&business=DB01']){
+   assert.equal(safeReturnTo(path+'&queryToken=private','https://example.test'),path);
+ }
+});

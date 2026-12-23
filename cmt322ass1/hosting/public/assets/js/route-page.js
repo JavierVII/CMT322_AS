@@ -1,3 +1,4 @@
+import {testLabel} from './portal-context.js';
 import {snapshot} from './portal-context.js';
 import { initLayout, content, esc, locale, onLocaleChange, setFooterContent, t } from './common.js';
 import { stations } from './route-data.js';
@@ -46,7 +47,7 @@ const str=()=>routeStrings[locale()]??routeStrings.en;
 const info=()=>impactStrings[locale()]??impactStrings.en;
 const impactVisible=()=>impactState.visible&&(source!=='demo'||!linkedAnnouncementId||communityAnnouncements().some(item=>item.id===linkedAnnouncementId));
 const informationIds=()=>impactVisible()?(source==='demo'?scenarioReferences.map(s=>s.stationId):[...new Set(filterImpacts({...impactState,stationId:selected}).flatMap(item=>item.stationIds))]):[];
-const overlay=()=>{const collection=impactOverlay({source,stationId:selected,visible:impactVisible(),layers,businesses:communityBusinesses(),scenarios:communityScenarios(),language:locale()});return {...collection,features:collection.features.map(feature=>({...feature,properties:{...feature.properties,selected:feature.properties.businessId===selectedBusiness}}))};};
+const overlay=()=>{const collection=impactOverlay({source,stationId:selected,visible:impactVisible(),layers,businesses:communityBusinesses(),scenarios:communityScenarios(),language:locale()});return {...collection,features:collection.features.map(feature=>({...feature,properties:{...feature.properties,selected:feature.properties.businessId===selectedBusiness,testRecord:!!testLabel(communityBusinesses().find(item=>item.id===feature.properties.businessId)||{},locale())}}))};};
 const announcementStatus=()=>source==='demo'?announcementLoadMessage(locale())+(announcementUnavailable?`<p class="notice notice-warning" role="status">${esc(announcementUnavailableText(locale()))}</p>`:''):'';
 const businessStatus=()=>source==='demo'?businessLoadMessage(locale())+(businessUnavailable?`<p class="notice notice-warning" role="status">${esc(businessUnavailableText(locale()))}</p>`:''):'';
 const pin='<svg viewBox="0 0 20 25" aria-hidden="true"><path d="M10 24C7 20 1 13 1 9a9 9 0 1 1 18 0c0 4-6 11-9 15Z" fill="currentColor"/><circle cx="10" cy="9" r="3" fill="white"/></svg>';
@@ -61,7 +62,7 @@ function details() {
   const r=str(), s=stations.find(s=>s.id===selected), geo=geographicStations.find(p=>p.id===selected), related=source==='demo'?announcementsForStation(selected):impacts.filter(item=>item.stationIds.includes(selected));
   return `${source==="demo"?`<small>${snapshot(locale())}</small> `:""}<div class="route-station-summary"><div class="route-station-heading"><span class="route-station-number">${s.id}</span><div><h2>${esc(s.name)}</h2><p>${esc(s.provisional?r.provisional:r.planned)}</p>${s.id==='S19'?`<p>${esc(r.branch)}</p>`:''}${view!=='schematic'&&!geo?.coordinates?`<p>${esc(r.geoUnavailable)}</p>`:''}</div></div><div class="route-location-actions"><a href="feedback.html?source=${source}&amp;station=${selected}">${esc(info().feedback)}${arrow}</a><a href="directory.html?source=${source}&amp;station=${selected}">${esc(info().directory)}${arrow}</a></div></div>
     <section class="route-nearby" aria-labelledby="nearby-title"><h3 id="nearby-title">${pin}${esc(r.nearby)}</h3><ul>${s.nearby.length?s.nearby.map(name=>`<li><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(name+' Penang Malaysia')}" target="_blank" rel="noopener" aria-label="${esc(r.openMap+': '+name)}"><span>${esc(name)}</span>${arrow}</a></li>`).join(''):`<li>${esc(r.none)}</li>`}</ul></section>
-    <section class="route-station-information"><h3>${esc(info().related)}</h3>${related.length?`<ul>${related.map(item=>`<li><a href="announcements.html?source=${source}&amp;announcement=${encodeURIComponent(item.id)}">${esc(content(item.title))}</a>${source==='official'?`<span>${esc(item.planningOnly?info().planning:info().source)}</span>`:''}</li>`).join('')}</ul>`:source==='demo'&&!communityAnnouncementsAvailable()?'':`<p>${esc(source==='demo'?courseWords().noneRelated:info().noneRelated)}</p>`}</section>`;
+    <section class="route-station-information"><h3>${esc(info().related)}</h3>${related.length?`<ul>${related.map(item=>`<li><a href="announcements.html?source=${source}&amp;announcement=${encodeURIComponent(item.id)}">${esc(content(item.title))} ${testLabel(item,locale())}</a>${source==='official'?`<span>${esc(item.planningOnly?info().planning:info().source)}</span>`:''}</li>`).join('')}</ul>`:source==='demo'&&!communityAnnouncementsAvailable()?'':`<p>${esc(source==='demo'?courseWords().noneRelated:info().noneRelated)}</p>`}</section>`;
 }
 function mapFooterContent() {
   const r=str(),geo=geographicStations.find(p=>p.id===selected);
@@ -118,7 +119,13 @@ function setMapStatus(status) {
   node.innerHTML=status==='ready'?'':`<span>${esc(str()[status==='error'?'loadError':status==='partial'?'partial':'loading'])}</span>${status==='error'||status==='partial'?`<button type="button" id="geo-retry">${esc(str().retry)}</button><button type="button" data-view="schematic">${esc(str().schematic)}</button>`:''}`;
   syncCoursePanel();
   if((status==='ready'||status==='partial')&&pendingBusinessPreview){const id=pendingBusinessPreview;pendingBusinessPreview=null;geographic?.previewBusiness(id,{pinned:true,focus:false});}
-  if(status==='error'&&pendingBusinessPreview){const trigger=document.getElementById('sketch-business-'+pendingBusinessPreview);pendingBusinessPreview=null;if(trigger)openBusinessPreview(trigger,true,false);}
+  if(status==='error'&&pendingBusinessPreview){const id=pendingBusinessPreview;
+    const shop=communityBusinesses().find(item=>item.id===id);
+    const trigger=document.getElementById('sketch-business-'+id)??communityBusinesses()
+      .filter(item=>shop?.entranceId&&item.entranceId===shop.entranceId)
+      .map(item=>document.getElementById('sketch-business-'+item.id)).find(Boolean);
+    pendingBusinessPreview=null;
+    if(trigger)openBusinessPreview(trigger,true,false,id);}
 }
 function startGeographic() {
   geographic?.dispose();setMapStatus('loading');
@@ -185,9 +192,9 @@ main.addEventListener('keydown',event=>{
   selectStation(next.id);target.closest('svg').querySelector(`[data-station="${next.id}"]`)?.focus({preventScroll:true});
 });
 motion.addEventListener('change',syncMotion);document.addEventListener('visibilitychange',syncMotion);
-function openBusinessPreview(trigger,pinned=false,focus=pinned){
-  const id=trigger.dataset.businessPreview,prefix=trigger.id.startsWith('sketch-business-')?'sketch-business-':'preview-business-';
-  businessPreview.open(id,{pinned,focus,trigger,anchor:currentId=>document.getElementById(prefix+currentId)?.getBoundingClientRect()??null});
+function openBusinessPreview(trigger,pinned=false,focus=pinned,id=trigger.dataset.businessPreview){
+  const prefix=trigger.id.startsWith('sketch-business-')?'sketch-business-':'preview-business-';
+  businessPreview.open(id,{pinned,focus,trigger,anchor:currentId=>(document.getElementById(prefix+currentId)??trigger)?.getBoundingClientRect()??null});
 }
 main.addEventListener('pointerover',event=>{const trigger=event.target.closest('[data-business-preview]');if(trigger&&event.pointerType!=='touch'&&matchMedia('(hover: hover)').matches)openBusinessPreview(trigger);});
 main.addEventListener('pointerout',event=>{const trigger=event.target.closest('[data-business-preview]');if(trigger&&!trigger.contains(event.relatedTarget))businessPreview.scheduleClose();});

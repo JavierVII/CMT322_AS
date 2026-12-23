@@ -51,7 +51,7 @@ export async function feedbackController(page,query,{storage=memoryStorage(),sub
  const base=`https://example.test/${page}.html?${query}`,location={href:base,search:new URL(base).search,pathname:new URL(base).pathname,assigned:null,assign(value){this.assigned=String(value);}};
  const history={replaceState(_state,_title,value){const url=new URL(value,location.href);location.href=url.href;location.search=url.search;location.pathname=url.pathname;}};
  const words=(key,vars={})=>{let value=remoteFeedbackStrings[language]?.[key]??dictionaries[language]?.[key]??key;for(const [name,item]of Object.entries(vars))value=value.replaceAll(`{${name}}`,String(item));return value;};
- const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
+ const context=vm.createContext({localStorage:storage, RECEIPT_PREFIX:feedbackAPI.RECEIPT_PREFIX, ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
   ...feedbackStore,...feedbackAPI,locations,legacyLocations,sampleFeedback,getDataSource,withDataSource,stakeholderText,sampleRoleKey,
   initLayout(){},revealReference(){},content:value=>typeof value==='string'?value:value?.[language]??value?.en??'',esc:escape,formatDate:value=>String(value),locale:()=>language,onLocaleChange:fn=>localeListeners.push(fn),t:words,remoteError:error=>words(error),
   a:key=>accountStrings[key]?.[['en','ms','zh-Hans','zh-Hant'].indexOf(language)]??key,
@@ -59,7 +59,7 @@ export async function feedbackController(page,query,{storage=memoryStorage(),sub
   loginURL:()=>'/login?'+new URLSearchParams({source:new URL(location.href).searchParams.get('source')||'demo',returnTo:location.pathname+location.search}),
   createFeedbackStore:options=>feedbackStore.createFeedbackStore({...options,storage}),createSubmission:(values,source,lang)=>feedbackAPI.createSubmission(values,source,lang,webcrypto),saveReceipt:(id,key,source)=>feedbackAPI.saveReceipt(id,key,source,storage),readReceipt:id=>feedbackAPI.readReceipt(id,storage),
   submitFeedback:async payload=>{submitCalls.push(payload);return submit?.(payload)??{ok:false,error:'unavailable',ambiguous:true};},lookupFeedback:async(id,key)=>{lookupCalls.push({id,key});return lookup?.(id,key)??{ok:false,error:'notFound'};},
-  document,window:{location,history,addEventListener:(event,callback)=>windowListeners.set(event,callback)},navigator:{clipboard:{writeText:async()=>{}}},CustomEvent:class{constructor(type){this.type=type;}},URL,URLSearchParams,Date,console,
+  document,window:{location,history,confirm:()=>true,alert(){},addEventListener:(event,callback)=>windowListeners.set(event,callback)},navigator:{clipboard:{writeText:async()=>{}}},CustomEvent:class{constructor(type){this.type=type;}},URL,URLSearchParams,Date,console,
  });
  const source=(await readFile(new URL(`../../assets/js/${page}.js`,import.meta.url),'utf8')).replace(/^import .*;\r?\n/gm,'');
  const api=vm.runInContext(`${source}\n({state,render${page==='track'?',runQuery':''}})`,context);
