@@ -1,3 +1,4 @@
+import {businessDirectoryLink} from '../../assets/js/navigation-context.js';
 import {testLabel} from '../../assets/js/portal-context.js';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
@@ -6,7 +7,7 @@ import {scenarioReferences,scenarioReferenceForStation,scenarioForStation} from 
 import {impactOverlay} from '../../assets/js/impact-overlay.js';
 import {courseStrings} from '../../assets/js/course-strings.js';
 export async function courseRenderer({scenarios=()=>[],businesses=()=>[],announcements=()=>[],language=()=> 'en'}={}){
- const context=vm.createContext({testLabel,demoAsOf,scenarioReferences,scenarioReferenceForStation,
+ const context=vm.createContext({businessDirectoryLink,testLabel,demoAsOf,scenarioReferences,scenarioReferenceForStation,
   communityScenarios:scenarios,scenarioForStation:id=>scenarioForStation(id,scenarios()),
   impactOverlay:options=>impactOverlay({...options,scenarios:scenarios(),businesses:businesses(),language:language()}),
   businessesForStation:id=>businesses().filter(item=>item.stationId===id),communityBusinessesAvailable:()=>true,businessStationEmptyText:()=> 'No businesses at this station',

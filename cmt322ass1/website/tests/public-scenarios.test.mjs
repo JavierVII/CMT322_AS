@@ -122,7 +122,7 @@ test('identical current-language business access notes are shown once without lo
   assert.equal(countText(html,escapeText(first.accessNote[lang])),1);assert.equal(countText(html,'class="course-shared-access"'),1);
   assert.ok(!html.includes('<b>use the gate</b>'));assert.ok(!html.includes(escapeText(outside.accessNote[lang])));
   for(const item of [first,second]){assert.ok(html.includes(`business=${item.id}`));assert.ok(html.includes(item.name[lang]));}
-  assert.match(html,/class="course-business is-selected"><a href="directory\.html\?source=demo&amp;business=DB02"/);
+  assert.match(html,/class="course-business is-selected"><a href="directory\.html\?source=demo&amp;business=DB02&amp;station=S07"/);
   assert.ok(html.includes('course-business-selection'));
   assert.ok(html.includes(courseStrings[lang].open));assert.ok(html.includes(courseStrings[lang].closed));
  }

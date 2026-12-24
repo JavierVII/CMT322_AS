@@ -152,11 +152,45 @@ for(const lang of locales)test('Q05 Q18 Q19 directory and grouped shop access '+
   const sketch=page.localScenarioSketch(stores[0].stationId,{hoarding:true,pedestrian:true,detour:true});
   assert.equal(sketch.split('data-business-preview=').length,2);
   assert.ok(sketch.includes('sketch-business-'+entrance));
+  assert.ok(sketch.includes(`business=${entrance}&amp;station=${stores[0].stationId}"`));
   for(const shop of stores){
    const preview=businessPreviewMarkup(stores,shop.id,lang);
-   assert.ok(preview.includes('business='+shop.id));
+   assert.ok(preview.includes(`business=${shop.id}&amp;station=${shop.stationId}"`));
    assert.ok(preview.includes('business-preview-choice'));
    assert.ok(preview.includes(testLabel({publication:'test'},lang)));
   }
+ }
+});
+
+test('N04 · closing a map preview keeps its mapped station, unfiltered directory links stay unfiltered',async()=>{
+ const {businessPreviewMarkup}=await import('../assets/js/business-preview.js');
+ const shops=records();
+ for(const lang of locales){
+  for(const id of ['DB01','DB07']){
+   const shop=shops.find(item=>item.id===id);
+   const html=businessPreviewMarkup(shops,id,lang);
+   const query=html.match(/href="directory\.html\?([^"]+)"/)[1].replaceAll('&amp;','&');
+   const app=await directoryController(query);
+   app.language(lang);app.setSnapshot(shops);
+   assert.equal(app.state().activeBusinessId,id);
+   assert.equal(app.dialog.open,true);
+   app.dialog.close();
+   const params=new URL(app.location.href).searchParams;
+   assert.equal(params.get('source'),'demo');
+   assert.equal(params.get('station'),shop.stationId);
+   assert.equal(params.has('business'),false);
+   const reloaded=await directoryController(params.toString());
+   reloaded.setSnapshot(shops);
+   for(const view of [app,reloaded]){
+    assert.equal(view.dialog.open,false);
+    assert.equal(view.state().selectedStation,shop.stationId);
+    const shown=[...view.get('business-list').innerHTML.matchAll(/data-business="([^"]+)"/g)].map(m=>m[1]).sort();
+    assert.deepEqual(shown,shops.filter(item=>item.stationId===shop.stationId).map(item=>item.id).sort());
+   }
+  }
+  const direct=await directoryController('source=demo&business=DB01');
+  direct.language(lang);direct.setSnapshot(shops);direct.dialog.close();
+  assert.equal(direct.state().selectedStation,'all');
+  assert.equal(new URL(direct.location.href).searchParams.has('station'),false);
  }
 });

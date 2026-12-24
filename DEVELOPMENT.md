@@ -5,7 +5,16 @@
 **公网网站：[MutiaLine Hub](https://mutialine-hub.hanbowen9698397.chatgpt.site/)**
 **管理员入口：[管理工作台](https://mutialine-hub.hanbowen9698397.chatgpt.site/admin?source=demo)**
 
-仓库同步基线为已发布的 **第 58 版**（Sites 源提交 `7fbafac16cf98e44e62a69f2ad6be08f7e7909a1`），同时包含随后整理的需求确认及验收记录。GitHub 保存源码；现有公网网站运行在 Sites 托管环境。推送 GitHub 不会自动重新部署网站。
+## 发布基线
+
+截至 2026-12-24，最近核实的公网版本为 **Sites 第 58 版**。本节统一记录两套来源编号。
+
+| 来源 | 标识 | 用途 |
+| --- | --- | --- |
+| Sites 源提交 | `7fbafac16cf98e44e62a69f2ad6be08f7e7909a1` | 对应已发布的托管工程 |
+| GitHub 同步基线 | [`e379dfe`](https://github.com/JavierVII/CMT322_AS/commit/e379dfe3481f524fbffd91f054583357d1fa0105) | 包含同步源码、课程材料及验收记录 |
+
+[12 月 24 日分支复测](docs/MutiaLine-QA-followup-20261224.md)记录此基线之后的本地修复。推送分支或合并 GitHub PR 都不会自动更新 Sites。后续发布时，在核实原站版本、Sites 源提交和对应 GitHub 提交后更新本表。
 
 ## 功能
 
@@ -33,7 +42,7 @@
 
 ## 本地预览
 
-建议 Node.js **24.x**；完整工程最低要求以 `hosting/package.json` 的 engines 为准。测试使用 Node 内置 SQLite。
+建议使用 Node.js **24.x** 和 npm。最低版本见 [托管工程依赖声明](cmt322ass1/hosting/package.json)。测试使用 Node 内置 SQLite，完整复跑步骤见[测试与证据](#测试与证据)。
 
 ### 仅预览界面
 
@@ -82,21 +91,33 @@ npm run build
 
 ## 测试与证据
 
-在 `website/` 运行：
+### 从干净副本复跑
+
+从检出的仓库根目录打开 PowerShell。使用当前分支自带的 `package-lock.json`，保留开发依赖和平台可选依赖。完整测试会读取本仓库的迁移文件和安装后的 Supabase SDK，使用本地测试身份。无需生产凭证或线上数据库。
 
 ```powershell
+git rev-parse --short HEAD
+node --version
+npm --version
+Set-Location cmt322ass1/hosting
+npm run install:ci
+Set-Location ../website
+node scripts/check-service-parity.mjs ../hosting
+$env:TZ = 'UTC'
+$env:MUTIALINE_MIGRATIONS_DIR = (Resolve-Path ../hosting/drizzle).Path
+$sdk = (Resolve-Path ../hosting/node_modules/@supabase/supabase-js/dist/index.mjs).Path
+$env:MUTIALINE_AUTH_SDK_MODULE = ([System.Uri]::new($sdk)).AbsoluteUri
 node --test tests/*.test.mjs
+Set-Location ../hosting
+npm run lint
+npm run build
 ```
 
-若同时校验真实部署迁移和已安装 Supabase SDK，在 PowerShell 中先设置：
+先检查副本，再进行任何同步。如有差异，核对 `website/` 和 `hosting/` 的改动后再按[运行与构建](cmt322ass1/hosting/README.md#运行与构建)同步。检查通过时，6 个服务模块、9 个共享模块以及页面和资源均应一致。记录日期、提交、Node 与 npm 版本、测试通过／失败／跳过数和构建结果。遇到失败先保留首条错误。
 
-```powershell
-$env:MUTIALINE_MIGRATIONS_DIR=(Resolve-Path ../hosting/drizzle).Path
-$env:MUTIALINE_AUTH_SDK_MODULE=([System.Uri](Resolve-Path ../hosting/node_modules/@supabase/supabase-js/dist/index.mjs).Path).AbsoluteUri
-node --test tests/*.test.mjs
-```
+### 历史记录
 
-[证据索引](cmt322ass1/website/docs/partb-security-2026-12-05/EVIDENCE-INDEX.md)区分本地、真实公网接口、真实浏览器和发布结果。[第 58 版修复记录](docs/MutiaLine-QA-v58.md)包含第 57 版公网闲置、登录回跳与并发反馈实测，以及断线后的私人内容保护。当前自动测试 460 项通过，0 项跳过。[第 57 版复验记录](docs/MutiaLine-QA-v57.md)覆盖 11 项遗留问题及边界场景，455 项自动测试通过，0 项跳过。完整仓库构建会核对服务端、共享模块与页面资源。手动核对请在 website 目录运行 `node scripts/check-service-parity.mjs ../hosting`。
+[证据索引](cmt322ass1/website/docs/partb-security-2026-12-05/EVIDENCE-INDEX.md)区分本地、真实公网接口、真实浏览器和发布结果。[第 58 版修复记录](docs/MutiaLine-QA-v58.md)包含第 57 版公网闲置、登录回跳与并发反馈实测，以及断线后的私人内容保护。该版自动测试 460 项通过，0 项跳过。[第 57 版复验记录](docs/MutiaLine-QA-v57.md)覆盖 11 项遗留问题及边界场景，455 项自动测试通过，0 项跳过。
 
 [第 56 版复验记录](docs/MutiaLine-QA-v56.md)列出 Q01–Q20 的验证范围和未测项。该版 434 项自动测试通过，0 项跳过。此前第 54 版全套为 431 项通过；v54 公网 API 为 192 项断言通过，另有 16 项托管检查和 96 项定向本地安全检查。这些是各自日期和范围的结果，不能相加当作一次完整浏览器验收。
 

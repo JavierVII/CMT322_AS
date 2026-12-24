@@ -617,3 +617,23 @@ test('repeated admin session failure never promises a preserved draft and can re
  assert.equal(h.app.state.session.authorized,true);
  assert.equal(h.app.state.sessionError,'');
 });
+
+test('N03 · current status has a separate accessible hint only when retaining it',async()=>{
+ const h=await admin();
+ h.app.state.record.status='In Review';
+ for(const lang of locales){
+  h.setLanguage(lang);
+  const hint=h.context.adminStrings[lang].retainStatus;
+  for(const status of ['In Review','In Progress','Resolved','In Review']){
+   h.listeners.change({target:{id:'admin-next-status',value:status,dataset:{}}});
+   const html=h.get('admin-main').innerHTML;
+   const select=html.match(/<select id="admin-next-status"[^>]*>[\s\S]*?<\/select>/)[0];
+   assert.ok(!select.includes(hint));
+   assert.ok(select.includes(`value="${status}" selected`));
+   assert.equal(select.includes('aria-describedby="admin-retain-status"'),status==='In Review');
+   assert.equal(html.includes(`id="admin-retain-status" class="admin-help">${hint}</p>`),status==='In Review');
+   assert.equal(h.app.state.record.status,'In Review');
+  }
+ }
+ assert.equal(h.writes.length,0);
+});

@@ -10,3 +10,11 @@ export function withDataSource(page, source, parameters = {}) {
   }
   return `${page}?${query}`;
 }
+
+// A map preview opens one shop inside its station's directory. Closing the
+// detail dialog removes only the business parameter, leaving this filter intact.
+export function businessDirectoryLink(source, businessId, stationId) {
+  const base = withDataSource('directory.html', source);
+  const station = stationId ? `&station=${encodeURIComponent(stationId)}` : '';
+  return `${base}&business=${encodeURIComponent(businessId)}${station}`;
+}

@@ -136,3 +136,16 @@ test('remote feedback UI has the same complete keys in all four languages', () =
     assert.ok(Object.values(dictionary).every(value => typeof value === 'string' && value.trim()));
   }
 });
+
+test('legacy storage refusals suppress stale receipts until the same ID is explicitly saved',()=>{
+  const id='FB-20261023-12345678', other='FB-20261023-87654321';
+  const records=new Map();
+  const storage={setItem:(k,v)=>records.set(k,v),getItem:k=>records.get(k)??null,removeItem:k=>records.delete(k)};
+  const key='a'.repeat(64);
+  saveReceipt(id,key,'demo',storage);
+  for(const entry of [id,other]) storage.setItem('mutialine.forget.'+entry,'1');
+  assert.equal(readReceipt(id,storage),null);
+  assert.equal(saveReceipt(id,key,'demo',storage),true);
+  assert.equal(readReceipt(id,storage).queryToken,key);
+  assert.equal(storage.getItem('mutialine.forget.'+other),'1');
+});

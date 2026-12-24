@@ -2,7 +2,7 @@
 
 现行范围：PRD V1.10 及先行增量；六公众主页面、五公众功能、四语，另有工程介绍、账户和管理员辅助页面。
 
-完整项目、部署、认证、数据库和测试说明见仓库根 [README](../../README.md)，完整后端构建工程在同级 [hosting/](../hosting/README.md)。
+[开发指南](../../DEVELOPMENT.md)记录[发布基线](../../DEVELOPMENT.md#发布基线)、认证和数据库说明。完整后端构建工程在同级 [hosting/](../hosting/README.md)。
 
 ## 界面预览
 
@@ -10,13 +10,13 @@
 
 ## 编辑与测试
 
-HTML、assets、server 和 tests 在此维护。修改后进入 `../hosting/` 运行 `node scripts/sync-portal.mjs`，然后构建。自动化：`node --test tests/*.test.mjs`。如需验证部署 SQL 和官方 SDK，使用根 README 中的可选环境设置。
+HTML、assets、server 和 tests 在此维护。修改后进入 `../hosting/` 运行 `node scripts/sync-portal.mjs`，然后构建。自动化：`node --test tests/*.test.mjs`。校验迁移 SQL 和已安装 SDK 时，使用[干净副本复跑步骤](../../DEVELOPMENT.md#从干净副本复跑)。
 
 ## 当前资料
 
 - [最新增量 PRD](../PRD-MutiaLine-Hub-V1.10.md)
 - [验收证据与未测范围](docs/partb-security-2026-12-05/EVIDENCE-INDEX.md)
-- [第 54 版发布记录](docs/partb-session-2026-12-04/PUBLIC-VERIFICATION-DEPLOYMENT.md)
+- [历史归档 · 第 54 版发布记录](docs/partb-session-2026-12-04/PUBLIC-VERIFICATION-DEPLOYMENT.md)
 - [Google 登录恢复验证](docs/google-login-2026-12-09/VERIFICATION.md)
 - [API 合同](server/README.md)
 - [图片署名](assets/images/SOURCES.md)

@@ -41,6 +41,7 @@ const selectChevron = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" s
 function readInput() {
   const form = document.querySelector('#feedback-form');
   if (!form) return;
+  state.remember = document.getElementById('remember-key').checked;
   for (const field of fieldOrder) state.values[field] = field === 'consent' ? form.elements[field].checked : form.elements[field].value;
   document.querySelectorAll('[data-feedback-disclosure]').forEach(details => {
     state.disclosures[details.dataset.feedbackDisclosure] = details.open;
@@ -77,7 +78,7 @@ function render() {
     <div class="feedback-layout">
       <section class="feedback-main feedback-form-section" aria-labelledby="feedback-form-title">
         <div class="feedback-section-heading"><h2 id="feedback-form-title">${e(t('fb.formTitle'))}</h2><p class="muted">${e(t('fb.required'))}</p></div>
-        ${Object.keys(state.errors).length ? `<p class="notice notice-warning" role="alert">${e(t('fb.errorSummary'))}</p>` : ''}
+        ${Object.keys(state.errors).length ? `<p id="feedback-error-summary" class="notice notice-warning" role="alert">${e(t('fb.errorSummary'))}</p>` : ''}
         ${state.failure ? `<div class="notice notice-warning" id="submit-error" role="alert" tabindex="-1"><p>${e(remoteError(state.failure))}</p>${state.uncertain ? `<p>${e(t('retryNote'))}</p>` : ''}</div>` : ''}
         <form id="feedback-form" novalidate>
           <fieldset class="feedback-fields" ${state.busy || state.uncertain ? 'disabled' : ''}>
@@ -139,31 +140,55 @@ function render() {
   revealReference(main);
   const form = document.querySelector('#feedback-form');
   function checkField(input) {
-    const field=input.name;
-    if (!['title','description','email'].includes(field)) return;
-    readInput();
-    const error=validateFeedback(state.values,locationIds).errors[field];
-    const id=field+'-error';
-    document.getElementById(id)?.remove();
-    const ids=(input.getAttribute('aria-describedby')||'').split(' ').filter(v=>v&&v!==id);
-    if(error){
-      state.errors[field]=error;
-      input.closest('.field').insertAdjacentHTML('beforeend',errorFor(field));
-      input.setAttribute('aria-invalid','true');
+    const field = input.name;
+    if (!fieldOrder.includes(field)) return;
+    const error = validateFeedback(state.values, locationIds).errors[field];
+    const id = field + '-error';
+    const existing = document.getElementById(id);
+    const ids = (input.getAttribute('aria-describedby') || '').split(' ').filter(v => v && v !== id);
+    if (error) {
+      state.errors[field] = error;
+      if (existing) existing.textContent = t(`fb.error.${error}`);
+      else if (field === 'consent') input.closest('.consent-row').insertAdjacentHTML('afterend', errorFor(field));
+      else input.closest('.field').insertAdjacentHTML('beforeend', errorFor(field));
+      input.setAttribute('aria-invalid', 'true');
       ids.push(id);
     } else {
+      existing?.remove();
       delete state.errors[field];
       input.removeAttribute('aria-invalid');
+      if (existing && !Object.keys(state.errors).length) {
+        document.getElementById('feedback-error-summary')?.remove();
+        if (state.failure === 'validation') {
+          state.failure = null;
+          document.getElementById('submit-error')?.remove();
+        }
+      }
     }
-    input.setAttribute('aria-describedby',ids.join(' '));
+    if (ids.length) input.setAttribute('aria-describedby', ids.join(' '));
+    else input.removeAttribute('aria-describedby');
   }
-  form.addEventListener('focusout', event=>checkField(event.target));
-  form.addEventListener('input', event => {
-    state.remember=form.querySelector('#remember-key').checked;
-    if(state.errors[event.target.name])checkField(event.target);
+  const textFields = ['title', 'description', 'email'];
+  form.addEventListener('focusout', event => {
+    if (textFields.includes(event.target.name)) {
+      readInput();
+      checkField(event.target);
+    }
+  });
+  form.addEventListener('change', event => {
+    if (!['locationId', 'category', 'consent'].includes(event.target.name)) return;
     readInput();
-    document.querySelector('#description-count').textContent = t('fb.count', { count: codePointLength(state.values.description.trim()) });
-    document.querySelector('#location-help').textContent = t(state.values.locationId === 'S17' ? 'fb.locationPending' : 'fb.locationHelp');
+    checkField(event.target);
+    if (event.target.name === 'locationId') {
+      document.querySelector('#location-help').textContent = t(state.values.locationId === 'S17' ? 'fb.locationPending' : 'fb.locationHelp');
+    }
+  });
+  form.addEventListener('input', event => {
+    readInput();
+    if (textFields.includes(event.target.name) && state.errors[event.target.name]) checkField(event.target);
+    if (event.target.name === 'description') {
+      document.querySelector('#description-count').textContent = t('fb.count', { count: codePointLength(state.values.description.trim()) });
+    }
   });
   form.addEventListener('submit', async event => {
     event.preventDefault();

@@ -1,3 +1,4 @@
+import {businessDirectoryLink} from './navigation-context.js';
 import {testLabel} from './portal-context.js';
 const copy = {
   en: { preview:'Business preview', close:'Close business preview', details:'View details', hours:'Opening hours', access:'Entrance & access', choose:'Businesses at this access point', open:'Open during works', closed:'Temporarily closed' },
@@ -20,7 +21,7 @@ export function businessPreviewMarkup(records, id, lang='en', source='demo') {
     <div class="business-preview-meta"><span class="business-preview-status${closed?' is-closed':''}">${escape(closed?words.closed:words.open)}</span><span>${escape(item.stationId)} · ${escape(text(item.locationText,lang))}</span></div>
     ${group.length>1?`<div class="business-preview-choice"><label for="business-preview-choice">${escape(words.choose)}</label><select id="business-preview-choice">${group.map(record=>`<option value="${escape(record.id)}" ${record.id===id?'selected':''}>${escape(text(record.name,lang))} ${testLabel(record,lang)}</option>`).join('')}</select></div>`:''}
     <dl class="business-preview-facts"><div><dt>${escape(words.hours)}</dt><dd>${escape(text(item.openingHours,lang))}</dd></div><div><dt>${escape(words.access)}</dt><dd class="business-preview-access">${escape(text(item.accessNote,lang))}</dd></div></dl>
-    <a id="business-preview-details" class="business-preview-details" href="directory.html?source=${escape(source)}&amp;business=${encodeURIComponent(item.id)}">${escape(words.details)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>`;
+    <a id="business-preview-details" class="business-preview-details" href="${escape(businessDirectoryLink(source,item.id,item.stationId))}">${escape(words.details)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>`;
 }
 
 // Shared by geographic markers, the fallback sketch and the keyboard-accessible
