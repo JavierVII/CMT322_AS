@@ -148,6 +148,7 @@ function showAnnouncement(item, trigger) {
   detailURL('announcement',item.id);
   document.getElementById('announcement-unknown').hidden=true;
   openDialog({
+    recordId: item.id,
     title: () => content(item.title),
     trigger,
     render: () => `<div class="announcement-detail-meta"><span class="badge badge-${esc(item.category)}">${esc(t(`category.${item.category}`))}</span>${originBadge(item)}${isDemo(item) ? `<span class="badge status-${esc(item.currentStatus)}">${esc(evidenceNote(item))}</span>` : ''}<span class="announcement-publication">${esc(publicationLabel(item))}: ${dateHtml(item.publishAt)}</span></div>${isDemo(item) ? '' : `<p class="announcement-evidence">${esc(evidenceNote(item))}</p>`}

@@ -151,7 +151,7 @@ body[data-page='announcements'] .page-heading .lead, body[data-page='directory']
   body[data-page='announcements'] .page-heading h1, body[data-page='directory'] .page-heading h1 { font-size: 36px; max-width: 91%; }
   body[data-page='announcements'] .page-heading .lead, body[data-page='directory'] .page-heading .lead { max-width: 94%; }
   /* The traffic photo has a deeper right-hand cutout than the LRT image. */
-  body[data-page='announcements'] .page-heading h1 { max-width: 82%; font-size: 32px; }
+  body[data-page='announcements'] .page-heading h1 { max-width: 82%; font-size: clamp(24px, 7.5vw, 32px); }
   body[data-page='announcements'] .page-heading .lead { max-width: 75%; }
   .reference-announcement-section, .reference-business-section { padding: 0 0 64px; }
   .reference-filter-rail .filter-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

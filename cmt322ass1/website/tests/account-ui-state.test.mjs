@@ -12,7 +12,11 @@ class Element {
   setAttribute(key,value){this.attributes[key]=value;}
   getAttribute(key){return this.attributes[key];}
   removeAttribute(key){delete this.attributes[key];}
-  focus(){}
+  focus(){this.focused=true;}
+  scrollIntoView(){this.revealed=true;}
+  closest(){return null;}
+  after(node){node.afterField=this;}
+  before(node){node.afterField=null;}
   checkValidity(){return true;}
   reset(){for(const input of this.children){if(input.type!=='checkbox')input.value='';input.checked=false;}}
   querySelectorAll(selector){if(selector.includes('stakeholder'))return this.children.filter(el=>el.name==='stakeholder'&&(!selector.includes(':checked')||el.checked));return this.children;}
@@ -202,4 +206,31 @@ test('an older account session read cannot restore its admin shortcut after a co
 test('account-change guidance is defined in all four supported languages',async()=>{
   const source=(await readFile(new URL('../assets/js/account-strings.js',import.meta.url),'utf8')).replace(/^import .*;\r?\n/gm,'').replaceAll('export const ','const ');
   const strings=vm.runInNewContext(`${source}\naccountStrings`,{locale:()=> 'en'});assert.equal(strings.errorSessionChanged.length,4);assert.ok(strings.errorSessionChanged.every(value=>typeof value==='string'&&value.length>10));assert.notEqual(strings.errorSessionChanged[2],strings.errorSessionChanged[3]);
+});
+
+test('inline validation follows the invalid field and clears without submitting credentials',async()=>{
+  const app=await controller('auth',{initial:null});
+  const form=app.get('login-form');
+  const {email,password}=form.elements;
+  const status=app.get('auth-status');
+  email.checkValidity=()=>false;
+  password.checkValidity=()=>false;
+  await app.submit(form);
+  assert.equal(status.afterField,email);
+  assert.equal(email.getAttribute('aria-errormessage'),'auth-status');
+  assert.equal(email.getAttribute('aria-invalid'),'true');
+  assert.equal(email.focused,true);
+  assert.equal(status.hidden,false);
+  app.setLanguage('ms');
+  assert.equal(status.afterField,email);
+  app.emitDocument('input',{target:email});
+  assert.equal(status.afterField,null);
+  assert.equal(status.hidden,true);
+  assert.equal(email.getAttribute('aria-invalid'),undefined);
+  email.checkValidity=()=>true;
+  await app.submit(form);
+  assert.equal(status.afterField,password);
+  assert.equal(password.focused,true);
+  assert.equal(email.getAttribute('aria-errormessage'),undefined);
+  assert.equal(app.calls.some(call=>call.path==='/api/auth/login'),false);
 });

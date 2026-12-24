@@ -94,6 +94,22 @@ function syncInformation() {
   if(!impactVisible()||!layers.pedestrian){pendingBusinessPreview=null;businessPreview.close();}else businessPreview.sync();
   setFooterContent(mapFooterContent);
 }
+// Move only the scenario strip, never the document or the station selector.
+function revealSelectedScenario() {
+  const strip = main.querySelector('.scenario-list');
+  const selectedCard = strip?.querySelector('[aria-pressed="true"]');
+  if (!selectedCard || strip.scrollWidth <= strip.clientWidth) return;
+  const viewport = strip.getBoundingClientRect();
+  const card = selectedCard.getBoundingClientRect();
+  const inset = 4; // match the focus padding on both ends of the strip
+  if (card.left < viewport.left + inset) {
+    strip.scrollLeft += card.left - viewport.left - inset;
+  } else if (card.right > viewport.right - inset) {
+    strip.scrollLeft += card.right - viewport.right + inset;
+  }
+}
+window.addEventListener('resize',revealSelectedScenario);
+
 function selectStation(id,fly=true,{fromAnnouncement=false,fromBusiness=false}={}) {
   if(!stations.some(s=>s.id===id))return;
   pendingBusinessPreview=null;businessPreview.close();
@@ -101,6 +117,7 @@ function selectStation(id,fly=true,{fromAnnouncement=false,fromBusiness=false}={
   if(!fromBusiness){businessLocationPending=null;linkedBusinessId=null;selectedBusiness=null;selectedEntranceId=null;businessUnavailable=false;main.querySelector('#business-load-message').innerHTML=businessStatus();}
   selected=id;main.querySelectorAll('[data-station]').forEach(node=>node.setAttribute('aria-pressed',String(node.dataset.station===id)));
   main.querySelectorAll('[data-demo-scenario]').forEach(node=>node.setAttribute('aria-pressed',String(node.dataset.demoScenario===scenarioReferenceForStation(id)?.id)));
+  revealSelectedScenario();
   main.querySelector('#station-select').value=id;main.querySelector('#station-details').innerHTML=details();geographic?.select(id,fly);construction?.select(id);syncInformation();updateURL();
   if(fly&&source==='demo'&&scenarioReferenceForStation(id))geographic?.fitOverlay();
 }
@@ -159,6 +176,7 @@ function render(preservePreview=false) {
   if(view!=='schematic')startGeographic();
   else {syncMotion();observer=new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting);syncMotion();},{threshold:.1});observer.observe(main.querySelector('.route-diagram-wrap'));}
   if(view==='schematic'&&pendingBusinessPreview){const trigger=document.getElementById('sketch-business-'+pendingBusinessPreview)||document.getElementById('preview-business-'+pendingBusinessPreview);pendingBusinessPreview=null;if(trigger)openBusinessPreview(trigger,true,false);}
+  revealSelectedScenario();
   setFooterContent(mapFooterContent);
   if(focus)document.getElementById(focus)?.focus({preventScroll:true});
 }
@@ -243,6 +261,7 @@ function syncScenarios(){
  const choices=main.querySelector('#scenario-choices');
  const focus=choices?.contains(document.activeElement)?document.activeElement.id:null;
  if(choices)choices.innerHTML=scenarioChoices(selected);
+ revealSelectedScenario();
  if(focus)document.getElementById(focus)?.focus({preventScroll:true});
  syncInformation();
 }

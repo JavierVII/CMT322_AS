@@ -54,8 +54,28 @@ body[data-page="map"] .course-route-guide[hidden],
 body[data-page="map"] .course-entrance-key[hidden] { display: none; }
 
 /* The same compact preview serves map pins and the accessible business list. */
-.business-preview { position: fixed; z-index: 1100; width: 324px; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); overflow: auto; overscroll-behavior: contain; padding: 24px; border-radius: 16px; background: #fff; color: #244b5c; box-shadow: 0 12px 40px rgba(17,47,61,.24); font: 16px/1.5 "PT Sans",system-ui,"Microsoft YaHei",sans-serif; }
-.business-preview h2 { margin: 0 28px 12px 0; color: #204959; font-size: 23px; line-height: 1.2; overflow-wrap: anywhere; }
+.business-preview { position: fixed; z-index: 1100; width: 324px; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); display: grid; grid-template-rows: auto minmax(0, 1fr); overflow: hidden; overscroll-behavior: contain; padding: 20px 8px 12px; border-radius: 16px; background: #fff; color: #244b5c; box-shadow: 0 12px 40px rgba(17,47,61,.24); font: 16px/1.5 "PT Sans",system-ui,"Microsoft YaHei",sans-serif; }
+.business-preview-scroll {
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 8px 16px 12px;
+  scroll-padding-block: 8px;
+}
+/* Very long shop names still leave space for controls and the details link. */
+.business-preview h2 {
+  margin: 0 44px 4px 16px;
+  color: #204959;
+  font-size: 23px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .business-preview-close { position: absolute; top: 6px; right: 6px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #345b6a; cursor: pointer; }
 .business-preview-close:hover { background: #edf3f5; }
 .business-preview svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }

@@ -25,11 +25,48 @@ const byId = (id) => document.getElementById(id);
 let sessionSequence = 0,
   privateRevision = 0;
 const context = () => ({ locale: locale(), returnTo, source });
-const message = (key, error = false) => {
+let validationField = null;
+// A mobile keyboard can shrink the visible area after the browser has
+// already focused a field. Reveal only the part that is actually obscured.
+function revealFocusedField() {
+  const input = document.activeElement;
+  if (!input?.matches('.auth-screen input') || window.innerWidth > 760) return;
+  const view = window.visualViewport;
+  const top = (view?.offsetTop ?? 0) + 12;
+  const bottom = top + (view?.height ?? window.innerHeight) - 24;
+  const rect = input.getBoundingClientRect();
+  const alert = input === validationField ? byId('auth-status') : null;
+  const end = alert?.getBoundingClientRect().bottom ?? rect.bottom;
+  const delta = Math.min(rect.top - top, Math.max(0, end - bottom));
+  if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: 'instant' });
+}
+window.addEventListener('resize', revealFocusedField);
+window.visualViewport?.addEventListener('resize', revealFocusedField);
+
+const message = (key, error = false, field = null) => {
+  const status = byId('auth-status');
+  if (validationField && validationField !== field) {
+    validationField.removeAttribute('aria-errormessage');
+    validationField.removeAttribute('aria-invalid');
+    byId('auth-session-retry').before(status);
+  }
+  validationField = field;
+  if (field) {
+    field.setAttribute('aria-invalid', 'true');
+    field.setAttribute('aria-errormessage', 'auth-status');
+    (field.closest('.auth-field, .password-field') || field).after(status);
+  }
   state.message = key;
   state.error = error;
   renderMessage();
+  if (field) {
+    field.focus();
+    revealFocusedField();
+  }
 };
+document.addEventListener('input', (event) => {
+  if (event.target === validationField) message('');
+});
 function renderMessage() {
   const el = byId('auth-status');
   el.hidden = !state.message;
@@ -94,7 +131,11 @@ function switchScreen(name, { focus = true, notice = '' } = {}) {
   );
   byId('verification-recipient').textContent = state.email;
   updateTitle();
-  if (focus) document.querySelector(`#screen-${name} h1`)?.focus({ preventScroll: true });
+  if (focus) {
+    const heading = document.querySelector(`#screen-${name} h1`);
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  }
 }
 function renderLanguage() {
   document.documentElement.lang = locale();
@@ -138,9 +179,7 @@ function validForm(form) {
   for (const input of form.querySelectorAll('input')) {
     input.removeAttribute('aria-invalid');
     if (!input.checkValidity()) {
-      input.setAttribute('aria-invalid', 'true');
-      message('errorValidation', true);
-      input.focus();
+      message('errorValidation', true, input);
       return false;
     }
   }
@@ -247,6 +286,10 @@ async function submit(form) {
     return;
   }
   if (!validForm(form)) return;
+  if (form.id === 'reset-form' && form.elements.password.value !== form.elements.confirmPassword.value) {
+    message('errorPasswordMatch', true, form.elements.confirmPassword);
+    return;
+  }
   const values = Object.fromEntries(new FormData(form));
   const actingUserId = state.session?.user?.id;
   const revision = privateRevision;
@@ -290,11 +333,6 @@ async function submit(form) {
       switchScreen('verify', { notice: 'recoverySent' });
     }
     if (form.id === 'reset-form') {
-      if (values.password !== values.confirmPassword) {
-        message('errorPasswordMatch', true);
-        form.elements.confirmPassword.focus();
-        return;
-      }
       await authRequest('/api/auth/password', { password: values.password });
       resetSecrets();
       state.session = {

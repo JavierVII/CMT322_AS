@@ -30,7 +30,8 @@ export async function mapController(query,{initialBusinesses=demoBusinesses,init
   // the real controller so its initialization and refresh/close calls run.
   const previewDocument={activeElement:null,addEventListener(){},removeEventListener(){}};
   const previewWindow={addEventListener(){},removeEventListener(){}};
-  const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:{dispatchEvent(){}}, detailURL(key,id){portal.detailURL(key,id,context);},
+  const viewport = new EventTarget();
+  const context=vm.createContext({ ...portal, portalWords:portal.words, TextEncoder, Event, window:viewport, detailURL(key,id){portal.detailURL(key,id,context);},
     location,history,URL,URLSearchParams,stations,geographicStations,geographicSources,demoScenarios,demoBusinesses,impactOverlay,scenarioForStation,scenarioReferences,scenarioReferenceForStation,
     document:{activeElement:null,hidden:false,querySelector:selector=>selector==='#main'?main:get(selector),getElementById:get,addEventListener(){}},
     initLayout(){},locale:()=>language,onLocaleChange(){},setFooterContent(){},t:key=>key,
@@ -51,6 +52,7 @@ export async function mapController(query,{initialBusinesses=demoBusinesses,init
   const source=(await readFile(new URL('../../assets/js/route-page.js',import.meta.url),'utf8')).replace(/^import .*;\r?\n/gm,'');
   const api=vm.runInContext(`${source}\n({render,selectStation,syncAnnouncements,state:()=>({selected,selectedBusiness,linkedBusinessId,businessUnavailable,layers,linkedAnnouncementId,announcementUnavailable,impactVisible:impactVisible(),overlay:overlay()})})`,context);
   return {...api,location,get,mapCalls,mapMounts,businessFocus,markup:()=>main.innerHTML,
+    resize(){viewport.dispatchEvent(new Event('resize'));},
     setScenarioSnapshot(value,nextStatus='ready'){scenarios=value;scenarioStatus=nextStatus;notifyScenario();},
     setBusinessSnapshot(value,nextStatus='ready'){businesses=value;businessStatus=nextStatus;notifyBusiness();},
     setLayer(key,checked){listeners.get('change')({target:{dataset:{layer:key},checked}});},

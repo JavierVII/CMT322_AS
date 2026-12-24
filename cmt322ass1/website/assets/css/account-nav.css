@@ -1,9 +1,19 @@
 .language-bar-inner { gap:22px; }
+[data-account-navigation] { min-height:44px; }
+.language-bar [data-account-navigation] { display:flex; align-items:center; justify-content:flex-end; }
+.account-pending { display:flex; align-items:center; min-height:44px; }
+.account-pending::before { content:''; width:84px; height:10px; border-radius:5px; background:#dce5e9; }
+.account-retry { background:none; padding:0; border:0; text-decoration:underline; text-underline-offset:4px; }
+.site-account-link[data-account-destination="recovery"] { white-space:normal; line-height:1.2; }
 .site-account-actions { display:flex; align-items:center; gap:9px; }
 .site-account-separator { color:#9aafb8; font-size:13px; }
 .site-account-link { display:inline-flex; align-items:center; gap:8px; min-height:44px; color:#285e75; font-size:14px; text-decoration:none; white-space:nowrap; }
 .site-account-link:hover { color:#0071a1; text-decoration:underline; text-underline-offset:5px; }
-.site-account-link svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
-.menu-account-entry { padding:10px 24px; border-top:1px solid #d7e1e6; }
-@media(min-width:1025px) { .menu-account-entry { display:none; } }
+.site-account-link svg { width:18px; height:18px; flex:none; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+.menu-account-entry { display:none; padding:10px 24px; border-top:1px solid #d7e1e6; }
 @media(max-width:767px) { .language-bar-inner { gap:8px; padding-inline:0; justify-content:space-between; } .language-bar .site-account-actions { gap:6px; } .language-bar .site-account-link { font-size:12px; gap:6px; } .language-bar .site-account-link svg { width:16px; } .language-bar .locale-button { font-size:13px; min-width:40px; padding-inline:6px; } }
+
+@media (max-width:370px) {
+  /* Keep both rows stable as the session changes between pending and ready. */
+  .language-bar [data-account-navigation] { flex-basis:100%; justify-content:center; }
+}

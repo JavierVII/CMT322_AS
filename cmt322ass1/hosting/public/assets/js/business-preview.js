@@ -18,10 +18,12 @@ export function businessPreviewMarkup(records, id, lang='en', source='demo') {
   const closed=item.operatingStatus==='temporarilyClosed';
   return `<button type="button" class="business-preview-close" id="business-preview-close" aria-label="${escape(words.close)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     <h2 id="business-preview-title">${escape(text(item.name,lang))} ${testLabel(item,lang)}</h2>
+    <div class="business-preview-scroll">
     <div class="business-preview-meta"><span class="business-preview-status${closed?' is-closed':''}">${escape(closed?words.closed:words.open)}</span><span>${escape(item.stationId)} · ${escape(text(item.locationText,lang))}</span></div>
     ${group.length>1?`<div class="business-preview-choice"><label for="business-preview-choice">${escape(words.choose)}</label><select id="business-preview-choice">${group.map(record=>`<option value="${escape(record.id)}" ${record.id===id?'selected':''}>${escape(text(record.name,lang))} ${testLabel(record,lang)}</option>`).join('')}</select></div>`:''}
     <dl class="business-preview-facts"><div><dt>${escape(words.hours)}</dt><dd>${escape(text(item.openingHours,lang))}</dd></div><div><dt>${escape(words.access)}</dt><dd class="business-preview-access">${escape(text(item.accessNote,lang))}</dd></div></dl>
-    <a id="business-preview-details" class="business-preview-details" href="${escape(businessDirectoryLink(source,item.id,item.stationId))}">${escape(words.details)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>`;
+    <a id="business-preview-details" class="business-preview-details" href="${escape(businessDirectoryLink(source,item.id,item.stationId))}">${escape(words.details)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>`;
 }
 
 // Shared by geographic markers, the fallback sketch and the keyboard-accessible
