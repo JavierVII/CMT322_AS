@@ -125,6 +125,7 @@ function showBusiness(item, trigger) {
   detailURL('business',item.id);
   document.getElementById('business-unknown').hidden=true;
   openDialog({
+    recordId: item.id,
     title: () => itemName(item),
     trigger,
     render: () => `<div class="business-detail-meta"><span>${esc(t(`category.${item.category}`))} ${testLabel(item,locale())}</span><span class="badge ${isDemo(item) ? `status-${esc(item.operatingStatus)}` : ''}">${esc(statusLabel(item))}</span>${isDemo(item) ? '' : `<span class="sample-tag">${esc(t('info.verifiedPlace'))}</span>`}</div>

@@ -9,6 +9,12 @@ const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charse
 const server=createServer(async(req,res)=>{
   try {
     const pathname=decodeURIComponent(new URL(req.url,'http://localhost:3220').pathname);
+    // This static preview has no authentication service. Explicitly report
+    // an unconfigured guest so the public navigation can still be previewed.
+    if (pathname === '/api/auth/session' && req.method === 'GET') {
+      res.writeHead(200, {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});
+      return res.end(JSON.stringify({ok:true, configured:false, authenticated:false, authorized:false}));
+    }
     const route=pathname==='/'?'/index.html':pages.has(pathname.slice(1))?pathname+'.html':pathname;
     const file=path.resolve(root,'.'+route);
     if (!file.startsWith(root) || path.relative(root,file).startsWith('..')) {res.writeHead(403);return res.end('Forbidden');}

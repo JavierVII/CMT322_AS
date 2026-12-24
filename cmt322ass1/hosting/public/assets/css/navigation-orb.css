@@ -1,16 +1,40 @@
 /* Shared public navigation: the right edge retracts towards the original logo. */
 html:has(.orb-navigation) { scroll-padding-top: 152px; }
+html:has(body:is([data-page="track"],[data-page="feedback"])) { scroll-padding-top: 16px; }
 #site-header.orb-navigation {
-  --nav-wide: min(1720px,calc(100% - 104px));
-  --nav-left: max(52px,calc((100% - 1720px)/2));
+  --nav-wide: calc(var(--portal-width) - 2 * var(--nav-inset));
+  --nav-left: calc((100% - var(--nav-wide)) / 2);
   --orb-size: 112px;
+}
+/* The photographs have 50px transparent corners at 1400px or 398px
+   intrinsic width. Match the rendered arc and keep the two insets equal. */
+body:is([data-page="home"],[data-page="announcements"],[data-page="directory"]) #site-header {
+  --photo-arc: calc(var(--frame-width) * 50 / 1400);
+  --nav-radius: max(0px, calc(var(--photo-arc) - var(--nav-inset)));
+}
+@media (min-width: 1025px) {
+  body:is([data-page="home"],[data-page="announcements"],[data-page="directory"]) #site-header {
+    --nav-inset: max(20px, calc(var(--photo-arc) - var(--nav-height) / 2));
+  }
+}
+@media (max-width: 767px) {
+  body:is([data-page="announcements"],[data-page="directory"]) #site-header {
+    --photo-arc: calc(var(--frame-width) * 50 / 398);
+    --nav-inset: max(12px, calc(var(--photo-arc) - var(--nav-height) / 2));
+  }
+  /* The mobile home carousel crops its photos into a 28px outer mask. */
+  body[data-page="home"] #site-header { --photo-arc: 28px; }
 }
 #site-header.orb-navigation .nav-shell {
   width: var(--nav-wide);
   height: var(--nav-height);
+  transition: box-shadow 280ms ease;
+}
+/* Animate a scroll collapse, never a breakpoint change or an open dialog. */
+#site-header.orb-navigation.is-scrolled .nav-shell:not(.menu-is-open) {
   transition: width 540ms var(--ease),height 440ms var(--ease),border-radius 440ms var(--ease),padding 440ms var(--ease),box-shadow 280ms ease;
 }
-body:not([data-page="map"]) #site-header.orb-navigation .nav-shell {
+body:not([data-page="map"]) #site-header.orb-navigation .nav-shell:not(.menu-is-open) {
   left: var(--nav-left);
   transform: none;
 }
@@ -92,18 +116,30 @@ body.menu-open #site-header.orb-navigation .nav-backdrop { opacity: 1; visibilit
   max-height: calc(100dvh - 40px);
   margin: 0;
   padding: 24px 28px;
-  display: block;
+  display: grid;
+  /* Override the bar's centered alignment so the grid can shrink on short screens. */
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: stretch;
   border-radius: 24px;
   background: #fff;
   color: var(--ink);
   backdrop-filter: none;
-  overflow-y: auto;
+  overflow: hidden;
   overscroll-behavior: contain;
   box-shadow: 0 12px 40px #173b4d26;
 }
 #site-header.orb-navigation .menu-is-open > .masthead { display: none; }
 #site-header.orb-navigation .menu-is-open .nav-orb { opacity: 0; visibility: hidden; pointer-events: none; transition-delay: 0ms; }
-#site-header.orb-navigation .menu-is-open .main-nav { display: block; width: 100%; max-width: none; margin: 0; opacity: 1; visibility: visible; transform: none; animation: none; transition: none; }
+#site-header.orb-navigation .menu-is-open .menu-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+  margin-inline: -10px;
+  padding: 0 10px 8px;
+  scroll-padding-block: 8px;
+}
+#site-header.orb-navigation .menu-is-open .main-nav { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); min-height: 0; min-width: 0; width: 100%; max-width: none; margin: 0; opacity: 1; visibility: visible; transform: none; animation: none; transition: none; }
 #site-header.orb-navigation .menu-is-open .menu-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 #site-header.orb-navigation .menu-is-open .brand-lockup { width: 188px; }
 #site-header.orb-navigation .menu-close { display: grid; place-items: center; width: 44px; height: 44px; padding: 8px; border: 1px solid #d7e1e6; border-radius: 50%; background: transparent; color: #285e75; }
@@ -121,26 +157,28 @@ body.menu-open #site-header.orb-navigation .nav-backdrop { opacity: 1; visibilit
 #site-header.orb-navigation .menu-is-open .menu-bottom { display: none; }
 #site-header.orb-navigation .menu-is-open :focus-visible { outline-color: #0071a1; }
 @media (max-width: 1024px) {
-  html:has(.orb-navigation) { scroll-padding-top: 140px; }
-  #site-header.orb-navigation { --nav-wide: calc(100% - 72px); --nav-left: 36px; --orb-size: 104px; }
-  #site-header.orb-navigation.is-scrolled .nav-shell { top: 12px; }
-  #site-header.orb-navigation .nav-shell.menu-is-open { inset: 12px auto auto var(--nav-left); max-height: calc(100dvh - 24px); }
+  html:has(.orb-navigation) { scroll-padding-top: 16px; }
+  #site-header.orb-navigation .nav-shell.menu-is-open { inset: 12px auto auto 24px; max-height: calc(100dvh - 24px); }
 }
 @media (max-width: 767px) {
-  #site-header.orb-navigation { --nav-wide: calc(100% - 48px); --nav-left: 24px; }
-  #site-header.orb-navigation .nav-shell.menu-is-open { width: var(--nav-wide); padding: 20px; }
+  #site-header.orb-navigation .masthead .brand { min-width: 0; flex-shrink: 1; }
+  #site-header.orb-navigation .masthead .brand-lockup { max-width: 100%; }
+  #site-header.orb-navigation .nav-shell.menu-is-open { inset-inline: 16px; width: auto; padding: 16px; }
+  #site-header.orb-navigation .menu-heading .brand { min-width: 0; flex-shrink: 1; }
+  #site-header.orb-navigation .menu-heading .brand-lockup { max-width: 100%; }
+  #site-header.orb-navigation .menu-is-open .locale-label select { min-width: 0; }
   #site-header.orb-navigation .menu-is-open .brand-lockup { width: 172px; }
   #site-header.orb-navigation .menu-is-open .nav-links a { font-size: 18px; }
 }
 
 @media(max-width: 900px) {
-  body[data-page="feedback"]:not(.menu-open) #site-header.orb-navigation.is-scrolled .nav-shell { position:absolute; top:0; }
-  body[data-page="feedback"] #site-header.orb-navigation { position:relative; }
   .language-bar button, .language-bar a { min-width:44px; min-height:44px; }
   #feedback-form :is(select,input,textarea) { scroll-margin-block: 12px; }
 }
 
-@media(max-width: 370px){
+@media (max-width: 370px) {
+  #site-header.orb-navigation .menu-is-open .locale-label select { max-width: 68%; }
+  #site-header.orb-navigation .menu-is-open .menu-heading { gap: 10px; }
   .language-bar .language-bar-inner { flex-wrap:wrap; row-gap:0; justify-content:center; }
   .language-bar .language-switcher .locale-button { min-width:44px; }
 }

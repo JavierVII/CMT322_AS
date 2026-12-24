@@ -11,11 +11,12 @@ const authSource=stripImports(readFileSync(new URL('../assets/js/auth-api.js',im
 const navSource=stripImports(readFileSync(new URL('../assets/js/account-nav.js',import.meta.url),'utf8'));
 const unescape=value=>value.replaceAll('&amp;','&').replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&lt;','<').replaceAll('&gt;','>');
 
-function harness(path,language='en'){
+function harness(path,language='en',initialSession={authenticated:false}){
   const listeners=new Map(),windowListeners=new Map();
   const location=new URL(path,origin);
   const slot={links:[],renders:0,set innerHTML(html){
     this.renders++;
+    this.html=html;
     this.links=[...html.matchAll(/<a\b([^>]*)>[\s\S]*?<\/a>/g)].map(([,attributes])=>{
       const attrs=Object.fromEntries([...attributes.matchAll(/([\w-]+)="([^"]*)"/g)].map(([,key,value])=>[key,unescape(value)]));
       const link={href:attrs.href,dataset:{accountDestination:attrs['data-account-destination']}};
@@ -28,6 +29,8 @@ function harness(path,language='en'){
     document:{addEventListener(type,callback,options){listeners.set(type,{callback,options});},querySelectorAll(selector){return selector==='[data-account-navigation]'?[slot]:[];}}
   });
   vm.runInContext(authSource+'\nconst e=escapeHTML;\n'+navSource+'\nrender();',context);
+  // Link activation checks below start only once a guest session is confirmed.
+  if(initialSession)windowListeners.get('mutialine:session-session')({detail:initialSession});
   return {slot,location,
     replaceURL(path){location.href=new URL(path,origin).href;},
     activate(link,type='click'){
@@ -41,6 +44,22 @@ function harness(path,language='en'){
     emitSession(session){windowListeners.get('mutialine:session-session')({detail:session});}
   };
 }
+
+test('pending and unavailable sessions never advertise guest links or a private workspace',()=>{
+  for(const language of ['en','ms','zh-Hans','zh-Hant']){
+    const h=harness('/map?source=demo',language,null);
+    assert.equal(h.slot.links.length,0);
+    assert.match(h.slot.html,/role="status"/);
+    h.emitSession({authenticated:true,user:{role:'user'}});
+    assert.deepEqual(h.slot.links.map(a=>a.dataset.accountDestination),['account']);
+    h.emitSession({authenticated:false,unavailable:true});
+    assert.match(h.slot.html,/data-retry-account/);
+    assert.equal(h.slot.links.length,0);
+    h.emitSession({authenticated:false});
+    assert.deepEqual(h.slot.links.map(a=>a.dataset.accountDestination),['login','register']);
+    assert.match(h.slot.html,/<svg [^>]*width="18"[^>]*height="18"[^>]*fill="none"[^>]*stroke="currentColor"/);
+  }
+});
 
 function returnDestination(login){return new URL(serverReturnTo(login.searchParams.get('returnTo'),origin,login.searchParams.get('source')),origin);}
 
@@ -151,4 +170,60 @@ test('an expired visitor can change public map filters and use the existing time
     assert.equal(destination.hash,'');
     assert.equal(link.textContent,`${language}:login`);
   }
+});
+
+test('repeated session notifications keep existing navigation links focusable in place',()=>{
+  const h=harness('/track?source=demo');
+  const [login,register]=h.slot.links;
+  h.emitSession({authenticated:false});
+  assert.equal(h.slot.links[0],login);
+  assert.equal(h.slot.links[1],register);
+  const member={authenticated:true,user:{role:'user'}};
+  h.emitSession(member);
+  const [account]=h.slot.links;
+  assert.equal(account.dataset.accountDestination,'account');
+  h.emitSession(member);
+  assert.equal(h.slot.links[0],account);
+  h.emitSession({authenticated:false,unavailable:true});
+  assert.equal(h.slot.links.length,0);
+  assert.match(h.slot.html,/data-retry-account/);
+});
+
+test('a slow or failed session stays neutral until a successful retry resolves',async()=>{
+  const listeners=new Map();
+  const slot={isConnected:true},admin={};
+  const requests=[];
+  const context=vm.createContext({
+    URL,URLSearchParams,location:new URL('/track?source=demo',origin),
+    a:key=>key,e:value=>value,sessionRevision:()=>0,isRecoverySession:()=>false,
+    window:{addEventListener(type,handler){listeners.set(type,handler);}},
+    document:{addEventListener(){},activeElement:slot,body:{},
+      querySelectorAll(selector){return selector==='[data-account-navigation]'?[slot]:[admin];}},
+    authRequest:()=>new Promise((resolve,reject)=>requests.push({resolve,reject}))
+  });
+  const api=vm.runInContext(navSource+'\n({initAccountNavigation,readAccountSession})',context);
+  api.initAccountNavigation();
+  const pending=api.readAccountSession();
+  assert.equal(requests.length,1);
+  assert.match(slot.innerHTML,/account-pending/);
+  assert.doesNotMatch(slot.innerHTML,/<a /);
+  requests[0].reject({status:503});
+  await pending;
+  assert.match(slot.innerHTML,/data-retry-account/);
+  assert.equal(admin.innerHTML,'');
+  const click=listeners.get('click');
+  const retry={closest:()=>slot};
+  const event={target:{closest:()=>retry}};
+  const retrying=click(event);
+  await click(event);
+  assert.equal(requests.length,2);
+  assert.match(slot.innerHTML,/account-pending/);
+  requests[1].resolve({authenticated:true,user:{role:'admin'}});
+  await retrying;
+  assert.match(slot.innerHTML,/data-account-destination="account"/);
+  assert.doesNotMatch(slot.innerHTML,/data-account-destination="(login|register)"/);
+  assert.match(admin.innerHTML,/data-account-destination="admin"/);
+  listeners.get('mutialine:session-ended')({detail:{reason:'unavailable'}});
+  assert.equal(admin.innerHTML,'');
+  assert.match(slot.innerHTML,/data-retry-account/);
 });
