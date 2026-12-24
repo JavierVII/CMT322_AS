@@ -85,7 +85,7 @@
 .admin-note-label { display:block; font-size:12px; font-weight:700; margin-bottom:5px; }
 .admin-note p { font-size:15px; margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
 .admin-action-form { display:grid; gap:16px; }
-.admin-action-pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.admin-action-pair { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:16px; }
 .admin-form-footer { display:flex; align-items:center; gap:16px; justify-content:space-between; }
 .admin-draft-label { color:#785b16; font-size:13px; }
 .admin-field-count { text-align:right; color:#617782; font-size:12px; font-variant-numeric:tabular-nums; }

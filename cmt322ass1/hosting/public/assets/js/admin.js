@@ -461,12 +461,14 @@ function renderActionForm(record) {
     closed = record.status === 'Resolved',
     disabled = !inQueue(record.id) || state.detailLoading || state.saving || !!state.pendingRequest || closed;
   const options = nextStatuses[record.status] || [];
+  const retaining = !closed && draft.status === record.status;
   return `
     <form id="admin-action-form" class="admin-action-form" novalidate>
     <div class="admin-action-pair">
     <div class="admin-field">
     <label for="admin-next-status">${esc(a('nextStatus'))}</label>
-    <select id="admin-next-status" ${disabled ? 'disabled' : ''}>${(options.length ? options : [record.status]).map((status) => `<option value="${esc(status)}" ${draft.status === status ? 'selected' : ''}>${esc(statusLabel(status))}${status === record.status ? ' — ' + esc(a('retainStatus')) : ''}</option>`).join('')}</select></div>
+    <select id="admin-next-status" ${retaining ? 'aria-describedby="admin-retain-status"' : ''} ${disabled ? 'disabled' : ''}>${(options.length ? options : [record.status]).map((status) => `<option value="${esc(status)}" ${draft.status === status ? 'selected' : ''}>${esc(statusLabel(status))}</option>`).join('')}</select>
+    ${retaining ? `<p id="admin-retain-status" class="admin-help">${esc(a('retainStatus'))}</p>` : ''}</div>
     <div class="admin-field">
     <label for="admin-assigned">${esc(a('assignment'))}</label>
     <select id="admin-assigned" ${disabled ? 'disabled' : ''}>${roles.map((role) => `<option value="${role}" ${draft.assignedTo === role ? 'selected' : ''}>${esc(a(role || 'unassigned'))}</option>`).join('')}</select></div></div>

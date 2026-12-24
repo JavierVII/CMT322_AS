@@ -2,6 +2,8 @@
 import { withDataSource } from './navigation-context.js';
 
 export const RECEIPT_PREFIX = 'mutialine.feedback.receipt.v3.';
+// Older releases may have recorded an explicit refusal alongside a stale key.
+const optOutKey = id => 'mutialine.forget.' + id;
 export const validQueryToken = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
 export const normalizeQueryToken = value => String(value ?? '').trim().toLowerCase();
 
@@ -48,13 +50,18 @@ export function saveReceipt(id, queryToken, source, storage) {
     const target = storage ?? globalThis.localStorage;
     const value = JSON.stringify({ id, queryToken, source });
     target.setItem(RECEIPT_PREFIX + id, value);
-    return target.getItem(RECEIPT_PREFIX + id) === value;
+    if (target.getItem(RECEIPT_PREFIX + id) !== value) return false;
+    // A successful opt-in supersedes this receipt's old opt-out marker only.
+    if (target.getItem(optOutKey(id)) === '1') target.removeItem(optOutKey(id));
+    return true;
   } catch { return false; }
 }
 
 export function readReceipt(id, storage) {
   try {
-    const saved = JSON.parse((storage ?? globalThis.localStorage).getItem(RECEIPT_PREFIX + id));
+    const target = storage ?? globalThis.localStorage;
+    const saved = JSON.parse(target.getItem(RECEIPT_PREFIX + id));
+    if (saved && target.getItem(optOutKey(id)) === '1') return null;
     return saved?.id === id && validQueryToken(saved.queryToken) ? saved : null;
   } catch { return null; }
 }

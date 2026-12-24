@@ -13,16 +13,32 @@ initLayout('track');
 const main = document.querySelector('#main');
 const store = createFeedbackStore({ samples: sampleFeedback, locations, legacyLocationIds: legacyLocations.map(location => location.id) });
 let source = getDataSource(window.location.search);
-// Store the preference per receipt, even when the checkbox changed before the ID.
-const optOutKey=id=>'mutialine.forget.'+id;
-function rememberFor(id, remember){
-  if(!/^FB-\d{8}-[A-F0-9]{8}$/.test(id))return remember;
-  try{
-    if(!remember)localStorage.setItem(optOutKey(id),'1');
-    return remember && localStorage.getItem(optOutKey(id))!=='1';
-  }catch{return false;}
+// Only an existing receipt or an explicit choice allows storage. A missing
+// receipt also covers a declined submission, cleared storage and a new device.
+const state = {
+  pendingRemember: null, remember: false, saveOnLookup: false,
+  input: '', queryToken: '', tokenId: '', recordToken: '',
+  result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true,
+  copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false,
+};
+
+// Return true only when the user's pre-entry refusal requires confirmation
+// before removing an existing copy.
+function selectReceipt(id, fromInput = false) {
+  if (id === state.tokenId) return false;
+  const valid = isValidFeedbackId(id);
+  // A choice made before entering an ID belongs only to the next typed ID,
+  // never to a refresh of the previous result or a sample link.
+  const pending = fromInput ? state.pendingRemember : null;
+  if (valid || !fromInput) state.pendingRemember = null;
+  const saved = valid ? readReceipt(id) : null;
+  state.remember = pending ?? Boolean(saved);
+  state.saveOnLookup = valid && pending === true;
+  state.queryToken = state.remember && saved ? saved.queryToken : '';
+  state.tokenId = id;
+  return pending === false && Boolean(saved);
 }
-const state = { explicitOptOut:false, remember:true, input: '', queryToken: '', tokenId: '', recordToken: '', result: null, busy: false, showKey: false, receiptOpen: false, receiptSaved: true, copyMessage: '', checkedAt: null, localOpen: false, rolesOpen: false };
+
 let querySequence = 0;
 const e = value => esc(String(value));
 const stageLabel = status => t(`tr.stage${STATUSES.indexOf(status)}`);
@@ -81,7 +97,7 @@ async function runQuery(raw, moveFocus = false) {
   const id = normalizeFeedbackId(raw);
   const local = store.lookup(id);
   state.input = id;
-  if (id !== state.tokenId) { state.remember=rememberFor(id,!state.explicitOptOut); state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; }
+  selectReceipt(id);
   state.copyMessage = '';
   const url = withDataSource(window.location.pathname, source,
     isValidFeedbackId(id) ? { id } : {});
@@ -104,7 +120,15 @@ async function runQuery(raw, moveFocus = false) {
       window.history.replaceState(null, '', withDataSource(window.location.pathname, source, { id }));
       document.dispatchEvent(new CustomEvent('mutialine:source'));
       state.recordToken = state.queryToken;
-      state.receiptSaved = state.remember && saveReceipt(id, state.queryToken, source);
+      // Keep the confirmed source up to date without recreating a key
+      // that was removed in another tab while the lookup was pending.
+      const saved = readReceipt(id);
+      const matchingKey = saved?.queryToken === state.queryToken;
+      state.remember = state.remember && (state.saveOnLookup || matchingKey);
+      state.receiptSaved = state.remember && (
+        (matchingKey && saved.source === source) || saveReceipt(id, state.queryToken, source)
+      );
+      if (state.receiptSaved) state.saveOnLookup = false;
       state.receiptOpen = state.receiptOpen || !state.receiptSaved;
       state.checkedAt = new Date().toISOString();
     }
@@ -162,31 +186,47 @@ function render() {
   document.querySelector('#feedback-id').addEventListener('input', event => {
     state.input = event.target.value;
     const id = normalizeFeedbackId(state.input);
-    if(state.explicitOptOut && id!==state.tokenId && readReceipt(id)){
-      state.tokenId=id;
-      state.queryToken='';
-      document.querySelector('#query-token').value='';
-      forgetKey();
+    const removeSaved = selectReceipt(id, true);
+    document.querySelector('#query-token').value = state.queryToken;
+    document.querySelector('#remember-key').checked = state.remember;
+    if (removeSaved) forgetKey();
+  });
+  document.querySelector('#remember-key').onchange = event => {
+    const id = normalizeFeedbackId(state.input);
+    state.remember = event.target.checked;
+    const valid = isValidFeedbackId(id);
+    state.pendingRemember = valid ? null : state.remember;
+    state.saveOnLookup = valid && state.remember;
+    if (!state.remember && readReceipt(id)) forgetKey();
+  };
+  function restoreSavedChoice(id) {
+    state.tokenId = '';
+    selectReceipt(id);
+    render();
+  }
+  function forgetKey() {
+    const id = normalizeFeedbackId(state.input);
+    if(!readReceipt(id)){window.alert(portalWords(locale(),'No saved receipt for this ID.','Tiada resit untuk ID ini.','本机没有该编号的回执。','本機沒有該編號的回執。'));return;}
+    if(!window.confirm(id+' · '+portalWords(locale(),'Save a copy first. Remove only the local key?','Simpan salinan dahulu. Padam kunci setempat sahaja?','请先另存密钥。确认仅清除本机副本？','請先另存密鑰。確認僅清除本機副本？'))){
+      restoreSavedChoice(id);
       return;
     }
-    if (id !== state.tokenId) { state.remember=rememberFor(id,!state.explicitOptOut); state.queryToken = state.remember ? readReceipt(id)?.queryToken ?? '' : ''; state.tokenId = id; document.querySelector('#query-token').value = state.queryToken; }
-  });
-  document.querySelector('#remember-key').onchange=event=>{
-    state.remember=event.target.checked;
-    state.explicitOptOut=!state.remember;
-    const id=normalizeFeedbackId(state.input);
-    if(state.remember){
-      try{localStorage.removeItem(optOutKey(id));}catch{window.alert(t('storageNotice'));}
-    }else if(!readReceipt(id))rememberFor(id,false);
-    if(!state.remember && readReceipt(normalizeFeedbackId(state.input))) forgetKey();
-  };
-  function forgetKey(){
-    const id=normalizeFeedbackId(state.input);
-    if(!readReceipt(id)){window.alert(portalWords(locale(),'No saved receipt for this ID.','Tiada resit untuk ID ini.','本机没有该编号的回执。','本機沒有該編號的回執。'));return;}
-    if(!window.confirm(id+' · '+portalWords(locale(),'Save a copy first. Remove only the local key?','Simpan salinan dahulu. Padam kunci setempat sahaja?','请先另存密钥。确认仅清除本机副本？','請先另存密鑰。確認僅清除本機副本？'))){state.explicitOptOut=false;state.remember=rememberFor(id,true);state.tokenId='';render();return;}
-    rememberFor(id,false);
-    try {localStorage.removeItem(RECEIPT_PREFIX+id);}catch{window.alert(t('storageNotice'));return;}
-    Object.assign(state,{explicitOptOut:false,remember:false,queryToken:'',recordToken:'',result:null,receiptOpen:false,copyMessage:''});
+    try {
+      localStorage.removeItem(RECEIPT_PREFIX + id);
+      if (localStorage.getItem(RECEIPT_PREFIX + id) !== null) throw new Error();
+    } catch {
+      restoreSavedChoice(id);
+      window.alert(portalWords(locale(),
+        'Could not confirm removal. The key may still be saved in this browser.',
+        'Pemadaman tidak dapat disahkan. Kunci mungkin masih disimpan dalam pelayar ini.',
+        '无法确认清除成功，密钥可能仍保留在此浏览器中。',
+        '無法確認清除成功，金鑰可能仍保留在此瀏覽器中。'));
+      return;
+    }
+    Object.assign(state, {
+      pendingRemember: null, remember: false, saveOnLookup: false,
+      queryToken: '', recordToken: '', result: null, receiptOpen: false, copyMessage: '',
+    });
     render();
   }
   document.querySelector('#forget-key').onclick=forgetKey;
@@ -194,8 +234,9 @@ function render() {
   document.querySelector('#key-reveal').addEventListener('click', () => { state.showKey = !state.showKey; const input = document.querySelector('#query-token'); input.type = state.showKey ? 'text' : 'password'; const button = document.querySelector('#key-reveal'); button.textContent = t(state.showKey ? 'hide' : 'show'); button.setAttribute('aria-pressed', String(state.showKey)); });
   document.querySelector('#record-refresh')?.addEventListener('click', () => {
     if (state.busy) return;
+    // Discard any unfinished choice in the search field before a refresh.
+    selectReceipt(state.result.id);
     state.queryToken = state.recordToken;
-    state.tokenId = state.result.id;
     runQuery(state.result.id, true);
   });
   document.querySelector('.track-receipt')?.addEventListener('toggle', event => { state.receiptOpen = event.currentTarget.open; });

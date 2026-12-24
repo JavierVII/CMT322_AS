@@ -30,6 +30,9 @@ export async function feedbackController(page,query,{storage=memoryStorage(),sub
   constructor(tag,attributes={}){this.tag=tag;this.attributes=attributes;this.id=attributes.id??'';this.name=attributes.name??'';this.type=attributes.type??'text';this.value=decode(attributes.value??'');this.checked=Object.hasOwn(attributes,'checked');this.disabled=Object.hasOwn(attributes,'disabled');this.open=Object.hasOwn(attributes,'open');this.classes=(attributes.class??'').split(/\s+/);this.dataset=Object.fromEntries(Object.entries(attributes).filter(([key])=>key.startsWith('data-')).map(([key,value])=>[key.slice(5).replace(/-([a-z])/g,(_m,char)=>char.toUpperCase()),value]));this.listeners=new Map();this.textContent='';}
   addEventListener(name,fn){this.listeners.set(name,fn);}
   setAttribute(key,value){this.attributes[key]=value;}
+  getAttribute(key){return this.attributes[key]??null;}
+  removeAttribute(key){delete this.attributes[key];}
+  remove(){elements=elements.filter(element=>element!==this);}
   focus(){document.activeElement=this;}
   select(){this.selectionStart=0;this.selectionEnd=this.value.length;}
   setSelectionRange(start,end){this.selectionStart=start;this.selectionEnd=end;}
@@ -72,6 +75,13 @@ export async function feedbackController(page,query,{storage=memoryStorage(),sub
   language(value){language=value;localeListeners.forEach(fn=>fn());},
   fill(id,value){const el=get(id);if(!el)throw Error('Missing form field '+id);if(el.type==='checkbox')el.checked=value;else el.value=value;el.listeners.get('input')?.({target:el});},
   submit(){return get(page==='track'?'track-form':'feedback-form').listeners.get('submit')({preventDefault(){}});},
-  query(id,key){const input=get('feedback-id');input.value=id;input.listeners.get('input')({target:input});const token=get('query-token');token.value=key;token.listeners.get('input')({target:token});return api.runQuery(id);},
+  query(id,key,{remember}={}){
+   const input=get('feedback-id');input.value=id;input.listeners.get('input')({target:input});
+   if(remember!==undefined){
+    const box=get('remember-key');box.checked=remember;box.onchange({target:box});
+   }
+   const token=get('query-token');token.value=key;token.listeners.get('input')({target:token});
+   return api.runQuery(id);
+  },
  };
 }

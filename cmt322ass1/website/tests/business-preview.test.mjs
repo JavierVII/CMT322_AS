@@ -47,7 +47,7 @@ function fixture(initialRecords=[business(),business('BU-second')]) {
 
 test('preview uses four-language current business content and an explicit source-preserving details link',()=>{
   const item=business();
-  for(const language of languages){const html=businessPreviewMarkup([item],item.id,language);const words=businessPreviewWords(language);for(const text of [item.name[language],item.openingHours[language],item.accessNote[language],words.hours,words.details,words.close])assert.ok(html.includes(text),`${language}: ${text}`);assert.ok(html.includes('directory.html?source=demo&amp;business=DB01'));}
+  for(const language of languages){const html=businessPreviewMarkup([item],item.id,language);const words=businessPreviewWords(language);for(const text of [item.name[language],item.openingHours[language],item.accessNote[language],words.hours,words.details,words.close])assert.ok(html.includes(text),`${language}: ${text}`);assert.ok(html.includes('directory.html?source=demo&amp;business=DB01&amp;station=S07"'));}
   assert.equal(businessPreviewMarkup([item],'missing'),null);
   assert.equal(businessPreviewMarkup([item],item.id,'en','official'),null);
   assert.equal(businessPreviewWords('unknown'),businessPreviewWords('en'));
@@ -59,7 +59,7 @@ test('preview escapes content and selector values, and encodes the business deep
   assert.ok(!html.includes('<script>'));assert.ok(!html.includes('<img '));assert.ok(!html.includes('<location>'));
   assert.ok(html.includes('&lt;img src=x onerror=&quot;alert(1)&quot;&gt;'));
   assert.ok(html.includes('DB&quot;&lt;script&gt;&amp;'));
-  assert.ok(html.includes(`business=${encodeURIComponent(unsafe)}`));
+  assert.ok(html.includes(`business=${encodeURIComponent(unsafe)}&amp;station=${encodeURIComponent(item.stationId)}`));
 });
 
 test('chooser includes only businesses at the same station and access point, with current operating status',()=>{
@@ -111,7 +111,7 @@ test('position clamps to the viewport, follows map movement and closes when the 
 
 test('same-access-point chooser pins the selected business and requests its current anchor and details',t=>{
   const f=fixture();t.after(()=>f.api.dispose());f.open();const chooser=f.panel().querySelector('#business-preview-choice');chooser.value='BU-second';f.panel().emit('change',{target:chooser});
-  assert.deepEqual(f.api.snapshot(),{id:'BU-second',pinned:true});assert.equal(f.anchorIds.at(-1),'BU-second');assert.ok(f.panel().innerHTML.includes('business=BU-second'));assert.equal(f.doc.activeElement.id,'business-preview-choice');
+  assert.deepEqual(f.api.snapshot(),{id:'BU-second',pinned:true});assert.equal(f.anchorIds.at(-1),'BU-second');assert.ok(f.panel().innerHTML.includes('business=BU-second&amp;station=S07'));assert.equal(f.doc.activeElement.id,'business-preview-choice');
   f.setRecords([business(),business('BU-second',{name:localize('Updated business'),openingHours:localize('10:00–19:00')})]);f.api.sync();assert.ok(f.panel().innerHTML.includes('en: Updated business'));assert.ok(f.panel().innerHTML.includes('en: 10:00–19:00'));assert.equal(f.anchorIds.at(-1),'BU-second');
 });
 

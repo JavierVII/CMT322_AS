@@ -1,6 +1,8 @@
 # MutiaLine Hub 完整托管工程
 
-此目录包含当前公网第 54 版对应的 Vinext／Cloudflare Worker 源码、D1 schema 和迁移。日常编辑界面与业务模块的目录是同级 `../website/`；完整项目说明见仓库根 [README](../../README.md)。
+此目录包含 Vinext／Cloudflare Worker 托管工程、D1 schema 和迁移。核对线上版本及其 GitHub、Sites 源提交请查阅[发布基线](../../DEVELOPMENT.md#发布基线)。`requirements/` 中的旧版发布记录按原日期归档。
+
+日常编辑请使用同级 [website](../website/README.md)。首次接手先按[干净副本复跑步骤](../../DEVELOPMENT.md#从干净副本复跑)检查签入的托管副本，再进行编辑。
 
 ## 运行与构建
 
